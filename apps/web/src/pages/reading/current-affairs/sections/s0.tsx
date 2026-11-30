@@ -234,7 +234,7 @@ export default function S25(): ReactElement {
             <Block>
               <BlockTitle>9. 四个「2035」与三组数字，别混</BlockTitle>
               <DataTable>
-                <tr><th>容易混的表述</th><th>正确归属</th></tr>
+                <tr><th>正确归属</th><th>容易混的表述</th></tr>
                 <tr><td>人均 GDP 达到中等发达国家水平</td><td><b>2035 年</b>远景目标（不是十五五）</td></tr>
                 <tr><td>进入创新型国家前列</td><td><b>2035 年</b></td></tr>
                 <tr><td>建成教育强国、科技强国、人才强国、文化强国、体育强国、健康中国</td><td><b>2035 年</b></td></tr>
