@@ -24,8 +24,8 @@ export default function Mod2Subtypes(): ReactElement {
             <tr><th style={{ width: '110px' }}>题型</th><th>核心策略</th><th>避坑提醒</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>一般加强</b></td><td>预设<b>结论成立</b></td><td>正向问法中，<b>仅加强论据</b>的选项一般力度弱、非首选</td></tr>
-            <tr><td><b>一般削弱</b></td><td>预设<b>结论不成立</b></td><td>若论据是<b>客观事实</b>一般不削论据；若论据是<b>观点/调查/实验</b>，可考虑削弱论据</td></tr>
+            <tr><td><b>一般加强</b></td><td data-label="核心策略">预设<b>结论成立</b></td><td data-label="避坑提醒">正向问法中，<b>仅加强论据</b>的选项一般力度弱、非首选</td></tr>
+            <tr><td><b>一般削弱</b></td><td data-label="核心策略">预设<b>结论不成立</b></td><td data-label="避坑提醒">若论据是<b>客观事实</b>一般不削论据；若论据是<b>观点/调查/实验</b>，可考虑削弱论据</td></tr>
           </tbody>
         </table>
         <div className="jingle">
@@ -59,10 +59,10 @@ export default function Mod2Subtypes(): ReactElement {
             <tr><th style={{ width: '90px' }}>题型</th><th>典型问法</th><th>解题核心</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>前提型</b></td><td>还需基于哪一前提/假设、必须为真</td><td>① <b>搭桥法</b>（首选）；② <b>反向验证法</b>（否定选项看论证是否坍塌）</td></tr>
-            <tr><td><b>解释型</b></td><td>最能解释上述现象</td><td>盯紧<b>转折词</b>，选<b>同时兼顾矛盾双方</b>的客观原因</td></tr>
-            <tr><td><b>结论型</b></td><td>由此可以推出（无假言/量项词）</td><td><b>同义转述 + 从弱原则</b>（优选可能/有些，避开绝对/无中生有）</td></tr>
-            <tr><td><b>评价型</b></td><td>逻辑结构/错误与题干相同/不同；最能说明不成立</td><td><b>只看形式不看内容</b>：抠字母骨架 / 概括推论 / 认九大谬误</td></tr>
+            <tr><td><b>前提型</b></td><td data-label="典型问法">还需基于哪一前提/假设、必须为真</td><td data-label="解题核心">① <b>搭桥法</b>（首选）；② <b>反向验证法</b>（否定选项看论证是否坍塌）</td></tr>
+            <tr><td><b>解释型</b></td><td data-label="典型问法">最能解释上述现象</td><td data-label="解题核心">盯紧<b>转折词</b>，选<b>同时兼顾矛盾双方</b>的客观原因</td></tr>
+            <tr><td><b>结论型</b></td><td data-label="典型问法">由此可以推出（无假言/量项词）</td><td data-label="解题核心"><b>同义转述 + 从弱原则</b>（优选可能/有些，避开绝对/无中生有）</td></tr>
+            <tr><td><b>评价型</b></td><td data-label="典型问法">逻辑结构/错误与题干相同/不同；最能说明不成立</td><td data-label="解题核心"><b>只看形式不看内容</b>：抠字母骨架 / 概括推论 / 认九大谬误</td></tr>
           </tbody>
         </table>
 
@@ -173,15 +173,15 @@ export default function Mod2Subtypes(): ReactElement {
             <tr><th style={{ width: '96px' }}>谬误名</th><th>本质特征</th><th>典型示例</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>自相矛盾</b></td><td>同一论证既肯定又否定同一命题</td><td>「我从不说谎——上次说谎是被逼的」</td></tr>
-            <tr><td><b>偷换概念</b></td><td>同一词前后含义不同却混为一谈</td><td>「群众是英雄，我是群众，所以我是英雄」（集合 vs 个体）</td></tr>
-            <tr><td><b>转移话题</b></td><td>答非所问，回避核心问题</td><td>问「为何迟到？」答「今天天气真好」</td></tr>
-            <tr><td><b>并列不当</b></td><td>把包含关系（属与种）并列</td><td>「爱吃苹果、香蕉和水果」</td></tr>
-            <tr><td><b>诉诸无知</b></td><td>以「无法证伪」推「为真」（或反之）</td><td>「没人证明鬼不存在，所以鬼存在」</td></tr>
-            <tr><td><b>诉诸权威</b></td><td>以名望/权威代替实质论证</td><td>「某明星说这药有效，所以一定有效」</td></tr>
-            <tr><td><b>非黑即白</b></td><td>把多种可能强压成两种极端</td><td>「你不支持我，就是反对我」</td></tr>
-            <tr><td><b>强加因果</b></td><td>把先后发生或偶然相关说成因果</td><td>「吃药后次日感冒好了，故是这药治好的」</td></tr>
-            <tr><td><b>循环论证</b></td><td>用结论本身（换种说法）证明结论</td><td>「他一定对，因为他从不说错话」</td></tr>
+            <tr><td><b>自相矛盾</b></td><td data-label="本质特征">同一论证既肯定又否定同一命题</td><td data-label="示例">「我从不说谎——上次说谎是被逼的」</td></tr>
+            <tr><td><b>偷换概念</b></td><td data-label="本质特征">同一词前后含义不同却混为一谈</td><td data-label="示例">「群众是英雄，我是群众，所以我是英雄」（集合 vs 个体）</td></tr>
+            <tr><td><b>转移话题</b></td><td data-label="本质特征">答非所问，回避核心问题</td><td data-label="示例">问「为何迟到？」答「今天天气真好」</td></tr>
+            <tr><td><b>并列不当</b></td><td data-label="本质特征">把包含关系（属与种）并列</td><td data-label="示例">「爱吃苹果、香蕉和水果」</td></tr>
+            <tr><td><b>诉诸无知</b></td><td data-label="本质特征">以「无法证伪」推「为真」（或反之）</td><td data-label="示例">「没人证明鬼不存在，所以鬼存在」</td></tr>
+            <tr><td><b>诉诸权威</b></td><td data-label="本质特征">以名望/权威代替实质论证</td><td data-label="示例">「某明星说这药有效，所以一定有效」</td></tr>
+            <tr><td><b>非黑即白</b></td><td data-label="本质特征">把多种可能强压成两种极端</td><td data-label="示例">「你不支持我，就是反对我」</td></tr>
+            <tr><td><b>强加因果</b></td><td data-label="本质特征">把先后发生或偶然相关说成因果</td><td data-label="示例">「吃药后次日感冒好了，故是这药治好的」</td></tr>
+            <tr><td><b>循环论证</b></td><td data-label="本质特征">用结论本身（换种说法）证明结论</td><td data-label="示例">「他一定对，因为他从不说错话」</td></tr>
           </tbody>
         </table>
 

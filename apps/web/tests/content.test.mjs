@@ -1984,4 +1984,11 @@ test('判断推理模块优化：去废话、修笔误、结构化解析、超�
   assert.ok(progressHook.includes('localStorage'), '学习进度应接入 localStorage 持久化')
   const modeHook = await readFile(new URL('../src/pages/reading/judgment/hooks/useStudyMode.ts', import.meta.url), 'utf8')
   assert.ok(modeHook.includes('judgment:mode'), '应支持学习模式与自测模式切换并记忆')
+
+  // 6. 视觉防退化：切换栏必须在 Hero 下方（beforeSections）、章节头样式完整、移动端表格卡片化
+  const pageSrc = await readFile(new URL('../src/pages/reading/judgment/index.tsx', import.meta.url), 'utf8')
+  assert.ok(pageSrc.includes('beforeSections={modeToolbar}'), '模式切换栏必须通过 beforeSections 放在 Hero 下方，不能顶在 Hero 上被汉堡按钮遮住')
+  const modCss = await readFile(new URL('../src/pages/reading/judgment/module.css', import.meta.url), 'utf8')
+  assert.ok(modCss.includes('.legacy-judgment .section-header'), 'module.css 必须定义 .section-header，否则章节头会塌陷成裸文本')
+  assert.ok(modCss.includes('table:not(.tbl-matrix)'), 'module.css 必须提供移动端表格自动卡片化规则，避免窄屏单字竖排')
 })

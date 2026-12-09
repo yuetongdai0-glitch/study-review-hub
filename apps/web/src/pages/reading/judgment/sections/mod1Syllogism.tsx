@@ -264,13 +264,13 @@ export default function Mod1Syllogism(): ReactElement {
         <h4>三、前提型 · 四条排除原则 + 拆分结论法</h4>
         <table className="tight">
           <thead>
-            <tr><th style={{ width: '40px' }}>#</th><th>排除原则</th><th>实操方法</th></tr>
+            <tr><th style={{ width: '160px' }}>排除原则</th><th>实操方法</th></tr>
           </thead>
           <tbody>
-            <tr><td>①</td><td><b>三概念各现两次</b></td><td>前提+结论里 A、B、C 应各现两次；只现一次的两个概念就是待补项</td></tr>
-            <tr><td>②</td><td><b>量项匹配</b></td><td>所有+所有=所有；有些+所有=有些（结论是「所有」→前提不能有「有些」；两个「有些」推不出结论）</td></tr>
-            <tr><td>③</td><td><b>否定奇偶一致</b></td><td>前提否定词为奇数 → 结论否定；偶数 → 结论肯定</td></tr>
-            <tr><td>④</td><td><b>中项配「所有」</b></td><td>前提须构成 <code>____是B + 所有B____</code> 结构（B 为结论里消失的中项）</td></tr>
+            <tr><td><b>① 三概念各现两次</b></td><td data-label="实操方法">前提+结论里 A、B、C 应各现两次；只现一次的两个概念就是待补项</td></tr>
+            <tr><td><b>② 量项匹配</b></td><td data-label="实操方法">所有+所有=所有；有些+所有=有些（结论是「所有」→前提不能有「有些」；两个「有些」推不出结论）</td></tr>
+            <tr><td><b>③ 否定奇偶一致</b></td><td data-label="实操方法">前提否定词为奇数 → 结论否定；偶数 → 结论肯定</td></tr>
+            <tr><td><b>④ 中项配「所有」</b></td><td data-label="实操方法">前提须构成 <code>____是B + 所有B____</code> 结构（B 为结论里消失的中项）</td></tr>
           </tbody>
         </table>
         <p><span className="pill pill-key">四种有效组合</span>所有A是B + 所有B是(非)C ⇒ 所有A是(非)C；有些A是B + 所有B是(非)C ⇒ 有些A是(非)C。</p>

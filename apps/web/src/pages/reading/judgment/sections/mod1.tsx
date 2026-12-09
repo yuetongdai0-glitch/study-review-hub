@@ -97,8 +97,8 @@ export default function S3(): ReactElement {
             <tr><th style={{ width: '120px' }}>方向</th><th>问法特征</th><th>破题动作</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>给前提推结论</b></td><td>「由此可以推出」</td><td>先翻译，再按三档顺序顺推到底</td></tr>
-            <tr><td><b>给结论推前提</b></td><td>「需补充哪项前提才能推出……」</td><td>把结论当已知倒推，或结合选项代入（优先留意「箭头前后与已知/结论对应」的选项）</td></tr>
+            <tr><td><b>给前提推结论</b></td><td data-label="问法">「由此可以推出」</td><td data-label="做法">先翻译，再按三档顺序顺推到底</td></tr>
+            <tr><td><b>给结论推前提</b></td><td data-label="问法">「需补充哪项前提才能推出……」</td><td data-label="做法">把结论当已知倒推，或结合选项代入（优先留意「箭头前后与已知/结论对应」的选项）</td></tr>
           </tbody>
         </table>
 

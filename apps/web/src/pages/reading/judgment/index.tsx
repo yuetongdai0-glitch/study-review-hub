@@ -93,40 +93,43 @@ export default function Page(): ReactNode {
   const { mode, setMode, containerRef } = useStudyMode()
   if (!meta) return null
 
+  const modeToolbar = (
+    <div className="judgment-toolbar" role="region" aria-label="例题解析显示模式">
+      <div className="judgment-toolbar-label">
+        <span className="judgment-toolbar-title">例题解析</span>
+        <span className="judgment-toolbar-sub">
+          {mode === 'quiz' ? '已遮罩，点击单题解析可翻开' : '已全部展开，切到自测可先做后看'}
+        </span>
+      </div>
+      <div className="judgment-seg" role="group" aria-label="切换学习或自测模式">
+        <button
+          type="button"
+          className={mode === 'study' ? 'judgment-seg-btn is-active' : 'judgment-seg-btn'}
+          aria-pressed={mode === 'study'}
+          onClick={() => setMode('study')}
+        >
+          学习模式
+        </button>
+        <button
+          type="button"
+          className={mode === 'quiz' ? 'judgment-seg-btn is-active' : 'judgment-seg-btn'}
+          aria-pressed={mode === 'quiz'}
+          onClick={() => setMode('quiz')}
+        >
+          自测模式
+        </button>
+      </div>
+    </div>
+  )
+
   return (
     <div ref={containerRef} className={mode === 'quiz' ? 'judgment-quiz-mode' : undefined}>
-      <div className="container" style={{ paddingBottom: 0 }}>
-        <div className="judgment-toolbar" role="region" aria-label="例题阅读模式切换">
-          <div>
-            <b>刷题复习模式：</b>
-            <span className="judgment-toolbar-hint">
-              {mode === 'quiz'
-                ? '已遮罩所有例题解析，点击任意题目的解析区可单独翻开核对'
-                : '当前完整展开全部解析，切到「自测模式」可先独立思考再看解析'}
-            </span>
-          </div>
-          <div className="judgment-mode-group">
-            <button
-              type="button"
-              className={mode === 'study' ? 'judgment-mode-btn is-active' : 'judgment-mode-btn'}
-              aria-pressed={mode === 'study'}
-              onClick={() => setMode('study')}
-            >
-              学习模式
-            </button>
-            <button
-              type="button"
-              className={mode === 'quiz' ? 'judgment-mode-btn is-active' : 'judgment-mode-btn'}
-              aria-pressed={mode === 'quiz'}
-              onClick={() => setMode('quiz')}
-            >
-              自测模式
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <ReadingPage meta={meta} sections={sections} scopeClass="legacy-judgment" />
+      <ReadingPage
+        meta={meta}
+        sections={sections}
+        scopeClass="legacy-judgment"
+        beforeSections={modeToolbar}
+      />
     </div>
   )
 }

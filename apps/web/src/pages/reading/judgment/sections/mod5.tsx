@@ -21,14 +21,14 @@ export default function S5(): ReactElement {
             <tr><th style={{ width: '96px' }}>要点</th><th>含义</th><th>高频提示词</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>主体</b></td><td>行为或事件的发起者（常在句首，<b>最优先排查</b>）</td><td>……的（人 / 机构 / 组织）</td></tr>
-            <tr><td><b>客体</b></td><td>行为或事件的承受者</td><td>对……；向……</td></tr>
-            <tr><td><b>目的</b></td><td>预期目标与意图</td><td>为了……；为达到……；确保……</td></tr>
-            <tr><td><b>方式 / 行为</b></td><td>采取的具体手段或动作</td><td>通过……；以……为手段；采取……</td></tr>
-            <tr><td><b>条件</b></td><td>前提或场景限制</td><td>在……情况下；当……时</td></tr>
-            <tr><td><b>原因</b></td><td>引发行为的动因</td><td>由于……；因为……</td></tr>
-            <tr><td><b>结果</b></td><td>行为导致的后果（<b>比原因更常考</b>）</td><td>导致……；造成……；因而……</td></tr>
-            <tr><td><b>性质</b></td><td>定义的本质归属（常在句尾）</td><td>……的（+名词）</td></tr>
+            <tr><td><b>主体</b></td><td data-label="含义">行为或事件的发起者（常在句首，<b>最优先排查</b>）</td><td data-label="提示词">……的（人 / 机构 / 组织）</td></tr>
+            <tr><td><b>客体</b></td><td data-label="含义">行为或事件的承受者</td><td data-label="提示词">对……；向……</td></tr>
+            <tr><td><b>目的</b></td><td data-label="含义">预期目标与意图</td><td data-label="提示词">为了……；为达到……；确保……</td></tr>
+            <tr><td><b>方式 / 行为</b></td><td data-label="含义">采取的具体手段或动作</td><td data-label="提示词">通过……；以……为手段；采取……</td></tr>
+            <tr><td><b>条件</b></td><td data-label="含义">前提或场景限制</td><td data-label="提示词">在……情况下；当……时</td></tr>
+            <tr><td><b>原因</b></td><td data-label="含义">引发行为的动因</td><td data-label="提示词">由于……；因为……</td></tr>
+            <tr><td><b>结果</b></td><td data-label="含义">行为导致的后果（<b>比原因更常考</b>）</td><td data-label="提示词">导致……；造成……；因而……</td></tr>
+            <tr><td><b>性质</b></td><td data-label="含义">定义的本质归属（常在句尾）</td><td data-label="提示词">……的（+名词）</td></tr>
           </tbody>
         </table>
 

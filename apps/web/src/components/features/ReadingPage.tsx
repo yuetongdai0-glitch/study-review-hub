@@ -1,5 +1,5 @@
 import { ChevronDown } from 'lucide-react'
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, type ReactNode } from 'react'
 import ModuleHero from '@/components/features/ModuleHero'
 import { useSectionStore } from '@/store/sectionStore'
 import { useAppStore } from '@/store/appStore'
@@ -20,11 +20,14 @@ export default function ReadingPage({
   meta,
   sections,
   scopeClass,
+  beforeSections,
 }: {
   meta: ModuleMeta
   sections: SectionContent[]
   /** 该模块遗留样式的作用域类名（承载旧页 CSS）。 */
   scopeClass?: string
+  /** 置于 Hero 下方、正文首节之前的轻量控制条（如学习/自测模式切换）。 */
+  beforeSections?: ReactNode
 }) {
   const register = useSectionStore((state) => state.register)
   const clear = useSectionStore((state) => state.clear)
@@ -76,6 +79,7 @@ export default function ReadingPage({
       <ModuleHero meta={meta} sectionCount={sections.length} />
 
       <div className={scopeClass ? `container ${scopeClass}` : 'container'}>
+        {beforeSections}
         {sections.map((section) => {
           const isCollapsed = collapsedSet.has(section.id)
           return (

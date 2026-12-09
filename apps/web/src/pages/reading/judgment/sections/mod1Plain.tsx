@@ -45,7 +45,7 @@ export default function Mod1Plain(): ReactElement {
 
         <h5>1. 列表打叉法（两类元素匹配）</h5>
         <p>一类作行、一类作列，否定打 ×，结合每行/每列的数量限制补全。</p>
-        <table className="tight">
+        <table className="tight tbl-matrix">
           <thead><tr><th>人 ＼ 乐器</th><th>钢琴</th><th>小提琴</th><th>二胡</th><th>古筝</th></tr></thead>
           <tbody>
             <tr><td><b>甲</b></td><td>×</td><td></td><td></td><td></td></tr>
@@ -418,8 +418,8 @@ export default function Mod1Plain(): ReactElement {
             <tr><th style={{ width: '92px' }}>方法</th><th>触发信号</th><th>操作步骤</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>排除法</b></td><td>题干<b>全真</b> + <b>选项全面</b>（每个选项给出完整对应）</td><td>读一句题干排一批选项，有一处矛盾立即淘汰</td></tr>
-            <tr><td><b>代入法</b></td><td>① 有真有假但选项全面；② 选项有共性；③ 问「补充哪项前提」</td><td>把选项代回题干检验（问可能真→全满足即选；问不可能真→撞冲突即选）</td></tr>
+            <tr><td><b>排除法</b></td><td data-label="触发信号">题干<b>全真</b> + <b>选项全面</b>（每个选项给出完整对应）</td><td data-label="操作步骤">读一句题干排一批选项，有一处矛盾立即淘汰</td></tr>
+            <tr><td><b>代入法</b></td><td data-label="触发信号">① 有真有假但选项全面；② 选项有共性；③ 问「补充哪项前提」</td><td data-label="操作步骤">把选项代回题干检验（问可能真→全满足即选；问不可能真→撞冲突即选）</td></tr>
           </tbody>
         </table>
 

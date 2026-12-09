@@ -38,9 +38,9 @@ export default function S4(): ReactElement {
             <tr><th className="k1">靶点</th><th>加强（提高结论成立可能性）</th><th>削弱（降低结论成立可能性）</th></tr>
           </thead>
           <tbody>
-            <tr><td className="k1"><b>① 结论</b></td><td>直接证明<b>结论成立</b></td><td>直接证明<b>结论不成立</b></td></tr>
-            <tr><td className="k1"><b>② 论证</b></td><td>建立论据到结论的联系（<b>搭桥</b>）</td><td>切断论据到结论的联系（<b>拆桥</b>）</td></tr>
-            <tr><td className="k1"><b>③ 论据</b></td><td>证明<b>论据成立</b></td><td>证明<b>论据不成立</b>（事实型论据一般不削）</td></tr>
+            <tr><td className="k1"><b>① 结论</b></td><td data-label="加强">直接证明<b>结论成立</b></td><td data-label="削弱">直接证明<b>结论不成立</b></td></tr>
+            <tr><td className="k1"><b>② 论证</b></td><td data-label="加强">建立论据到结论的联系（<b>搭桥</b>）</td><td data-label="削弱">切断论据到结论的联系（<b>拆桥</b>）</td></tr>
+            <tr><td className="k1"><b>③ 论据</b></td><td data-label="加强">证明<b>论据成立</b></td><td data-label="削弱">证明<b>论据不成立</b>（事实型论据一般不削）</td></tr>
           </tbody>
         </table>
         <div className="jingle">
@@ -124,11 +124,11 @@ export default function S4(): ReactElement {
             <tr><th style={{ width: '124px' }}>削弱方式</th><th>核心含义</th><th>考场提醒</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>① 因果倒置</b></td><td>其实是「果导致因」，或时序颠倒</td><td><b>力度最强，出现直接选</b></td></tr>
-            <tr><td><b>② 另有共因</b></td><td>题干 A→B；选项给出第三方 C 同时导致 A 和 B</td><td><b>力度极强，出现直接选</b></td></tr>
-            <tr><td><b>③ 否定此因</b></td><td>题干原因不存在，或该原因不起作用</td><td>若论据已把「因」作为既定事实，别选「原因不存在」</td></tr>
-            <tr><td><b>④ 有因无果 / 无因有果</b></td><td>有 A 却没 B；没 A 却有 B</td><td>注意「无果」指结果的反面</td></tr>
-            <tr><td><b>⑤ 另有他因</b></td><td>引入与结果相关的新原因（同主体力度 &gt; 异主体）</td><td>考频最高；须满足下方两条边界条件</td></tr>
+            <tr><td><b>① 因果倒置</b></td><td data-label="含义">其实是「果导致因」，或时序颠倒</td><td data-label="考场提醒"><b>力度最强，出现直接选</b></td></tr>
+            <tr><td><b>② 另有共因</b></td><td data-label="含义">题干 A→B；选项给出第三方 C 同时导致 A 和 B</td><td data-label="考场提醒"><b>力度极强，出现直接选</b></td></tr>
+            <tr><td><b>③ 否定此因</b></td><td data-label="含义">题干原因不存在，或该原因不起作用</td><td data-label="考场提醒">若论据已把「因」作为既定事实，别选「原因不存在」</td></tr>
+            <tr><td><b>④ 有因无果 / 无因有果</b></td><td data-label="含义">有 A 却没 B；没 A 却有 B</td><td data-label="考场提醒">注意「无果」指结果的反面</td></tr>
+            <tr><td><b>⑤ 另有他因</b></td><td data-label="含义">引入与结果相关的新原因（同主体力度 &gt; 异主体）</td><td data-label="考场提醒">考频最高；须满足下方两条边界条件</td></tr>
           </tbody>
         </table>
 
