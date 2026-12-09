@@ -97,7 +97,13 @@ export function DataTable({
   className,
   numeric = false,
 }: ChildrenProps & { numeric?: boolean }) {
-  return <table className={['mini-table', numeric ? 'trig-table' : '', className ?? ''].filter(Boolean).join(' ')}>{children}</table>
+  return (
+    <div className="tbl-scroll-x">
+      <table className={['mini-table', numeric ? 'trig-table' : '', className ?? ''].filter(Boolean).join(' ')}>
+        {children}
+      </table>
+    </div>
+  )
 }
 
 /**

@@ -220,7 +220,7 @@ export default function S8(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>如今的辽河老街，新老建筑____，自然环境舒适宜人，戏院、茶馆、客栈、咖啡馆、古玩店应有尽有，成了营口对外展示形象的最亮丽的名片。</ExampleQuestion>
                 <ExampleOptions><span>A. 相伴而生</span><span>B. 相差无几</span><span>C. 相得益彰</span><span>D. 相辅相成</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处要表达「新老建筑<b>配合之后效果更好</b>」，正是「相得益彰」（1+1 大于 2）。「相辅相成」只说明<b>互相配合、缺一不可</b>，不体现「结合后更好」的结果；「相伴而生」指一起产生，新建筑和老建筑不可能同时诞生，事实错；「相差无几」指彼此差别不大，与「配合」无关。<b>一句话锁死：相辅相成＝缺一不可，相得益彰＝效果更好。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处要表达「新老建筑<b>配合之后效果更好</b>」，正是「相得益彰」（1+1 大于 2）。「相辅相成」只说明<b>互相配合、缺一不可</b>，不体现「结合后更好」的结果；「相伴而生」指一起产生，新建筑和老建筑不可能同时诞生，事实错；「相差无几」指彼此差别不大，与「配合」无关。<b>区分要点：相辅相成＝缺一不可，相得益彰＝效果更好。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

@@ -86,7 +86,7 @@ export default function S48(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>某自媒体把一起普通的食物中毒说成「全城饭店都在投毒」，这种____的标题，造成了严重的社会恐慌。</ExampleQuestion>
                 <ExampleOptions><span>A. 耸人听闻</span><span>B. 危言耸听</span><span>C. 毛骨悚然</span><span>D. 骇人听闻</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中「<b>把普通的说成「全城投毒」</b>」是明显的<b>故意夸大</b>，且修饰「<b>标题</b>」，选「耸人听闻」。「骇人听闻」指<b>事实本身惊人恶劣</b>，不含「故意夸大」；「危言耸听」虽也指夸大吓人，但多作<b>谓语</b>（有人危言耸听），修饰「标题」不如「耸人听闻」常用；「毛骨悚然」形容<b>人的恐惧感受</b>，不能修饰标题。<b>一句话锁死：故意编的＝耸人听闻，真发生的＝骇人听闻。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中「<b>把普通的说成「全城投毒」</b>」是明显的<b>故意夸大</b>，且修饰「<b>标题</b>」，选「耸人听闻」。「骇人听闻」指<b>事实本身惊人恶劣</b>，不含「故意夸大」；「危言耸听」虽也指夸大吓人，但多作<b>谓语</b>（有人危言耸听），修饰「标题」不如「耸人听闻」常用；「毛骨悚然」形容<b>人的恐惧感受</b>，不能修饰标题。<b>区分要点：故意编的＝耸人听闻，真发生的＝骇人听闻。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>

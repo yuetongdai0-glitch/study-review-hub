@@ -177,7 +177,7 @@
  * 首列多是「潜移默化」这类四字成语：默认换行会从中间断开成「潜移 / 默化」。
  * keep-all 只禁止汉字之间断行，遇到空格与斜杠仍可折，长组名不会溢出。
  */
-.legacy-words .mini-table td:first-child { word-break: keep-all; }
+.legacy-words .mini-table td:first-child { word-break: keep-all; overflow-wrap: break-word; }
 .legacy-words .example {
     border: 1.5px solid #e0e8ff;
     border-radius: 10px;
@@ -359,25 +359,31 @@
 .legacy-words .ex-tab td:nth-child(3) { color: #0c4a6e; }
 .legacy-words .ex-tab td:nth-child(3)::before { content: '例 '; color: #7dd3fc; font-weight: 700; }
 @media (max-width: 560px) {
-.legacy-words .idx-tab,
-.legacy-words .idx-tab tbody,
-.legacy-words .idx-tab tr,
-.legacy-words .idx-tab td { display: block; width: auto; }
-.legacy-words .idx-tab tr:first-child { display: none; }
-.legacy-words .idx-tab tr {
-      position: relative; padding: 8px 0 9px 2.7em;
-      border-bottom: 1px solid var(--border);
+.legacy-words .idx-tab {
+      table-layout: fixed;
+      width: 100%;
     }
-.legacy-words .idx-tab tr:last-child { border-bottom: none; }
-.legacy-words .idx-tab td { border: none; padding: 0; }
+.legacy-words .idx-tab th,
+.legacy-words .idx-tab td {
+      font-size: 12px;
+      line-height: 1.5;
+      padding: 6px 5px;
+    }
+.legacy-words .idx-tab th:first-child,
 .legacy-words .idx-tab .idx-no {
-      position: absolute; left: 0; top: 9px; width: 2.2em;
-      font-size: 11px; color: var(--text-muted);
+      width: 28px;
+      padding-left: 3px;
+      padding-right: 3px;
     }
-.legacy-words .idx-tab .idx-w { font-size: 13.5px; line-height: 1.55; padding-right: 3.6em; }
-.legacy-words .idx-tab .idx-t { position: absolute; right: 0; top: 7px; width: auto; }
-.legacy-words .idx-tab td:nth-child(3) {
-      margin-top: 3px; font-size: 12.5px; line-height: 1.6; color: var(--text-light);
+.legacy-words .idx-tab th:nth-child(2),
+.legacy-words .idx-tab .idx-w {
+      width: 39%;
+    }
+.legacy-words .idx-tab th:last-child,
+.legacy-words .idx-tab .idx-t {
+      width: 44px;
+      padding-left: 3px;
+      padding-right: 3px;
     }
 }
 @media (max-width: 520px) {

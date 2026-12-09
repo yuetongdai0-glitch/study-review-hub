@@ -10,7 +10,7 @@ import { Memo, Mnemonic } from '../mem'
 export default function Sz3(): ReactElement {
   return (
     <>
-      <Callout variant="key">专题题的错误选项<b>几乎全是「串台」</b>：把一号文件的词安到经济工作会议上，把「长征 90」安到「抗战 80」上。本节把<b>专题名与专属关键词</b>一一焊死。</Callout>
+      <Callout variant="key">专题题的错误选项<b>几乎全是「串台」</b>：把一号文件的词安到经济工作会议上，把「长征 90」安到「抗战 80」上。本节把<b>专题名与专属关键词</b>一一对应。</Callout>
       <Memo title="专题速览：三类归档，一眼定位" sub="看到题干里的专题名，先判断属于会议、文件还是周年，再对号找专属关键词。">
         <Mnemonic
           title="三个会议各管一年"

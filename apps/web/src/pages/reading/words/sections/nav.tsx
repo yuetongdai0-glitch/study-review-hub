@@ -15,7 +15,7 @@ export default function S1(): ReactElement {
               <b>② 16 组辨析精讲（64 组易混词）</b>：每组 = 一句话区别 → 侧重表 → 例句对照 → <b>一道题</b>；<br />
               <b>③ 补遗词群 6 个板块（341 个词 / 组）</b>：把只在索引里出现过的词，逐个补上释义与例句；<br />
               <b>④ 高频 62 题专练</b>：从 200 组里挑最高频的，每题一个判据；<br />
-              <b>⑤ 全书总索引</b>：<b>成语辨析 200 组 + 实词 60 组 + 比喻词 10 组</b>，一组一行「一句话锁死」；<br />
+              <b>⑤ 全书总索引</b>：<b>成语辨析 200 组 + 实词 60 组 + 比喻词 10 组</b>，一组一行核心区别；<br />
               <b>⑥ 18 组实词</b>与<b>望文生义 24 例</b>：只讲搭配、只列真义。<br />
               <b>辨析组已经详讲过的词，词群里只留一个跳转入口，不重复说。</b>
             </Callout>
@@ -77,7 +77,7 @@ export default function S1(): ReactElement {
                 <tr><td data-label="部分">辨析精讲 · 16 组</td><td data-label="内容"><b>64 组易混成语</b>，每组一句区别 + 侧重表 + 例句 + 一题</td><td data-label="怎么练">读完区别立刻做题，做完再读一遍区别</td></tr>
                 <tr><td data-label="部分">补遗词群 · 6 板块</td><td data-label="内容"><b>341 个词 / 组</b>：学习认知、数量变化、处境对错、实词比喻词、成语剩余、实词剩余组</td><td data-label="怎么练">只在索引里出现过的词，这里补齐例句</td></tr>
                 <tr><td data-label="部分">高频 62 题</td><td data-label="内容">从 200 组里挑最高频的，每题一个判据</td><td data-label="怎么练">掐时间刷，错题只记一句错因</td></tr>
-                <tr><td data-label="部分">总索引 · 200 组</td><td data-label="内容">原书辨析篇<b>完整 200 组</b>，一组一行「一句话锁死」</td><td data-label="怎么练">遮住右列自测；能说出区别就算过</td></tr>
+                <tr><td data-label="部分">总索引 · 200 组</td><td data-label="内容">原书辨析篇<b>完整 200 组</b>，一组一行核心区别</td><td data-label="怎么练">遮住右列自测；能说出区别就算过</td></tr>
                 <tr><td data-label="部分">总索引 · 实词 60 组</td><td data-label="内容">实词篇完整 60 组 + 比喻类词语 10 组</td><td data-label="怎么练">按「跟人还是跟物」判</td></tr>
                 <tr><td data-label="部分">实词 · 18 组</td><td data-label="内容">54 个高频实词，按「搭配」分组</td><td data-label="怎么练">背搭配，不背意思</td></tr>
                 <tr><td data-label="部分">望文生义 · 24 例</td><td data-label="内容">最容易按字面理解的成语速查表</td><td data-label="怎么练">考前 10 分钟扫一遍</td></tr>

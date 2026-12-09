@@ -72,7 +72,7 @@ export default function S6Part4(): ReactElement {
               </svg>
               <figcaption>选项 A / B / C（D 为另一组，原题共四图）</figcaption>
             </figure>
-            <ExampleAnswer><b>解析：</b>先用"隔 1 个 / 隔 1 列"把相对面锁死，再在剩下三三相邻的组合里求和找 8。三个面若能共顶点，必须两两相邻；凡是出现相对面组合的直接排除。按此筛，只有 C 的展开图能找到三面数字和为 8。<br /><span className="correct">答案：C</span></ExampleAnswer>
+            <ExampleAnswer><b>解析：</b>先用"隔 1 个 / 隔 1 列"把相对面确定，再在剩下三三相邻的组合里求和找 8。三个面若能共顶点，必须两两相邻；凡是出现相对面组合的直接排除。按此筛，只有 C 的展开图能找到三面数字和为 8。<br /><span className="correct">答案：C</span></ExampleAnswer>
           </ExampleBody>
         </Example>
       </Block>

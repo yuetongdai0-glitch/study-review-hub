@@ -129,7 +129,7 @@ export default function S30(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这份报告的视野不同一般：它不从单个项目说起，而是站在全国产业格局的高度，把未来十年的技术路线一次讲透，可谓____。</ExampleQuestion>
                 <ExampleOptions><span>A. 高瞻远瞩</span><span>B. 高屋建瓴</span><span>C. 深谋远虑</span><span>D. 运筹帷幄</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中「<b>站在全国格局的高度</b>」「<b>一次讲透</b>」强调的是<b>居高临下、统摄全局的气势</b>，这正是「高屋建瓴」的本义（在屋顶倒水，顺势而下）。「高瞻远瞩」侧重<b>看得远</b>（时间维度）；「深谋远虑」侧重<b>谋划周密</b>，多形容决策而非文本；「运筹帷幄」特指<b>在后方指挥调度</b>，主语应是指挥者。<b>一句话锁死：讲「高度、气势」用高屋建瓴，讲「眼光远」用高瞻远瞩。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中「<b>站在全国格局的高度</b>」「<b>一次讲透</b>」强调的是<b>居高临下、统摄全局的气势</b>，这正是「高屋建瓴」的本义（在屋顶倒水，顺势而下）。「高瞻远瞩」侧重<b>看得远</b>（时间维度）；「深谋远虑」侧重<b>谋划周密</b>，多形容决策而非文本；「运筹帷幄」特指<b>在后方指挥调度</b>，主语应是指挥者。<b>区分要点：讲「高度、气势」用高屋建瓴，讲「眼光远」用高瞻远瞩。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

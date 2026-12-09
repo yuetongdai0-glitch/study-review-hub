@@ -32,30 +32,30 @@ export default function S58(): ReactElement {
             </Block>
       
             <Block>
-              <BlockTitle>2. 高频「一句口诀」总表（考前 10 分钟扫）</BlockTitle>
+              <BlockTitle>2. 高频易混词速查表</BlockTitle>
               <DataTable>
-                <thead><tr><th>易混组</th><th>一句话锁死</th></tr></thead>
+                <thead><tr><th>易混组</th><th>核心区别</th></tr></thead>
                 <tbody>
-                <tr><td data-label="易混组">潜移默化 / 耳濡目染</td><td data-label="一句话锁死">变了 / 染上了</td></tr>
-                <tr><td data-label="易混组">走马观花 / 浮光掠影</td><td data-label="一句话锁死">看得快 / 印象浅</td></tr>
-                <tr><td data-label="易混组">层出不穷 / 此消彼长</td><td data-label="一句话锁死">不断出新 / 一涨一落</td></tr>
-                <tr><td data-label="易混组">方兴未艾 / 悄然兴起</td><td data-label="一句话锁死">势头正盛 / 无声无息</td></tr>
-                <tr><td data-label="易混组">一蹴而就 / 一劳永逸</td><td data-label="一句话锁死">一步就成 / 一劳永逸（都多用于否定）</td></tr>
-                <tr><td data-label="易混组">大相径庭 / 截然相反</td><td data-label="一句话锁死">差得远 / 正相反</td></tr>
-                <tr><td data-label="易混组">别出心裁 / 独树一帜</td><td data-label="一句话锁死">构思巧 / 风格独立</td></tr>
-                <tr><td data-label="易混组">迫在眉睫 / 当务之急</td><td data-label="一句话锁死">形容词 / 名词（作宾语）</td></tr>
-                <tr><td data-label="易混组">好大喜功 / 贪大求全</td><td data-label="一句话锁死">爱立大功 / 贪大而全</td></tr>
-                <tr><td data-label="易混组">因地制宜 / 因势利导</td><td data-label="一句话锁死">按地点 / 顺趋势</td></tr>
-                <tr><td data-label="易混组">望其项背 / 望尘莫及</td><td data-label="一句话锁死">只否定 / 可肯定</td></tr>
-                <tr><td data-label="易混组">汗牛充栋 / 琳琅满目</td><td data-label="一句话锁死">只指书 / 多指商品</td></tr>
-                <tr><td data-label="易混组">相辅相成 / 相得益彰</td><td data-label="一句话锁死">缺一不可 / 1+1 大于 2</td></tr>
-                <tr><td data-label="易混组">本末倒置 / 舍本逐末</td><td data-label="一句话锁死">摆错了 / 主动弃</td></tr>
-                <tr><td data-label="易混组">寅吃卯粮 / 杀鸡取卵</td><td data-label="一句话锁死">透支未来 / 毁掉根基</td></tr>
-                <tr><td data-label="易混组">泰然自若 / 随遇而安</td><td data-label="一句话锁死">临事不乱 / 到哪都能安</td></tr>
-                <tr><td data-label="易混组">猝不及防 / 措手不及</td><td data-label="一句话锁死">事太突然 / 人应对不上</td></tr>
-                <tr><td data-label="易混组">实至名归 / 众望所归</td><td data-label="一句话锁死">名副其实 / 人心所向</td></tr>
-                <tr><td data-label="易混组">言传身教 / 耳提面命</td><td data-label="一句话锁死">说做一致 / 当面叮嘱</td></tr>
-                <tr><td data-label="易混组">启用 / 起用</td><td data-label="一句话锁死">对物 / 对人</td></tr>
+                <tr><td data-label="易混组">潜移默化 / 耳濡目染</td><td data-label="核心区别">变了 / 染上了</td></tr>
+                <tr><td data-label="易混组">走马观花 / 浮光掠影</td><td data-label="核心区别">看得快 / 印象浅</td></tr>
+                <tr><td data-label="易混组">层出不穷 / 此消彼长</td><td data-label="核心区别">不断出新 / 一涨一落</td></tr>
+                <tr><td data-label="易混组">方兴未艾 / 悄然兴起</td><td data-label="核心区别">势头正盛 / 无声无息</td></tr>
+                <tr><td data-label="易混组">一蹴而就 / 一劳永逸</td><td data-label="核心区别">一步就成 / 一劳永逸（都多用于否定）</td></tr>
+                <tr><td data-label="易混组">大相径庭 / 截然相反</td><td data-label="核心区别">差得远 / 正相反</td></tr>
+                <tr><td data-label="易混组">别出心裁 / 独树一帜</td><td data-label="核心区别">构思巧 / 风格独立</td></tr>
+                <tr><td data-label="易混组">迫在眉睫 / 当务之急</td><td data-label="核心区别">形容词 / 名词（作宾语）</td></tr>
+                <tr><td data-label="易混组">好大喜功 / 贪大求全</td><td data-label="核心区别">爱立大功 / 贪大而全</td></tr>
+                <tr><td data-label="易混组">因地制宜 / 因势利导</td><td data-label="核心区别">按地点 / 顺趋势</td></tr>
+                <tr><td data-label="易混组">望其项背 / 望尘莫及</td><td data-label="核心区别">只否定 / 可肯定</td></tr>
+                <tr><td data-label="易混组">汗牛充栋 / 琳琅满目</td><td data-label="核心区别">只指书 / 多指商品</td></tr>
+                <tr><td data-label="易混组">相辅相成 / 相得益彰</td><td data-label="核心区别">缺一不可 / 1+1 大于 2</td></tr>
+                <tr><td data-label="易混组">本末倒置 / 舍本逐末</td><td data-label="核心区别">摆错了 / 主动弃</td></tr>
+                <tr><td data-label="易混组">寅吃卯粮 / 杀鸡取卵</td><td data-label="核心区别">透支未来 / 毁掉根基</td></tr>
+                <tr><td data-label="易混组">泰然自若 / 随遇而安</td><td data-label="核心区别">临事不乱 / 到哪都能安</td></tr>
+                <tr><td data-label="易混组">猝不及防 / 措手不及</td><td data-label="核心区别">事太突然 / 人应对不上</td></tr>
+                <tr><td data-label="易混组">实至名归 / 众望所归</td><td data-label="核心区别">名副其实 / 人心所向</td></tr>
+                <tr><td data-label="易混组">言传身教 / 耳提面命</td><td data-label="核心区别">说做一致 / 当面叮嘱</td></tr>
+                <tr><td data-label="易混组">启用 / 起用</td><td data-label="核心区别">对物 / 对人</td></tr>
                 </tbody>
               </DataTable>
             </Block>

@@ -500,12 +500,9 @@
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid var(--line-soft);
-  border-right: 1px solid var(--line-soft);
-}
-
-.legacy-judgment th:last-child,
-.legacy-judgment td:last-child {
   border-right: 0;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .legacy-judgment tr:last-child td {
@@ -1021,83 +1018,31 @@
     max-width: none !important;
   }
 
-  /* ===== 移动端非矩阵表格：自动卡片化，彻底杜绝单字竖排 ===== */
-  .legacy-judgment table:not(.tbl-matrix) {
-    display: block;
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    overflow: visible;
+  /* ===== 移动端保持真实表格，紧凑排版 + 合理列宽 ===== */
+  .legacy-judgment table {
+    font-size: 12.6px;
+    line-height: 1.56;
     margin: 10px 0;
   }
 
-  .legacy-judgment table:not(.tbl-matrix) thead {
-    display: none;
+  .legacy-judgment th,
+  .legacy-judgment td {
+    padding: 7px 8px;
+    white-space: normal;
   }
 
-  .legacy-judgment table:not(.tbl-matrix) tbody {
-    display: block;
-  }
-
-  .legacy-judgment table:not(.tbl-matrix) tr:has(> th) {
-    display: none;
-  }
-
-  .legacy-judgment table:not(.tbl-matrix) tr {
-    display: block;
-    background: var(--panel-soft);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 10px 12px;
-    margin: 0 0 9px;
-  }
-
-  .legacy-judgment table:not(.tbl-matrix) tr:last-child {
-    margin-bottom: 0;
-  }
-
-  .legacy-judgment table:not(.tbl-matrix) td {
-    display: block;
-    width: auto !important;
-    padding: 3px 0 !important;
-    border: 0 !important;
-    background: transparent !important;
-    white-space: normal !important;
-    overflow-wrap: break-word;
-    word-break: normal;
-    font-size: 13.8px;
-    line-height: 1.68;
+  .legacy-judgment th {
+    font-size: 12px;
   }
 
   .legacy-judgment table:not(.tbl-matrix) td:first-child {
-    font-size: 14.3px;
-    font-weight: 700;
     color: var(--primary-deep);
-    padding-bottom: 5px !important;
-    margin-bottom: 4px;
-    border-bottom: 1px dashed var(--line) !important;
+    font-weight: 600;
   }
 
-  .legacy-judgment table:not(.tbl-matrix) td[data-label]::before {
-    content: attr(data-label) "：";
-    color: var(--ink-muted);
-    font-weight: 600;
-    font-size: 12.8px;
-  }
-
-  /* 兼容假设法四种情况表（.tbl-scroll 内无 data-label） */
-  .legacy-judgment .tbl-scroll table td:nth-child(2)::before {
-    content: "看到：";
-    color: var(--ink-muted);
-    font-weight: 600;
-    font-size: 12.8px;
-  }
-
-  .legacy-judgment .tbl-scroll table td:nth-child(3)::before {
-    content: "收口：";
-    color: var(--ink-muted);
-    font-weight: 600;
-    font-size: 12.8px;
+  .legacy-judgment .tbl-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 }
 

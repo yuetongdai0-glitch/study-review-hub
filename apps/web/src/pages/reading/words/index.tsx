@@ -448,14 +448,14 @@ const sections: SectionContent[] = [
   },
   {
     id: 'idx',
-    title: "成语辨析 200 组总索引（一句话锁死）",
+    title: "成语辨析 200 组总索引",
     icon: "🗂️",
     tag: "全书目录",
     content: <S55 />,
   },
   {
     id: 'sidx',
-    title: "实词 60 组 + 比喻类词语 10 组（一句话锁死）",
+    title: "实词 60 组 + 比喻类词语 10 组",
     icon: "📐",
     tag: "易错",
     content: <S56 />,

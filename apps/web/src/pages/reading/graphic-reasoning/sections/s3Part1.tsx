@@ -11,7 +11,7 @@ export default function S3Part1(): ReactElement {
     <>
       <Block>
       <BlockTitle>1. 属性规律怎么考：命题者的"作图特点"决定大方向</BlockTitle>
-      <p>图推的题面只有两种：<b>有一样的图案</b>和<b>没有一样的图案</b>。老师给的"3+3"框架把考点一次锁死——</p>
+      <p>图推的题面只有两种：<b>有一样的图案</b>和<b>没有一样的图案</b>。老师给的"3+3"框架把考点一次归齐——</p>
       <Callout variant="key">
       <p><b>刘义恒图推"3+3"框架</b></p>
       <PointList>

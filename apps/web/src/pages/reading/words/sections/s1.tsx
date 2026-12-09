@@ -201,7 +201,7 @@ export default function S2(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>老字号要活下来，靠的不是把招牌供起来，而是在工艺上不断____，让老味道跟上新口味；而要让这类手艺真正值钱，还得在产权制度上____，把老师傅的手艺变成可入股、可分红的资产。</ExampleQuestion>
                 <ExampleOptions><span>A. 推陈出新　革故鼎新</span><span>B. 革故鼎新　推陈出新</span><span>C. 吐故纳新　除旧布新</span><span>D. 与时俱进　激浊扬清</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空的对象是「<b>工艺、老味道</b>」，属于文化技艺层面 → 用「<b>推陈出新</b>」（去糟粕、出新意）；第二空的对象是「<b>产权制度</b>」，属于制度层面 → 用「<b>革故鼎新</b>」（破除旧制、建立新制）。「吐故纳新」多指组织、队伍的新陈代谢，不用于工艺改良；「除旧布新」只讲新旧更替，不强调「扬弃糟粕」；「激浊扬清」的对象是风气、舆论，与产权制度不搭。<b>一句话锁死：文化用推陈，制度用革故。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空的对象是「<b>工艺、老味道</b>」，属于文化技艺层面 → 用「<b>推陈出新</b>」（去糟粕、出新意）；第二空的对象是「<b>产权制度</b>」，属于制度层面 → 用「<b>革故鼎新</b>」（破除旧制、建立新制）。「吐故纳新」多指组织、队伍的新陈代谢，不用于工艺改良；「除旧布新」只讲新旧更替，不强调「扬弃糟粕」；「激浊扬清」的对象是风气、舆论，与产权制度不搭。<b>区分要点：文化用推陈，制度用革故。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>
