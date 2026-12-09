@@ -10,6 +10,10 @@ import Cd8 from './sections/cd8'
 import Cd9 from './sections/cd9'
 import Cd10 from './sections/cd10'
 import Cd11 from './sections/cd11'
+import Cd12 from './sections/cd12'
+import Cd13 from './sections/cd13'
+import Cd14 from './sections/cd14'
+import Cd15 from './sections/cd15'
 import ReadingPage from '@/components/features/ReadingPage'
 import { findModuleByPath } from '@/router/routeRegistry'
 import type { SectionContent } from '@/types/content'
@@ -22,8 +26,8 @@ const meta = findModuleByPath('/comprehensive-d')
  * 章节内容表：顺序即页面顺序，侧栏锚点由 ReadingPage 自动生成。
  *
  * @remarks 一至七节严格按《2026 明哥综应理论背诵册》七部分顺序；
- * 八至十一节是配套的教育常识（教育学 / 教育心理学 / 教育法规 / 策略选择）。
- * 原有的 14 节已于 2026-11 整体替换，不要再加回来。
+ * 八至十一节是配套的教育常识（教育学 / 教育心理学 / 教育法规 / 策略选择）；
+ * 十二至十五节按用户指定顺序归纳综应 D 类四大主观题型（辨析 → 案例分析 → 教育方案设计 → 应用文）。
  */
 const sections: SectionContent[] = [
   {
@@ -102,6 +106,34 @@ const sections: SectionContent[] = [
     icon: '🧩',
     tag: 'D 类特色题',
     content: <Cd11 />,
+  },
+  {
+    id: 'cd12',
+    title: '十二、主观题 · 辨析题',
+    icon: '⚖️',
+    tag: '直言 · 对话 · 材料',
+    content: <Cd12 />,
+  },
+  {
+    id: 'cd13',
+    title: '十三、主观题 · 案例分析题',
+    icon: '🔍',
+    tag: '评价 · 措施 · 概括',
+    content: <Cd13 />,
+  },
+  {
+    id: 'cd14',
+    title: '十四、主观题 · 教育方案设计',
+    icon: '📋',
+    tag: '班会 · 实践 · 家长会',
+    content: <Cd14 />,
+  },
+  {
+    id: 'cd15',
+    title: '十五、主观题 · 应用文写作',
+    icon: '✉️',
+    tag: '发言稿 · 回信 · 公开信 · 评语',
+    content: <Cd15 />,
   },
 ]
 
