@@ -19,14 +19,14 @@ export default function S1(): ReactElement {
               <BlockTitle>六步递进路线（每一步都为下一步铺路）</BlockTitle>
               <div className="tw">
                 <DataTable>
-                  <thead><tr><th className="nowrap">步</th><th>学什么</th><th>为什么必须放在这一步</th><th className="nowrap">小节</th></tr></thead>
+                  <thead><tr><th className="nowrap">步骤</th><th>学什么</th><th className="nowrap">小节</th></tr></thead>
                   <tbody>
-                  <tr><td data-label="步">1</td><td data-label="学什么">加减乘除速算</td><td data-label="为什么必须放在这一步">后面每个公式最后都要落成「一次乘除」，速算是地基</td><td data-label="小节">一</td></tr>
-                  <tr><td data-label="步">2</td><td data-label="学什么">百化分 + 误差修正</td><td data-label="为什么必须放在这一步">415 的前提是「把 R 认成一个分数」，认不出来就别谈 415</td><td data-label="小节">二</td></tr>
-                  <tr><td data-label="步">3</td><td data-label="学什么">ABRX 四量关系</td><td data-label="为什么必须放在这一步">所有题的「总纲」：先认清 A / B / X / R 和 6 种已知组合</td><td data-label="小节">三</td></tr>
-                  <tr><td data-label="步">4</td><td data-label="学什么">415 份数法 + 假设分配法</td><td data-label="为什么必须放在这一步">已知 B、R 求 A / X 的唯二正解，卷面上出现最多</td><td data-label="小节">四、五</td></tr>
-                  <tr><td data-label="步">5</td><td data-label="学什么">八大高频考点</td><td data-label="为什么必须放在这一步">A / B / X / R → 比重 → 盐水 → 平均倍数 → 比较 → 特殊</td><td data-label="小节">六~十三</td></tr>
-                  <tr><td data-label="步">6</td><td data-label="学什么">陷阱 + 速查表</td><td data-label="为什么必须放在这一步">前面都会了，最后防「会做但选错」</td><td data-label="小节">十四~十六</td></tr>
+                  <tr><td data-label="步骤">1</td><td data-label="学什么">加减乘除速算（一切公式的收尾地基）</td><td data-label="小节">一</td></tr>
+                  <tr><td data-label="步骤">2</td><td data-label="学什么">百化分 + 误差修正（415 份数法前提）</td><td data-label="小节">二</td></tr>
+                  <tr><td data-label="步骤">3</td><td data-label="学什么">ABRX 四量关系与 6 种已知组合</td><td data-label="小节">三</td></tr>
+                  <tr><td data-label="步骤">4</td><td data-label="学什么">415 份数法 + 假设分配法</td><td data-label="小节">四、五</td></tr>
+                  <tr><td data-label="步骤">5</td><td data-label="学什么">八大高频考点（比重 / 盐水 / 平均倍数 / 比较）</td><td data-label="小节">六~十三</td></tr>
+                  <tr><td data-label="步骤">6</td><td data-label="学什么">常见陷阱 + 考前速查表</td><td data-label="小节">十四~十六</td></tr>
                   </tbody>
                 </DataTable>
               </div>

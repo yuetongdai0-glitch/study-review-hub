@@ -66,23 +66,7 @@ export default function S1(): ReactElement {
                 其中 <b>9 道是公考原卷</b>（2020 国考副省级、2018 年 421 联考、2021 山东、2021 广西联考、2021 黑龙江、2019 吉林、2018 广东 等），
                 其余为同考点仿题。
               </Callout>
-            </Block>
       
-            <Block>
-              <BlockTitle>4. 本页结构（58 个板块 · 176 道例题）</BlockTitle>
-              <DataTable>
-                <thead><tr><th>部分</th><th>内容</th><th>怎么练</th></tr></thead>
-                <tbody>
-                <tr><td data-label="部分">词群 · 29 讲</td><td data-label="内容"><b>722 个成语</b>，每词一句例句（另有 115 条跳转索引）</td><td data-label="怎么练">先遮住释义，只看例句猜词；猜错再回头看释义</td></tr>
-                <tr><td data-label="部分">辨析精讲 · 16 组</td><td data-label="内容"><b>64 组易混成语</b>，每组一句区别 + 侧重表 + 例句 + 一题</td><td data-label="怎么练">读完区别立刻做题，做完再读一遍区别</td></tr>
-                <tr><td data-label="部分">补遗词群 · 6 板块</td><td data-label="内容"><b>341 个词 / 组</b>：学习认知、数量变化、处境对错、实词比喻词、成语剩余、实词剩余组</td><td data-label="怎么练">只在索引里出现过的词，这里补齐例句</td></tr>
-                <tr><td data-label="部分">高频 62 题</td><td data-label="内容">从 200 组里挑最高频的，每题一个判据</td><td data-label="怎么练">掐时间刷，错题只记一句错因</td></tr>
-                <tr><td data-label="部分">总索引 · 200 组</td><td data-label="内容">原书辨析篇<b>完整 200 组</b>，一组一行核心区别</td><td data-label="怎么练">遮住右列自测；能说出区别就算过</td></tr>
-                <tr><td data-label="部分">总索引 · 实词 60 组</td><td data-label="内容">实词篇完整 60 组 + 比喻类词语 10 组</td><td data-label="怎么练">按「跟人还是跟物」判</td></tr>
-                <tr><td data-label="部分">实词 · 18 组</td><td data-label="内容">54 个高频实词，按「搭配」分组</td><td data-label="怎么练">背搭配，不背意思</td></tr>
-                <tr><td data-label="部分">望文生义 · 24 例</td><td data-label="内容">最容易按字面理解的成语速查表</td><td data-label="怎么练">考前 10 分钟扫一遍</td></tr>
-                </tbody>
-              </DataTable>
               <div className="memo">
                 <b>一句话总纲：</b>辨析题的答案，八成不在「意思」，而在<b>侧重、对象、褒贬、搭配</b>这四把尺子上。
                 拿不准的时候，不要想「这个词什么意思」，而要想「<b>这个词能不能这样用</b>」。

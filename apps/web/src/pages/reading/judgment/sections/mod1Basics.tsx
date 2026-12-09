@@ -29,12 +29,12 @@ export default function Mod1Basics(): ReactElement {
             <tr><th className="k1">类型</th><th className="k1">标准形式</th><th>示例</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>全称肯定</b>（所有 + 是）</td><td data-label="标准形式"><b>所有A是B</b></td><td data-label="示例">所有学生都是党员</td></tr>
-            <tr><td><b>全称否定</b>（所有 + 非）</td><td data-label="标准形式"><b>所有A非B</b></td><td data-label="示例">所有学生都不是党员</td></tr>
-            <tr><td><b>特称肯定</b>（有些 + 是）</td><td data-label="标准形式"><b>有些A是B</b></td><td data-label="示例">有些学生是党员</td></tr>
-            <tr><td><b>特称否定</b>（有些 + 非）</td><td data-label="标准形式"><b>有些A非B</b></td><td data-label="示例">有些学生不是党员</td></tr>
-            <tr><td><b>单称肯定</b>（某个 + 是）</td><td data-label="标准形式"><b>某个A是B</b></td><td data-label="示例">张三（这个学生）是党员</td></tr>
-            <tr><td><b>单称否定</b>（某个 + 非）</td><td data-label="标准形式"><b>某个A非B</b></td><td data-label="示例">张三（这个学生）不是党员</td></tr>
+            <tr><td><b>全称肯定</b></td><td data-label="标准形式"><b>所有A是B</b></td><td data-label="示例">所有学生都是党员</td></tr>
+            <tr><td><b>全称否定</b></td><td data-label="标准形式"><b>所有A非B</b></td><td data-label="示例">所有学生都不是党员</td></tr>
+            <tr><td><b>特称肯定</b></td><td data-label="标准形式"><b>有些A是B</b></td><td data-label="示例">有些学生是党员</td></tr>
+            <tr><td><b>特称否定</b></td><td data-label="标准形式"><b>有些A非B</b></td><td data-label="示例">有些学生不是党员</td></tr>
+            <tr><td><b>单称肯定</b></td><td data-label="标准形式"><b>某个A是B</b></td><td data-label="示例">张三（这个学生）是党员</td></tr>
+            <tr><td><b>单称否定</b></td><td data-label="标准形式"><b>某个A非B</b></td><td data-label="示例">张三（这个学生）不是党员</td></tr>
           </tbody>
         </table>
         <p><span className="pill pill-key">等价提示词</span>「凡、都、任何」＝ <b>所有</b>；「至少有一个、有的」＝ <b>有些</b>；具体到某个人/物 ＝ <b>某个</b>。</p>

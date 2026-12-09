@@ -16,35 +16,30 @@ export default function S1(): ReactElement {
       </div>
 
       <Card>
-        <h3><span className="dot" style={{ background: '#c0392b' }}></span>推荐学习路线（由易到难，环环相扣）</h3>
+        <h3><span className="dot" style={{ background: '#c0392b' }}></span>推荐学习路线</h3>
         <table className="tight">
           <thead>
             <tr>
-              <th style={{ width: '96px' }}>学习阶段</th>
-              <th>核心内容与前置依赖</th>
-              <th style={{ width: '104px' }}>对应章节</th>
+              <th style={{ width: '116px' }}>学习阶段</th>
+              <th>对应章节</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><b>① 切换思维</b></td>
-              <td data-label="核心内容">掌握逻辑两大铁律（严谨性、形式性）与核心词「有些」，摆脱生活直觉干扰</td>
-              <td data-label="对应章节">总纲</td>
+              <td>总纲 · 逻辑两大铁律与「有些」</td>
             </tr>
             <tr>
               <td><b>② 必然性推理</b></td>
-              <td data-label="核心内容">四类基础命题（直言/联言/选言/假言）→ 直接找矛盾 → 综合推理 → 真假话 → 三段论 → 朴素逻辑 → 一拖N &amp; 万金油</td>
-              <td data-label="对应章节">模块一（1.1–1.11）</td>
+              <td>模块一（1.1–1.11）· 四类命题、矛盾、真假话、三段论、朴素逻辑</td>
             </tr>
             <tr>
               <td><b>③ 可能性推理</b></td>
-              <td data-label="核心内容">三步做题法与力度比较 → 因果论证 → 11 种论证模型 + 一般型兜底 → 前提 / 解释 / 结论 / 评价型</td>
-              <td data-label="对应章节">模块二（2.1–2.5）</td>
+              <td>模块二（2.1–2.5）· 削弱加强、因果论证、11 种模型与小题型</td>
             </tr>
             <tr>
               <td><b>④ 定义判断</b></td>
-              <td data-label="核心内容">八大核心要点 → 单/多定义拆解流程 → 选项比对与快读技巧</td>
-              <td data-label="对应章节">模块三（3.1–3.2）</td>
+              <td>模块三（3.1–3.2）· 八大核心要点与单/多定义拆解</td>
             </tr>
           </tbody>
         </table>

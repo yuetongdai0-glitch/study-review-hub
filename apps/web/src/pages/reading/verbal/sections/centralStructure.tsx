@@ -52,36 +52,38 @@ export default function CentralStructure(): ReactElement {
       </div>
 
       <h4>① 三类文段及解题原则</h4>
-      <table>
-        <thead>
-          <tr>
-            <th>文段类型</th>
-            <th>特征</th>
-            <th>常见问法</th>
-            <th>解题原则</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span className="badge badge-orange">说理类</span></td>
-            <td data-label="特征">阐述作者观点、态度或解决措施</td>
-            <td data-label="常见问法">主旨是什么、意在说明 / 强调什么</td>
-            <td data-label="解题原则">原文有对策优先选对策；有观点选观点；纯问题则概括问题或合理延伸对策</td>
-          </tr>
-          <tr>
-            <td><span className="badge badge-green">科普类</span></td>
-            <td data-label="特征">客观介绍原理、现象、科学知识</td>
-            <td data-label="常见问法">主要介绍 / 讲了什么、最适合的概括是</td>
-            <td data-label="解题原则">选<b>中性、客观</b>的概括项，不硬选无依据的对策项</td>
-          </tr>
-          <tr>
-            <td><span className="badge badge-blue">新闻类</span></td>
-            <td data-label="特征">报道新事件、新突破、新发现</td>
-            <td data-label="常见问法">主要讲了什么、意在强调什么</td>
-            <td data-label="解题原则">突出一个<b>「新」</b>：抓住新状况、新成绩、新发现</td>
-          </tr>
-        </tbody>
-      </table>
+      <div className="tbl-scroll-x">
+        <table>
+          <thead>
+            <tr>
+              <th>文段类型</th>
+              <th>特征</th>
+              <th>常见问法</th>
+              <th>解题原则</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span className="badge badge-orange">说理类</span></td>
+              <td data-label="特征">阐述作者观点、态度或解决措施</td>
+              <td data-label="常见问法">主旨是什么、意在说明 / 强调什么</td>
+              <td data-label="解题原则">原文有对策优先选对策；有观点选观点；纯问题则概括问题或合理延伸对策</td>
+            </tr>
+            <tr>
+              <td><span className="badge badge-green">科普类</span></td>
+              <td data-label="特征">客观介绍原理、现象、科学知识</td>
+              <td data-label="常见问法">主要介绍 / 讲了什么、最适合的概括是</td>
+              <td data-label="解题原则">选<b>中性、客观</b>的概括项，不硬选无依据的对策项</td>
+            </tr>
+            <tr>
+              <td><span className="badge badge-blue">新闻类</span></td>
+              <td data-label="特征">报道新事件、新突破、新发现</td>
+              <td data-label="常见问法">主要讲了什么、意在强调什么</td>
+              <td data-label="解题原则">突出一个<b>「新」</b>：抓住新状况、新成绩、新发现</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <Example>
         <div className="example-tag">例 1 · 说理类（有对策选对策）</div>

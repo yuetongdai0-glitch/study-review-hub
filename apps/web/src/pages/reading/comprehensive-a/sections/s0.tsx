@@ -13,15 +13,17 @@ export default function S1(): ReactElement {
 
       <h3>0.1 科目定位：这门考试为什么存在</h3>
       <p>事业单位公开招聘分类考试中，<b>A类（综合管理类）</b>适用于以<b>行政性、事务性和业务管理为主</b>的岗位。笔试考两科：</p>
-      <table>
-        <thead>
-          <tr className="thead-row"><th>科目</th><th>时长</th><th>满分</th><th>性质</th></tr>
-        </thead>
-        <tbody>
-          <tr><td data-label="科目">《职业能力倾向测验》</td><td data-label="时长">90分钟</td><td data-label="满分">150分</td><td data-label="性质">客观题（常识、言语、数量、判断、资料分析）</td></tr>
-          <tr><td data-label="科目"><b>《综合应用能力(A类)》</b></td><td data-label="时长"><b>120分钟</b></td><td data-label="满分"><b>150分</b></td><td data-label="性质"><b>主观题（本模块讲解对象）</b></td></tr>
-        </tbody>
-      </table>
+      <div className="tbl-scroll-x">
+        <table>
+          <thead>
+            <tr className="thead-row"><th>科目</th><th>时长</th><th>满分</th><th>性质</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="科目">《职业能力倾向测验》</td><td data-label="时长">90分钟</td><td data-label="满分">150分</td><td data-label="性质">客观题（常识、言语、数量、判断、资料分析）</td></tr>
+            <tr><td data-label="科目"><b>《综合应用能力(A类)》</b></td><td data-label="时长"><b>120分钟</b></td><td data-label="满分"><b>150分</b></td><td data-label="性质"><b>主观题（本模块讲解对象）</b></td></tr>
+          </tbody>
+        </table>
+      </div>
       <div className="callout blue"><b>一句话本质：</b>综应A不考"文采"，考的是<b>"办事"</b>——给你一个事业单位的真实工作场景，让你代入某个具体岗位（"市图书馆工作人员""街道办办公室主任助理"），完成概括、分析、对策、沟通、办会、写公文等真实工作任务。</div>
 
       <ExerciseCard>
@@ -89,18 +91,20 @@ export default function S1(): ReactElement {
 
       <h3>0.3 大纲五大能力：命题的底层逻辑（必背）</h3>
       <p>考试大纲规定，综应A主要测查五方面能力。所有题目都是从这个能力框架里"长"出来的，先吃透它，等于拿到了整个考试的说明书：</p>
-      <table>
-        <thead>
-          <tr className="thead-row"><th>能力</th><th>大纲原文（规范表述）</th><th>人话解读</th><th>主要对应题型</th></tr>
-        </thead>
-        <tbody>
-          <tr><td data-label="能力"><b>① 管理角色意识</b></td><td data-label="大纲原文（规范表述）">对管理岗位的职责权限有清晰认识，能够从管理者的角度理解、思考和解决问题，具有服务意识</td><td data-label="人话解读">时刻问自己："我是谁？我的权限到哪？"既不能越权，也不能失职</td><td data-label="主要对应题型">所有题目（贯穿全卷）</td></tr>
-          <tr><td data-label="能力"><b>② 分析判断能力</b></td><td data-label="大纲原文（规范表述）">面对工作情境，能够发现和界定问题，分析问题原因及影响因素，做出恰当的评估和判断</td><td data-label="人话解读">能从材料里"看穿"问题：有什么问题、什么原因、影响多大、谁的责任</td><td data-label="主要对应题型">归纳概括、综合分析</td></tr>
-          <tr><td data-label="能力"><b>③ 计划与控制能力</b></td><td data-label="大纲原文（规范表述）">能够根据岗位职责和工作要求，利用可支配的资源，设想可以解决问题的方式方法，使工作按预想的进程和方向发展</td><td data-label="人话解读">能把事情"办成"：定目标、排步骤、调资源、控进度、防意外</td><td data-label="主要对应题型">提出对策、应急处理、组织协调</td></tr>
-          <tr><td data-label="能力"><b>④ 沟通协调能力</b></td><td data-label="大纲原文（规范表述）">能够在管理工作中向有关人员征询意见，传递信息，施加影响，获得支持与配合</td><td data-label="人话解读">会"说话"：能说服别人、化解矛盾、协调各方，把事情往前推</td><td data-label="主要对应题型">沟通协调</td></tr>
-          <tr><td data-label="能力"><b>⑤ 文字表达能力</b></td><td data-label="大纲原文（规范表述）">能够根据管理工作需要撰写文稿，准确和清晰地进行书面表达</td><td data-label="人话解读">能"写"：格式规范、内容完整、语言得体</td><td data-label="主要对应题型">公文写作</td></tr>
-        </tbody>
-      </table>
+      <div className="tbl-scroll-x">
+        <table>
+          <thead>
+            <tr className="thead-row"><th>能力</th><th>大纲原文（规范表述）</th><th>人话解读</th><th>主要对应题型</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="能力"><b>① 管理角色意识</b></td><td data-label="大纲原文（规范表述）">对管理岗位的职责权限有清晰认识，能够从管理者的角度理解、思考和解决问题，具有服务意识</td><td data-label="人话解读">时刻问自己："我是谁？我的权限到哪？"既不能越权，也不能失职</td><td data-label="主要对应题型">所有题目（贯穿全卷）</td></tr>
+            <tr><td data-label="能力"><b>② 分析判断能力</b></td><td data-label="大纲原文（规范表述）">面对工作情境，能够发现和界定问题，分析问题原因及影响因素，做出恰当的评估和判断</td><td data-label="人话解读">能从材料里"看穿"问题：有什么问题、什么原因、影响多大、谁的责任</td><td data-label="主要对应题型">归纳概括、综合分析</td></tr>
+            <tr><td data-label="能力"><b>③ 计划与控制能力</b></td><td data-label="大纲原文（规范表述）">能够根据岗位职责和工作要求，利用可支配的资源，设想可以解决问题的方式方法，使工作按预想的进程和方向发展</td><td data-label="人话解读">能把事情"办成"：定目标、排步骤、调资源、控进度、防意外</td><td data-label="主要对应题型">提出对策、应急处理、组织协调</td></tr>
+            <tr><td data-label="能力"><b>④ 沟通协调能力</b></td><td data-label="大纲原文（规范表述）">能够在管理工作中向有关人员征询意见，传递信息，施加影响，获得支持与配合</td><td data-label="人话解读">会"说话"：能说服别人、化解矛盾、协调各方，把事情往前推</td><td data-label="主要对应题型">沟通协调</td></tr>
+            <tr><td data-label="能力"><b>⑤ 文字表达能力</b></td><td data-label="大纲原文（规范表述）">能够根据管理工作需要撰写文稿，准确和清晰地进行书面表达</td><td data-label="人话解读">能"写"：格式规范、内容完整、语言得体</td><td data-label="主要对应题型">公文写作</td></tr>
+          </tbody>
+        </table>
+      </div>
       <div className="callout teal"><b>记忆方法：</b>一句话串起来——<b>"我是谁（角色）→ 看出问题（分析）→ 办成事情（计划）→ 说服别人（沟通）→ 写好东西（表达）"</b>。考的就是一个合格事业单位管理人员的完整工作链路。</div>
 
       <ExerciseCard>
@@ -280,16 +284,18 @@ export default function S1(): ReactElement {
 
       <h3>0.5 2026年新考情：三大变化（务必先看）</h3>
       <p>2026版考试大纲与近年命题已出现明显转向。<b>命题不再是"考你背没背模板"，而是"考你像不像一个真正在岗位上办事的人"</b>——这恰恰是袁东体系"机关视角、去模板化"的价值所在。</p>
-      <table>
-        <thead>
-          <tr className="thead-row"><th>变化维度</th><th>旧印象</th><th>2026新趋势</th><th>应对策略</th></tr>
-        </thead>
-        <tbody>
-          <tr><td data-label="变化维度"><b>主体定位·小而精</b></td><td data-label="旧印象">动辄"某市/某局"的宏观单位</td><td data-label="2026新趋势">越来越多出现<b>职工服务中心、社区驿站、未保中心</b>等"微单元"，身份更具体、权限更精细</td><td data-label="应对策略">审题时把"我是谁、我的权限边界"抠到极致，别越权、别失职</td></tr>
-          <tr><td data-label="变化维度"><b>材料场景·活而实</b></td><td data-label="旧印象">单一线性的叙述材料</td><td data-label="2026新趋势"><b>立体化、对话体、多视角</b>：网页留言、会议记录、访谈、图表混排，信息分散且口语化</td><td data-label="应对策略">练"多载体速读"：会从对话/留言里抓问题、从图表里读数据</td></tr>
-          <tr><td data-label="变化维度"><b>任务嵌入·深而融</b></td><td data-label="旧印象">各题相对独立</td><td data-label="2026新趋势"><b>角色驱动、全链履职</b>：4道题串成"一件事"的完整流程（调研→决策→沟通→落实）</td><td data-label="应对策略">先读懂"这条工作线"，答案前后呼应、逻辑自洽</td></tr>
-        </tbody>
-      </table>
+      <div className="tbl-scroll-x">
+        <table>
+          <thead>
+            <tr className="thead-row"><th>变化维度</th><th>旧印象</th><th>2026新趋势</th><th>应对策略</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="变化维度"><b>主体定位·小而精</b></td><td data-label="旧印象">动辄"某市/某局"的宏观单位</td><td data-label="2026新趋势">越来越多出现<b>职工服务中心、社区驿站、未保中心</b>等"微单元"，身份更具体、权限更精细</td><td data-label="应对策略">审题时把"我是谁、我的权限边界"抠到极致，别越权、别失职</td></tr>
+            <tr><td data-label="变化维度"><b>材料场景·活而实</b></td><td data-label="旧印象">单一线性的叙述材料</td><td data-label="2026新趋势"><b>立体化、对话体、多视角</b>：网页留言、会议记录、访谈、图表混排，信息分散且口语化</td><td data-label="应对策略">练"多载体速读"：会从对话/留言里抓问题、从图表里读数据</td></tr>
+            <tr><td data-label="变化维度"><b>任务嵌入·深而融</b></td><td data-label="旧印象">各题相对独立</td><td data-label="2026新趋势"><b>角色驱动、全链履职</b>：4道题串成"一件事"的完整流程（调研→决策→沟通→落实）</td><td data-label="应对策略">先读懂"这条工作线"，答案前后呼应、逻辑自洽</td></tr>
+          </tbody>
+        </table>
+      </div>
       <div className="callout blue"><b>2026大纲要点速览：</b><br />
         ① 试卷结构：由"注意事项+背景材料+试题"→ <b>"由背景材料和任务组成"</b>；<br />
         ② 典型任务表述中<b>删除"会务安排"</b>，保留"观点归纳、资料分类、草拟信函、应急处理、联络通知等"；<br />

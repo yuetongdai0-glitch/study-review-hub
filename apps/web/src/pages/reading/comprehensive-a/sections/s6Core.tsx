@@ -13,22 +13,28 @@ export default function S6Core(): ReactElement {
       
         <h3>6.0 近五年联考真题文种全景（先看清考什么）</h3>
         <div className="callout red"><b>先看清"考什么"：</b>公文写作（应用文）是综应A的<b>100% 必考题型</b>，每场 1~2 题、约占全卷 1/3 分值。下表文种都在近六年联考真题里真考过——<b>文种是"轮换出题"的，冷门文种迟早轮到</b>，每个都要会。</div>
-        <table>
-          <tr className="thead-row"><th>考试时间</th><th>事业单位主体</th><th>应用文文种</th><th>一句话要点</th></tr>
-          <tr><td data-label="考试时间" data-card-lead><b>2026.3.28</b></td><td data-label="事业单位主体">职工服务中心</td><td data-label="应用文文种"><b>视频解说词</b>（高新样本"工匠成长计划"）</td><td data-label="一句话要点">无称谓、无落款，重画面感与感染力；45 分</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2025.10.25</td><td data-label="事业单位主体">中小企业服务中心</td><td data-label="应用文文种">发言稿<b>提纲</b> ＋ 宣传稿</td><td data-label="一句话要点">"提纲"只列骨架；宣传稿题目已定</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2025.3.29</td><td data-label="事业单位主体">未成年人保护中心</td><td data-label="应用文文种"><b>致家长的一封信</b></td><td data-label="一句话要点">属公开信，对象特定、目的在"引导依法履责"</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2024.11.2</td><td data-label="事业单位主体">街道综合服务中心</td><td data-label="应用文文种">专窗<b>简介</b> ＋ 学习<b>小结</b></td><td data-label="一句话要点">简介＝告知类；小结＝经验总结类</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2024.3.30</td><td data-label="事业单位主体">融媒体中心</td><td data-label="应用文文种"><b>讲述稿</b>（Y融媒助力基层治理）</td><td data-label="一句话要点">第一人称、有故事线、面向评委</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2023.8.26</td><td data-label="事业单位主体">疾病预防控制中心</td><td data-label="应用文文种"><b>健康提示</b> ＋ 宣传稿</td><td data-label="一句话要点">提示类＝短平快、条目化、无落款</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2023.5.7</td><td data-label="事业单位主体">图书馆</td><td data-label="应用文文种">发言稿 ＋ <b>前言</b></td><td data-label="一句话要点">前言＝引入语，一般无称谓落款</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2022.9.17</td><td data-label="事业单位主体">中小学卫生保健所</td><td data-label="应用文文种">发言稿 ＋ <b>推荐材料</b></td><td data-label="一句话要点">推荐材料＝基本情况＋先进事迹（分条）</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2022.5.21</td><td data-label="事业单位主体">停车管理中心</td><td data-label="应用文文种">调研报告 ＋ 简报</td><td data-label="一句话要点">报告重分析，简报重动态</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2021.10.23</td><td data-label="事业单位主体">公园管理中心</td><td data-label="应用文文种">发言稿 ＋ <b>注意事项</b> ＋ 报告</td><td data-label="一句话要点">注意事项＝提示类；另考"谈谈对某句话的认识"</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2021.5.22</td><td data-label="事业单位主体">调解中心</td><td data-label="应用文文种">宣传稿</td><td data-label="一句话要点">面向群众、通俗易懂</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2020.10.24</td><td data-label="事业单位主体">博物馆</td><td data-label="应用文文种">报告</td><td data-label="一句话要点">基本情况＋做法＋成效＋下一步</td></tr>
-          <tr><td data-label="考试时间" data-card-lead>2020.7.25</td><td data-label="事业单位主体">文化馆</td><td data-label="应用文文种">请示 ＋ 公开信 ＋ <b>方案／计划</b></td><td data-label="一句话要点">请示一事一请；方案＝指导＋目标＋任务＋步骤＋保障</td></tr>
-        </table>
+        <div className="tbl-scroll-x">
+          <table>
+            <thead>
+              <tr className="thead-row"><th>考试时间</th><th>事业单位主体</th><th>应用文文种</th><th>一句话要点</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="考试时间" data-card-lead><b>2026.3.28</b></td><td data-label="事业单位主体">职工服务中心</td><td data-label="应用文文种"><b>视频解说词</b>（高新样本"工匠成长计划"）</td><td data-label="一句话要点">无称谓、无落款，重画面感与感染力；45 分</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2025.10.25</td><td data-label="事业单位主体">中小企业服务中心</td><td data-label="应用文文种">发言稿<b>提纲</b> ＋ 宣传稿</td><td data-label="一句话要点">"提纲"只列骨架；宣传稿题目已定</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2025.3.29</td><td data-label="事业单位主体">未成年人保护中心</td><td data-label="应用文文种"><b>致家长的一封信</b></td><td data-label="一句话要点">属公开信，对象特定、目的在"引导依法履责"</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2024.11.2</td><td data-label="事业单位主体">街道综合服务中心</td><td data-label="应用文文种">专窗<b>简介</b> ＋ 学习<b>小结</b></td><td data-label="一句话要点">简介＝告知类；小结＝经验总结类</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2024.3.30</td><td data-label="事业单位主体">融媒体中心</td><td data-label="应用文文种"><b>讲述稿</b>（Y融媒助力基层治理）</td><td data-label="一句话要点">第一人称、有故事线、面向评委</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2023.8.26</td><td data-label="事业单位主体">疾病预防控制中心</td><td data-label="应用文文种"><b>健康提示</b> ＋ 宣传稿</td><td data-label="一句话要点">提示类＝短平快、条目化、无落款</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2023.5.7</td><td data-label="事业单位主体">图书馆</td><td data-label="应用文文种">发言稿 ＋ <b>前言</b></td><td data-label="一句话要点">前言＝引入语，一般无称谓落款</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2022.9.17</td><td data-label="事业单位主体">中小学卫生保健所</td><td data-label="应用文文种">发言稿 ＋ <b>推荐材料</b></td><td data-label="一句话要点">推荐材料＝基本情况＋先进事迹（分条）</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2022.5.21</td><td data-label="事业单位主体">停车管理中心</td><td data-label="应用文文种">调研报告 ＋ 简报</td><td data-label="一句话要点">报告重分析，简报重动态</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2021.10.23</td><td data-label="事业单位主体">公园管理中心</td><td data-label="应用文文种">发言稿 ＋ <b>注意事项</b> ＋ 报告</td><td data-label="一句话要点">注意事项＝提示类；另考"谈谈对某句话的认识"</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2021.5.22</td><td data-label="事业单位主体">调解中心</td><td data-label="应用文文种">宣传稿</td><td data-label="一句话要点">面向群众、通俗易懂</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2020.10.24</td><td data-label="事业单位主体">博物馆</td><td data-label="应用文文种">报告</td><td data-label="一句话要点">基本情况＋做法＋成效＋下一步</td></tr>
+              <tr><td data-label="考试时间" data-card-lead>2020.7.25</td><td data-label="事业单位主体">文化馆</td><td data-label="应用文文种">请示 ＋ 公开信 ＋ <b>方案／计划</b></td><td data-label="一句话要点">请示一事一请；方案＝指导＋目标＋任务＋步骤＋保障</td></tr>
+            </tbody>
+          </table>
+        </div>
         <div className="callout gold"><b>三条规律（背下来就能预判）：</b><br />
         ① <b>高频五霸</b>：发言稿／讲话稿（5 次）、报告（3 次）、宣传稿（3 次）、简介／前言／小结（3 次）、方案计划（2 次）；<br />
         ② <b>冷门轮换</b>：注意事项、健康提示、推荐材料、讲述稿、学习小结、视频解说词、函——都只出现过 1 次，但<b>都出现过</b>；<br />

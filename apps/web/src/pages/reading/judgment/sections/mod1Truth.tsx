@@ -25,15 +25,17 @@ export default function Mod1Truth(): ReactElement {
         <p><span className="pill pill-key">速查提示</span>所有矛盾公式见 <b>1.4 矛盾总表</b>；反对关系共 4 组：<b>上反对（必有 1 假）</b>所有是↔所有非；<b>下反对（必有 1 真）</b>有些是↔有些非、A或X↔非A、A或X↔非A或X。</p>
 
         <h4>套路一 · 反对关系秒杀（3 句话题型最高频）</h4>
-        <table className="tight">
-          <thead>
-            <tr><th>题干特征</th><th style={{ width: '92px' }}>真假限定</th><th>秒杀口诀</th><th>直接结论</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>出现<b>所有是 + 所有非</b>（上反对）</td><td data-label="真假限定">只有<b>一假</b></td><td data-label="秒杀口诀"><b>顺着第三句，变所有</b></td><td data-label="直接结论">第三句「某个是」⇒ <b>所有是</b>；「某个非」⇒ <b>所有非</b></td></tr>
-            <tr><td>出现<b>有些是 + 有些非</b>（下反对）</td><td data-label="真假限定">只有<b>一真</b></td><td data-label="秒杀口诀"><b>反着第三句，变所有</b></td><td data-label="直接结论">第三句「某个非」⇒ <b>所有是</b>；「某个是」⇒ <b>所有非</b></td></tr>
-          </tbody>
-        </table>
+        <div className="tbl-scroll-x">
+          <table className="tight">
+            <thead>
+              <tr><th>题干特征</th><th style={{ width: '92px' }}>真假限定</th><th>秒杀口诀</th><th>直接结论</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>出现<b>所有是 + 所有非</b>（上反对）</td><td data-label="真假限定">只有<b>一假</b></td><td data-label="秒杀口诀"><b>顺着第三句，变所有</b></td><td data-label="直接结论">第三句「某个是」⇒ <b>所有是</b>；「某个非」⇒ <b>所有非</b></td></tr>
+              <tr><td>出现<b>有些是 + 有些非</b>（下反对）</td><td data-label="真假限定">只有<b>一真</b></td><td data-label="秒杀口诀"><b>反着第三句，变所有</b></td><td data-label="直接结论">第三句「某个非」⇒ <b>所有是</b>；「某个是」⇒ <b>所有非</b></td></tr>
+            </tbody>
+          </table>
+        </div>
         <p><span className="pill pill-key">底层原理</span>上反对必含 1 假 → 剩下的<b>第三句必真</b>，故顺着它推；下反对必含 1 真 → 剩下的<b>第三句必假</b>，故反着它推。</p>
 
         <ExerciseCard>
