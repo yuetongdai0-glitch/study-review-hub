@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 第 4 节 · 第 5 部分
@@ -373,7 +373,15 @@ export default function S4Part5(): ReactElement {
       <Block>
         <BlockTitle>10. 拓展：线数量细化——折线"贪食蛇"与蜂窝模型</BlockTitle>
         <p>宫格折线（"贪食蛇"）与蜂窝类大区域图形底层逻辑一致，按<b>有无小球</b>分两支排查：</p>
-        <p>① <b>无小球（常规）</b>：看<b>首尾线</b>的方向、平行/垂直关系、两线之间夹的线条数，或数直角、平行线对数；<br />② <b>有小球（升级）</b>：内部相同则内外分开看；明显分 2 堆/3 堆时数每堆个数，或直接统计<b>线条穿过了几个小球/小方块</b>。</p>
+        <DataTable>
+          <thead>
+            <tr><th>模型分支</th><th>优先排查维度</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="模型分支"><b>无小球（常规）</b></td><td data-label="优先排查维度">看<b>首尾线</b>的方向、平行/垂直、两线间夹的线条数；或数直角、平行线对数</td></tr>
+            <tr><td data-label="模型分支"><b>有小球（升级）</b></td><td data-label="优先排查维度">内部相同则内外分开；分 2 堆/3 堆时数每堆个数，或数<b>线条穿过的小球/方块个数</b></td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">口诀：<b>无小球数线（首尾、平行、直角），有小球数堆（每堆个数、穿过个数）</b>。</Callout>
         <Example>
           <ExampleHeader>📝 例题9 · 方格网中的"贪食蛇"（24广东-57%）</ExampleHeader>

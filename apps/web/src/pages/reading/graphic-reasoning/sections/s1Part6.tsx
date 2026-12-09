@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
 
 /**
  * 第 1 节 · 第 6 部分
@@ -91,7 +91,16 @@ export default function S1Part6(): ReactElement {
       <Block>
         <BlockTitle>12. 混淆辨析：16 宫格"两个黑球"的三重身份</BlockTitle>
         <p>同样是 16 宫格里放 2 个黑球，按变化方式分三种完全不同的考点：</p>
-        <p>· <b>位置平移</b>：两球规律明确，各自或整体沿固定步数移动；<br />· <b>相邻比较</b>：单看每幅无规律，须把前后两幅叠起来看谁动、谁不动；<br />· <b>图形关系</b>：无论怎么移动，两球之间的相对距离或方位保持不变。</p>
+        <DataTable>
+          <thead>
+            <tr><th>考法身份</th><th>核心特征</th><th>判别动作</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="考法身份"><b>位置平移</b></td><td data-label="核心特征">两球各自或整体沿固定步数移动</td><td data-label="判别动作">逐幅追踪位置轨迹</td></tr>
+            <tr><td data-label="考法身份"><b>相邻比较</b></td><td data-label="核心特征">单看每幅无规律，前后叠比才清晰</td><td data-label="判别动作">前后两幅叠着找谁动、谁不动</td></tr>
+            <tr><td data-label="考法身份"><b>图形关系</b></td><td data-label="核心特征">位置随意，但两球间距/相对方位恒定</td><td data-label="判别动作">盯住两球连线长度或斜率</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">口诀：<b>两球一格 → 先看个数相同，再判"一起动（位置）/ 叠着比（相邻）/ 看间距（关系）"</b>。</Callout>
         <Example>
           <ExampleHeader>📝 例题7 · 16 宫格两黑球（25深圳-78%）</ExampleHeader>
@@ -149,7 +158,15 @@ export default function S1Part6(): ReactElement {
       <Block>
         <BlockTitle>13. 工具速记：旋转 vs 翻转（时针法与箭头法）</BlockTitle>
         <p>判断两幅图是旋转还是翻转，直接用两件工具：</p>
-        <p>· <b>箭头法</b>：选指向性强的图案或唯一特征边画箭头，题干与选项画法保持一致；<br />· <b>时针法（三个同一）</b>：选定<b>同一起点、同一路径、同一终点</b>画时针——方向相同为<b>旋转</b>，方向相反为<b>翻转（镜像）</b>。</p>
+        <DataTable>
+          <thead>
+            <tr><th>工具</th><th>画法要点</th><th>结论判定</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="工具"><b>箭头法</b></td><td data-label="画法要点">选指向性强的图案或唯一边画箭头，题干与选项画法一致</td><td data-label="结论判定">看箭头朝向与左右侧特征是否对调</td></tr>
+            <tr><td data-label="工具"><b>时针法</b></td><td data-label="画法要点">坚持「三个同一」：同一起点、同一路径、同一终点</td><td data-label="结论判定">时针方向<b>相同 = 旋转</b>；<b>相反 = 翻转</b></td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">口诀：<b>旋转不改时针方向，翻转必改时针方向</b>。</Callout>
         <Example>
           <ExampleHeader>📝 例题11 · 旋转 / 翻转分两类（24联考-54%）</ExampleHeader>

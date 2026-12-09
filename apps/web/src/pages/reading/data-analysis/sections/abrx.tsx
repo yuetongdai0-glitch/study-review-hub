@@ -15,12 +15,17 @@ export default function S4(): ReactElement {
             </div>
       
             <h4>1. 名词解释：四个量分别是什么</h4>
-            <PointList>
-              <li><b>基期 A</b>：用来做比较的「基准值」那个时期。<b>与谁相比，谁就是基期。</b></li>
-              <li><b>现期 B</b>：相对于基期而言，当前所处的那个时期。</li>
-              <li><b>增长量 X</b>：现期与基期之间的<b>绝对差</b>，是一个绝对量，带单位。</li>
-              <li><b>增长率 R</b>：现期与基期之间的<b>相对差异</b>，是一个相对量，用 % 表示（增长速度 = 增速 = 增长幅度 = 增幅）。</li>
-            </PointList>
+            <DataTable>
+              <thead>
+                <tr><th>符号</th><th>含义</th><th>核心特征与识别</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-label="符号"><b>基期 A</b></td><td data-label="含义">作比较的基准时期</td><td data-label="核心特征与识别"><b>与谁相比，谁就是基期</b></td></tr>
+                <tr><td data-label="符号"><b>现期 B</b></td><td data-label="含义">当前所处的时期</td><td data-label="核心特征与识别">相对于基期的较晚时期</td></tr>
+                <tr><td data-label="符号"><b>增长量 X</b></td><td data-label="含义">现期与基期的绝对差</td><td data-label="核心特征与识别">绝对量，<b>带单位</b>（如亿元、万吨）</td></tr>
+                <tr><td data-label="符号"><b>增长率 R</b></td><td data-label="含义">现期与基期的相对差异</td><td data-label="核心特征与识别">相对量，用 <b>%</b> 表示（增速 = 增幅 = 增长速度）</td></tr>
+              </tbody>
+            </DataTable>
             <figure className="fig">
               <svg viewBox="0 0 460 210" role="img" aria-label="ABRX 四量关系图：基期加增长量等于现期，增长率等于增长量除以基期">
                 <rect x={34} y={58} width={120} height={52} rx={10} fill="#e8efff" stroke="#4f7cff" strokeWidth={1.5} />

@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion } from '@/components/content'
 
 /**
  * 四 · 2 结合逻辑关系考查
@@ -11,12 +11,17 @@ export default function S20(): ReactElement {
     <>
       <Block>
               <BlockTitle>1. 四种叠加（词语之间，先按逻辑关系判）</BlockTitle>
-              <Callout variant="formula">
-                <span className="formula">① 因果</span>　言之无文：行之不远　一叶障目：不见泰山　其身不正：虽令不从<br />
-                <span className="formula">② 目的</span>　静以修身：俭以养德　藏诸名山：传之其人　嘤其鸣矣：求其友声<br />
-                <span className="formula">③ 条件</span>　不经一事：不长一智<br />
-                <span className="formula">④ 顺承</span>　先礼后兵：先斩后奏
-              </Callout>
+              <DataTable>
+                <thead>
+                  <tr><th>逻辑关系</th><th>典型古诗文 / 成语示例</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td data-label="逻辑关系"><b>① 因果</b></td><td data-label="典型古诗文 / 成语示例">言之无文：行之不远、一叶障目：不见泰山、其身不正：虽令不从</td></tr>
+                  <tr><td data-label="逻辑关系"><b>② 目的</b></td><td data-label="典型古诗文 / 成语示例">静以修身：俭以养德、藏诸名山：传之其人、嘤其鸣矣：求其友声</td></tr>
+                  <tr><td data-label="逻辑关系"><b>③ 条件</b></td><td data-label="典型古诗文 / 成语示例">不经一事：不长一智</td></tr>
+                  <tr><td data-label="逻辑关系"><b>④ 顺承</b></td><td data-label="典型古诗文 / 成语示例">先礼后兵：先斩后奏</td></tr>
+                </tbody>
+              </DataTable>
               <Callout variant="tip">古文中出现「<b>以、求、欲、为</b>」优先考虑<b>目的关系</b>：缘木求鱼、欲穷千里目：更上一层楼、为唤春来争艳朵：甘将香化育花泥。</Callout>
             </Block>
             <Example>

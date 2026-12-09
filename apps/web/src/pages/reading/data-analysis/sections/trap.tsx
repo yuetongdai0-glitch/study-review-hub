@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleQuestion, PointList } from '@/components/content'
+import { DataTable, Example, ExampleAnswer, ExampleBody, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 十四、常见陷阱与避坑（第十讲 14 个坑）
@@ -100,15 +100,17 @@ export default function S15(): ReactElement {
             </Example>
       
             <h4>4. 单位陷阱</h4>
-            <Callout variant="warn">
-              <b>常见单位坑：</b><br />
-              • 「万吨公里」 vs 「吨公里」→ 差 1000 倍<br />
-              • 「万人」 vs 「人」→ 差 10000 倍<br />
-              • 「亿元」 vs 「万元」→ 差 10000 倍<br />
-              • 「‰」（千分号）vs 「%」（百分号）→ 差 10 倍<br />
-              • 「毫克」 vs 「微克」→ 差 1000 倍<br />
-              • 注意图表标题与表格标题的单位是否一致
-            </Callout>
+            <DataTable>
+              <thead>
+                <tr><th>易混单位对</th><th>换算倍数差</th><th>避坑提醒</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-label="易混单位对"><b>万吨公里 vs 吨公里</b></td><td data-label="换算倍数差">10000 倍</td><td data-label="避坑提醒">1 万 = 10⁴，注意复合单位前缀</td></tr>
+                <tr><td data-label="易混单位对"><b>万人 vs 人 / 亿元 vs 万元</b></td><td data-label="换算倍数差">10000 倍</td><td data-label="避坑提醒">动笔前先核对表格与题干单位是否一致</td></tr>
+                <tr><td data-label="易混单位对"><b>‰（千分号）vs %（百分号）</b></td><td data-label="换算倍数差">10 倍</td><td data-label="避坑提醒">出生率、死亡率常考千分号</td></tr>
+                <tr><td data-label="易混单位对"><b>毫克 vs 微克</b></td><td data-label="换算倍数差">1000 倍</td><td data-label="避坑提醒">1 毫克 = 1000 微克</td></tr>
+              </tbody>
+            </DataTable>
             <Example>
               <div className="example-tag">📖 例题 4 · 单位换算</div>
               <ExampleBody>

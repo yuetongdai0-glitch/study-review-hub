@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
 
 /**
  * 第 2 节 · 第 5 部分
@@ -49,7 +49,15 @@ export default function S2Part5(): ReactElement {
       <Block>
         <BlockTitle>11. 混淆辨析：黑白块的"图形关系 vs 黑白运算"与多考法切换</BlockTitle>
         <p>同样一组黑白块，命题人常在同一套外框下切换 <b>对称、图形关系、直角、直线</b> 四类考点（或通过黑白互换、2 堆→3 堆变体出题）。最容易混淆的是"图形关系"与"黑白运算"，判别标准只需数个数：</p>
-        <p>① <b>个数相等 → 看图形关系 / 位置 / 对称</b>（数量不变，只看相离、相交、包含或分布）；<br />② <b>个数不等 → 做黑白运算</b>（黑块有增有减，用相同位置"黑+白=？"做加减同异）。</p>
+        <DataTable>
+          <thead>
+            <tr><th>黑块数量特征</th><th>优先考点</th><th>排查动作</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="黑块数量特征"><b>个数相等</b></td><td data-label="优先考点">图形关系 / 位置 / 对称</td><td data-label="排查动作">看相离、相交、包含、平移或对称分布</td></tr>
+            <tr><td data-label="黑块数量特征"><b>个数不等</b></td><td data-label="优先考点">黑白运算</td><td data-label="排查动作">相同位置列「黑+白=？」做加减同异</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">口诀：<b>个数相等看关系，个数不等做运算</b>；常规路不通时，顺手查"黑白互换、对称、直角、直线"。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 445 141" role="img" aria-label="图形关系与黑白运算判别示意">
@@ -158,7 +166,16 @@ export default function S2Part5(): ReactElement {
       <Block>
         <BlockTitle>13. 拓展：叠加变色与复合趋势</BlockTitle>
         <p>近年叠加题不再局限于"黑+白=黑"表格运算，而是演变为<b>区域整体变色</b>，且常与<b>旋转、翻转或相邻比较</b>复合考查：</p>
-        <Callout variant="key"><b>三种高频变色规则：</b><br />① <b>重叠部分变白</b>：两图叠加后，相交区域变白，其余不变（如 25 上海）；<br />② <b>不同部分变白/消失</b>：不重合区域变白，只留重合部分（如 25 广东）；<br />③ <b>不同部分变黑 + 翻转</b>：不同区域变黑并叠加第 2 幅图上下翻转（如 25 北京）。</Callout>
+        <DataTable>
+          <thead>
+            <tr><th>变色规则</th><th>叠加结果</th><th>典型真题</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="变色规则"><b>重叠部分变白</b></td><td data-label="叠加结果">相交区域变白，其余保持原色</td><td data-label="典型真题">25 上海</td></tr>
+            <tr><td data-label="变色规则"><b>不同部分变白/消失</b></td><td data-label="叠加结果">不重合区域变白消失，只留重合部分</td><td data-label="典型真题">25 广东</td></tr>
+            <tr><td data-label="变色规则"><b>不同部分变黑 + 翻转</b></td><td data-label="叠加结果">不同区域变黑，且第 2 图上下翻转</td><td data-label="典型真题">25 北京</td></tr>
+          </tbody>
+        </DataTable>
         <p>判断顺序：<b>先看有无旋转 / 相邻比较，再定颜色怎么变</b>（典型真题：20 浙江、22 上海考旋转+变色；25 国考、25 联考事业考相邻比较+变色）。</p>
         <figure className="fig"><svg viewBox="0 0 450.8 177" role="img" aria-label="重叠部分变白规则示意">
       <g transform="translate(0,8)">

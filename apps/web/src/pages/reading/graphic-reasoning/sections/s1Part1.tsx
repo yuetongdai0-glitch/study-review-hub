@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 第 1 节 · 第 1 部分
@@ -13,20 +13,30 @@ export default function S1Part1(): ReactElement {
       <BlockTitle>1. 了解“出题形式”——不同形式，不同的观察角度</BlockTitle>
       
       <p>拿到一道图推题，先别急着找规律，要先看<b>题干是怎么出的</b>。不同的出题形式，有不同的观察角度，也藏着出题者不同的偏好。</p>
-      <PointList>
-        <li><b>一组图</b>：一串图形从头看到尾。出题者喜好是"各图有<b>共同的特点</b>"，规律多和<b>数量</b>有关——<b>恒定、等差、周期</b>。</li>
-        <li><b>两组图</b>：左边一组、右边一组，<b>左右可以分开看</b>。第一组给出规律，第二组照搬推问号；同样是"共同的特点 + 数量有关（恒定、等差、运算）"。</li>
-        <li><b>九宫格</b>：<b>每排或每列可以分开看</b>。九宫格最喜欢考"<b>运算</b>"（一排三个，第三个由前两个算出来）。</li>
-        <li><b>分组分类</b>：把六个图形分成两类，每类图形都有各自的共同特征或规律。出题者喜好——①<b>两种规律</b>（优先考虑，例如①③④各有某特征、②⑤⑥各有另一特征）；②<b>有规律和没规律</b>（这是新趋势，属性规律出现得多）。</li>
-        <li><b>空间类</b>：立体拼合，以及四面体、多面体、三视图、截面图、平面拼合等。</li>
-      </PointList>
-      <p>数量中的数字规律也要先过一遍，因为图形里的"数量"本质就是这几种数列：</p>
-      <PointList>
-        <li><b>恒定</b>：1、1、1、1、1 —— 最常见，优先看。</li>
-        <li><b>等差</b>：1、2、3、4、5（递增）；1、2、3 / 1、2、3 / 1、2、? —— 优先。</li>
-        <li><b>周期</b>：1、2、1、2、1 —— 其次。</li>
-        <li><b>运算</b>：1、5、6（1+5=6）；5、1、6 / 2、3、5 / 3、1、? —— 出现较少，但九宫格里"运算"很爱考，且经常是"难"的那一档。</li>
-      </PointList>
+      <DataTable>
+        <thead>
+          <tr><th>出题形式</th><th>观察角度</th><th>高频偏好</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="出题形式"><b>一组图</b></td><td data-label="观察角度">从头到尾顺推</td><td data-label="高频偏好">各图有共同特点，数量规律多为<b>恒定、等差、周期</b></td></tr>
+          <tr><td data-label="出题形式"><b>两组图</b></td><td data-label="观察角度">左右分开看</td><td data-label="高频偏好">第一组定规律、第二组照搬；常考恒定、等差、运算</td></tr>
+          <tr><td data-label="出题形式"><b>九宫格</b></td><td data-label="观察角度">先横排、再纵列</td><td data-label="高频偏好">最爱考<b>运算</b>（前两图算第三图）；斜看较少</td></tr>
+          <tr><td data-label="出题形式"><b>分组分类</b></td><td data-label="观察角度">六图分两类</td><td data-label="高频偏好">① 两种规律（优先）；② 有规律 vs 无规律（属性新趋势）；<b>不出平移/相邻比较</b></td></tr>
+          <tr><td data-label="出题形式"><b>空间类</b></td><td data-label="观察角度">展开/视图/截面</td><td data-label="高频偏好">六面体、四面体、三视图、截面图、立体/平面拼合</td></tr>
+        </tbody>
+      </DataTable>
+      <p>数量规律本质上只有四种常见数列：</p>
+      <DataTable>
+        <thead>
+          <tr><th>数字规律</th><th>示例</th><th>考频与优先级</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="数字规律"><b>等差</b></td><td data-label="示例">1、2、3、4、5 或 1、2、3 / 1、2、3</td><td data-label="考频与优先级">最高频，优先验证</td></tr>
+          <tr><td data-label="数字规律"><b>恒定</b></td><td data-label="示例">1、1、1、1、1</td><td data-label="考频与优先级">最常见，优先验证</td></tr>
+          <tr><td data-label="数字规律"><b>周期</b></td><td data-label="示例">1、2、1、2、1</td><td data-label="考频与优先级">次优先</td></tr>
+          <tr><td data-label="数字规律"><b>运算</b></td><td data-label="示例">1+5=6；5、1、6 / 2、3、5</td><td data-label="考频与优先级">顺推较少，但<b>九宫格最爱考</b>（偏难）</td></tr>
+        </tbody>
+      </DataTable>
       <Callout variant="key">数量规律的优先级：<b>等差 &gt; 恒定 &gt; 周期 &gt; 运算</b>。<br />但九宫格是例外——九宫格最喜欢考"<b>运算</b>"。</Callout>
       <Callout variant="tip">出题者喜好速记：<br />
       ① <b>平移、相邻比较不出"分组分类"</b>；<br />

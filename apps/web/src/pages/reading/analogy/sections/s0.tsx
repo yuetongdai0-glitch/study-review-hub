@@ -1,15 +1,5 @@
 import type { ReactElement } from 'react'
-import {
-  Block,
-  BlockTitle,
-  Callout,
-  Example,
-  ExampleAnswer,
-  ExampleBody,
-  ExampleHeader,
-  ExampleQuestion,
-  PointList,
-} from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
 
 /**
  * 一、三条核心原则
@@ -25,20 +15,16 @@ export default function S2(): ReactElement {
 
       <Block>
         <BlockTitle>1. 三条原则（做题前先入脑）</BlockTitle>
-        <PointList>
-          <li>
-            <b>① 常态思维</b> —— 不钻牛角尖、不考虑极端生僻义，<b>按常规常识与普遍认知做题</b>。
-            <div className="sub-point">考「苹果：水果」时，不要去纠结「苹果也可以是手机品牌」这类生僻理解。</div>
-          </li>
-          <li>
-            <b>② 先横后纵</b> —— 先看<b>横向</b>（题干词与词之间）的关系；横向选不出唯一答案时，再看<b>纵向</b>（题干与选项对应位置）的词性、范畴、色彩等特征。
-            <div className="sub-point">题干「西瓜：水果」先定横向为种属关系；若多个选项均为种属，再纵向比词性、具体/抽象或所属领域。</div>
-          </li>
-          <li>
-            <b>③ 先整体后局部</b> —— 先把<b>冒号前后各自作为整体</b>比对逻辑关系；整体看不出关系时，再考虑<b>拆字 / 拆词</b>看局部。
-            <div className="sub-point">「铁路：公路」先整体看为并列关系；整体无解时再拆字比对（如「是古：非今」）。</div>
-          </li>
-        </PointList>
+        <DataTable>
+          <thead>
+            <tr><th>核心原则</th><th>操作要求</th><th>避坑示例</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="核心原则"><b>① 常态思维</b></td><td data-label="操作要求">按常规常识与普遍认知做题，不钻生僻义牛角尖</td><td data-label="避坑示例">「苹果：水果」别纠结手机品牌义</td></tr>
+            <tr><td data-label="核心原则"><b>② 先横后纵</b></td><td data-label="操作要求">先看横向（词间逻辑）；选不出唯一再看纵向（词性/范畴/色彩）</td><td data-label="避坑示例">「西瓜：水果」先定种属，再纵向比具体领域</td></tr>
+            <tr><td data-label="核心原则"><b>③ 先整体后局部</b></td><td data-label="操作要求">先把冒号前后当整体比逻辑；无解再拆字/拆词</td><td data-label="避坑示例">「铁路：公路」先看并列；无解才拆词（如「是古：非今」）</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="tip">
           <b>横向定不出唯一答案怎么办？</b>→ 走「<b>纵向对比</b>」：比同一范畴（抽象/具体、同一领域、内/外、积极/消极）、比人工与自然、比词性与语法结构（详见文末「易错点与做题纪律」）。
         </Callout>

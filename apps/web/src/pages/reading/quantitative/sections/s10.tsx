@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion, PointList, SubPoint } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion, PointList, SubPoint } from '@/components/content'
 
 /**
  * 十、行程问题
@@ -94,12 +94,17 @@ export default function S12(): ReactElement {
                     </svg>
                   </figure>
                   </div>
-                    <Callout variant="formula">
-                      <span className="formula">直线相遇：S = (V₁ + V₂) × T</span><br />
-                      <span className="formula">直线追及：S = (V快 - V慢) × T</span><br />
-                      <span className="formula">环形相遇（反向）：周长 × N = (V₁+V₂) × T</span><br />
-                      <span className="formula">环形追及（同向）：周长 × N = (V快-V慢) × T</span>
-                    </Callout>
+                    <DataTable>
+                      <thead>
+                        <tr><th>运动模型</th><th>核心公式</th><th>关键说明</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td data-label="运动模型"><b>直线相遇</b></td><td data-label="核心公式">S = (V₁ + V₂) × T</td><td data-label="关键说明">相向而行，速度和</td></tr>
+                        <tr><td data-label="运动模型"><b>直线追及</b></td><td data-label="核心公式">S = (V快 − V慢) × T</td><td data-label="关键说明">同向而行，速度差</td></tr>
+                        <tr><td data-label="运动模型"><b>环形相遇（反向）</b></td><td data-label="核心公式">周长 × N = (V₁ + V₂) × T</td><td data-label="关键说明">同起点反向，合跑 N 圈相遇 N 次</td></tr>
+                        <tr><td data-label="运动模型"><b>环形追及（同向）</b></td><td data-label="核心公式">周长 × N = (V快 − V慢) × T</td><td data-label="关键说明">同起点同向，快者多跑 N 圈追上 N 次</td></tr>
+                      </tbody>
+                    </DataTable>
                   <figure className="fig">
                     <svg viewBox="0 0 460 232" role="img" aria-label="环形相遇与环形追及示意">
                       <circle cx={120} cy={110} r={66} fill="none" stroke="#cbd5e1" strokeWidth={1.6} strokeDasharray="5 4" />
@@ -216,12 +221,16 @@ export default function S12(): ReactElement {
             </Example>
                   <Block>
                     <BlockTitle>5. 比例行程</BlockTitle>
-                    <Callout variant="key">
-                      <b>核心：</b>找相等的量，看比例，找份数<br />
-                      时间相同 → S₁/S₂ = V₁/V₂（路程比 = 速度比）<br />
-                      路程相同 → V₁/V₂ = T₂/T₁（速度比 = 时间的<b>反</b>比）<br />
-                      速度相同 → S₁/S₂ = T₁/T₂
-                    </Callout>
+                    <DataTable>
+                      <thead>
+                        <tr><th>不变量</th><th>比例关系</th><th>口诀</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td data-label="不变量"><b>时间相同</b></td><td data-label="比例关系">S₁ / S₂ = V₁ / V₂</td><td data-label="口诀">路程比 = 速度比（正比）</td></tr>
+                        <tr><td data-label="不变量"><b>路程相同</b></td><td data-label="比例关系">V₁ / V₂ = T₂ / T₁</td><td data-label="口诀">速度比 = 时间<b>反比</b></td></tr>
+                        <tr><td data-label="不变量"><b>速度相同</b></td><td data-label="比例关系">S₁ / S₂ = T₁ / T₂</td><td data-label="口诀">路程比 = 时间比（正比）</td></tr>
+                      </tbody>
+                    </DataTable>
                     <Callout variant="tip">看到"速度提高了 1/5""时间比是 3∶4"这类表述，<b>别设未知数列方程</b>——直接找份数，往往两步就出答案。</Callout>
                   </Block>
                   <Example>

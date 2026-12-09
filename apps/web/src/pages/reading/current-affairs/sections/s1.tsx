@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion, PointList } from '@/components/content'
 import { Frame, Memo, Mnemonic } from '../mem'
 
 /**
@@ -109,15 +109,19 @@ export default function S26(): ReactElement {
 
       <Block>
         <BlockTitle>3. 航天：2026 新节点</BlockTitle>
-        <PointList>
-          <li><b>天舟九号</b>（2025.7.15）：长征七号遥十，文昌，对接<b>后向端口</b>；首发具备 3 个月应急发射能力的货运飞船。</li>
-          <li><b>天舟十号</b>（2026.5.11）：长征七号遥十一，文昌。</li>
-          <li><b>神舟二十号</b>：创造<b>单个乘组在轨驻留时间最长</b>纪录；<b>陈冬</b>成为首个在轨驻留超 <b>400 天</b>的中国航天员；乘组搭乘<b>神舟二十一号</b>返回。</li>
-          <li><b>神舟二十二号</b>：中国航天史上<b>首次应急发射</b>的载人飞船，<b>无人状态发射、载人状态返回</b>。</li>
-          <li><b>神舟二十三号</b>（2026.5.24，酒泉，长征二号 F）：乘组<b>朱杨柱、张志远、黎家盈</b>，与神舟二十一号乘组完成<b>在轨轮换</b>；朱杨柱是<b>首位以航天飞行工程师身份担任指令长</b>的航天员；<b>黎家盈是首位从港澳地区选拔的航天员、首位女性载荷专家</b>。</li>
-          <li>对接常识：<b>天舟</b>常规对接<b>后向</b>端口；<b>前向</b>端口通常对接<b>神舟</b>。</li>
-          <li>发射场：<b>神舟全系列在酒泉</b>（长征二号 F）；<b>天舟在文昌</b>（长征七号）。</li>
-        </PointList>
+        <DataTable>
+          <thead>
+            <tr className="thead-row"><th>任务</th><th>时间 / 发射</th><th>核心节点与「首次」</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="任务"><b>天舟九号</b></td><td data-label="时间 / 发射">2025.7.15 · 文昌（长七遥十）</td><td data-label="核心节点与「首次」">对接<b>后向端口</b>；首发具备 3 个月应急发射能力的货运飞船</td></tr>
+            <tr><td data-label="任务"><b>天舟十号</b></td><td data-label="时间 / 发射">2026.5.11 · 文昌（长七遥十一）</td><td data-label="核心节点与「首次」">常规货运补给任务</td></tr>
+            <tr><td data-label="任务"><b>神舟二十号</b></td><td data-label="时间 / 发射">酒泉（长二 F）</td><td data-label="核心节点与「首次」"><b>单个乘组在轨驻留时间最长</b>；<b>陈冬</b>成首个在轨超 <b>400 天</b>航天员；乘组搭<b>神舟二十一号</b>返回</td></tr>
+            <tr><td data-label="任务"><b>神舟二十二号</b></td><td data-label="时间 / 发射">酒泉（长二 F）</td><td data-label="核心节点与「首次」">中国航天史上<b>首次应急发射</b>的载人飞船，<b>无人状态发射、载人状态返回</b></td></tr>
+            <tr><td data-label="任务"><b>神舟二十三号</b></td><td data-label="时间 / 发射">2026.5.24 · 酒泉（长二 F）</td><td data-label="核心节点与「首次」">乘组<b>朱杨柱、张志远、黎家盈</b>（与神二十一轮换）；朱杨柱＝<b>首位飞行工程师指令长</b>；<b>黎家盈＝首位港澳航天员、首位女性载荷专家</b></td></tr>
+          </tbody>
+        </DataTable>
+        <Callout variant="tip"><b>固定规律：</b><b>天舟</b>在<b>文昌</b>（长征七号）发射，常规对接<b>后向</b>端口；<b>神舟</b>全系列在<b>酒泉</b>（长征二号 F）发射，常规对接<b>前向</b>端口。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题12 · 航天</ExampleHeader>

@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 第 5 节 · 第 4 部分
@@ -356,7 +356,15 @@ export default function S5Part4(): ReactElement {
             <Block>
         <BlockTitle>11. 混淆辨析：直角 vs 所有面</BlockTitle>
         <p>以下两个极易混淆的考点需直接区分：</p>
-        <p>① <b>所有面</b>——看的是"每一个封闭面的形状"：是否每面形状一样、是否都有三角形、是否只有 2 种形状；<br />② <b>直角</b>——只数"直角个数"，五角星、日字、田字、圆相交、直角三角形、十字架、矩形（外框）都是高频直角图形。</p>
+        <DataTable>
+          <thead>
+            <tr><th>易混考点</th><th>数什么</th><th>高频特征图</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="易混考点"><b>所有面</b></td><td data-label="数什么">每个封闭面的形状（是否相同、全三角形、仅 2 种形状）</td><td data-label="高频特征图">多边形被内部线条切分</td></tr>
+            <tr><td data-label="易混考点"><b>直角</b></td><td data-label="数什么">直接扫图数 90° 直角个数（白框别漏外直角）</td><td data-label="高频特征图">直角三角形、十字架、矩形外框、日/田字</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">判据：<b>问的是"每个面长什么样"还是"有几个直角"</b>。<br />"所有面"要先数清封闭面再比形状；"直角"只需扫图数 90°，与面数无关。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 457 170" role="img" aria-label="所有面与直角对比示意">

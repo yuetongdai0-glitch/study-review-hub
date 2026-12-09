@@ -68,13 +68,18 @@ export default function Sz3(): ReactElement {
 
       <Block>
         <BlockTitle>2. 文件类：一号文件 · 十五五 · 新质生产力 · 党建思想</BlockTitle>
-        <PointList>
-          <li><b>中央一号文件</b>：连续聚焦<b>三农</b>；核心永远是<b>粮食安全 + 乡村振兴 + 农民增收</b>。看到「三农」「耕地」「种业」先想它。</li>
-          <li><b>「十五五」规划建议</b>：<b>建议</b>不是<b>纲要</b>——建议由党的全会通过，纲要由全国人大批准。这一条最容易设错。</li>
-          <li><b>《加快农业农村现代化「十五五」规划》</b>：农业农村领域的五年专项规划，与一号文件互为表里。</li>
-          <li><b>新质生产力</b>：特点是<b>创新</b>，关键在<b>质优</b>，本质是<b>先进生产力</b>；对应「科技创新和产业创新深度融合」。</li>
-          <li><b>习近平党建思想</b>：管党治党的指导思想，与《求是》「管党治党」系列文章同源。</li>
-        </PointList>
+        <DataTable>
+          <thead>
+            <tr className="thead-row"><th>文件 / 专题</th><th>主体 / 定位</th><th>专属关键词</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="文件 / 专题"><b>中央一号文件</b></td><td data-label="主体 / 定位">连续聚焦<b>三农</b></td><td data-label="专属关键词"><b>粮食安全 + 乡村振兴 + 农民增收</b>；看到「三农」「耕地」「种业」先想它</td></tr>
+            <tr><td data-label="文件 / 专题"><b>「十五五」规划建议</b></td><td data-label="主体 / 定位">党的全会通过（<b>建议 ≠ 纲要</b>）</td><td data-label="专属关键词">建议由<b>党的全会</b>通过，纲要由<b>全国人大</b>批准（最高频设错点）</td></tr>
+            <tr><td data-label="文件 / 专题"><b>《加快农业农村现代化「十五五」规划》</b></td><td data-label="主体 / 定位">农业农村五年专项规划</td><td data-label="专属关键词">与中央一号文件互为表里，落细五年农业农村目标</td></tr>
+            <tr><td data-label="文件 / 专题"><b>新质生产力</b></td><td data-label="主体 / 定位">产业与科技核心命题</td><td data-label="专属关键词">特点是<b>创新</b>、关键在<b>质优</b>、本质是<b>先进生产力</b>；科技创新与产业创新深度融合</td></tr>
+            <tr><td data-label="文件 / 专题"><b>习近平党建思想</b></td><td data-label="主体 / 定位">管党治党指导思想</td><td data-label="专属关键词">与《求是》「管党治党」系列文章同源</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="tip"><b>「建议 / 纲要 / 规划」三级别：</b>党的全会 → <b>建议</b>；国务院编制并提请全国人大批准 → <b>纲要</b>；部委/地方 → <b>专项/地方规划</b>。</Callout>
       </Block>
       <Example>

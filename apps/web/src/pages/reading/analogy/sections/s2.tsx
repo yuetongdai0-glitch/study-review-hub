@@ -99,14 +99,18 @@ export default function S4(): ReactElement {
             </tr>
           </tbody>
         </DataTable>
-        <Callout variant="key">
-          <b>矛盾全异高频积累（按构词特征记）：</b><br />
-          <b>【是与非】</b>合法收入：非法收入　合法行为：非法行为　常规问题：非常规问题　盈利：非盈利　金属：非金属<br />
-          <b>【有与无】</b>有形损耗：无形损耗　有理数：无理数　有机物：无机物<br />
-          <b>【硬与软】</b>软实力：硬实力　软件：硬件　|　<b>【阴与阳】</b>阴：阳　阴离子：阳离子<br />
-          <b>【真与假】</b>真：伪　真分数：假分数　|　<b>【自然与人造】</b>自然光源：人造光源<br />
-          <b>【实与虚】</b>实体经济：虚拟经济　|　<b>【单字对】</b>曲：直　动：静　生：死　男：女
-        </Callout>
+        <DataTable>
+          <thead>
+            <tr><th>构词特征</th><th>高频矛盾全异词对</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="构词特征"><b>是与非</b></td><td data-label="高频矛盾全异词对">合法收入：非法收入、常规问题：非常规问题、盈利：非盈利、金属：非金属</td></tr>
+            <tr><td data-label="构词特征"><b>有与无</b></td><td data-label="高频矛盾全异词对">有形损耗：无形损耗、有理数：无理数、有机物：无机物</td></tr>
+            <tr><td data-label="构词特征"><b>软硬 / 阴阳</b></td><td data-label="高频矛盾全异词对">软实力：硬实力、软件：硬件；阴：阳、阴离子：阳离子</td></tr>
+            <tr><td data-label="构词特征"><b>真假 / 虚实</b></td><td data-label="高频矛盾全异词对">真：伪、真分数：假分数、实体经济：虚拟经济、自然光源：人造光源</td></tr>
+            <tr><td data-label="构词特征"><b>单字对</b></td><td data-label="高频矛盾全异词对">曲：直、动：静、生：死、男：女</td></tr>
+          </tbody>
+        </DataTable>
       </Block>
 
       <Example>

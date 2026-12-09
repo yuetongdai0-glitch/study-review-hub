@@ -42,12 +42,13 @@ export default function S15(): ReactElement {
       
             <Block>
               <BlockTitle>1. 市场结构类型（四类，看厂商数量与产品差别）</BlockTitle>
-              <PointList>
-                <li><b>完全竞争</b>：厂商<b>无数</b>、产品<b>无差别</b>；<b>无定价权</b>、进出<b>很容易</b>——典型是部分农产品（小麦）。</li>
-                <li><b>垄断竞争</b>：厂商<b>大量</b>、产品<b>有差别</b>（口味、装修、品牌）；<b>部分</b>定价权、进出<b>比较容易</b>——轻工品、零售、连锁咖啡。</li>
-                <li><b>寡头垄断</b>：厂商<b>几家</b>、有/无差别；<b>相当程度</b>定价权、进出<b>比较困难</b>——钢铁、汽车、石油、航空。</li>
-                <li><b>完全垄断</b>：厂商<b>唯一一家</b>、产品唯一；<b>很大程度</b>定价权、进出<b>很困难</b>——公共事业（居民供水）。</li>
-              </PointList>
+              <DataTable>
+                <thead><tr><th>市场类型</th><th>厂商与产品</th><th>定价权与进出</th><th>典型代表</th></tr></thead><tbody>
+                <tr><td data-label="市场类型"><b>完全竞争</b></td><td data-label="厂商与产品"><b>无数</b>厂商 · 产品<b>无差别</b></td><td data-label="定价权与进出"><b>无</b>定价权 · 进出<b>很容易</b></td><td data-label="典型代表">部分农产品（小麦）</td></tr>
+                <tr><td data-label="市场类型"><b>垄断竞争</b></td><td data-label="厂商与产品"><b>大量</b>厂商 · 产品<b>有差别</b>（口味/品牌）</td><td data-label="定价权与进出"><b>部分</b>定价权 · 进出<b>较容易</b></td><td data-label="典型代表">轻工品、零售、连锁咖啡</td></tr>
+                <tr><td data-label="市场类型"><b>寡头垄断</b></td><td data-label="厂商与产品"><b>几家</b>厂商 · 有/无差别</td><td data-label="定价权与进出"><b>相当程度</b>定价权 · 进出<b>较困难</b></td><td data-label="典型代表">钢铁、汽车、石油、航空</td></tr>
+                <tr><td data-label="市场类型"><b>完全垄断</b></td><td data-label="厂商与产品"><b>唯一一家</b> · 产品唯一</td><td data-label="定价权与进出"><b>很大程度</b>定价权 · 进出<b>很困难</b></td><td data-label="典型代表">公共事业（居民供水）</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip"><b>一句话判型：</b>看「有几家」＋「产品有没有差别」。无数且同质＝完全竞争；几家＝寡头；一家＝完全垄断；大量但有差别＝垄断竞争。</Callout>
             </Block>
             <Example>
@@ -206,15 +207,16 @@ export default function S15(): ReactElement {
                 <tr><td data-label="名词">拉弗曲线</td><td data-label="含义 / 警戒线">税率过高反而使税收减少</td></tr>
                 <tr><td data-label="名词">公共物品</td><td data-label="含义 / 警戒线"><b>非竞争性 + 非排他性</b></td></tr>
               </tbody></DataTable>
-              <PointList>
-                <li><b>挤出效应</b>：政府支出增加→利率上升→私人投资减少。</li>
-                <li><b>口红效应</b>：经济萧条时廉价「放松消费」反而热卖。</li>
-                <li><b>棘轮效应</b>：消费习惯易上难下（由俭入奢易，由奢入俭难）。</li>
-                <li><b>马太效应</b>：强者愈强、弱者愈弱。</li>
-                <li><b>凡勃伦效应</b>：越贵越买（炫耀性消费）。</li>
-                <li><b>羊群效应</b>：从众跟风。</li>
-                <li><b>外部效应</b>：行为使无关第三方受益（正）或受损（负）。</li>
-              </PointList>
+              <DataTable>
+                <thead><tr><th>经济效应</th><th>核心含义</th></tr></thead><tbody>
+                <tr><td data-label="经济效应"><b>挤出效应</b></td><td data-label="核心含义">政府支出增加 → 利率上升 → 私人投资减少</td></tr>
+                <tr><td data-label="经济效应"><b>口红效应</b></td><td data-label="核心含义">经济萧条时廉价「放松消费」反而热卖</td></tr>
+                <tr><td data-label="经济效应"><b>棘轮效应</b></td><td data-label="核心含义">消费习惯易上难下（由俭入奢易，由奢入俭难）</td></tr>
+                <tr><td data-label="经济效应"><b>马太效应</b></td><td data-label="核心含义">强者愈强、弱者愈弱</td></tr>
+                <tr><td data-label="经济效应"><b>凡勃伦效应</b></td><td data-label="核心含义">越贵越买（炫耀性消费）</td></tr>
+                <tr><td data-label="经济效应"><b>羊群效应</b></td><td data-label="核心含义">从众跟风</td></tr>
+                <tr><td data-label="经济效应"><b>外部效应</b></td><td data-label="核心含义">行为使无关第三方受益（正外部性）或受损（负外部性）</td></tr>
+              </tbody></DataTable>
             </Block>
             <Example>
               <ExampleHeader>📝 例题83 · 经济效应（小黑母题）</ExampleHeader>

@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 第 3 节 · 第 3 部分
@@ -200,7 +200,16 @@ export default function S3Part3(): ReactElement {
       <Block>
         <BlockTitle>11. 拓展："都有曲线"三分法（圆 vs 非圆）</BlockTitle>
         <p>看到每幅图都有曲线时，不要盲目直接数曲直交点，先按<b>圆 / 非圆</b>分流：</p>
-        <Callout variant="key">① <b>圆（弧）类</b>：先看<b>切点</b> → 再看<b>框点</b>（圆与多边形接触点）→ 顺看<b>框内面 / 框内线</b>；<br />② <b>非圆类</b>（心形、水滴、弧线）：数<b>曲直交点</b>，或与直线数做<b>运算</b>（差/和/交替）；<br />③ <b>圆与圆相交</b>：无曲直交点，改看<b>一笔画 + 交点个数</b>。</Callout>
+        <DataTable>
+          <thead>
+            <tr><th>曲线类型</th><th>优先排查路径</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="曲线类型"><b>圆（弧）类</b></td><td data-label="优先排查路径">先看<b>切点</b> → 抓<b>框点</b>（圆与多边形接触点）→ 看<b>框内面 / 框内线</b></td></tr>
+            <tr><td data-label="曲线类型"><b>非圆类</b>（心形/水滴/弧）</td><td data-label="优先排查路径">数<b>曲直交点</b>，或与直线数做<b>运算</b>（差/和/交替）</td></tr>
+            <tr><td data-label="曲线类型"><b>圆与圆相交</b></td><td data-label="优先排查路径">无曲直交点，改看<b>一笔画 + 交点个数</b></td></tr>
+          </tbody>
+        </DataTable>
         <figure className="fig"><svg viewBox="0 0 464 197.1" role="img" aria-label="都有曲线三分法决策树">
       <g transform="translate(2,7.1)">
           <text x={230} y={28} fontSize={13} fill="#1f2937" textAnchor="middle">看到"曲线"，先分圆 / 非圆</text>

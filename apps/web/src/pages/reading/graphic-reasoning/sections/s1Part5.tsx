@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion } from '@/components/content'
 
 /**
  * 第 1 节 · 第 5 部分
@@ -101,31 +101,17 @@ export default function S1Part5(): ReactElement {
       <BlockTitle>7. 理论速记（本节总表）</BlockTitle>
       
       <p>把这一讲的理论浓缩成一张表，考前只看这一页即可。</p>
-      <Callout variant="key">
-      <b>【位置规律】</b><br />
-      ① 命题者作图特点：<b>每幅图图案完全一样</b>。<br />
-      ② 特殊情况：图案移动过程，在<b>重合</b>情况下，图案数量会减少。<br />
-      ③ 考点：1. 平移　2. 旋转、翻转
-      </Callout>
-      <Callout variant="key">
-      <b>【平移】</b><br />
-      ① 确定"平移"后，第一步先观察<b>内部是否有规律</b>。<br />
-      ② 内部有规律，考虑<b>内外分开看</b>；运动方向：绕圈（顺/逆时针）。<br />
-      ③ 内部无规律，考虑<b>常规平移</b>；运动方向：直线（上下、左右、斜对角线），且<b>方向可变</b>。<br />
-      　（一）"定方向"技巧：1. 大面积图案　2. 数个数<br />
-      　（二）"走到头"后：1. 循环走　2. 反弹走<br />
-      ④ 运动步数：<b>恒定、递增</b>为主。
-      </Callout>
-      <Callout variant="key">
-      <b>【旋转、翻转】</b><br />
-      ① 旋转：1. 方向：顺时针、逆时针；2. 角度：30°、45°、60°、90°、180° 等常见角度。<br />
-      ② 翻转：1. 左右翻转：图形沿<b>竖轴</b>对称；2. 上下翻转：图形沿<b>横轴</b>对称。<br />
-      ③ 技巧：1. 特殊图案（大区域）　2. 时针法、箭头法
-      </Callout>
-      <Callout variant="key">
-      <b>【相邻比较】</b><br />
-      命题者作图特点：1. <b>有黑块不动</b>　2. <b>平移没规律</b>
-      </Callout>
+      <DataTable>
+        <thead>
+          <tr><th>模块</th><th>识别信号</th><th>核心考点与破题技巧</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="模块"><b>位置规律总览</b></td><td data-label="识别信号">每幅图图案<b>完全一样</b>（重合时数量可能减少）</td><td data-label="核心考点与破题技巧">先分「都在动（平移/旋转翻转）」还是「有不动（相邻比较）」</td></tr>
+          <tr><td data-label="模块"><b>平移</b></td><td data-label="识别信号">先看<b>内部有无规律</b></td><td data-label="核心考点与破题技巧">内部有规律 → <b>内外分开绕圈</b>；内部无规律 → <b>直线平移</b>（大区域/数个数定方向；到头后循环/反弹/跳行；步数恒定或递增）</td></tr>
+          <tr><td data-label="模块"><b>旋转 / 翻转</b></td><td data-label="识别信号">整体朝向或左右上下颠倒</td><td data-label="核心考点与破题技巧">旋转看方向 + 角度（30°/45°/60°/90°/180°）；翻转看对称轴（左右沿竖轴、上下沿横轴）；技巧：大区域 + 时针法/箭头法</td></tr>
+          <tr><td data-label="模块"><b>相邻比较</b></td><td data-label="识别信号"><b>有黑块不动</b>，或平移无规律</td><td data-label="核心考点与破题技巧">前后两图叠着比，只看变动的那一小块（某个 / 局部 / 某排列）</td></tr>
+        </tbody>
+      </DataTable>
       <Callout variant="formula"><span className="formula">位置规律两步走：先看"图案是否完全一样"，再看"都在动"还是"有不动"</span></Callout>
       <Callout variant="tip"><b>整讲最容易失分的地方：</b><br />
       ① 忘了"重合会减少数量"，一发现数量对不上就以为不是平移；<br />
@@ -328,7 +314,16 @@ export default function S1Part5(): ReactElement {
       <Block>
         <BlockTitle>10. 进阶：平移的三种走法（循环走 · 反弹走 · 下一列）</BlockTitle>
         <p>元素沿行、列或外框走到边界后，只有三种处理方式：</p>
-        <p>① <b>循环走</b>：走到末尾后从起点穿回继续（首尾相接，步数对格子数取余）；<br />② <b>反弹走</b>：走到边界后原路折返，方向取反；<br />③ <b>下一列 / 下一行</b>：走到当前行（列）尽头后，跳到下一行（列）开头继续。</p>
+        <DataTable>
+          <thead>
+            <tr><th>走法</th><th>到边界后的动作</th><th>识别特点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="走法"><b>循环走</b></td><td data-label="到边界后的动作">从起点穿回继续（首尾成环）</td><td data-label="识别特点">步数对格子总数取余</td></tr>
+            <tr><td data-label="走法"><b>反弹走</b></td><td data-label="到边界后的动作">原路折返，方向取反</td><td data-label="识别特点">类似弹球来回撞墙</td></tr>
+            <tr><td data-label="走法"><b>下一列 / 下一行</b></td><td data-label="到边界后的动作">跳到下一行（列）开头继续</td><td data-label="识别特点">逐行/逐列扫描式推进</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="key">口诀：<b>到边了 → 看它是"绕回来、弹回来，还是跳下一行"</b>。题干规律在首尾断开时，优先验这三种走法。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 464.5 188.7" role="img" aria-label="循环走反弹走下一列三种走法示意">

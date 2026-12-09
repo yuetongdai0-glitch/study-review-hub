@@ -39,12 +39,17 @@ export default function Cd2(): ReactElement {
       <div className="kp">
         <div className="kp-t"><span className="dot"></span>影响身心发展的四个因素</div>
         <div className="kp-c">
-          <ul>
-            <li><b>遗传</b>：人发展的生理前提和物质基础；随个体发展，遗传的作用<b>逐渐减弱</b>。</li>
-            <li><b>环境</b>：使遗传提供的可能性变为现实，是发展的<b>现实基础</b>；人受环境影响时不是被动的，具有主观能动性。</li>
-            <li><b>学校教育</b>：在人的发展中起<b>主导作用</b>。</li>
-            <li><b>主观能动性</b>：推动身心发展的<b>内在动力</b>，个体的实践活动是发展的<b>决定性因素</b>。</li>
-          </ul>
+          <table>
+            <thead>
+              <tr><th>因素</th><th>核心定位</th><th>要点与辨析</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="因素"><b>遗传</b></td><td data-label="核心定位">生理前提 · 物质基础（<b>可能性</b>）</td><td data-label="要点与辨析">随个体发展，遗传的作用<b>逐渐减弱</b>；不能决定人的发展</td></tr>
+              <tr><td data-label="因素"><b>环境</b></td><td data-label="核心定位"><b>现实基础</b>（可能性 → 现实）</td><td data-label="要点与辨析">人受环境影响不是被动的，具有主观能动性</td></tr>
+              <tr><td data-label="因素"><b>学校教育</b></td><td data-label="核心定位"><b>主导作用</b></td><td data-label="要点与辨析">有目的、有计划、有组织地培养人</td></tr>
+              <tr><td data-label="因素"><b>主观能动性</b></td><td data-label="核心定位">内在动力 · <b>决定性因素</b></td><td data-label="要点与辨析">个体的实践活动是发展的决定性因素</td></tr>
+            </tbody>
+          </table>
           <div className="mk"><b>【记法】</b>可能性（遗传）— 现实性（环境）— 主导（学校）— 决定（能动性）。四个定位词按顺序背，最容易被互换。</div>
         </div>
       </div>

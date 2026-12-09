@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList, SubPoint } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList, SubPoint } from '@/components/content'
 
 /**
  * 一、倍数特性
@@ -155,11 +155,16 @@ export default function S3(): ReactElement {
         <Callout variant="key">
           <b>口诀：余同加余，和同加和，差同减差，公倍数做周期</b>
         </Callout>
-        <PointList>
-          <li><b>余同加余</b>：除以 7 余 1，除以 6 余 1，除以 5 余 1 → 210n + 1</li>
-          <li><b>和同加和</b>：除以 7 余 1（和 8），除以 6 余 2（和 8），除以 5 余 3（和 8）→ 210n + 8</li>
-          <li><b>差同减差</b>：除以 7 余 3（差 4），除以 6 余 2（差 4），除以 5 余 1（差 4）→ 210n − 4</li>
-        </PointList>
+        <DataTable>
+          <thead>
+            <tr><th>口诀</th><th>题干示例</th><th>通项公式（210 = lcm(5,6,7)）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="口诀"><b>余同加余</b></td><td data-label="题干示例">÷7 余 1，÷6 余 1，÷5 余 1</td><td data-label="通项公式（210 = lcm(5,6,7)）">210n + 1</td></tr>
+            <tr><td data-label="口诀"><b>和同加和</b></td><td data-label="题干示例">÷7 余 1（和 8），÷6 余 2（和 8），÷5 余 3（和 8）</td><td data-label="通项公式（210 = lcm(5,6,7)）">210n + 8</td></tr>
+            <tr><td data-label="口诀"><b>差同减差</b></td><td data-label="题干示例">÷7 余 3（差 4），÷6 余 2（差 4），÷5 余 1（差 4）</td><td data-label="通项公式（210 = lcm(5,6,7)）">210n − 4</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="tip">210 = 5 × 6 × 7 的最小公倍数，作为最小正周期。</Callout>
       </Block>
       <Example>

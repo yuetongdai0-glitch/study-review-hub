@@ -132,12 +132,15 @@ export default function S10(): ReactElement {
 
       <Block>
         <BlockTitle>2. 常见考查形式 ①：成语俗语</BlockTitle>
-        <Callout variant="formula">
-          <span className="formula">充分条件（提示词：必 / 则 / 就 / 便）</span><br />
-          受人滴水之恩：必当涌泉相报　小不忍：则乱大谋　锲而舍之：朽木不折　水至清：则无鱼<br />
-          <span className="formula">必要条件（提示词：不…不 / 焉得 / 才）</span><br />
-          不入虎穴：焉得虎子　无风：不起浪　知己知彼：百战百胜　不经一事：不长一智
-        </Callout>
+        <DataTable>
+          <thead>
+            <tr><th>条件类型</th><th>提示词</th><th>高频成语俗语</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="条件类型"><b>充分条件</b></td><td data-label="提示词">必 / 则 / 就 / 便</td><td data-label="高频成语俗语">受人滴水之恩：必当涌泉相报、小不忍：则乱大谋、锲而舍之：朽木不折、水至清：则无鱼</td></tr>
+            <tr><td data-label="条件类型"><b>必要条件</b></td><td data-label="提示词">不…不 / 焉得 / 才</td><td data-label="高频成语俗语">不入虎穴：焉得虎子、无风：不起浪、知己知彼：百战百胜、不经一事：不长一智</td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="tip">见到「则、就、必」先想充分条件；见到「不…不」「才」先想必要条件。</Callout>
       </Block>
 

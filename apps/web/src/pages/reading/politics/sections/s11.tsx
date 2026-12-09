@@ -70,14 +70,15 @@ export default function S12(): ReactElement {
       
             <Block>
               <BlockTitle>2. 金属元素</BlockTitle>
-              <PointList>
-                <li><b>钛</b>：耐高温低温、抗酸碱、高强度低密度，「<b>太空金属</b>」；钛合金用于人造骨骼、飞机火箭结构件。</li>
-                <li><b>铁</b>：应用最广；生铁含碳 2.11%–4.3%（硬脆），钢含碳 0.02%–2.11%（韧）；不锈钢含铬 12%–30%；铁粉可作「双吸剂」（吸氧吸水）。</li>
-                <li><b>铜</b>：纯铜紫红色，导电导热极佳，人类最早使用的金属；黄铜（锌）、白铜（镍）、<b>青铜（锡/铝，最早出现的合金）</b>。</li>
-                <li><b>钙</b>：人体内含量最多的金属元素（骨骼牙齿）。</li>
-                <li><b>汞</b>：俗称水银，常温唯一液态金属，熔点最低。</li>
-                <li><b>铝</b>：地壳中含量最多的金属元素；纯铝导热好、强度低、耐磨差。</li>
-              </PointList>
+              <DataTable>
+                <thead><tr><th>金属</th><th>核心特点 /「之最」</th><th>高频考点与用途</th></tr></thead><tbody>
+                <tr><td data-label="金属"><b>钛</b></td><td data-label="核心特点 /「之最」">「<b>太空金属</b>」，耐高低温、抗酸碱、高强低密</td><td data-label="高频考点与用途">钛合金用于人造骨骼、飞机火箭结构件</td></tr>
+                <tr><td data-label="金属"><b>铁</b></td><td data-label="核心特点 /「之最」">应用最广；铁粉可作「双吸剂」（吸氧吸水）</td><td data-label="高频考点与用途">生铁含碳 2.11%–4.3%（硬脆），钢含碳 0.02%–2.11%（韧）；不锈钢含铬 12%–30%</td></tr>
+                <tr><td data-label="金属"><b>铜</b></td><td data-label="核心特点 /「之最」">纯铜紫红色，导电导热极佳，人类最早使用的金属</td><td data-label="高频考点与用途">黄铜（锌）、白铜（镍）、<b>青铜（锡/铝，最早出现的合金）</b></td></tr>
+                <tr><td data-label="金属"><b>钙</b></td><td data-label="核心特点 /「之最」"><b>人体内含量最多</b>的金属元素</td><td data-label="高频考点与用途">主要存在于骨骼与牙齿中</td></tr>
+                <tr><td data-label="金属"><b>汞</b></td><td data-label="核心特点 /「之最」">俗称水银，<b>常温唯一液态金属</b>，熔点最低</td><td data-label="高频考点与用途">温度计、气压计等（有毒）</td></tr>
+                <tr><td data-label="金属"><b>铝</b></td><td data-label="核心特点 /「之最」"><b>地壳中含量最多</b>的金属元素</td><td data-label="高频考点与用途">纯铝导热好、强度低、耐磨差，多以铝合金形式使用</td></tr>
+              </tbody></DataTable>
             </Block>
             <Example>
               <ExampleHeader>📝 例题61 · 金属（小黑母题）</ExampleHeader>

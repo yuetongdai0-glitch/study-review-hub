@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
 
 /**
  * 零、速解四法（通用方法）
@@ -45,19 +45,26 @@ export default function S2(): ReactElement {
 
       <Block>
         <BlockTitle>2. 赋值法（把「比例」变成「具体数」）</BlockTitle>
-        <PointList>
-          <li><b>适用条件：</b>题干<b>只给比例、分数、百分数、倍数</b>，或所求本身就是比例/倍数关系（赋值不影响结果）。</li>
-          <li><b>工程总量</b> → 赋成各人单独完工时间的<b>最小公倍数</b>。</li>
-          <li><b>成本 / 原价</b> → 赋 <b>100</b>（涉及百分数最省事）。</li>
-          <li><b>路程</b> → 赋成各速度的最小公倍数；只求时间比时可赋为 <b>1</b>。</li>
-          <li><b>仅出现单一「某量为 1」</b> → 直接赋 1。</li>
-        </PointList>
-        <Callout variant="key">
-          <b>「赋值」还是「列方程」（全题型通用判据）：</b><br />
-          · <b>给比例，求比例 → 用赋值</b>（乘除连接的量赋具体值，加减连接的量设未知数）；<br />
-          · <b>给具体，或求具体 → 列方程</b>。<br />
-          判断口诀：<b>给比就赋值，给数就列式</b>。
-        </Callout>
+        <DataTable>
+          <thead>
+            <tr><th>题型场景</th><th>推荐赋值方式</th><th>适用说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="题型场景"><b>工程总量</b></td><td data-label="推荐赋值方式">各人单独完工时间的<b>最小公倍数</b></td><td data-label="适用说明">避免效率出现分数</td></tr>
+            <tr><td data-label="题型场景"><b>成本 / 原价</b></td><td data-label="推荐赋值方式">赋 <b>100</b></td><td data-label="适用说明">涉及百分数/利润率最省事</td></tr>
+            <tr><td data-label="题型场景"><b>路程</b></td><td data-label="推荐赋值方式">各速度的最小公倍数（只求时间比可赋 <b>1</b>）</td><td data-label="适用说明">直接消去分数时间</td></tr>
+            <tr><td data-label="题型场景"><b>单一基准量</b></td><td data-label="推荐赋值方式">直接赋 <b>1</b></td><td data-label="适用说明">题干只给比例、分数、倍数时适用</td></tr>
+          </tbody>
+        </DataTable>
+        <DataTable>
+          <thead>
+            <tr><th>题干特征</th><th>首选方法</th><th>操作要点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="题干特征"><b>给比例，求比例</b></td><td data-label="首选方法"><b>用赋值</b></td><td data-label="操作要点">乘除连接的量赋具体值，加减连接的量设未知数</td></tr>
+            <tr><td data-label="题干特征"><b>给具体，或求具体</b></td><td data-label="首选方法"><b>列方程</b></td><td data-label="操作要点">口诀：<b>给比就赋值，给数就列式</b></td></tr>
+          </tbody>
+        </DataTable>
         <Callout variant="warn">赋值的唯一前提是<b>不影响所求结果</b>。题干既给具体量又求具体量时，不能乱赋。</Callout>
       </Block>
       <Example>

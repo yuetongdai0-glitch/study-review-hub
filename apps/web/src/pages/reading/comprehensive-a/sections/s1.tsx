@@ -199,12 +199,17 @@ export default function S2(): ReactElement {
 
       <h3>1.4 边读边标：一套符号走完全卷</h3>
       <div className="kp"><div className="kp-t"><span className="no">标</span>四大要素，四种符号</div>
-        <ul>
-          <li><b>△ 问题</b>：缺、少、难、差、慢、乱、不到位、没人管……（负面词）</li>
-          <li><b>☆ 原因</b>：因为、由于、根源在于、归因于……</li>
-          <li><b>□ 影响</b>：有利于、推动了、促进了 / 不利于、导致、危害了……</li>
-          <li><b>○ 做法（对策）</b>：动词打头——出台、设立、建立、开展、联合、优化……</li>
-        </ul>
+        <table>
+          <thead>
+            <tr className="thead-row"><th>符号</th><th>要素</th><th>识别信号词</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="符号"><b>△</b></td><td data-label="要素"><b>问题</b></td><td data-label="识别信号词">缺、少、难、差、慢、乱、不到位、没人管……（负面词）</td></tr>
+            <tr><td data-label="符号"><b>☆</b></td><td data-label="要素"><b>原因</b></td><td data-label="识别信号词">因为、由于、根源在于、归因于……</td></tr>
+            <tr><td data-label="符号"><b>□</b></td><td data-label="要素"><b>影响</b></td><td data-label="识别信号词">有利于、推动了、促进了 / 不利于、导致、危害了……</td></tr>
+            <tr><td data-label="符号"><b>○</b></td><td data-label="要素"><b>做法（对策）</b></td><td data-label="识别信号词">动词打头——出台、设立、建立、开展、联合、优化……</td></tr>
+          </tbody>
+        </table>
         <p><b>为什么必须标：</b>材料信息密集，不改造成"结构化"要点，加工阶段容易漏点。标注的本质是<b>把"读"变成"拆"</b>。</p>
       </div>
 
@@ -270,21 +275,31 @@ export default function S2(): ReactElement {
 
       <h3>1.5 加工的核心：合并同类项 + 提炼总括词</h3>
       <div className="skill">
-        <div className="skill-t">技巧一：合并同类项——同义合并、同主体合并、同层面合并</div>
-        <ol>
-          <li><b>同义法</b>：意思相近或语意色彩相近的要点合并（"停车难""还车难"都属"体验感差"）。</li>
-          <li><b>同主体法</b>：谁的问题归谁——政府 / 单位 / 工作人员 / 群众 / 社会 / 媒体。</li>
-          <li><b>同层面法</b>：思想观念 / 制度机制 / 监督管理 / 设施设备 / 队伍人才 / 技术手段 / 资金保障 / 宣传服务。</li>
-          <li><b>时间线法</b>：事前—事中—事后（适用于流程类、变化类、应急类）。</li>
-        </ol>
+        <div className="skill-t">技巧一：合并同类项——四把归类刀</div>
+        <table>
+          <thead>
+            <tr className="thead-row"><th>归类法</th><th>适用思路</th><th>常见维度 / 示例</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="归类法"><b>同义法</b></td><td data-label="适用思路">意思相近或语意色彩相近的合并</td><td data-label="常见维度 / 示例">「停车难」「还车难」→ 体验感差</td></tr>
+            <tr><td data-label="归类法"><b>同主体法</b></td><td data-label="适用思路">按责任/行为主体归类</td><td data-label="常见维度 / 示例">政府 / 单位 / 工作人员 / 群众 / 社会 / 媒体</td></tr>
+            <tr><td data-label="归类法"><b>同层面法</b></td><td data-label="适用思路">按管理与保障要素归类</td><td data-label="常见维度 / 示例">思想观念 / 制度机制 / 监督管理 / 设施设备 / 队伍人才 / 技术 / 资金 / 宣传</td></tr>
+            <tr><td data-label="归类法"><b>时间线法</b></td><td data-label="适用思路">按事件推进阶段归类</td><td data-label="常见维度 / 示例">事前—事中—事后（适用于流程类、变化类、应急类）</td></tr>
+          </tbody>
+        </table>
       </div>
       <div className="skill">
         <div className="skill-t">技巧二：总括词三招——"选大哥 / 选词组合 / 造大哥"</div>
-        <ol>
-          <li><b>选大哥</b>：一类要点里，挑一个最能涵盖其余各点的词当总括词（如"维护不到位""规划不合理"）。<b>能用就用它，最省事也最稳。</b></li>
-          <li><b>选词组合</b>：没有现成的"大哥"时，把两个高频词拼起来（如"处罚监督不到位"＝"处罚不到位"＋"监督不到位"）。</li>
-          <li><b>造大哥</b>：实在没有现成词，自己概括一个规范的（如把"坐着挤、排队久、办证慢"概括为"服务效能低"）。<b>这是最后手段，尽量少用</b>，因为容易脱离材料原词。</li>
-        </ol>
+        <table>
+          <thead>
+            <tr className="thead-row"><th>优先级</th><th>方法</th><th>做法与示例</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="优先级"><b>首选</b></td><td data-label="方法"><b>选大哥</b></td><td data-label="做法与示例">挑最能涵盖其余各点的材料原词（如「维护不到位」「规划不合理」），最稳最省事</td></tr>
+            <tr><td data-label="优先级"><b>次选</b></td><td data-label="方法"><b>选词组合</b></td><td data-label="做法与示例">拼合两个高频词（如「处罚监督不到位」＝处罚不到位＋监督不到位）</td></tr>
+            <tr><td data-label="优先级"><b>兜底</b></td><td data-label="方法"><b>造大哥</b></td><td data-label="做法与示例">自己提炼上位规范词（如「坐着挤、排队久、办证慢」→「服务效能低」）；尽量少用防脱原词</td></tr>
+          </tbody>
+        </table>
         <p className="muted">小提示：<b>并列关系</b>的句子，往往可以用"选词组合"或"造大哥"来收口；<b>问题反推</b>时，问题的反面常常就是现成的总括词。</p>
       </div>
       <div className="skill">

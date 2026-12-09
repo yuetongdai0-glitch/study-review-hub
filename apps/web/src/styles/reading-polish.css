@@ -349,30 +349,26 @@
   margin-left: 5px;
 }
 
-/* PC 端表格统一清爽规范 */
+/* PC 端表格统一清爽规范（无多余竖线，呼吸感更强） */
 .container.reading-enhanced table {
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  margin: 12px 0;
+  margin: 14px 0;
   font-size: 13.8px;
   line-height: 1.68;
   border: 1px solid rgb(var(--c-line));
   border-radius: 10px;
   overflow: hidden;
+  background: rgb(var(--c-surface));
 }
 
 .container.reading-enhanced table th,
 .container.reading-enhanced table td {
-  padding: 9px 13px;
+  padding: 10px 14px;
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid rgb(var(--c-line-subtle));
-  border-right: 1px solid rgb(var(--c-line-subtle));
-}
-
-.container.reading-enhanced table th:last-child,
-.container.reading-enhanced table td:last-child {
   border-right: 0;
 }
 
@@ -381,20 +377,32 @@
 }
 
 .container.reading-enhanced table th {
-  background: color-mix(in srgb, var(--accent-soft) 72%, rgb(var(--c-sunken)));
+  background: color-mix(in srgb, var(--accent-soft) 68%, rgb(var(--c-sunken)));
   color: var(--accent-ink);
-  font-size: 13px;
+  font-size: 12.8px;
   font-weight: 700;
+  letter-spacing: 0.01em;
+  border-bottom: 1px solid rgb(var(--c-line));
 }
 
-.container.reading-enhanced table tr:nth-child(even) td {
-  background: rgb(var(--c-sunken) / 0.35);
+.container.reading-enhanced table tbody tr:nth-child(even) td {
+  background: rgb(var(--c-sunken) / 0.28);
+}
+
+.container.reading-enhanced table:not(.tbl-matrix) tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent-soft) 36%, transparent);
 }
 
 .container.reading-enhanced table.tbl-matrix th,
 .container.reading-enhanced table.tbl-matrix td {
   text-align: center;
   padding: 7px 9px;
+  border-right: 1px solid rgb(var(--c-line-subtle));
+}
+
+.container.reading-enhanced table.tbl-matrix th:last-child,
+.container.reading-enhanced table.tbl-matrix td:last-child {
+  border-right: 0;
 }
 
 /* 极窄矩阵/速查表允许横向平滑滚而不挤扁 */
