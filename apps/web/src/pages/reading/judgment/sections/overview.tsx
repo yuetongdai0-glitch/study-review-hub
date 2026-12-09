@@ -9,18 +9,49 @@ import { Card } from '@/components/content'
 export default function S1(): ReactElement {
   return (
     <>
-      <div className="sec-desc">判断推理 = 必然性推理 + 可能性推理 + 图形推理 + 类比推理 + 定义判断。<b>图形推理</b>（<a href="../graphic-reasoning/">独立成页</a>）与<b>类比推理</b>（<a href="../analogy/">独立成页</a>）已拆分，本页只收录<b>逻辑判断（必然性 + 可能性）与定义判断</b>。</div>
-      
-          <Card>
-            <h3><span className="dot" style={{ background: '#c0392b' }}></span>学习顺序 · 从哪开始</h3>
-            <table className="tight">
-              <tr><th>板块与内容（按这个顺序学）</th><th style={{ width: '104px' }}>对应目录</th></tr>
-              <tr><td><b>① 先学 · 必然性推理</b>：直言 / 联言 / 选言 / 假言 → 综合推理 → 三段论 → 朴素逻辑 → 一拖N</td><td>模块一<br />1.1–1.10</td></tr>
-              <tr><td><b>② 再学 · 可能性推理（加强削弱）</b>：基础 → 因果类 → 八大论证模型 → 前提 / 解释 / 结论 / 评价型</td><td>模块二<br />2.1–2.4</td></tr>
-              <tr><td><b>③ 最后 · 定义判断</b>：核心要点 → 解题流程 / 多定义 / 特殊技巧</td><td>模块三<br />3.1–3.2</td></tr>
-            </table>
-            <div className="lead">📌 <b>本页怎么编的：</b>以「超格程意 3+2」第 1–11 次课、第 20 次课的课程顺序做骨架；用<b>夸夸刷</b>查漏补缺，把 3+2 没单独讲的母题补进来（<b>1.6 真假话、1.9 直接找矛盾</b>）；再补上<b>小红书 · 程意</b>两个选择题形态的补充专题（<b>2.4 评价型</b>）。目录里带「夸夸刷补充 / 小红书补充」标记的就是这几处，别漏。</div>
-          </Card>
+      <div className="sec-desc">
+        判断推理共五大题型：本页涵盖<b>必然性推理、可能性推理、定义判断</b>；
+        <b>图形推理</b>（<a href="#/graphic-reasoning">前往图推页</a>）与
+        <b>类比推理</b>（<a href="#/analogy">前往类比页</a>）已独立成页。
+      </div>
+
+      <Card>
+        <h3><span className="dot" style={{ background: '#c0392b' }}></span>推荐学习路线（由易到难，环环相扣）</h3>
+        <table className="tight">
+          <thead>
+            <tr>
+              <th style={{ width: '96px' }}>学习阶段</th>
+              <th>核心内容与前置依赖</th>
+              <th style={{ width: '104px' }}>对应章节</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>① 切换思维</b></td>
+              <td>掌握逻辑两大铁律（严谨性、形式性）与核心词「有些」，摆脱生活直觉干扰</td>
+              <td>总纲</td>
+            </tr>
+            <tr>
+              <td><b>② 必然性推理</b></td>
+              <td>四类基础命题（直言/联言/选言/假言）→ 直接找矛盾 → 综合推理 → 真假话 → 三段论 → 朴素逻辑 → 一拖N &amp; 万金油</td>
+              <td>模块一<br />1.1–1.11</td>
+            </tr>
+            <tr>
+              <td><b>③ 可能性推理</b></td>
+              <td>三步做题法与力度比较 → 因果论证 → 11 种论证模型 + 一般型兜底 → 前提 / 解释 / 结论 / 评价型</td>
+              <td>模块二<br />2.1–2.5</td>
+            </tr>
+            <tr>
+              <td><b>④ 定义判断</b></td>
+              <td>八大核心要点 → 单/多定义拆解流程 → 选项比对与快读技巧</td>
+              <td>模块三<br />3.1–3.2</td>
+            </tr>
+          </tbody>
+        </table>
+        <div className="kp-meta">
+          <div><b>学习方法：</b>先背通每节开头的「识别特征 + 规则公式」，再切换上方<b>自测模式</b>独立做例题，最后逐条核对分步解析。</div>
+        </div>
+      </Card>
     </>
   )
 }

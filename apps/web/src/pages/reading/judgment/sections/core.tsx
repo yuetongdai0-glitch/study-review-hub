@@ -9,43 +9,71 @@ import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
 export default function S2(): ReactElement {
   return (
     <>
-      <div className="sec-desc">这是程意逻辑判断的第一节课内容，是整套必然性推理的底层操作系统——解决「生活与逻辑相混淆」的问题。</div>
-      
-          <div className="grid2">
-            <Card>
-              <h3><span className="dot" style={{ background: '#c0392b' }}></span>要求一 · 严谨性</h3>
-              <p><b>说什么是什么，没说不知道。</b></p>
-              <ul>
-                <li>题干没说的，一律当作<b>不知道</b>，不脑补、不联想生活经验。</li>
-                <li>例：「如果你上岸了，我就给你买辆法拉利」——只说明「上岸→买法拉利」，没说上岸后买什么颜色、没说没上岸会怎样。</li>
-                <li>例：「程意是会跑的动物，所有会跑的动物是妖怪」→ 虽然荒诞，但只要形式正确，推出的「程意是妖怪」在逻辑上成立。</li>
-              </ul>
-            </Card>
-            <Card>
-              <h3><span className="dot" style={{ background: '#c0392b' }}></span>要求二 · 形式性</h3>
-              <p><b>关注形式，只要符合推理规则，推出来的就是对的。</b></p>
-              <ul>
-                <li>逻辑只研究推理形式，不研究内容真伪。</li>
-                <li>例：A是B，所有B是C → 则A是C。形式对就对，内容多荒诞都成立。</li>
-                <li>做题时把题干「翻译成符号」，只在符号层面推理，摆脱生活直觉干扰。</li>
-              </ul>
-            </Card>
+      <div className="sec-desc">必然性推理的底层准则：做题时先切换成「符号思维」，彻底隔离生活经验与脑补习惯。</div>
+
+      <div className="grid2">
+        <Card>
+          <h3><span className="dot" style={{ background: '#c0392b' }}></span>要求一 · 严谨性</h3>
+          <p><b>说什么是什么，没说一律当「不知道」。</b></p>
+          <ul>
+            <li>严禁脑补、严禁套用生活常识做额外推断。</li>
+            <li>例：「如果上岸，就给你买法拉利」只代表「上岸 → 买法拉利」，不代表没上岸就不买，也没提买什么颜色。</li>
+          </ul>
+        </Card>
+        <Card>
+          <h3><span className="dot" style={{ background: '#c0392b' }}></span>要求二 · 形式性</h3>
+          <p><b>只看推理形式是否合法，不管内容是否荒诞。</b></p>
+          <ul>
+            <li>只要前提符合推导规则，结论在逻辑上就必然成立。</li>
+            <li>例：「甲是会跑的动物，所有会跑的动物是妖怪」→ 形式为「A是B，所有B是C ⇒ A是C」，故「甲是妖怪」逻辑成立。</li>
+            <li>实战动作：把中文<b>翻译成符号</b>，只在符号层面推演。</li>
+          </ul>
+        </Card>
+      </div>
+
+      <Card>
+        <h3><span className="dot" style={{ background: '#b7791f' }}></span>核心词 · 有些（= 至少有一个）</h3>
+        <table className="tight">
+          <thead>
+            <tr>
+              <th style={{ width: '110px' }}>生活直觉（错）</th>
+              <th>逻辑真意（对）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>「有些」= 一部分，不包含全部</td>
+              <td><b>「有些」= 至少有一个</b>（1 个、几个、甚至<b>全部</b>都叫「有些」）</td>
+            </tr>
+            <tr>
+              <td>「有些是」⇒「有些不是」</td>
+              <td><b>推不出！</b>知道「有些是」为真，「有些非」「所有是」「某个是」全部真假不确定</td>
+            </tr>
+          </tbody>
+        </table>
+        <div className="jingle">
+          <div className="jt">✏️ 核心速记</div>
+          「凡、都」＝ <b>所有</b>；「至少有一个」＝ <b>有些</b>。记住铁律：<b>已知「有些是」为真，唯一能确定为假的只有「所有非」，其余全不确定。</b>
+        </div>
+        <ExerciseCard>
+          <ExerciseTitle>例 · 核心词「有些」</ExerciseTitle>
+          <div className="q">已知「有的同学通过了考试」为真。据此，以下哪项<b>一定为假</b>？</div>
+          <ul className="ex-opts">
+            <li><b>A.</b> 所有同学都通过了考试</li>
+            <li><b>B.</b> 张同学通过了考试</li>
+            <li><b>C.</b> 所有同学都没通过考试</li>
+            <li><b>D.</b> 李同学没通过考试</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">题干为「<b>有些是</b>」为真（＝ 至少有 1 人通过，可能是 1 人，也可能是全部人）。</div></div>
+              <div className="ex-step"><span className="st-k">破题</span><div className="st-v">问「一定为假」→ 找原句的<b>矛盾命题</b>。「有些是」的矛盾为「<b>所有非</b>」（所有同学都没通过）。</div></div>
+              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A（所有是）、B（某个是）、D（某个非）都可能为真、也可能为假，属于<b>不确定</b>，均排除。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">仅 C 必然为假。<span className="ans-pill">选 C</span></div></div>
+            </div>
           </div>
-      
-          <Card>
-            <h3><span className="dot" style={{ background: '#b7791f' }}></span>核心词 · 有些（= 至少有一个）</h3>
-            <ul>
-              <li>逻辑学中「有些」= <b>至少有一个</b>，数量不限定，1 个也叫有些，<b>全部也是「有些」</b>（含于其中）。</li>
-              <li><b>「有些是」为真，「有些非」的真假不确定</b>；反之亦然——两者是下反对关系，可以同真，不能同假。</li>
-              <li>例：题干「有些同学考上了」为真，不能推出「有些同学没考上」，也不能推出「所有同学都考上了」。</li>
-            </ul>
-            <div className="jingle"><div className="jt">✏️ 记忆</div>「凡、都」都是「所有」的意思;「至少有一个」是「有些」的意思。「有些」很狡猾:<b>知道「有些是」真,别的都不确定</b>。</div>
-            <ExerciseCard>
-              <ExerciseTitle>例 · 核心词「有些」</ExerciseTitle>
-              <div className="q">已知「有的同学通过了考试」为真。据此,以下哪项<b>一定为假</b>?<br />A. 所有同学都通过了考试　B. 张同学通过了考试　C. 所有同学都没通过考试　D. 李同学没通过考试</div>
-              <div className="a"><b>思路(程意式):</b>「有些是」为真 → 只知道<b>至少有一个通过</b>,其余都不确定。一定为假 = 找矛盾:「有些是」的矛盾是「所有非」→ 选 C。A、B、D 都是「不确定真假」,不能选。</div>
-            </ExerciseCard>
-          </Card>
+        </ExerciseCard>
+      </Card>
     </>
   )
 }

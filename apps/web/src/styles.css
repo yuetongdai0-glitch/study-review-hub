@@ -1798,3 +1798,43 @@ html.eye-care:not(.dark) [class*='legacy-'] .wg-e { background: #e8e8dc; color: 
 html.eye-care:not(.dark) [class*='legacy-'] .wg-cmp { background: #f7edd2; color: #7d5a1e; }
 html.eye-care:not(.dark) [class*='legacy-'] .diff { background: linear-gradient(135deg, #f6e6cb, #f4e0d6); color: #7d5a1e; }
 html.eye-care:not(.dark) [class*='legacy-'] .idx-go { background: #e8e8dc; }
+
+/* ===== 判断推理新排版类：暗色 & 护眼覆盖 ===== */
+html.dark .legacy-judgment .ex { background: #1c1f26; border-color: #2c3548; border-left-color: #38bdf8; }
+html.dark .legacy-judgment .ex .a { background: #16233a; border-color: #233859; color: #dbeafe; }
+html.dark .legacy-judgment .ex .a b { color: #93c5fd; }
+html.dark .legacy-judgment .ex-opts li { background: #161a22; border-color: #293040; color: #e2e8f0; }
+html.dark .legacy-judgment .ex-opts li > b:first-child { color: #93c5fd; }
+html.dark .legacy-judgment .st-k { background: #1e3a5f; color: #bae6fd; }
+html.dark .legacy-judgment .st-k.st-ans { background: #16301f; color: #86efac; }
+html.dark .legacy-judgment .st-k.st-warn { background: #351d1d; color: #fca5a5; }
+html.dark .legacy-judgment .stage-bar { background: linear-gradient(90deg, #17233b 0%, #1c2230 100%); border-color: #2a3a5c; color: #bfdbfe; }
+html.dark .legacy-judgment .stage-bar .stage-sub { color: #94a3b8; }
+html.dark .legacy-judgment .kp-meta { background: #161a22; border-color: #2a3140; color: #dbe2f0; }
+html.dark .legacy-judgment .model-box { background: #191d26; border-color: #2c3342; }
+html.dark .legacy-judgment .model-box h4 { border-bottom-color: #2c3342; }
+html.dark .legacy-judgment .mp-add { background: #16301f; border-color: #234d33; color: #dcfce7; }
+html.dark .legacy-judgment .mp-cut { background: #351d1d; border-color: #542c2c; color: #fee2e2; }
+html.dark .judgment-toolbar { background: #182032; border-color: #2a3752; color: #dbeafe; }
+html.dark .judgment-toolbar-hint { color: #94a3b8; }
+html.dark .judgment-mode-btn { background: #1f2636; border-color: #334155; color: #cbd5e1; }
+html.dark .judgment-mode-btn.is-active { background: #4f7cff; border-color: #4f7cff; color: #ffffff; }
+html.dark .judgment-quiz-mode .legacy-judgment .ex:not([data-revealed='true']) .a::after { background: rgba(22, 35, 58, 0.82); color: #93c5fd; }
+html.dark .legacy-judgment .prog-bar { background: #262c3a; }
+
+html.eye-care:not(.dark) .legacy-judgment .ex { background: #faf6ea; border-color: #dfd8c4; border-left-color: #3a6b80; }
+html.eye-care:not(.dark) .legacy-judgment .ex .a { background: #eef0e2; border-color: #d8ddc9; color: #3a3426; }
+html.eye-care:not(.dark) .legacy-judgment .ex-opts li { background: #f4efe0; border-color: #e4dcc8; }
+html.eye-care:not(.dark) .legacy-judgment .st-k { background: #e2e8d9; color: #2f5b6b; }
+html.eye-care:not(.dark) .legacy-judgment .st-k.st-ans { background: #e2ecd6; color: #34603c; }
+html.eye-care:not(.dark) .legacy-judgment .st-k.st-warn { background: #f3e0d6; color: #8a3f33; }
+html.eye-care:not(.dark) .legacy-judgment .stage-bar { background: linear-gradient(90deg, #ece8d6 0%, #f5f1e2 100%); border-color: #dcd4bc; color: #3c4a6b; }
+html.eye-care:not(.dark) .legacy-judgment .kp-meta { background: #f4efe0; border-color: #e3dbc7; }
+html.eye-care:not(.dark) .legacy-judgment .model-box { background: #faf6ea; border-color: #e2dac6; }
+html.eye-care:not(.dark) .legacy-judgment .mp-add { background: #e6ecd8; border-color: #ccd9b8; }
+html.eye-care:not(.dark) .legacy-judgment .mp-cut { background: #f5e2d8; border-color: #e6c6b8; }
+html.eye-care:not(.dark) .judgment-toolbar { background: #f3eedc; border-color: #dfd6be; color: #4a4132; }
+html.eye-care:not(.dark) .judgment-mode-btn { background: #faf6ea; border-color: #d8cfb8; color: #4a4132; }
+html.eye-care:not(.dark) .judgment-mode-btn.is-active { background: #4f7cff; border-color: #4f7cff; color: #ffffff; }
+html.eye-care:not(.dark) .judgment-quiz-mode .legacy-judgment .ex:not([data-revealed='true']) .a::after { background: rgba(238, 240, 226, 0.82); color: #3a5a80; }
+html.eye-care:not(.dark) .legacy-judgment .prog-bar { background: #e6dfc9; }

@@ -2,103 +2,128 @@ import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
 
 /**
- * 模块三 · 定义判断（第 20 次课）
+ * 模块三 · 定义判断
  *
  * @returns 该节正文。
  */
 export default function S5(): ReactElement {
   return (
     <>
-      <div className="sec-desc">题干字数多、阅读量大。做题核心：<b>「理解题干 + 对比选项」</b>。三大突破点：① 学会不同情况下的读题方法；② 学习多定义题目做题方法；③ 明确选项分析原则。</div>
-      
-          <Card>
-            <h3><span className="dot" style={{ background: '#2c3e50' }}></span>3.1 底层能力 · 读懂定义，关注核心要点</h3>
-            <table className="tight">
-              <tr><th>要点</th><th>含义</th><th>提示词</th></tr>
-              <tr><td><b>主体</b></td><td>行为或事件的发起者（一般在定义内容最前面）</td><td>……的（机构/人/组织）</td></tr>
-              <tr><td><b>客体</b></td><td>行为或事件的承受者</td><td>对……；向……</td></tr>
-              <tr><td><b>目的</b></td><td>行为目标和预期结果</td><td>为了……；为达到……；确保……</td></tr>
-              <tr><td><b>方式/行为</b></td><td>所采取的方法和具体行为</td><td>以……为手段；采取……方法；通过……</td></tr>
-              <tr><td><b>条件</b></td><td>限制性信息</td><td>在……情况下；在……条件下；当……时</td></tr>
-              <tr><td><b>原因</b></td><td>行为发生的原因</td><td>由于……；因为……</td></tr>
-              <tr><td><b>结果</b></td><td>行为造成的结果（结果比原因更常考、更重要）</td><td>造成……；导致……；因而……</td></tr>
-              <tr><td><b>性质</b></td><td>定义的本质属性（一般在句尾）</td><td>……的（+名词）</td></tr>
-            </table>
-            <div className="jingle"><div className="jt">✏️ 核心原则</div>① 先读问题，优先找与问题相关的定义，看清楚「属于/不属于」；② <b>对关键词敏感</b>；③ <b>比较原则：优中选优</b>——排除最不像的，剩下的比细节；④ <b>补充说明（括号里的）必须读</b>，常常是考点；⑤ 「且/或」等和关系注意区分。</div>
-            <ExerciseCard>
-              <ExerciseTitle>例 · 单定义（抓核心要点）</ExerciseTitle>
-              <div className="q">工作记忆是指个体在执行认知任务的过程中，对信息进行暂时性加工和存储的记忆系统。根据上述定义，下列<b>属于</b>工作记忆的是：<br />A. 小明能熟练背诵小学时学过的古诗　B. 小红记下服务台电话号码后立即拨打，拨完就忘了　C. 老李清楚地记得自己年轻时支边的经历　D. 小张能复述出昨天会议的主要内容</div>
-              <div className="a"><b>思路（程意式）：</b>划关键词：<b>执行任务过程中 + 暂时性加工和存储</b>。A、C、D 都是长期记忆（永久存储），与「暂时性」矛盾 ✗；B「记下号码→立即拨打→拨完就忘」完全符合「暂时存储」→ 选 B。排除顺序：先排「长期记忆」这种明显违背性质的，再比对细节。</div>
-            </ExerciseCard>
-          </Card>
-      
-          <Card>
-            <h3><span className="dot" style={{ background: '#2c6e49' }}></span>3.2 解题流程 · 多定义 · 特殊技巧</h3>
-            <h4>读题：不同情况下读什么</h4>
-            <table className="tight">
-              <tr><th>被定义项</th><th>怎么读</th></tr>
-              <tr><td><b>可拆分</b>（能看出字面意思）</td><td><b>先拆分被定义项</b>（花 1–2 秒简单理解意思，不求准），带着这个意思去找「解释被定义项」的内容；<b>过程中遇到其他要点可同步勾画，勾 3 个左右即可、最多 4 个</b>。筛选选项时，<b>重点看解释被定义项的那部分</b>，其他要点做辅助。</td></tr>
-              <tr><td><b>不可拆分 / 拆分后没用</b></td><td>直接按<b>主体、客体、目的、方式、条件、原因、结果、性质</b>逐条提取要点。</td></tr>
-            </table>
-            <p><span className="pill pill-key">要点取舍</span><b>优先用明确的要点</b>；<b>范围过大的要点，可以先不关注</b>（例如「……的现象」这种几乎什么都装得下的表述，比它没用）。</p>
-      
-            <h4>标准化流程</h4>
-            <div className="steps">
-              <div className="step"><div className="no">1</div><div className="bd"><b>读问题：</b>问的是「属于/不属于」「符合/不符合」，对应选项关注点不同。</div></div>
-              <div className="step"><div className="no">2</div><div className="bd"><b>读定义：</b>划出主体、方式、目的、条件、结果、性质等关键词；<b>括号补充信息必读</b>。</div></div>
-              <div className="step"><div className="no">3</div><div className="bd"><b>对比选项：</b>逐项与关键词比对，排除明显不符 → 剩两个比细节 → 优中选优。</div></div>
-              <div className="step"><div className="no">4</div><div className="bd"><b>不确定时：</b>回到定义本身用「常识 + 被定义项」（定义词本身的意思）辅助判断。</div></div>
+      <div className="sec-desc">
+        特点：题干字数多、阅读量大。核心策略：<b>「先看问法 → 精准抓要点 → 排除后择优」</b>，不追求逐字精读。
+      </div>
+
+      {/* 3.1 八大核心要点 */}
+      <Card>
+        <h3><span className="dot" style={{ background: '#2c3e50' }}></span>3.1 底层能力 · 八大核心要点</h3>
+        <table className="tight">
+          <thead>
+            <tr><th style={{ width: '96px' }}>要点</th><th>含义</th><th>高频提示词</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>主体</b></td><td>行为或事件的发起者（常在句首，<b>最优先排查</b>）</td><td>……的（人 / 机构 / 组织）</td></tr>
+            <tr><td><b>客体</b></td><td>行为或事件的承受者</td><td>对……；向……</td></tr>
+            <tr><td><b>目的</b></td><td>预期目标与意图</td><td>为了……；为达到……；确保……</td></tr>
+            <tr><td><b>方式 / 行为</b></td><td>采取的具体手段或动作</td><td>通过……；以……为手段；采取……</td></tr>
+            <tr><td><b>条件</b></td><td>前提或场景限制</td><td>在……情况下；当……时</td></tr>
+            <tr><td><b>原因</b></td><td>引发行为的动因</td><td>由于……；因为……</td></tr>
+            <tr><td><b>结果</b></td><td>行为导致的后果（<b>比原因更常考</b>）</td><td>导致……；造成……；因而……</td></tr>
+            <tr><td><b>性质</b></td><td>定义的本质归属（常在句尾）</td><td>……的（+名词）</td></tr>
+          </tbody>
+        </table>
+
+        <div className="jingle">
+          <div className="jt">✏️ 五条读题铁律</div>
+          ① 先看问法（「属于 / 不属于」）；② <b>括号里的补充说明必读</b>（高频考点）；③ 注意区分「且 / 或」并列关系；④ 优先抓<b>明确要点</b>，跳过「……的现象」这类范围过大的空话；⑤ <b>优中选优</b>：先排明显不符，剩两项比差异细节。
+        </div>
+
+        <ExerciseCard>
+          <ExerciseTitle>例 1 · 单定义（抓核心要点）</ExerciseTitle>
+          <div className="q">工作记忆是指个体在执行认知任务的过程中，对信息进行暂时性加工和存储的记忆系统。下列<b>属于</b>工作记忆的是：</div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 小明熟练背诵小学学过的古诗</li>
+            <li><b>B.</b> 小红记下服务台电话后立即拨打，拨完就忘了</li>
+            <li><b>C.</b> 老李清楚记得自己年轻时支边的经历</li>
+            <li><b>D.</b> 小张复述昨天会议的主要内容</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">划要点</span><div className="st-v">① 条件：执行认知任务过程中；② 性质：<b>暂时性</b>加工和存储。</div></div>
+              <div className="ex-step"><span className="st-k">排选项</span><div className="st-v">A、C、D 均为长期/永久记忆，直接违背「暂时性」✗；B「记下→立即拨打→拨完即忘」完全贴合任务中的暂时存储 ✔。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">最贴合核心要点的是 B。<span className="ans-pill">选 B</span></div></div>
             </div>
-      
-            <h4>题干设置的两种常见结构</h4>
-            <ul>
-              <li><b>一个定义有限分类：</b>定义给出后分了几个类别 → 选项与类别<b>一一对应</b>。</li>
-              <li><b>一个定义后重点解释关键词：</b>优先<b>通过关键词排除</b>，不必完全读懂定义。</li>
-            </ul>
-      
-            <h4>多定义题目（题干给出 2 个及以上定义）</h4>
-            <table className="tight">
-              <tr><th>定义个数</th><th>怎么读</th></tr>
-              <tr><td><b>2 个定义</b></td><td><b>都要看，对比两个定义之间的差异</b>，再把思路回归到题目所问的那个定义上。</td></tr>
-              <tr><td><b>≥ 3 个定义</b></td><td><b>问谁看谁</b>；做不出来时，再回头去看其他定义。</td></tr>
-            </table>
-            <ul>
-              <li><b>总分结构：注意看「总」。</b>考到总定义时，重点看总定义；<b>没考总定义、而分定义又定不出选项时，记得回头看总定义。</b></li>
-              <li>选项常「张冠李戴」：A 定义的行为套到 B 定义上，注意主体和行为匹配。</li>
-            </ul>
-      
-            <h4>选项分析原则</h4>
-            <ul>
-              <li><b>主体不符 → 一定不选</b>（最优先排除）。</li>
-              <li><b>方式/目的/结果不符 → 不选</b>；只有个别细节不确定的，可以保留比较。</li>
-              <li>两个选项都像时：<b>先排除，再择优</b>；择优的具体操作是<b>「去相同要点，对比差异要点」</b>，<b>符合定义点越多的越优</b>（优中选优）。</li>
-              <li>不要因为选项「举的例子我没见过」就排除——比对的是结构不是内容。</li>
-            </ul>
-            <ExerciseCard>
-              <ExerciseTitle>例 · 多定义（先锁定问的定义）</ExerciseTitle>
-              <div className="q">亲社会行为是指个体做出的有利于他人和社会的行为；反社会行为是指危害他人和社会正常秩序的行为。根据上述定义，下列属于<b>反社会行为</b>的是：<br />A. 公交车上主动给老人让座　B. 在电影院里大声喧哗、随意走动　C. 同事生病时帮忙代班　D. 路见不平挺身而出</div>
-              <div className="a"><b>思路（程意式）：</b>先读问题，锁定「反社会行为」= <b>危害他人和社会秩序</b>。A、C、D 都是亲社会行为（利他）✗；B「大声喧哗、随意走动」扰乱公共秩序，符合危害性 → 选 B。多定义题技巧：两个定义常是对立关系，选项容易<b>张冠李戴</b>，注意「主体 + 行为」和定义严格对应。</div>
-            </ExerciseCard>
-      
-            <h4>特殊解题技巧（快读题干时最实用）</h4>
-            <table className="tight">
-              <tr><th>技巧</th><th>看什么</th></tr>
-              <tr><td><b>列举信息</b></td><td>定义里出现<b>具体列举</b>（用分号、顿号排开）→ 列举出来的那些项本身就是判断标准</td></tr>
-              <tr><td><b>否定性信息</b></td><td>「不、未、非」—— 否定条件往往是设错点，要重点比对</td></tr>
-              <tr><td><b>核心提示词</b></td><td>「核心、关键、重点」等词<b>后面</b>的内容</td></tr>
-              <tr><td><b>同义转述</b></td><td>「即、也就是说……」—— 出现这种词，就是在给你解释定义</td></tr>
-              <tr><td><b>长难句</b></td><td>句子太长先<b>提取主干</b>（主谓宾），修饰成分放后面再看</td></tr>
-              <tr><td><b>表达关系的内容</b></td><td>两方面<b>同时存在</b>（结合、不仅…还、同时）、<b>比较</b>、<b>先后</b> —— 这类关系常是考点</td></tr>
-              <tr><td><b>数量限定</b></td><td>「一种、他种、其他、两种、再次」等 —— 数量对不上直接排除</td></tr>
-              <tr><td><b>被定义项的其他名称</b></td><td>有的定义会给出别名，别名后面通常也跟解释</td></tr>
-              <tr><td><b>相同 / 不同</b></td><td>定义里强调「相同」或「不同」时，选项必须与之一致</td></tr>
-            </table>
-            <p><span className="pill pill-key">归纳定义</span>有的定义没有明显的主体／目的等要素，只是对一类现象做<b>归纳描述</b>（无常考要点）→ 此时不逐条找要点，看选项与<b>整体意思</b>是否吻合即可。</p>
-            <p><span className="pill pill-key">总分结构</span>多定义里出现「总—分」时：<b>考到总定义就重点看总定义</b>；<b>没考总定义、而分定义又定不出答案时，记得回头用总定义</b>。</p>
-            <p><span className="pill pill-key">同构选项排除</span>两个选项的表述结构几乎一模一样（只换了具体词）→ 它们要么都对、要么都错，<b>正确选项通常不在这对里</b>，可以快速排除。</p>
-            <p><span className="pill pill-key">3+1 原则（反向问法的快速定杀）</span>四个选项里，若 <b>3 个在说同一件事</b>（同构）、<b>只有 1 个在说另一件事</b>：问「<b>不属于 / 没有体现</b>」时，这个「1」往往就是答案；问「属于」时则先把这个「1」排掉。<br />（这是省时间的定杀，不是万能的——时间够就用关键词验证一下。）</p>
-            <p><span className="pill pill-key">反向问法</span>题目问「<b>不属于 / 没有体现 / 除了</b>」时，<b>先反向想</b>：与题干信息<b>直接冲突</b>的那个选项才是答案，别被「看起来很像」的选项骗走。</p>
-          </Card>
+          </div>
+        </ExerciseCard>
+      </Card>
+
+      {/* 3.2 解题流程、多定义与快读技巧 */}
+      <Card>
+        <h3><span className="dot" style={{ background: '#2c6e49' }}></span>3.2 解题流程 · 多定义策略 · 快读技巧</h3>
+
+        <h4>一、四步标准做题流程</h4>
+        <div className="steps">
+          <div className="step"><div className="no">1</div><div className="bd"><b>先读问法：</b>锁定「属于 / 不属于」，若是多定义立刻确认问的是哪一个。</div></div>
+          <div className="step"><div className="no">2</div><div className="bd"><b>分类读定义：</b>被定义项<b>可拆分</b>（能望文生义）→ 花 1–2 秒预判含义，直奔解释句（同步勾 3–4 个要点）；<b>不可拆分</b> → 逐条提取八大要点；<b>无明显要点的归纳定义</b> → 抓整体意思。</div></div>
+          <div className="step"><div className="no">3</div><div className="bd"><b>逐项排除：</b><b>主体不符直接淘汰</b> → 方式/目的/结果不符淘汰 → 剩两项时<b>「去同存异」</b>，符合要点更多者胜（优中选优）。</div></div>
+          <div className="step"><div className="no">4</div><div className="bd"><b>卡壳兜底：</b>回到被定义项词义本身 + 常规常识辅助判断；不因例子陌生而误排（比结构不比熟悉度）。</div></div>
+        </div>
+
+        <h4>二、多定义与题干常见结构</h4>
+        <table className="tight">
+          <thead>
+            <tr><th style={{ width: '130px' }}>题干结构</th><th>最佳读法与避坑</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>2 个定义</b></td><td><b>两个都要看</b>，重点对比两者的<b>核心差异</b>（选项常「张冠李戴」），再回归所问定义</td></tr>
+            <tr><td><b>≥ 3 个定义</b></td><td><b>问谁看谁</b>；仅凭目标定义定不出答案时，再扫一眼其他定义辅助排除</td></tr>
+            <tr><td><b>总—分结构</b></td><td>问总定义看总定义；问分定义却挑不出唯一答案时，<b>回头用总定义卡条件</b></td></tr>
+            <tr><td><b>有限分类 / 重点解释</b></td><td>给出明确分类的，选项与类别一一对应；重点解释关键词的，直接拿关键词排除</td></tr>
+          </tbody>
+        </table>
+
+        <ExerciseCard>
+          <ExerciseTitle>例 2 · 多定义（对比差异防张冠李戴）</ExerciseTitle>
+          <div className="q">亲社会行为是指有利于他人和社会的行为；反社会行为是指危害他人和社会正常秩序的行为。下列属于<b>反社会行为</b>的是：</div>
+          <ul className="ex-opts">
+            <li><b>A.</b> 公交车上主动给老人让座</li>
+            <li><b>B.</b> 在电影院里大声喧哗、随意走动</li>
+            <li><b>C.</b> 同事生病时帮忙代班</li>
+            <li><b>D.</b> 路见不平挺身而出</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">定差异</span><div className="st-v">亲社会＝利他；反社会＝<b>危害他人和社会正常秩序</b>。</div></div>
+              <div className="ex-step"><span className="st-k">比选项</span><div className="st-v">A、C、D 均为利他行为（亲社会，张冠李戴干扰项）✗；B 扰乱公共影院正常秩序 ✔。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">唯一符合反社会行为的是 B。<span className="ans-pill">选 B</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <h4>三、快读提速九大信号 &amp; 选项秒杀技巧</h4>
+        <table className="tight">
+          <thead>
+            <tr><th style={{ width: '124px' }}>题干信号</th><th>重点盯什么</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>列举信息</b></td><td>顿号、分号列出的具体条目，本身就是直接判断标准</td></tr>
+            <tr><td><b>否定词</b></td><td>「不、未、非」往往是命题人最爱的设错点</td></tr>
+            <tr><td><b>核心提示词</b></td><td>「核心、关键、重点」之后紧跟的内容</td></tr>
+            <tr><td><b>同义转述 / 别名</b></td><td>「即、也就是说」及别名后面的解释句</td></tr>
+            <tr><td><b>长难句</b></td><td>先抽<b>主谓宾主干</b>，定语修饰放后面看</td></tr>
+            <tr><td><b>逻辑关系词</b></td><td>并列同时（不仅…还、结合）、比较、先后顺序</td></tr>
+            <tr><td><b>数量限定 &amp; 异同</b></td><td>「一种/两种/他种/再次」与「相同/不同」，对不上直接排</td></tr>
+          </tbody>
+        </table>
+
+        <div className="warn">
+          <div className="wt">⚡ 选项结构秒杀（时间紧张时优先用，充裕时回验关键词）</div>
+          <ul>
+            <li><b>同构选项排除：</b>两个选项句式与逻辑结构高度一致（仅换具体词），它们同对或同错，单选题答案通常不在这对中。</li>
+            <li><b>3+1 原则：</b>四个选项中若 3 个结构/指向同类、仅 1 个异类——问「<b>不属于 / 没体现</b>」时异类多为答案；问「<b>属于</b>」时先排掉异类。</li>
+            <li><b>反向问法（「不属于 / 除了」）：</b>优先找与定义核心要点<b>直接冲突</b>的选项，别被表面像的选项迷惑。</li>
+          </ul>
+        </div>
+      </Card>
     </>
   )
 }

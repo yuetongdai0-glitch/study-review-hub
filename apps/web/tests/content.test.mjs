@@ -1948,3 +1948,40 @@ test('假设法补充：四种情况、三道例题与讲义口径一致', async
     '四种情况表要外包 .tbl-scroll：三列表格直接放在卡片里，窄屏会把卡片撑破'
   )
 })
+
+test('判断推理模块优化：去废话、修笔误、结构化解析、超长文件拆分与学习工具完整', async () => {
+  const dir = new URL('../src/pages/reading/judgment/sections/', import.meta.url)
+  const files = await readdir(dir)
+  const texts = await Promise.all(
+    files.map(async (file) => ({
+      file,
+      content: await readFile(new URL(file, dir), 'utf8'),
+    }))
+  )
+  const joined = texts.map((item) => item.content).join('\n')
+
+  // 1. 删除课程来源碎碎念与已知逻辑笔误
+  for (const noise of ['第 20 次课', '本页怎么编的', '小红书补充', '程意寄语', '一拖二 2-3 分钟（保 3 争 4）', '有因无果的反面']) {
+    assert.ok(!joined.includes(noise), `判断推理正文仍残留冗余废话或旧笔误：${noise}`)
+  }
+
+  // 2. 分步结构化解析与选项排版类名已落地
+  assert.ok(joined.includes('className="ex-steps"'), '例题解析应使用结构化分步容器 .ex-steps')
+  assert.ok(joined.includes('className="ex-opts'), '例题选项应使用结构化选项列表 .ex-opts')
+  assert.ok(joined.includes('className="ans-pill"'), '答案应有醒目标记 .ans-pill')
+
+  // 3. 页内锚点 #wjy 存在（1.9 指向 1.11 万金油）
+  assert.ok(joined.includes('id="wjy"'), '1.11 万金油缺少锚点 id="wjy"')
+
+  // 4. 每个拆分后的章节组件不超过 500 行，避免单文件过长难以维护
+  for (const { file, content } of texts) {
+    const lines = content.split('\n').length
+    assert.ok(lines <= 500, `judgment/sections/${file} 超过 500 行（当前 ${lines} 行），需保持合理拆分`)
+  }
+
+  // 5. 学习进度持久化 hook 与学习/自测模式切换存在
+  const progressHook = await readFile(new URL('../src/pages/reading/judgment/hooks/useJudgmentProgress.ts', import.meta.url), 'utf8')
+  assert.ok(progressHook.includes('localStorage'), '学习进度应接入 localStorage 持久化')
+  const modeHook = await readFile(new URL('../src/pages/reading/judgment/hooks/useStudyMode.ts', import.meta.url), 'utf8')
+  assert.ok(modeHook.includes('judgment:mode'), '应支持学习模式与自测模式切换并记忆')
+})
