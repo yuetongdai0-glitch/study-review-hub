@@ -45,15 +45,19 @@ export default function Cd11(): ReactElement {
       <Block>
         <BlockTitle>1. 禁区清单：选项里出现这些词，先划掉</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>禁区</th><th>为什么错</th></tr>
-          <tr><td>体罚、变相体罚、罚站示众、罚抄一百遍</td><td>违反《义务教育法》《未成年人保护法》，一票否决</td></tr>
-          <tr><td>讽刺、挖苦、当众羞辱、贴标签（「你就是笨」）</td><td>侵犯人格尊严，且激化对抗</td></tr>
-          <tr><td>停课、劝退、开除、叫家长领回家</td><td>义务教育阶段学校<b>无权</b>开除，停课也属侵权</td></tr>
-          <tr><td>置之不理、不闻不问、等他自己想通</td><td>教师未尽职责，属于放任</td></tr>
-          <tr><td>公开宣读成绩排名、翻看日记、搜书包</td><td>侵犯隐私权</td></tr>
-          <tr><td>把责任推给家长 / 推给前任老师 / 推给学校</td><td>违背家校合作与教师职责</td></tr>
-          <tr><td>为息事宁人而「各打五十大板」</td><td>不讲事实、不讲原则，副作用大</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="禁区">体罚、变相体罚、罚站示众、罚抄一百遍</td><td data-label="为什么错">违反《义务教育法》《未成年人保护法》，一票否决</td></tr>
+          <tr><td data-label="禁区">讽刺、挖苦、当众羞辱、贴标签（「你就是笨」）</td><td data-label="为什么错">侵犯人格尊严，且激化对抗</td></tr>
+          <tr><td data-label="禁区">停课、劝退、开除、叫家长领回家</td><td data-label="为什么错">义务教育阶段学校<b>无权</b>开除，停课也属侵权</td></tr>
+          <tr><td data-label="禁区">置之不理、不闻不问、等他自己想通</td><td data-label="为什么错">教师未尽职责，属于放任</td></tr>
+          <tr><td data-label="禁区">公开宣读成绩排名、翻看日记、搜书包</td><td data-label="为什么错">侵犯隐私权</td></tr>
+          <tr><td data-label="禁区">把责任推给家长 / 推给前任老师 / 推给学校</td><td data-label="为什么错">违背家校合作与教师职责</td></tr>
+          <tr><td data-label="禁区">为息事宁人而「各打五十大板」</td><td data-label="为什么错">不讲事实、不讲原则，副作用大</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn">拿不准时用<b>「副作用最小」</b>这一条筛：同样能解决问题的两个选项，选那个<b>伤害面更小、更保护学生自尊</b>的。</Callout>
       </Block>
       <Example>
@@ -68,17 +72,21 @@ export default function Cd11(): ReactElement {
       <Block>
         <BlockTitle>2. 九类高频情境：一步到位的应对</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>情境</th><th>最优做法</th><th>别选</th></tr>
-          <tr><td><b>课堂违纪</b>（说话、玩手机、睡觉）</td><td>先用<b>眼神 / 走近 / 轻敲桌面</b>等无声提示，课后再单独谈</td><td>当众训斥、赶出教室、没收不还</td></tr>
-          <tr><td><b>学生顶撞老师</b></td><td>先<b>降温</b>（不接火、不当场分胜负），课后单独沟通，先听他说</td><td>当场压制、请家长来「压」、记过处分</td></tr>
-          <tr><td><b>学生之间冲突 / 欺凌</b></td><td>先<b>制止并保护受欺负方</b>，再分别了解事实，最后双方+家长共同处理</td><td>各打五十大板、当众对质、让受害者和解了事</td></tr>
-          <tr><td><b>家长不配合 / 指责老师</b></td><td>先<b>倾听 + 共情</b>，再摆事实，最后给<b>具体可执行的建议</b></td><td>责怪家长、争辩谁对谁错、挂电话</td></tr>
-          <tr><td><b>突发安全事件</b>（地震、受伤、走失）</td><td><b>生命安全第一</b>：有序疏散、不乘电梯、及时上报与送医</td><td>先清点财物、先追责、让学生自行回家</td></tr>
-          <tr><td><b>特殊学生</b>（多动、适应不良、学习障碍）</td><td><b>个别化方案</b> + 温和提示（走近轻抚肩膀）+ 必要时建议专业评估</td><td>公开点名、与其他学生同样要求、劝其转学</td></tr>
-          <tr><td><b>新生 / 转学生适应不良</b></td><td><b>渐进式适应</b>：先安排 <b>结对帮扶</b>、明确作息与规则，给展示机会建立归属感</td><td>一上来就加压、当众比较、放任不管</td></tr>
-          <tr><td><b>班干部选拔与轮换</b></td><td><b>民主推荐 + 轮流任职 + 明确职责</b>；班干部是<b>服务者</b>不是「告密者」</td><td>老师直接指定、只让成绩好的当、让班干部打小报告</td></tr>
-          <tr><td><b>座位安排</b></td><td>按<b>身高、视力</b>等生理条件 + <b>定期轮换</b> + 兼顾性格互补</td><td><b>按成绩排座</b>（歧视）、成绩差的永远坐后排、一成不变</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="情境"><b>课堂违纪</b>（说话、玩手机、睡觉）</td><td data-label="最优做法">先用<b>眼神 / 走近 / 轻敲桌面</b>等无声提示，课后再单独谈</td><td data-label="别选">当众训斥、赶出教室、没收不还</td></tr>
+          <tr><td data-label="情境"><b>学生顶撞老师</b></td><td data-label="最优做法">先<b>降温</b>（不接火、不当场分胜负），课后单独沟通，先听他说</td><td data-label="别选">当场压制、请家长来「压」、记过处分</td></tr>
+          <tr><td data-label="情境"><b>学生之间冲突 / 欺凌</b></td><td data-label="最优做法">先<b>制止并保护受欺负方</b>，再分别了解事实，最后双方+家长共同处理</td><td data-label="别选">各打五十大板、当众对质、让受害者和解了事</td></tr>
+          <tr><td data-label="情境"><b>家长不配合 / 指责老师</b></td><td data-label="最优做法">先<b>倾听 + 共情</b>，再摆事实，最后给<b>具体可执行的建议</b></td><td data-label="别选">责怪家长、争辩谁对谁错、挂电话</td></tr>
+          <tr><td data-label="情境"><b>突发安全事件</b>（地震、受伤、走失）</td><td data-label="最优做法"><b>生命安全第一</b>：有序疏散、不乘电梯、及时上报与送医</td><td data-label="别选">先清点财物、先追责、让学生自行回家</td></tr>
+          <tr><td data-label="情境"><b>特殊学生</b>（多动、适应不良、学习障碍）</td><td data-label="最优做法"><b>个别化方案</b> + 温和提示（走近轻抚肩膀）+ 必要时建议专业评估</td><td data-label="别选">公开点名、与其他学生同样要求、劝其转学</td></tr>
+          <tr><td data-label="情境"><b>新生 / 转学生适应不良</b></td><td data-label="最优做法"><b>渐进式适应</b>：先安排 <b>结对帮扶</b>、明确作息与规则，给展示机会建立归属感</td><td data-label="别选">一上来就加压、当众比较、放任不管</td></tr>
+          <tr><td data-label="情境"><b>班干部选拔与轮换</b></td><td data-label="最优做法"><b>民主推荐 + 轮流任职 + 明确职责</b>；班干部是<b>服务者</b>不是「告密者」</td><td data-label="别选">老师直接指定、只让成绩好的当、让班干部打小报告</td></tr>
+          <tr><td data-label="情境"><b>座位安排</b></td><td data-label="最优做法">按<b>身高、视力</b>等生理条件 + <b>定期轮换</b> + 兼顾性格互补</td><td data-label="别选"><b>按成绩排座</b>（歧视）、成绩差的永远坐后排、一成不变</td></tr>
+        
+        </tbody></DataTable>
       </Block>
       <Example>
         <ExampleHeader>📝 例题147 · 多动学生敲桌子</ExampleHeader>

@@ -28,7 +28,7 @@ const meta = findModuleByPath('/data-analysis')
 const sections: SectionContent[] = [
   {
     id: 'nav',
-    title: "总览 · 学习路线（按这个顺序学，别跳）",
+    title: "总览 · 学习路线",
     icon: "🗺️",
     tag: "先看这个",
     content: <S1 />,
@@ -84,7 +84,7 @@ const sections: SectionContent[] = [
   },
   {
     id: 'r',
-    title: "八、增长率 R（考法最多的一节）",
+    title: "八、增长率 R",
     icon: "📈",
     tag: "考点 · 超高频",
     content: <S9 />,
@@ -126,7 +126,7 @@ const sections: SectionContent[] = [
   },
   {
     id: 'trap',
-    title: "十四、常见陷阱与避坑（第十讲 14 个坑）",
+    title: "十四、常见陷阱与避坑（14 大高频坑）",
     icon: "⚠️",
     tag: "最容易丢分",
     content: <S15 />,
@@ -154,5 +154,5 @@ const sections: SectionContent[] = [
  */
 export default function Page(): ReactNode {
   if (!meta) return null
-  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-data-analysis" />
+  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-data-analysis" enhanced enableStudyMode />
 }

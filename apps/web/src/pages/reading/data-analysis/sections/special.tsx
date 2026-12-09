@@ -82,11 +82,13 @@ export default function S14(): ReactElement {
             <h4>5. 容斥：有无交集 / 至少 / 至多</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">问法</th><th>思路</th><th>公式</th></tr>
-                <tr><td className="nowrap">有无交集</td><td>占比之和超过 100% → 一定有交集</td><td>a + b &gt; 100%</td></tr>
-                <tr><td className="nowrap">至少</td><td>考虑「尽量相斥」「重合尽量少」</td><td><b>至少 = a + b − 100%</b></td></tr>
-                <tr><td className="nowrap">至多</td><td>考虑「包含」关系</td><td>至多 = <b>占比较少项的比重</b></td></tr>
-                <tr><td className="nowrap">既 A 又 B 的范围</td><td>介于「至少」与「至多」之间</td><td>a + b − 100% ≤ x ≤ min(a, b)</td></tr>
+                <thead><tr><th className="nowrap">问法</th><th>思路</th><th>公式</th></tr></thead>
+                <tbody>
+                <tr><td data-label="问法" className="nowrap">有无交集</td><td data-label="思路">占比之和超过 100% → 一定有交集</td><td data-label="公式">a + b &gt; 100%</td></tr>
+                <tr><td data-label="问法" className="nowrap">至少</td><td data-label="思路">考虑「尽量相斥」「重合尽量少」</td><td data-label="公式"><b>至少 = a + b − 100%</b></td></tr>
+                <tr><td data-label="问法" className="nowrap">至多</td><td data-label="思路">考虑「包含」关系</td><td data-label="公式">至多 = <b>占比较少项的比重</b></td></tr>
+                <tr><td data-label="问法" className="nowrap">既 A 又 B 的范围</td><td data-label="思路">介于「至少」与「至多」之间</td><td data-label="公式">a + b − 100% ≤ x ≤ min(a, b)</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

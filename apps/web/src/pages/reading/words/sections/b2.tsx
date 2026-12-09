@@ -18,10 +18,12 @@ export default function S38(): ReactElement {
               <BlockTitle>5. 层出不穷 / 此消彼长 / 此起彼伏</BlockTitle>
               <div className="diff"><b>一句话区别：</b>层出不穷＝<b>新的不断出现</b>（数量，越出越多）；此消彼长＝<b>这个下去那个上来</b>（总量不变，一方减少一方增加）；此起彼伏＝<b>这边停那边起</b>（轮流出现，多指声音、事件、浪潮）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>层出不穷</td><td>新事物不断出现</td><td>问题层出不穷 / 花样层出不穷</td></tr>
-                <tr><td>此消彼长</td><td>一方减少、一方增加</td><td>两者此消彼长 / 此消彼长之势</td></tr>
-                <tr><td>此起彼伏</td><td>交替出现、连续不断</td><td>呼声此起彼伏 / 掌声此起彼伏</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">层出不穷</td><td data-label="核心侧重">新事物不断出现</td><td data-label="典型搭配">问题层出不穷 / 花样层出不穷</td></tr>
+                <tr><td data-label="词语">此消彼长</td><td data-label="核心侧重">一方减少、一方增加</td><td data-label="典型搭配">两者此消彼长 / 此消彼长之势</td></tr>
+                <tr><td data-label="词语">此起彼伏</td><td data-label="核心侧重">交替出现、连续不断</td><td data-label="典型搭配">呼声此起彼伏 / 掌声此起彼伏</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>层出不穷</b>　技术迭代加快，新的应用场景<em>层出不穷</em>。</div>
@@ -42,9 +44,11 @@ export default function S38(): ReactElement {
               <BlockTitle>6. 方兴未艾 / 悄然兴起</BlockTitle>
               <div className="diff"><b>一句话区别：</b>方兴未艾＝<b>正兴盛、远没到头</b>（褒，强调势头；常与「产业、事业、潮流」搭配）；悄然兴起＝<b>不知不觉地出现</b>（中性，强调「没人注意」，常与「风气、方式、现象」搭配）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>方兴未艾</td><td>势头正盛、还在发展</td><td>产业方兴未艾 / 建设方兴未艾</td></tr>
-                <tr><td>悄然兴起</td><td>无声无息地开始流行</td><td>悄然兴起的新风尚 / 正在悄然兴起</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">方兴未艾</td><td data-label="核心侧重">势头正盛、还在发展</td><td data-label="典型搭配">产业方兴未艾 / 建设方兴未艾</td></tr>
+                <tr><td data-label="词语">悄然兴起</td><td data-label="核心侧重">无声无息地开始流行</td><td data-label="典型搭配">悄然兴起的新风尚 / 正在悄然兴起</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>方兴未艾</b>　低空经济<em>方兴未艾</em>，各地都在抢先布局。</div>
@@ -64,10 +68,12 @@ export default function S38(): ReactElement {
               <BlockTitle>7. 应运而生 / 横空出世 / 粉墨登场</BlockTitle>
               <div className="diff"><b>一句话区别：</b>应运而生＝<b>有需要才有它</b>（褒，强调顺应时势）；横空出世＝<b>突然出现且气势非凡</b>（褒，强调震撼）；粉墨登场＝<b>化好妆上台</b>（贬，指坏人登上政治舞台，或含讥讽）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>应运而生</td><td>顺应需要、时势而出现</td><td>……应运而生 / 行业应运而生</td></tr>
-                <tr><td>横空出世</td><td>突然出现，气势宏大</td><td>横空出世的杰作 / 横空出世的天才</td></tr>
-                <tr><td>粉墨登场</td><td>乔装打扮后登台（贬）</td><td>反派粉墨登场 / 各种论调粉墨登场</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">应运而生</td><td data-label="核心侧重">顺应需要、时势而出现</td><td data-label="典型搭配">……应运而生 / 行业应运而生</td></tr>
+                <tr><td data-label="词语">横空出世</td><td data-label="核心侧重">突然出现，气势宏大</td><td data-label="典型搭配">横空出世的杰作 / 横空出世的天才</td></tr>
+                <tr><td data-label="词语">粉墨登场</td><td data-label="核心侧重">乔装打扮后登台（贬）</td><td data-label="典型搭配">反派粉墨登场 / 各种论调粉墨登场</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>应运而生</b>　城市通勤距离拉长，共享单车<b>应运而生</b>。</div>
@@ -88,11 +94,13 @@ export default function S38(): ReactElement {
               <BlockTitle>8. 一蹴而就 / 一劳永逸 / 立竿见影 / 轻而易举</BlockTitle>
               <div className="diff"><b>一句话区别：</b>一蹴而就＝<b>一步就成</b>（多用于否定：不能一蹴而就）；一劳永逸＝<b>干一次永远省事</b>（多用于否定：没有一劳永逸的办法）；立竿见影＝<b>立刻见效</b>（中性，强调效果快）；轻而易举＝<b>毫不费力</b>（中性，强调容易）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>一蹴而就</td><td>一下子成功（重「快」）</td><td>不可能一蹴而就 / 非一蹴而就</td></tr>
-                <tr><td>一劳永逸</td><td>一次付出，永久省事</td><td>没有一劳永逸的办法</td></tr>
-                <tr><td>立竿见影</td><td>立刻见到效果</td><td>效果立竿见影 / 立竿见影之效</td></tr>
-                <tr><td>轻而易举</td><td>做起来毫不费力</td><td>轻而易举地完成 / 并非轻而易举</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">一蹴而就</td><td data-label="核心侧重">一下子成功（重「快」）</td><td data-label="典型搭配">不可能一蹴而就 / 非一蹴而就</td></tr>
+                <tr><td data-label="词语">一劳永逸</td><td data-label="核心侧重">一次付出，永久省事</td><td data-label="典型搭配">没有一劳永逸的办法</td></tr>
+                <tr><td data-label="词语">立竿见影</td><td data-label="核心侧重">立刻见到效果</td><td data-label="典型搭配">效果立竿见影 / 立竿见影之效</td></tr>
+                <tr><td data-label="词语">轻而易举</td><td data-label="核心侧重">做起来毫不费力</td><td data-label="典型搭配">轻而易举地完成 / 并非轻而易举</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>一蹴而就</b>　能力建设不可能<em>一蹴而就</em>，得靠一次次实战磨出来。</div>

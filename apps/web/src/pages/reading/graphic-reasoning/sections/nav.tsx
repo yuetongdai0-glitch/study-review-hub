@@ -18,15 +18,17 @@ export default function S1(): ReactElement {
                 <b>3 + 3 = 两条大道、六个路口、三十多个考点。</b>
               </Callout>
               <DataTable>
-                <tr><th>分支</th><th>什么时候走</th><th>往下看什么</th><th>本页章节</th></tr>
-                <tr><td>位置规律</td><td>图形<b>完全一样</b>，只是挪了地方</td><td>平移 / 旋转 / 翻转（定方向 + 数步长）</td><td><a href="#s1">一</a></td></tr>
-                <tr><td>样式规律</td><td>图形<b>部分一样</b>（线条、轮廓重合）</td><td>加减同异 / 黑白运算</td><td><a href="#s2">二</a></td></tr>
-                <tr><td>标记</td><td>图上有<b>小黑点、箭头、特殊线条</b></td><td>标记点 / 标记线 / 功能元素</td><td><a href="#s2">二</a></td></tr>
-                <tr><td>属性规律</td><td>图形<b>各不相同</b>、风格统一</td><td>对称性 / 曲直性 / 开闭性</td><td><a href="#s3">三</a></td></tr>
-                <tr><td>数量规律</td><td>图形<b>很乱</b>、没规律可循</td><td>面 → 线 → 点 → 笔画 → 元素 → 直角</td><td><a href="#s4">四</a> <a href="#s5">五</a></td></tr>
-                <tr><td>图形间位置</td><td>图形<b>不止一个</b>，凑在一起</td><td>相离 / 包含 / 相交（含相接的细分）</td><td><a href="#s3">三</a></td></tr>
-                <tr><td>空间类</td><td>出现<b>立体图、展开图、剖面</b></td><td>六面体 / 四面体 / 三视图 / 截面 / 立体拼合</td><td><a href="#s6">六</a> <a href="#s7">七</a> <a href="#s8">八</a></td></tr>
-                <tr><td>特殊题型</td><td>不规则轮廓、拼合、折纸</td><td>公共边排除 / 找特殊 / 平移拼合</td><td><a href="#s9">九</a></td></tr>
+                <thead><tr><th>分支</th><th>什么时候走</th><th>往下看什么</th><th>本页章节</th></tr></thead>
+                <tbody>
+                <tr><td data-label="分支">位置规律</td><td data-label="什么时候走">图形<b>完全一样</b>，只是挪了地方</td><td data-label="往下看什么">平移 / 旋转 / 翻转（定方向 + 数步长）</td><td data-label="本页章节"><a href="#s1">一</a></td></tr>
+                <tr><td data-label="分支">样式规律</td><td data-label="什么时候走">图形<b>部分一样</b>（线条、轮廓重合）</td><td data-label="往下看什么">加减同异 / 黑白运算</td><td data-label="本页章节"><a href="#s2">二</a></td></tr>
+                <tr><td data-label="分支">标记</td><td data-label="什么时候走">图上有<b>小黑点、箭头、特殊线条</b></td><td data-label="往下看什么">标记点 / 标记线 / 功能元素</td><td data-label="本页章节"><a href="#s2">二</a></td></tr>
+                <tr><td data-label="分支">属性规律</td><td data-label="什么时候走">图形<b>各不相同</b>、风格统一</td><td data-label="往下看什么">对称性 / 曲直性 / 开闭性</td><td data-label="本页章节"><a href="#s3">三</a></td></tr>
+                <tr><td data-label="分支">数量规律</td><td data-label="什么时候走">图形<b>很乱</b>、没规律可循</td><td data-label="往下看什么">面 → 线 → 点 → 笔画 → 元素 → 直角</td><td data-label="本页章节"><a href="#s4">四</a> <a href="#s5">五</a></td></tr>
+                <tr><td data-label="分支">图形间位置</td><td data-label="什么时候走">图形<b>不止一个</b>，凑在一起</td><td data-label="往下看什么">相离 / 包含 / 相交（含相接的细分）</td><td data-label="本页章节"><a href="#s3">三</a></td></tr>
+                <tr><td data-label="分支">空间类</td><td data-label="什么时候走">出现<b>立体图、展开图、剖面</b></td><td data-label="往下看什么">六面体 / 四面体 / 三视图 / 截面 / 立体拼合</td><td data-label="本页章节"><a href="#s6">六</a> <a href="#s7">七</a> <a href="#s8">八</a></td></tr>
+                <tr><td data-label="分支">特殊题型</td><td data-label="什么时候走">不规则轮廓、拼合、折纸</td><td data-label="往下看什么">公共边排除 / 找特殊 / 平移拼合</td><td data-label="本页章节"><a href="#s9">九</a></td></tr>
+                </tbody>
               </DataTable>
             </Block>
             <Block>

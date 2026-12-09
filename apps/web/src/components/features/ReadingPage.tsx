@@ -1,11 +1,14 @@
 import { ChevronDown } from 'lucide-react'
 import { useEffect, useMemo, useRef, type ReactNode } from 'react'
 import ModuleHero from '@/components/features/ModuleHero'
+import StudyModeBar from '@/components/features/StudyModeBar'
+import { useReadingStudyMode } from '@/hooks/useReadingStudyMode'
 import { useSectionStore } from '@/store/sectionStore'
 import { useAppStore } from '@/store/appStore'
 import { accentTokens } from '@/theme/tokens'
 import type { ModuleMeta } from '@/router/types'
 import type { SectionContent } from '@/types/content'
+import '@/styles/reading-polish.css'
 
 /**
  * 阅读页通用骨架。
@@ -21,6 +24,8 @@ export default function ReadingPage({
   sections,
   scopeClass,
   beforeSections,
+  enhanced = false,
+  enableStudyMode = false,
 }: {
   meta: ModuleMeta
   sections: SectionContent[]
@@ -28,7 +33,12 @@ export default function ReadingPage({
   scopeClass?: string
   /** 置于 Hero 下方、正文首节之前的轻量控制条（如学习/自测模式切换）。 */
   beforeSections?: ReactNode
+  /** 是否开启全站统一阅读增强层（章节头、双端字号、分步解析、移动端表格卡片化）。 */
+  enhanced?: boolean
+  /** 是否自动在 Hero 下方渲染全站统一「学习模式 / 自测模式」胶囊切换栏。 */
+  enableStudyMode?: boolean
 }) {
+  const { mode, setMode, containerRef } = useReadingStudyMode(meta.path, enableStudyMode)
   const register = useSectionStore((state) => state.register)
   const clear = useSectionStore((state) => state.clear)
   const collapsed = useAppStore((state) => state.collapsed[meta.path])
@@ -67,8 +77,14 @@ export default function ReadingPage({
     }
   }, [accent.color])
 
+  const containerClass = ['container', scopeClass ?? '', enhanced ? 'reading-enhanced' : '']
+    .filter(Boolean)
+    .join(' ')
+
   return (
     <div
+      ref={containerRef}
+      className={enableStudyMode && mode === 'quiz' ? 'reading-quiz-mode' : undefined}
       style={{
         ['--accent' as string]: accent.color,
         ['--accent-soft' as string]: accent.soft,
@@ -78,7 +94,8 @@ export default function ReadingPage({
       {/* banner 在作用域容器之外：否则旧页的 h1/body 规则会污染它 */}
       <ModuleHero meta={meta} sectionCount={sections.length} />
 
-      <div className={scopeClass ? `container ${scopeClass}` : 'container'}>
+      <div className={containerClass}>
+        {enableStudyMode ? <StudyModeBar mode={mode} onChange={setMode} /> : null}
         {beforeSections}
         {sections.map((section) => {
           const isCollapsed = collapsedSet.has(section.id)

@@ -19,13 +19,15 @@ export default function S1(): ReactElement {
               <BlockTitle>六步递进路线（每一步都为下一步铺路）</BlockTitle>
               <div className="tw">
                 <DataTable>
-                  <tr><th className="nowrap">步</th><th>学什么</th><th>为什么必须放在这一步</th><th className="nowrap">小节</th></tr>
-                  <tr><td>1</td><td>加减乘除速算</td><td>后面每个公式最后都要落成「一次乘除」，速算是地基</td><td>一</td></tr>
-                  <tr><td>2</td><td>百化分 + 误差修正</td><td>415 的前提是「把 R 认成一个分数」，认不出来就别谈 415</td><td>二</td></tr>
-                  <tr><td>3</td><td>ABRX 四量关系</td><td>所有题的「总纲」：先认清 A / B / X / R 和 6 种已知组合</td><td>三</td></tr>
-                  <tr><td>4</td><td>415 份数法 + 假设分配法</td><td>已知 B、R 求 A / X 的唯二正解，卷面上出现最多</td><td>四、五</td></tr>
-                  <tr><td>5</td><td>八大高频考点</td><td>A / B / X / R → 比重 → 盐水 → 平均倍数 → 比较 → 特殊</td><td>六~十三</td></tr>
-                  <tr><td>6</td><td>陷阱 + 速查表</td><td>前面都会了，最后防「会做但选错」</td><td>十四~十六</td></tr>
+                  <thead><tr><th className="nowrap">步</th><th>学什么</th><th>为什么必须放在这一步</th><th className="nowrap">小节</th></tr></thead>
+                  <tbody>
+                  <tr><td data-label="步">1</td><td data-label="学什么">加减乘除速算</td><td data-label="为什么必须放在这一步">后面每个公式最后都要落成「一次乘除」，速算是地基</td><td data-label="小节">一</td></tr>
+                  <tr><td data-label="步">2</td><td data-label="学什么">百化分 + 误差修正</td><td data-label="为什么必须放在这一步">415 的前提是「把 R 认成一个分数」，认不出来就别谈 415</td><td data-label="小节">二</td></tr>
+                  <tr><td data-label="步">3</td><td data-label="学什么">ABRX 四量关系</td><td data-label="为什么必须放在这一步">所有题的「总纲」：先认清 A / B / X / R 和 6 种已知组合</td><td data-label="小节">三</td></tr>
+                  <tr><td data-label="步">4</td><td data-label="学什么">415 份数法 + 假设分配法</td><td data-label="为什么必须放在这一步">已知 B、R 求 A / X 的唯二正解，卷面上出现最多</td><td data-label="小节">四、五</td></tr>
+                  <tr><td data-label="步">5</td><td data-label="学什么">八大高频考点</td><td data-label="为什么必须放在这一步">A / B / X / R → 比重 → 盐水 → 平均倍数 → 比较 → 特殊</td><td data-label="小节">六~十三</td></tr>
+                  <tr><td data-label="步">6</td><td data-label="学什么">陷阱 + 速查表</td><td data-label="为什么必须放在这一步">前面都会了，最后防「会做但选错」</td><td data-label="小节">十四~十六</td></tr>
+                  </tbody>
                 </DataTable>
               </div>
               <Callout variant="key">
@@ -41,13 +43,15 @@ export default function S1(): ReactElement {
               </SubPoint>
               <div className="tw">
                 <DataTable>
-                  <tr><th className="nowrap">行 \ 列</th><th className="nowrap">过去</th><th className="nowrap">现在</th><th className="nowrap">相对变化</th><th className="nowrap">绝对变化</th><th className="nowrap">混合</th></tr>
-                  <tr><td className="nowrap"><b>量</b></td><td>基期 A</td><td>现期 B</td><td>增长率 R<br />间隔 R₁+R₂+R₁R₂</td><td>增量 X<br />X = X₁+X₂+…</td><td>混合增速<br />（盐水）</td></tr>
-                  <tr><td className="nowrap"><b>比重</b></td><td>基期比重</td><td>现期比重</td><td>比重趋势<br />（定性）</td><td>比重差<br />（定量）</td><td>两部分混合比重</td></tr>
-                  <tr><td className="nowrap"><b>平均数</b></td><td>基期平均数</td><td>现期平均数</td><td>比值增长率</td><td>比值差</td><td>混合平均数</td></tr>
-                  <tr><td className="nowrap"><b>倍数</b></td><td>基期倍数</td><td>现期倍数</td><td>倍数 = 增长率 + 1</td><td>倍数 − 倍数</td><td>比值倍数 / 间隔倍数</td></tr>
-                  <tr><td className="nowrap"><b>其他比值</b></td><td>基期比值</td><td>现期比值</td><td>比值增长率</td><td>比值差</td><td>比值混合</td></tr>
-                  <tr><td className="nowrap"><b>乘积</b></td><td>a × b（基期）</td><td>a × b（现期）</td><td>乘积增长率<br />R₁+R₂+R₁R₂</td><td>ab − a′b′</td><td>—</td></tr>
+                  <thead><tr><th className="nowrap">行 \ 列</th><th className="nowrap">过去</th><th className="nowrap">现在</th><th className="nowrap">相对变化</th><th className="nowrap">绝对变化</th><th className="nowrap">混合</th></tr></thead>
+                  <tbody>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>量</b></td><td data-label="过去">基期 A</td><td data-label="现在">现期 B</td><td data-label="相对变化">增长率 R<br />间隔 R₁+R₂+R₁R₂</td><td data-label="绝对变化">增量 X<br />X = X₁+X₂+…</td><td data-label="混合">混合增速<br />（盐水）</td></tr>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>比重</b></td><td data-label="过去">基期比重</td><td data-label="现在">现期比重</td><td data-label="相对变化">比重趋势<br />（定性）</td><td data-label="绝对变化">比重差<br />（定量）</td><td data-label="混合">两部分混合比重</td></tr>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>平均数</b></td><td data-label="过去">基期平均数</td><td data-label="现在">现期平均数</td><td data-label="相对变化">比值增长率</td><td data-label="绝对变化">比值差</td><td data-label="混合">混合平均数</td></tr>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>倍数</b></td><td data-label="过去">基期倍数</td><td data-label="现在">现期倍数</td><td data-label="相对变化">倍数 = 增长率 + 1</td><td data-label="绝对变化">倍数 − 倍数</td><td data-label="混合">比值倍数 / 间隔倍数</td></tr>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>其他比值</b></td><td data-label="过去">基期比值</td><td data-label="现在">现期比值</td><td data-label="相对变化">比值增长率</td><td data-label="绝对变化">比值差</td><td data-label="混合">比值混合</td></tr>
+                  <tr><td data-label="行 \ 列" className="nowrap"><b>乘积</b></td><td data-label="过去">a × b（基期）</td><td data-label="现在">a × b（现期）</td><td data-label="相对变化">乘积增长率<br />R₁+R₂+R₁R₂</td><td data-label="绝对变化">ab − a′b′</td><td data-label="混合">—</td></tr>
+                  </tbody>
                 </DataTable>
               </div>
               <Callout variant="tip">

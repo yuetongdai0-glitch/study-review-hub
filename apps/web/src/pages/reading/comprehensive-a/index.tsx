@@ -16,79 +16,79 @@ import './module.css'
 /** 该模块的元信息，缺失说明路由表与目录不同步。 */
 const meta = findModuleByPath('/comprehensive-a')
 
-/** 章节内容表：顺序即页面顺序，侧栏锚点由 ReadingPage 自动生成。 */
+/** 章节内容表：按「导学 → 底层方法 → 五大题型 → 素材库 → 考场实战」排布，侧栏锚点由 ReadingPage 自动生成。 */
 const sections: SectionContent[] = [
   {
     id: 's0',
-    title: "导学：综应A到底考什么",
-    icon: "0",
-    tag: undefined,
+    title: '导学：综应A考什么与 2026 考情',
+    icon: '0',
+    tag: '2026大纲',
     content: <S1 />,
   },
   {
     id: 's1',
-    title: "底层方法：答案是怎么\"长\"出来的",
-    icon: "1",
-    tag: undefined,
+    title: '底层方法：答案是怎么"长"出来的',
+    icon: '1',
+    tag: '万能四步',
     content: <S2 />,
   },
   {
     id: 's2',
-    title: "第2课 归纳概括（要素提炼）",
-    icon: "2",
-    tag: undefined,
+    title: '归纳概括（要素提炼）',
+    icon: '2',
+    tag: '拆—并—收',
     content: <S3 />,
   },
   {
     id: 's3',
-    title: "第3课 提出对策（解决问题）",
-    icon: "3",
-    tag: undefined,
+    title: '提出对策（解决问题）',
+    icon: '3',
+    tag: '十层面兜底',
     content: <S4 />,
   },
   {
     id: 's4',
-    title: "第4课 应急处理",
-    icon: "4",
-    tag: undefined,
+    title: '应急处理',
+    icon: '4',
+    tag: '控场→长对',
     content: <S5 />,
   },
   {
     id: 's5',
-    title: "第5课 沟通协调",
-    icon: "5",
-    tag: undefined,
+    title: '沟通协调',
+    icon: '5',
+    tag: '情→理→行',
     content: <S6 />,
   },
   {
     id: 's6',
-    title: "第6课 公文写作（应用文）",
-    icon: "6",
-    tag: undefined,
+    title: '公文写作（应用文）',
+    icon: '6',
+    tag: '全格式模板',
     content: <S7 />,
   },
   {
     id: 's7',
-    title: "第7课 规范表达素材库",
-    icon: "7",
-    tag: undefined,
+    title: '规范表达素材库',
+    icon: '7',
+    tag: '高频速查',
     content: <S8 />,
   },
   {
     id: 's8',
-    title: "第8课 考场实战",
-    icon: "8",
-    tag: undefined,
+    title: '考场实战与急救卡',
+    icon: '8',
+    tag: '120分钟',
     content: <S9 />,
   },
 ]
 
 /**
- * 模块页面。
+ * 综应 A 类模块页面。
  *
- * @returns 阅读页骨架。
+ * @returns 接入统一阅读增强层与学习/自测模式的阅读页。
  */
 export default function Page(): ReactNode {
   if (!meta) return null
-  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-comprehensive-a" />
+  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-comprehensive-a" enhanced enableStudyMode />
 }

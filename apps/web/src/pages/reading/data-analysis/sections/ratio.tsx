@@ -17,14 +17,16 @@ export default function S12(): ReactElement {
             <h4>1. 平均数 · 7 种考法</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">题型</th><th>问法</th><th>方法</th></tr>
-                <tr><td className="nowrap">① 求单个平均数</td><td>「平均每月…」「人均…」</td><td>总数 ÷ 个数；时间平均数注意闰年 366 天、季度个数、大小月</td></tr>
-                <tr><td className="nowrap">② 两个平均数之差</td><td>「平均…比上年高/低多少」</td><td>即比值差：基期分子 ÷ 现期分母 × (R₁−R₂)，<b>不可秒杀</b></td></tr>
-                <tr><td className="nowrap">③ 两个平均数之比</td><td>「A 的平均是 B 的平均的多少倍」</td><td>(A/B) ÷ (C/D) = AD/BC（两边除中间）</td></tr>
-                <tr><td className="nowrap">④ 平均数增长率</td><td>「平均…的增长率」</td><td>即比值增长率：(R₁−R₂) ÷ (1+R₂)</td></tr>
-                <tr><td className="nowrap">⑤ 基期平均数</td><td>「去年的平均…」</td><td>同比重：现期平均数 × (1+R分母) ÷ (1+R分子)</td></tr>
-                <tr><td className="nowrap">⑥ 平均数变化趋势</td><td>「平均…与上年相比上升/下降」</td><td>同比重趋势：只比分子 R₁ 与分母 R₂ 的大小</td></tr>
-                <tr><td className="nowrap">⑦ 混合平均数</td><td>「全国人均…」「全班平均分…」</td><td>整体平均必在两部分平均之间，且靠近量大的一侧（盐水思想）</td></tr>
+                <thead><tr><th className="nowrap">题型</th><th>问法</th><th>方法</th></tr></thead>
+                <tbody>
+                <tr><td data-label="题型" className="nowrap">① 求单个平均数</td><td data-label="问法">「平均每月…」「人均…」</td><td data-label="方法">总数 ÷ 个数；时间平均数注意闰年 366 天、季度个数、大小月</td></tr>
+                <tr><td data-label="题型" className="nowrap">② 两个平均数之差</td><td data-label="问法">「平均…比上年高/低多少」</td><td data-label="方法">即比值差：基期分子 ÷ 现期分母 × (R₁−R₂)，<b>不可秒杀</b></td></tr>
+                <tr><td data-label="题型" className="nowrap">③ 两个平均数之比</td><td data-label="问法">「A 的平均是 B 的平均的多少倍」</td><td data-label="方法">(A/B) ÷ (C/D) = AD/BC（两边除中间）</td></tr>
+                <tr><td data-label="题型" className="nowrap">④ 平均数增长率</td><td data-label="问法">「平均…的增长率」</td><td data-label="方法">即比值增长率：(R₁−R₂) ÷ (1+R₂)</td></tr>
+                <tr><td data-label="题型" className="nowrap">⑤ 基期平均数</td><td data-label="问法">「去年的平均…」</td><td data-label="方法">同比重：现期平均数 × (1+R分母) ÷ (1+R分子)</td></tr>
+                <tr><td data-label="题型" className="nowrap">⑥ 平均数变化趋势</td><td data-label="问法">「平均…与上年相比上升/下降」</td><td data-label="方法">同比重趋势：只比分子 R₁ 与分母 R₂ 的大小</td></tr>
+                <tr><td data-label="题型" className="nowrap">⑦ 混合平均数</td><td data-label="问法">「全国人均…」「全班平均分…」</td><td data-label="方法">整体平均必在两部分平均之间，且靠近量大的一侧（盐水思想）</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -117,12 +119,14 @@ export default function S12(): ReactElement {
             <h4>4. 倍数的 5 种题型</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">题型</th><th>公式</th><th>说明</th></tr>
-                <tr><td className="nowrap">现期倍数</td><td>A ÷ B</td><td>直接除</td></tr>
-                <tr><td className="nowrap">基期倍数</td><td>(A ÷ B) × (1+R₁) ÷ (1+R₂)</td><td>与基期比重同一套路：调转两个增速</td></tr>
-                <tr><td className="nowrap">两个比值的倍数</td><td>(A/B) ÷ (C/D) = AD / BC</td><td>两边除中间</td></tr>
-                <tr><td className="nowrap">比值倍数</td><td>1 + 比值增长率</td><td>由比值增长率转过来</td></tr>
-                <tr><td className="nowrap">间隔倍数</td><td>1 + 间隔增长率</td><td>由间隔增长率转过来</td></tr>
+                <thead><tr><th className="nowrap">题型</th><th>公式</th><th>说明</th></tr></thead>
+                <tbody>
+                <tr><td data-label="题型" className="nowrap">现期倍数</td><td data-label="公式">A ÷ B</td><td data-label="说明">直接除</td></tr>
+                <tr><td data-label="题型" className="nowrap">基期倍数</td><td data-label="公式">(A ÷ B) × (1+R₁) ÷ (1+R₂)</td><td data-label="说明">与基期比重同一套路：调转两个增速</td></tr>
+                <tr><td data-label="题型" className="nowrap">两个比值的倍数</td><td data-label="公式">(A/B) ÷ (C/D) = AD / BC</td><td data-label="说明">两边除中间</td></tr>
+                <tr><td data-label="题型" className="nowrap">比值倍数</td><td data-label="公式">1 + 比值增长率</td><td data-label="说明">由比值增长率转过来</td></tr>
+                <tr><td data-label="题型" className="nowrap">间隔倍数</td><td data-label="公式">1 + 间隔增长率</td><td data-label="说明">由间隔增长率转过来</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -163,11 +167,13 @@ export default function S12(): ReactElement {
             </Callout>
             <div className="tw">
               <DataTable>
-                <tr><th>问法</th><th>基期</th><th>算法</th></tr>
-                <tr><td>「十三五」（2016~2020）时期年均增长量</td><td><b>要推</b></td><td>(2020 年 − 2015 年) ÷ 5</td></tr>
-                <tr><td>「2016 年到 2020 年这五年」年均增长量</td><td><b>要推</b></td><td>(2020 年 − 2015 年) ÷ 5</td></tr>
-                <tr><td>图表有第一年（2015），问题从第二年（2016~2020）问起</td><td><b>要推</b></td><td>(2020 年 − 2015 年) ÷ 5</td></tr>
-                <tr><td>图表就是 2015~2020，问题也是 2015~2020 年均增长量</td><td>不推</td><td>(2020 年 − 2015 年) ÷ 5</td></tr>
+                <thead><tr><th>问法</th><th>基期</th><th>算法</th></tr></thead>
+                <tbody>
+                <tr><td data-label="问法">「十三五」（2016~2020）时期年均增长量</td><td data-label="基期"><b>要推</b></td><td data-label="算法">(2020 年 − 2015 年) ÷ 5</td></tr>
+                <tr><td data-label="问法">「2016 年到 2020 年这五年」年均增长量</td><td data-label="基期"><b>要推</b></td><td data-label="算法">(2020 年 − 2015 年) ÷ 5</td></tr>
+                <tr><td data-label="问法">图表有第一年（2015），问题从第二年（2016~2020）问起</td><td data-label="基期"><b>要推</b></td><td data-label="算法">(2020 年 − 2015 年) ÷ 5</td></tr>
+                <tr><td data-label="问法">图表就是 2015~2020，问题也是 2015~2020 年均增长量</td><td data-label="基期">不推</td><td data-label="算法">(2020 年 − 2015 年) ÷ 5</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="warn">
@@ -213,10 +219,12 @@ export default function S12(): ReactElement {
             <h4>8. 年均增长率 ② 倍数尺（格尺法：选项不同，打法不同）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>选项情况</th><th>打法</th></tr>
-                <tr><td>选项较松（5% / 10% / 15% / 20%）</td><td>直接代入验证：先算 (末期 ÷ 基期)，再拿选项去试</td></tr>
-                <tr><td>选项稍近（6.1% / 6.9%）</td><td><b>格尺法</b>：背好常用「倍数尺」，直接拿 (末期 ÷ 基期) 去比对</td></tr>
-                <tr><td>选项极其近（1.7% / 1.8%）</td><td>用近似式 末期÷基期 ≈ 1 + n·r 反推（反推出的 r 偏大，是<b>上限</b>）</td></tr>
+                <thead><tr><th>选项情况</th><th>打法</th></tr></thead>
+                <tbody>
+                <tr><td data-label="选项情况">选项较松（5% / 10% / 15% / 20%）</td><td data-label="打法">直接代入验证：先算 (末期 ÷ 基期)，再拿选项去试</td></tr>
+                <tr><td data-label="选项情况">选项稍近（6.1% / 6.9%）</td><td data-label="打法"><b>格尺法</b>：背好常用「倍数尺」，直接拿 (末期 ÷ 基期) 去比对</td></tr>
+                <tr><td data-label="选项情况">选项极其近（1.7% / 1.8%）</td><td data-label="打法">用近似式 末期÷基期 ≈ 1 + n·r 反推（反推出的 r 偏大，是<b>上限</b>）</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="formula">

@@ -40,12 +40,16 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>1. 教育学是什么：三个「起点」别混</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>问法</th><th>答案</th></tr>
-          <tr><td>教育学研究的<b>对象</b></td><td>教育现象 + 教育问题</td></tr>
-          <tr><td>教育学研究的<b>逻辑起点</b></td><td><b>教育问题</b></td></tr>
-          <tr><td>教育学的<b>主要任务</b></td><td>对教育问题给出超越习俗认识和传统理论认识的<b>新解释</b></td></tr>
-          <tr><td>教育的<b>最早独立形态</b></td><td><b>社会教育</b>（原始社会）→ 家庭教育 → 学校教育</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="问法">教育学研究的<b>对象</b></td><td data-label="答案">教育现象 + 教育问题</td></tr>
+          <tr><td data-label="问法">教育学研究的<b>逻辑起点</b></td><td data-label="答案"><b>教育问题</b></td></tr>
+          <tr><td data-label="问法">教育学的<b>主要任务</b></td><td data-label="答案">对教育问题给出超越习俗认识和传统理论认识的<b>新解释</b></td></tr>
+          <tr><td data-label="问法">教育的<b>最早独立形态</b></td><td data-label="答案"><b>社会教育</b>（原始社会）→ 家庭教育 → 学校教育</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn">「研究对象是教育现象」和「主要任务是揭示教育规律」都对，但问到<b>主要任务</b>时，标准答案是「提供新解释」（源自教育学的定义：研究教育现象和教育问题、揭示教育规律的科学）。真题里四个选项常把「教育规律 / 教育现象 / 教育事实 / 教育问题」摆在一起，正确项是<b>教育问题</b>。</Callout>
       </Block>
       <Example>
@@ -60,18 +64,22 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>2. 教育家谱系：一句话一个人</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>人物</th><th>一句定位</th></tr>
-          <tr><td>孔子</td><td>「有教无类」——朴素的教育平等，<b>不等于</b>「无差别对待」（不否认因材施教）</td></tr>
-          <tr><td>荀子</td><td>《劝学》「积土成山…」→ <b>循序渐进原则</b>；性恶论、外铄</td></tr>
-          <tr><td>夸美纽斯</td><td><b>教育学之父</b>；《大教学论》＝近代第一本教育学著作；<b>泛智教育</b>；系统论述班级授课制；直观性等教学原则</td></tr>
-          <tr><td>赫尔巴特</td><td><b>现代教育学之父</b>；《普通教育学》＝规范科学标志；传统三中心（教师、教材、课堂）</td></tr>
-          <tr><td>杜威</td><td>新三中心（儿童、经验、活动）；<b>教育无目的论</b>；「教育即生活」</td></tr>
-          <tr><td>卢梭</td><td><b>自然主义</b>；培养「自然人」；《爱弥儿》</td></tr>
-          <tr><td>洛克</td><td><b>白板说</b>（外铄论）+ <b>绅士教育</b>；《教育漫话》</td></tr>
-          <tr><td>陶行知</td><td>生活即教育、社会即学校、教学做合一；晓庄师范、山海工学团、<b>小先生制</b></td></tr>
-          <tr><td>苏霍姆林斯基</td><td>培养<b>全面和谐发展的人</b>；《给教师的一百条建议》；「活的教育学」</td></tr>
-          <tr><td>布鲁纳 / 布鲁姆</td><td>布鲁纳＝结构主义 + <b>发现学习</b>；布鲁姆＝<b>教育目标分类</b>（认知/情感/动作技能）</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="人物">孔子</td><td data-label="一句定位">「有教无类」——朴素的教育平等，<b>不等于</b>「无差别对待」（不否认因材施教）</td></tr>
+          <tr><td data-label="人物">荀子</td><td data-label="一句定位">《劝学》「积土成山…」→ <b>循序渐进原则</b>；性恶论、外铄</td></tr>
+          <tr><td data-label="人物">夸美纽斯</td><td data-label="一句定位"><b>教育学之父</b>；《大教学论》＝近代第一本教育学著作；<b>泛智教育</b>；系统论述班级授课制；直观性等教学原则</td></tr>
+          <tr><td data-label="人物">赫尔巴特</td><td data-label="一句定位"><b>现代教育学之父</b>；《普通教育学》＝规范科学标志；传统三中心（教师、教材、课堂）</td></tr>
+          <tr><td data-label="人物">杜威</td><td data-label="一句定位">新三中心（儿童、经验、活动）；<b>教育无目的论</b>；「教育即生活」</td></tr>
+          <tr><td data-label="人物">卢梭</td><td data-label="一句定位"><b>自然主义</b>；培养「自然人」；《爱弥儿》</td></tr>
+          <tr><td data-label="人物">洛克</td><td data-label="一句定位"><b>白板说</b>（外铄论）+ <b>绅士教育</b>；《教育漫话》</td></tr>
+          <tr><td data-label="人物">陶行知</td><td data-label="一句定位">生活即教育、社会即学校、教学做合一；晓庄师范、山海工学团、<b>小先生制</b></td></tr>
+          <tr><td data-label="人物">苏霍姆林斯基</td><td data-label="一句定位">培养<b>全面和谐发展的人</b>；《给教师的一百条建议》；「活的教育学」</td></tr>
+          <tr><td data-label="人物">布鲁纳 / 布鲁姆</td><td data-label="一句定位">布鲁纳＝结构主义 + <b>发现学习</b>；布鲁姆＝<b>教育目标分类</b>（认知/情感/动作技能）</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn"><b>名言陷阱：</b>「捧着一颗心来，不带半根草去」＝陶行知；「教是为了达到不需要教」＝叶圣陶；「一辈子做教师，一辈子学做教师」＝<b>于漪</b>（不是苏霍姆林斯基）；「教师是太阳底下最光辉的职业」＝夸美纽斯。</Callout>
       </Block>
       <Example>
@@ -86,12 +94,16 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>3. 教育目的：四大理论 + 三个层次</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>理论</th><th>核心主张</th><th>代表人物</th></tr>
-          <tr><td><b>社会本位论</b></td><td>从社会需要出发，培养合格公民，教育是国家事业</td><td>荀子、柏拉图、涂尔干、赫尔巴特、凯兴斯泰纳、孔德、纳托普</td></tr>
-          <tr><td><b>个人本位论</b></td><td>从个体本能需要出发，注重教育对个人的价值</td><td>卢梭、福禄贝尔、裴斯泰洛齐、罗杰斯、马斯洛</td></tr>
-          <tr><td><b>生活本位论</b></td><td>教育为未来生活做准备 / 教育即生活</td><td>斯宾塞</td></tr>
-          <tr><td><b>教育无目的论</b></td><td>教育本身就是目的，没有抽象的外部目的</td><td>杜威</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="理论"><b>社会本位论</b></td><td data-label="核心主张">从社会需要出发，培养合格公民，教育是国家事业</td><td data-label="代表人物">荀子、柏拉图、涂尔干、赫尔巴特、凯兴斯泰纳、孔德、纳托普</td></tr>
+          <tr><td data-label="理论"><b>个人本位论</b></td><td data-label="核心主张">从个体本能需要出发，注重教育对个人的价值</td><td data-label="代表人物">卢梭、福禄贝尔、裴斯泰洛齐、罗杰斯、马斯洛</td></tr>
+          <tr><td data-label="理论"><b>生活本位论</b></td><td data-label="核心主张">教育为未来生活做准备 / 教育即生活</td><td data-label="代表人物">斯宾塞</td></tr>
+          <tr><td data-label="理论"><b>教育无目的论</b></td><td data-label="核心主张">教育本身就是目的，没有抽象的外部目的</td><td data-label="代表人物">杜威</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>层次结构（<b>只有三层</b>）：<b>国家教育目的 → 学校培养目标 → 教师教学目标</b>。「学生的个人目标」<b>不属于</b>这三层。</li>
           <li>记忆：社会本位＝「<b>黑社会恐吓柏拉图</b>」（赫尔巴特、社会本位、凯兴斯泰纳、柏拉图）。</li>
@@ -110,13 +122,17 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>4. 个体发展：四条规律 + 四因素</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>规律</th><th>关键词</th><th>典型例子</th></tr>
-          <tr><td><b>顺序性</b></td><td>由低到高、由简到繁，<b>不可逆、不可躐等</b></td><td>先抓→再站→后走</td></tr>
-          <tr><td><b>阶段性</b></td><td>不同年龄不同特征，<b>不能一刀切</b></td><td>童年期 vs 少年期</td></tr>
-          <tr><td><b>不平衡性</b></td><td>同一方面不同速、不同方面不同步</td><td>身高突增期；<b>关键期</b></td></tr>
-          <tr><td><b>互补性</b></td><td>生理与生理、生理与心理互相补偿</td><td>盲人听觉灵敏</td></tr>
-          <tr><td><b>个别差异性</b></td><td>人与人不同 → 因材施教</td><td>「一把钥匙开一把锁」</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="规律"><b>顺序性</b></td><td data-label="关键词">由低到高、由简到繁，<b>不可逆、不可躐等</b></td><td data-label="典型例子">先抓→再站→后走</td></tr>
+          <tr><td data-label="规律"><b>阶段性</b></td><td data-label="关键词">不同年龄不同特征，<b>不能一刀切</b></td><td data-label="典型例子">童年期 vs 少年期</td></tr>
+          <tr><td data-label="规律"><b>不平衡性</b></td><td data-label="关键词">同一方面不同速、不同方面不同步</td><td data-label="典型例子">身高突增期；<b>关键期</b></td></tr>
+          <tr><td data-label="规律"><b>互补性</b></td><td data-label="关键词">生理与生理、生理与心理互相补偿</td><td data-label="典型例子">盲人听觉灵敏</td></tr>
+          <tr><td data-label="规律"><b>个别差异性</b></td><td data-label="关键词">人与人不同 → 因材施教</td><td data-label="典型例子">「一把钥匙开一把锁」</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>遗传</b>：提供<b>可能性</b>与物质前提；<b>环境</b>：提供现实条件；<b>学校教育</b>：起<b>主导</b>作用；<b>主观能动性</b>：起<b>决定</b>作用（内因）。</li>
           <li>看到「顺序」不要选「阶段性」：<b>顺序性强调的是「方向不可逆」，阶段性强调的是「年龄分期」</b>。</li>
@@ -134,12 +150,16 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>5. 学制演变：四个学制一张表</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>学制</th><th>时间</th><th>颁布者</th><th>蓝本</th><th>地位</th></tr>
-          <tr><td><b>壬寅学制</b></td><td>1902</td><td>清政府</td><td>日本</td><td><b>首次颁布，未实行</b></td></tr>
-          <tr><td><b>癸卯学制</b></td><td>1904</td><td>清政府</td><td>日本</td><td><b>首次实施</b>，新学制开端；「中学为体、西学为用」</td></tr>
-          <tr><td><b>壬子癸丑学制</b></td><td>1912–1913</td><td>南京临时政府</td><td>日本</td><td>第一个<b>资本主义性质</b>；首次规定<b>男女同校</b></td></tr>
-          <tr><td><b>壬戌学制</b></td><td>1922</td><td>北洋政府</td><td><b>美国</b></td><td><b>六三三</b>；沿用时间最长、影响最大</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="学制"><b>壬寅学制</b></td><td data-label="时间">1902</td><td data-label="颁布者">清政府</td><td data-label="蓝本">日本</td><td data-label="地位"><b>首次颁布，未实行</b></td></tr>
+          <tr><td data-label="学制"><b>癸卯学制</b></td><td data-label="时间">1904</td><td data-label="颁布者">清政府</td><td data-label="蓝本">日本</td><td data-label="地位"><b>首次实施</b>，新学制开端；「中学为体、西学为用」</td></tr>
+          <tr><td data-label="学制"><b>壬子癸丑学制</b></td><td data-label="时间">1912–1913</td><td data-label="颁布者">南京临时政府</td><td data-label="蓝本">日本</td><td data-label="地位">第一个<b>资本主义性质</b>；首次规定<b>男女同校</b></td></tr>
+          <tr><td data-label="学制"><b>壬戌学制</b></td><td data-label="时间">1922</td><td data-label="颁布者">北洋政府</td><td data-label="蓝本"><b>美国</b></td><td data-label="地位"><b>六三三</b>；沿用时间最长、影响最大</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>义务教育三特征</b>：<b>强制性</b>（国家强制力保证）、<b>免费性</b>（不收学费、杂费）、<b>普及性</b>（适龄儿童少年全覆盖）。问「不包含哪项」，常拿「选拔性」「营利性」来凑。</li>
           <li><b>学制三类型</b>：<b>双轨制</b>（西欧，如英国，贵族与平民两轨并行）、<b>单轨制</b>（美国，一套学制向上延伸）、<b>分支型学制</b>（苏联与中国，先共同基础再分职业教育与普通教育）。</li>
@@ -176,13 +196,17 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>7. 教学：原则、方法、组织形式、评价</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>组别</th><th>内容</th></tr>
-          <tr><td><b>八大原则</b></td><td>直观性、启发性、循序渐进、巩固性、因材施教、理论联系实际、量力性、科学性与思想性统一</td></tr>
-          <tr><td><b>讲授法四式</b></td><td><b>讲述</b>（讲事实情境）、<b>讲解</b>（讲原理逻辑）、<b>讲读</b>（讲读结合）、<b>讲演</b>（系统深入）</td></tr>
-          <tr><td><b>演示法 vs 实验法</b></td><td>演示法＝<b>教师做、学生看</b>；实验法＝<b>学生亲手做</b>、教师指导</td></tr>
-          <tr><td><b>实习作业法 vs 实践探究法</b></td><td>实习作业法＝<b>已知结果去应用</b>（学过面积去量教室）；实践探究法＝<b>结果未知去探索</b></td></tr>
-          <tr><td><b>组织形式</b></td><td>班级授课制（夸美纽斯系统论述）为基本形式；另有分组教学、<b>特朗普制</b>（灵活的课程表）</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="组别"><b>八大原则</b></td><td data-label="内容">直观性、启发性、循序渐进、巩固性、因材施教、理论联系实际、量力性、科学性与思想性统一</td></tr>
+          <tr><td data-label="组别"><b>讲授法四式</b></td><td data-label="内容"><b>讲述</b>（讲事实情境）、<b>讲解</b>（讲原理逻辑）、<b>讲读</b>（讲读结合）、<b>讲演</b>（系统深入）</td></tr>
+          <tr><td data-label="组别"><b>演示法 vs 实验法</b></td><td data-label="内容">演示法＝<b>教师做、学生看</b>；实验法＝<b>学生亲手做</b>、教师指导</td></tr>
+          <tr><td data-label="组别"><b>实习作业法 vs 实践探究法</b></td><td data-label="内容">实习作业法＝<b>已知结果去应用</b>（学过面积去量教室）；实践探究法＝<b>结果未知去探索</b></td></tr>
+          <tr><td data-label="组别"><b>组织形式</b></td><td data-label="内容">班级授课制（夸美纽斯系统论述）为基本形式；另有分组教学、<b>特朗普制</b>（灵活的课程表）</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn"><b>「天宫课堂」这类题的坑：</b>宇航员讲原理＝讲解法，宇航员操作实验给学生看＝演示法。<b>只要学生没动手，就不是实验法</b>。</Callout>
       </Block>
       <Example>
@@ -197,17 +221,25 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>8. 教学评价：三个时间点 + 三种参照</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>按时间</th><th>什么时候</th><th>目的</th></tr>
-          <tr><td><b>诊断性评价</b></td><td>教学<b>之前</b></td><td>摸清基础与准备情况，安排教学</td></tr>
-          <tr><td><b>形成性评价</b></td><td>教学<b>过程中</b></td><td>过程性评价，提供反馈、及时调整</td></tr>
-          <tr><td><b>终结性评价</b></td><td>教学<b>之后</b></td><td>评定学习成果，判断是否达标</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="按时间"><b>诊断性评价</b></td><td data-label="什么时候">教学<b>之前</b></td><td data-label="目的">摸清基础与准备情况，安排教学</td></tr>
+          <tr><td data-label="按时间"><b>形成性评价</b></td><td data-label="什么时候">教学<b>过程中</b></td><td data-label="目的">过程性评价，提供反馈、及时调整</td></tr>
+          <tr><td data-label="按时间"><b>终结性评价</b></td><td data-label="什么时候">教学<b>之后</b></td><td data-label="目的">评定学习成果，判断是否达标</td></tr>
+        
+        </tbody></DataTable>
         <DataTable>
+          <thead>
           <tr><th>按参照</th><th>怎么比</th></tr>
-          <tr><td>相对性评价（常模参照）</td><td>和别人比，<b>区分优良中差</b></td></tr>
-          <tr><td>绝对性评价（标准参照）</td><td>和<b>既定标准</b>比，看是否达标</td></tr>
-          <tr><td>个体内差异评价</td><td>和自己比（过去 vs 现在）</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="按参照">相对性评价（常模参照）</td><td data-label="怎么比">和别人比，<b>区分优良中差</b></td></tr>
+          <tr><td data-label="按参照">绝对性评价（标准参照）</td><td data-label="怎么比">和<b>既定标准</b>比，看是否达标</td></tr>
+          <tr><td data-label="按参照">个体内差异评价</td><td data-label="怎么比">和自己比（过去 vs 现在）</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="tip">档案袋评价属于<b>过程性（形成性）评价</b>，不是终结性；「区分水平」的是<b>相对性评价</b>，不是终结性评价的主要目的。</Callout>
       </Block>
       <Example>
@@ -243,12 +275,16 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>10. 班主任与班级管理：四种模式 + 两个「最」</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>模式</th><th>关键词</th><th>提出者</th></tr>
-          <tr><td>常规管理</td><td>靠规章制度管日常</td><td>—</td></tr>
-          <tr><td><b>平行管理</b></td><td>通过集体影响个人，又通过个人影响集体</td><td><b>马卡连柯</b></td></tr>
-          <tr><td><b>民主管理</b></td><td>人人参与，<b>班干部轮换制</b></td><td>—</td></tr>
-          <tr><td><b>目标管理</b></td><td>师生共同定目标、层层分解</td><td><b>德鲁克</b></td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="模式">常规管理</td><td data-label="关键词">靠规章制度管日常</td><td data-label="提出者">—</td></tr>
+          <tr><td data-label="模式"><b>平行管理</b></td><td data-label="关键词">通过集体影响个人，又通过个人影响集体</td><td data-label="提出者"><b>马卡连柯</b></td></tr>
+          <tr><td data-label="模式"><b>民主管理</b></td><td data-label="关键词">人人参与，<b>班干部轮换制</b></td><td data-label="提出者">—</td></tr>
+          <tr><td data-label="模式"><b>目标管理</b></td><td data-label="关键词">师生共同定目标、层层分解</td><td data-label="提出者"><b>德鲁克</b></td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>班主任<b>首要任务（也是中心工作）</b>：<b>组织建立良好的班集体</b>；<b>前提和基础</b>：了解和研究学生。</li>
           <li><b>班级管理原则</b>：考得最多的是<b>主体原则</b>——「班干部能做的老师不做，学生能做的班干部不做」，即放手让学生自我管理；另有三条：激励原则、科学原则、公平原则。</li>
@@ -289,12 +325,16 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>12. 教学过程与上好一节课：四条规律 + 六条标准</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>教学过程四条规律</th><th>一句话</th></tr>
-          <tr><td>间接经验与直接经验<b>相结合</b></td><td>以学书本知识为主，但要建立在直接经验基础上</td></tr>
-          <tr><td>掌握知识与发展能力<b>相统一</b></td><td>知识是能力的基础，但「高分低能」说明二者不必然同步</td></tr>
-          <tr><td>教师主导与学生主体<b>相统一</b></td><td>教师主导≠教师包办，学生主体≠放任自学</td></tr>
-          <tr><td>传授知识与思想教育<b>相统一</b></td><td>即「教学的教育性」——教书永远在育人</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="教学过程四条规律">间接经验与直接经验<b>相结合</b></td><td data-label="一句话">以学书本知识为主，但要建立在直接经验基础上</td></tr>
+          <tr><td data-label="教学过程四条规律">掌握知识与发展能力<b>相统一</b></td><td data-label="一句话">知识是能力的基础，但「高分低能」说明二者不必然同步</td></tr>
+          <tr><td data-label="教学过程四条规律">教师主导与学生主体<b>相统一</b></td><td data-label="一句话">教师主导≠教师包办，学生主体≠放任自学</td></tr>
+          <tr><td data-label="教学过程四条规律">传授知识与思想教育<b>相统一</b></td><td data-label="一句话">即「教学的教育性」——教书永远在育人</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>备课「三备三写」</b>：备<b>教材</b>、备<b>学生</b>、备<b>教法</b>；写学期计划、单元计划、课时计划。<b>备好课是上好课的先决条件</b>。</li>
           <li><b>上好课六条标准</b>：目标明确、内容正确、方法得当、<b>组织严密</b>、表达清晰、气氛热烈。</li>
@@ -354,27 +394,39 @@ export default function Cd8(): ReactElement {
       <Block>
         <BlockTitle>15. 课程理论、教学模式与德育模式</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>课程理论三流派</th><th>代表人物</th><th>主张</th></tr>
-          <tr><td><b>学科中心</b></td><td>布鲁纳（结构主义）、巴格莱（要素主义）、赫钦斯（永恒主义）</td><td>以<b>学科知识结构</b>为中心，主张<b>发现学习</b></td></tr>
-          <tr><td><b>学生中心</b></td><td>杜威</td><td>以<b>儿童经验</b>为中心，「从做中学」</td></tr>
-          <tr><td><b>社会中心</b></td><td>布拉梅尔德（改造主义）</td><td>以<b>社会问题</b>为中心，教育要改造社会</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="课程理论三流派"><b>学科中心</b></td><td data-label="代表人物">布鲁纳（结构主义）、巴格莱（要素主义）、赫钦斯（永恒主义）</td><td data-label="主张">以<b>学科知识结构</b>为中心，主张<b>发现学习</b></td></tr>
+          <tr><td data-label="课程理论三流派"><b>学生中心</b></td><td data-label="代表人物">杜威</td><td data-label="主张">以<b>儿童经验</b>为中心，「从做中学」</td></tr>
+          <tr><td data-label="课程理论三流派"><b>社会中心</b></td><td data-label="代表人物">布拉梅尔德（改造主义）</td><td data-label="主张">以<b>社会问题</b>为中心，教育要改造社会</td></tr>
+        
+        </tbody></DataTable>
         <DataTable>
+          <thead>
           <tr><th>教学模式</th><th>代表人物</th><th>一句话</th></tr>
-          <tr><td>传递—接受</td><td>赫尔巴特（四段/五段教学法）</td><td>明了一联想一系统一方法</td></tr>
-          <tr><td>问题—探究</td><td>杜威（五步思维法）</td><td>情境—问题—假设—推理—验证</td></tr>
-          <tr><td><b>掌握学习</b></td><td><b>布鲁姆</b></td><td>给足时间 + 及时反馈，<b>绝大多数学生都能掌握</b></td></tr>
-          <tr><td><b>程序教学</b></td><td><b>斯金纳</b></td><td>小步子、积极反应、<b>及时强化</b>、自定步调</td></tr>
-          <tr><td><b>非指导性教学</b></td><td><b>罗杰斯</b></td><td>以学生为中心，教师是<b>促进者</b></td></tr>
-          <tr><td>范例教学</td><td>瓦根舍因</td><td>用<b>典型范例</b>带动整体理解</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="教学模式">传递—接受</td><td data-label="代表人物">赫尔巴特（四段/五段教学法）</td><td data-label="一句话">明了一联想一系统一方法</td></tr>
+          <tr><td data-label="教学模式">问题—探究</td><td data-label="代表人物">杜威（五步思维法）</td><td data-label="一句话">情境—问题—假设—推理—验证</td></tr>
+          <tr><td data-label="教学模式"><b>掌握学习</b></td><td data-label="代表人物"><b>布鲁姆</b></td><td data-label="一句话">给足时间 + 及时反馈，<b>绝大多数学生都能掌握</b></td></tr>
+          <tr><td data-label="教学模式"><b>程序教学</b></td><td data-label="代表人物"><b>斯金纳</b></td><td data-label="一句话">小步子、积极反应、<b>及时强化</b>、自定步调</td></tr>
+          <tr><td data-label="教学模式"><b>非指导性教学</b></td><td data-label="代表人物"><b>罗杰斯</b></td><td data-label="一句话">以学生为中心，教师是<b>促进者</b></td></tr>
+          <tr><td data-label="教学模式">范例教学</td><td data-label="代表人物">瓦根舍因</td><td data-label="一句话">用<b>典型范例</b>带动整体理解</td></tr>
+        
+        </tbody></DataTable>
         <DataTable>
+          <thead>
           <tr><th>德育模式</th><th>代表人物</th><th>核心</th></tr>
-          <tr><td><b>认知模式</b></td><td>皮亚杰、<b>科尔伯格</b></td><td>道德发展靠<b>道德认知</b>与道德判断能力的提升</td></tr>
-          <tr><td><b>体谅模式</b></td><td>麦克菲尔</td><td>重在培养<b>道德情感</b>与共情，「学会关心」</td></tr>
-          <tr><td><b>社会模仿模式</b></td><td><b>班杜拉</b></td><td>通过<b>观察榜样</b>习得道德行为</td></tr>
-          <tr><td><b>价值澄清模式</b></td><td>拉斯、哈明</td><td>教学生自己<b>澄清并选择</b>价值观，不灌输</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="德育模式"><b>认知模式</b></td><td data-label="代表人物">皮亚杰、<b>科尔伯格</b></td><td data-label="核心">道德发展靠<b>道德认知</b>与道德判断能力的提升</td></tr>
+          <tr><td data-label="德育模式"><b>体谅模式</b></td><td data-label="代表人物">麦克菲尔</td><td data-label="核心">重在培养<b>道德情感</b>与共情，「学会关心」</td></tr>
+          <tr><td data-label="德育模式"><b>社会模仿模式</b></td><td data-label="代表人物"><b>班杜拉</b></td><td data-label="核心">通过<b>观察榜样</b>习得道德行为</td></tr>
+          <tr><td data-label="德育模式"><b>价值澄清模式</b></td><td data-label="代表人物">拉斯、哈明</td><td data-label="核心">教学生自己<b>澄清并选择</b>价值观，不灌输</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn"><b>三个人三句话，别记串：</b>布鲁姆＝<b>掌握学习</b>＋教学目标分类；斯金纳＝<b>程序教学</b>＋强化；罗杰斯＝<b>非指导性教学</b>＋来访者中心。</Callout>
       </Block>
       <Example>

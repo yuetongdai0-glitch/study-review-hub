@@ -17,10 +17,12 @@ export default function S45(): ReactElement {
               <BlockTitle>1. 不以为然 / 不以为意 / 不以为奇</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不以为然＝<b>不认为对</b>（针对观点）；不以为意＝<b>不放在心上</b>（针对事情的重要性）；不以为奇＝<b>不觉得奇怪</b>（针对现象的稀奇度）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不以为然</td><td>不认为是对的，含轻视</td><td>针对「观点、建议」</td></tr>
-                <tr><td>不以为意</td><td>不把它放在心上，不重视</td><td>针对「风险、提醒」</td></tr>
-                <tr><td>不以为奇</td><td>不觉得奇怪，见惯了</td><td>针对「怪现象」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不以为然</td><td data-label="核心侧重">不认为是对的，含轻视</td><td data-label="典型搭配">针对「观点、建议」</td></tr>
+                <tr><td data-label="词语">不以为意</td><td data-label="核心侧重">不把它放在心上，不重视</td><td data-label="典型搭配">针对「风险、提醒」</td></tr>
+                <tr><td data-label="词语">不以为奇</td><td data-label="核心侧重">不觉得奇怪，见惯了</td><td data-label="典型搭配">针对「怪现象」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不以为然</b>　他对「加班就是敬业」的说法<b>不以为然</b>。</div>
@@ -41,10 +43,12 @@ export default function S45(): ReactElement {
               <BlockTitle>2. 不厌其烦 / 不胜其烦 / 乐此不疲</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不厌其烦＝<b>不嫌麻烦</b>（褒，主语是做事的人）；不胜其烦＝<b>烦得受不了</b>（贬，主语是被烦的人）；乐此不疲＝<b>乐在其中不知疲倦</b>（褒，强调兴趣）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不厌其烦</td><td>不嫌烦琐，耐心地做</td><td>多作状语，褒</td></tr>
-                <tr><td>不胜其烦</td><td>烦琐得使人受不了</td><td>多作谓语，贬</td></tr>
-                <tr><td>乐此不疲</td><td>乐于做某事而不觉疲倦</td><td>强调兴趣驱动</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不厌其烦</td><td data-label="核心侧重">不嫌烦琐，耐心地做</td><td data-label="典型搭配">多作状语，褒</td></tr>
+                <tr><td data-label="词语">不胜其烦</td><td data-label="核心侧重">烦琐得使人受不了</td><td data-label="典型搭配">多作谓语，贬</td></tr>
+                <tr><td data-label="词语">乐此不疲</td><td data-label="核心侧重">乐于做某事而不觉疲倦</td><td data-label="典型搭配">强调兴趣驱动</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不厌其烦</b>　她<b>不厌其烦</b>地一遍遍教老人用手机。</div>
@@ -65,10 +69,12 @@ export default function S45(): ReactElement {
               <BlockTitle>3. 从而 / 进而 / 因而</BlockTitle>
               <div className="diff"><b>一句话区别：</b>从而＝<b>因此（引出结果）</b>；进而＝<b>进一步（在前一步基础上再往前）</b>；因而＝<b>因为这样所以（纯因果）</b>。「进而」必须<b>有两步动作</b>，「从而 / 因而」只需一个结果。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>从而</td><td>上文是条件/手段，下文是结果</td><td>常与「通过……」「以……」呼应</td></tr>
-                <tr><td>进而</td><td>在前一动作基础上更进一步</td><td>前后必须是两个递进的动作</td></tr>
-                <tr><td>因而</td><td>纯因果，相当于「因此」</td><td>可单独用于句首</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">从而</td><td data-label="核心侧重">上文是条件/手段，下文是结果</td><td data-label="典型搭配">常与「通过……」「以……」呼应</td></tr>
+                <tr><td data-label="词语">进而</td><td data-label="核心侧重">在前一动作基础上更进一步</td><td data-label="典型搭配">前后必须是两个递进的动作</td></tr>
+                <tr><td data-label="词语">因而</td><td data-label="核心侧重">纯因果，相当于「因此」</td><td data-label="典型搭配">可单独用于句首</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>从而</b>　通过技能培训，<b>从而</b>提高了就业率。</div>
@@ -89,10 +95,12 @@ export default function S45(): ReactElement {
               <BlockTitle>4. 不只 / 不止 / 不但</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不只＝<b>不仅是（范围）</b>；不止＝<b>不止这个数目（数量）</b>；不但＝<b>不仅（常与「而且」搭配）</b>。「不止」后面<b>必须能数出数量</b>，「不只 / 不但」后面接的是<b>性质或范围</b>。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不只</td><td>不仅是（可接名词、短语）</td><td>不只一个原因 / 不只学生</td></tr>
-                <tr><td>不止</td><td>数目超过（后接数量词）</td><td>不止三次 / 不止百人</td></tr>
-                <tr><td>不但</td><td>不仅（多与「而且、还」呼应）</td><td>不但快，而且稳</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不只</td><td data-label="核心侧重">不仅是（可接名词、短语）</td><td data-label="典型搭配">不只一个原因 / 不只学生</td></tr>
+                <tr><td data-label="词语">不止</td><td data-label="核心侧重">数目超过（后接数量词）</td><td data-label="典型搭配">不止三次 / 不止百人</td></tr>
+                <tr><td data-label="词语">不但</td><td data-label="核心侧重">不仅（多与「而且、还」呼应）</td><td data-label="典型搭配">不但快，而且稳</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不只</b>　问题<b>不只</b>出在设备上，人也有责任。</div>

@@ -15,8 +15,8 @@ export default function S3(): ReactElement {
             </div>
       
             <h4>1. 必背分数表（必须条件反射）</h4>
-            <div className="tw">
-              <DataTable>
+            <div className="tbl-scroll-x">
+              <DataTable className="tbl-matrix">
                 <tr><th className="nowrap">50%</th><th className="nowrap">33.3%</th><th className="nowrap">25%</th><th className="nowrap">20%</th><th className="nowrap">16.7%</th><th className="nowrap">14.3%</th></tr>
                 <tr><td className="nowrap">1/2</td><td className="nowrap">1/3</td><td className="nowrap">1/4</td><td className="nowrap">1/5</td><td className="nowrap">1/6</td><td className="nowrap">1/7</td></tr>
                 <tr><th className="nowrap">28.6%</th><th className="nowrap">42.9%</th><th className="nowrap">12.5%</th><th className="nowrap">11.1%</th><th className="nowrap">9.1%</th><th className="nowrap">8.3%</th></tr>
@@ -40,8 +40,8 @@ export default function S3(): ReactElement {
             </Example>
       
             <h4>2. 应知分数表（1/11 ~ 1/15）</h4>
-            <div className="tw">
-              <DataTable>
+            <div className="tbl-scroll-x">
+              <DataTable className="tbl-matrix">
                 <tr><th className="nowrap">分数</th><td className="nowrap">1/11</td><td className="nowrap">1/12</td><td className="nowrap">1/13</td><td className="nowrap">1/14</td><td className="nowrap">1/15</td><td className="nowrap">1/16</td><td className="nowrap">1/20</td></tr>
                 <tr><th className="nowrap">百分数</th><td className="nowrap">9.1%</td><td className="nowrap">8.3%</td><td className="nowrap">7.7%</td><td className="nowrap">7.1%</td><td className="nowrap">6.7%</td><td className="nowrap">6.3%</td><td className="nowrap">5.0%</td></tr>
               </DataTable>
@@ -69,17 +69,19 @@ export default function S3(): ReactElement {
             </SubPoint>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">百化分</th><th className="nowrap">适用范围</th><th className="nowrap">X′</th><th className="nowrap">R修</th></tr>
-                <tr><td className="nowrap">11.1%</td><td className="nowrap">10%～11.8%</td><td className="nowrap">B/10</td><td className="nowrap">R差×8</td></tr>
-                <tr><td className="nowrap">12.5%</td><td className="nowrap">11.8%～13.4%</td><td className="nowrap">B/9</td><td className="nowrap">R差×7</td></tr>
-                <tr><td className="nowrap">14.3%</td><td className="nowrap">13.4%～15.5%</td><td className="nowrap">B/8</td><td className="nowrap">R差×6</td></tr>
-                <tr><td className="nowrap">16.7%</td><td className="nowrap">15.5%～18.5%</td><td className="nowrap">B/7</td><td className="nowrap">R差×5</td></tr>
-                <tr><td className="nowrap">20%</td><td className="nowrap">18.5%～22.5%</td><td className="nowrap">B/6</td><td className="nowrap">R差×4</td></tr>
-                <tr><td className="nowrap">25%</td><td className="nowrap">22.5%～30%</td><td className="nowrap">B/5</td><td className="nowrap">R差×3</td></tr>
-                <tr><td className="nowrap">33.3%</td><td className="nowrap">30%～40%</td><td className="nowrap">B/4</td><td className="nowrap">R差×2.2</td></tr>
-                <tr><td className="nowrap">50%</td><td className="nowrap">40%～60%</td><td className="nowrap">B/3</td><td className="nowrap">R差×1.3</td></tr>
-                <tr><td className="nowrap">66.7%</td><td className="nowrap">60%～80%</td><td className="nowrap">B×0.4</td><td className="nowrap">R差×0.9</td></tr>
-                <tr><td className="nowrap">100%</td><td className="nowrap">80%～120%</td><td className="nowrap">B/2</td><td className="nowrap">R差×0.5</td></tr>
+                <thead><tr><th className="nowrap">百化分</th><th className="nowrap">适用范围</th><th className="nowrap">X′</th><th className="nowrap">R修</th></tr></thead>
+                <tbody>
+                <tr><td data-label="百化分" className="nowrap">11.1%</td><td data-label="适用范围" className="nowrap">10%～11.8%</td><td data-label="X′" className="nowrap">B/10</td><td data-label="R修" className="nowrap">R差×8</td></tr>
+                <tr><td data-label="百化分" className="nowrap">12.5%</td><td data-label="适用范围" className="nowrap">11.8%～13.4%</td><td data-label="X′" className="nowrap">B/9</td><td data-label="R修" className="nowrap">R差×7</td></tr>
+                <tr><td data-label="百化分" className="nowrap">14.3%</td><td data-label="适用范围" className="nowrap">13.4%～15.5%</td><td data-label="X′" className="nowrap">B/8</td><td data-label="R修" className="nowrap">R差×6</td></tr>
+                <tr><td data-label="百化分" className="nowrap">16.7%</td><td data-label="适用范围" className="nowrap">15.5%～18.5%</td><td data-label="X′" className="nowrap">B/7</td><td data-label="R修" className="nowrap">R差×5</td></tr>
+                <tr><td data-label="百化分" className="nowrap">20%</td><td data-label="适用范围" className="nowrap">18.5%～22.5%</td><td data-label="X′" className="nowrap">B/6</td><td data-label="R修" className="nowrap">R差×4</td></tr>
+                <tr><td data-label="百化分" className="nowrap">25%</td><td data-label="适用范围" className="nowrap">22.5%～30%</td><td data-label="X′" className="nowrap">B/5</td><td data-label="R修" className="nowrap">R差×3</td></tr>
+                <tr><td data-label="百化分" className="nowrap">33.3%</td><td data-label="适用范围" className="nowrap">30%～40%</td><td data-label="X′" className="nowrap">B/4</td><td data-label="R修" className="nowrap">R差×2.2</td></tr>
+                <tr><td data-label="百化分" className="nowrap">50%</td><td data-label="适用范围" className="nowrap">40%～60%</td><td data-label="X′" className="nowrap">B/3</td><td data-label="R修" className="nowrap">R差×1.3</td></tr>
+                <tr><td data-label="百化分" className="nowrap">66.7%</td><td data-label="适用范围" className="nowrap">60%～80%</td><td data-label="X′" className="nowrap">B×0.4</td><td data-label="R修" className="nowrap">R差×0.9</td></tr>
+                <tr><td data-label="百化分" className="nowrap">100%</td><td data-label="适用范围" className="nowrap">80%～120%</td><td data-label="X′" className="nowrap">B/2</td><td data-label="R修" className="nowrap">R差×0.5</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="warn">

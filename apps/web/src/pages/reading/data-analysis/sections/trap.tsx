@@ -76,13 +76,15 @@ export default function S15(): ReactElement {
             <h4>3. 时间陷阱</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">陷阱</th><th>说明</th></tr>
-                <tr><td className="nowrap">时间不匹配</td><td>材料是「1-3 月」，选项问「全年」→ 直接排除</td></tr>
-                <tr><td className="nowrap">隔年 vs 当年</td><td>问「2019 年比 2017 年」是隔年，要用间隔增长率</td></tr>
-                <tr><td className="nowrap">同比 vs 环比</td><td>同比与去年同期比，环比与上一期比</td></tr>
-                <tr><td className="nowrap">累计 vs 当期</td><td>「累计」含之前月份，「当期」只是本月</td></tr>
-                <tr><td className="nowrap">年均增长 n 值</td><td>2018→2023，n = 5（年份差）；「十三五」基期往前推一年</td></tr>
-                <tr><td className="nowrap">时间平均数</td><td>注意闰年 366 天、季度个数、大小月</td></tr>
+                <thead><tr><th className="nowrap">陷阱</th><th>说明</th></tr></thead>
+                <tbody>
+                <tr><td data-label="陷阱" className="nowrap">时间不匹配</td><td data-label="说明">材料是「1-3 月」，选项问「全年」→ 直接排除</td></tr>
+                <tr><td data-label="陷阱" className="nowrap">隔年 vs 当年</td><td data-label="说明">问「2019 年比 2017 年」是隔年，要用间隔增长率</td></tr>
+                <tr><td data-label="陷阱" className="nowrap">同比 vs 环比</td><td data-label="说明">同比与去年同期比，环比与上一期比</td></tr>
+                <tr><td data-label="陷阱" className="nowrap">累计 vs 当期</td><td data-label="说明">「累计」含之前月份，「当期」只是本月</td></tr>
+                <tr><td data-label="陷阱" className="nowrap">年均增长 n 值</td><td data-label="说明">2018→2023，n = 5（年份差）；「十三五」基期往前推一年</td></tr>
+                <tr><td data-label="陷阱" className="nowrap">时间平均数</td><td data-label="说明">注意闰年 366 天、季度个数、大小月</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

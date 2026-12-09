@@ -18,10 +18,12 @@ export default function S37(): ReactElement {
               <BlockTitle>1. 潜移默化 / 耳濡目染 / 耳闻目睹</BlockTitle>
               <div className="diff"><b>一句话区别：</b>潜移默化＝<b>变了</b>（性格思想无形中改变，重结果）；耳濡目染＝<b>染上了</b>（长期用眼看耳听，技能风气上身，重过程）；耳闻目睹＝<b>知道了</b>（只是听见看见，不一定受影响）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>潜移默化</td><td>无形、缓慢的影响 → <b>结果变了</b></td><td>潜移默化地影响 / 熏陶 / 塑造</td></tr>
-                <tr><td>耳濡目染</td><td>长期用耳听、用眼看 → <b>染上了</b></td><td>从小耳濡目染 / 耳濡目染，深受影响</td></tr>
-                <tr><td>耳闻目睹</td><td>只是听到、看到 → <b>知情</b></td><td>耳闻目睹了这一切 / 亲历亲见</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">潜移默化</td><td data-label="核心侧重">无形、缓慢的影响 → <b>结果变了</b></td><td data-label="典型搭配">潜移默化地影响 / 熏陶 / 塑造</td></tr>
+                <tr><td data-label="词语">耳濡目染</td><td data-label="核心侧重">长期用耳听、用眼看 → <b>染上了</b></td><td data-label="典型搭配">从小耳濡目染 / 耳濡目染，深受影响</td></tr>
+                <tr><td data-label="词语">耳闻目睹</td><td data-label="核心侧重">只是听到、看到 → <b>知情</b></td><td data-label="典型搭配">耳闻目睹了这一切 / 亲历亲见</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>潜移默化</b>　家风不是写在纸上的规矩，而是在一日三餐里<em>潜移默化</em>地塑造着孩子。</div>
@@ -42,11 +44,13 @@ export default function S37(): ReactElement {
               <BlockTitle>2. 人云亦云 / 随波逐流 / 亦步亦趋 / 拾人牙慧</BlockTitle>
               <div className="diff"><b>一句话区别：</b>人云亦云＝<b>别人怎么说我就怎么说</b>（没主见，针对「话」）；随波逐流＝<b>大家怎么做我就怎么做</b>（没立场，针对「潮流」）；亦步亦趋＝<b>别人怎么做我就照着做</b>（处处模仿，针对「做法」）；拾人牙慧＝<b>把别人的话当自己的话</b>（抄袭，针对「言论」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>人云亦云</td><td>没主见，跟着别人<b>说</b></td><td>人云亦云，毫无己见</td></tr>
-                <tr><td>随波逐流</td><td>没立场，跟着<b>潮流走</b></td><td>随波逐流，随大流</td></tr>
-                <tr><td>亦步亦趋</td><td>处处<b>模仿、追随</b></td><td>亦步亦趋地模仿 / 跟在后面亦步亦趋</td></tr>
-                <tr><td>拾人牙慧</td><td>把别人现成的言论<b>当自己的</b></td><td>拾人牙慧，了无新意</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">人云亦云</td><td data-label="核心侧重">没主见，跟着别人<b>说</b></td><td data-label="典型搭配">人云亦云，毫无己见</td></tr>
+                <tr><td data-label="词语">随波逐流</td><td data-label="核心侧重">没立场，跟着<b>潮流走</b></td><td data-label="典型搭配">随波逐流，随大流</td></tr>
+                <tr><td data-label="词语">亦步亦趋</td><td data-label="核心侧重">处处<b>模仿、追随</b></td><td data-label="典型搭配">亦步亦趋地模仿 / 跟在后面亦步亦趋</td></tr>
+                <tr><td data-label="词语">拾人牙慧</td><td data-label="核心侧重">把别人现成的言论<b>当自己的</b></td><td data-label="典型搭配">拾人牙慧，了无新意</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>人云亦云</b>　会上没人提反对意见，大多是怕出错而<em>人云亦云</em>。</div>
@@ -68,11 +72,13 @@ export default function S37(): ReactElement {
               <BlockTitle>3. 浮光掠影 / 走马观花 / 蜻蜓点水 / 浅尝辄止</BlockTitle>
               <div className="diff"><b>一句话区别：</b>浮光掠影＝<b>印象浅</b>（重结果，常作定语）；走马观花＝<b>看得快</b>（重过程，常作状语）；蜻蜓点水＝<b>只碰一下</b>（重程度，多指工作作风）；浅尝辄止＝<b>主动停下</b>（重态度，多指学习研究）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>浮光掠影</td><td>印象不深（结果）</td><td>浮光掠影的印象 / 只留下浮光掠影</td></tr>
-                <tr><td>走马观花</td><td>粗略地看（过程快）</td><td>走马观花地看 / 难免走马观花</td></tr>
-                <tr><td>蜻蜓点水</td><td>接触一下即止（不深入）</td><td>蜻蜓点水式的调研 / 帮扶蜻蜓点水</td></tr>
-                <tr><td>浅尝辄止</td><td>尝试一下就放弃（主动）</td><td>浅尝辄止，不肯深入</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">浮光掠影</td><td data-label="核心侧重">印象不深（结果）</td><td data-label="典型搭配">浮光掠影的印象 / 只留下浮光掠影</td></tr>
+                <tr><td data-label="词语">走马观花</td><td data-label="核心侧重">粗略地看（过程快）</td><td data-label="典型搭配">走马观花地看 / 难免走马观花</td></tr>
+                <tr><td data-label="词语">蜻蜓点水</td><td data-label="核心侧重">接触一下即止（不深入）</td><td data-label="典型搭配">蜻蜓点水式的调研 / 帮扶蜻蜓点水</td></tr>
+                <tr><td data-label="词语">浅尝辄止</td><td data-label="核心侧重">尝试一下就放弃（主动）</td><td data-label="典型搭配">浅尝辄止，不肯深入</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>浮光掠影</b>　走马观花式的调研，只能留下<em>浮光掠影</em>的印象。</div>
@@ -94,10 +100,12 @@ export default function S37(): ReactElement {
               <BlockTitle>4. 眼花缭乱 / 扑朔迷离 / 目不暇接</BlockTitle>
               <div className="diff"><b>一句话区别：</b>眼花缭乱＝<b>看乱了</b>（主观感受，对象多而杂）；扑朔迷离＝<b>看不清真相</b>（客观复杂，多指案情、局势）；目不暇接＝<b>来不及看</b>（客观太多太快，来不及，含赞叹）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>眼花缭乱</td><td>看着迷乱，<b>分不清</b></td><td>令人眼花缭乱 / 看得眼花缭乱</td></tr>
-                <tr><td>扑朔迷离</td><td>错综复杂，<b>真相难明</b></td><td>案情扑朔迷离 / 局势扑朔迷离</td></tr>
-                <tr><td>目不暇接</td><td>东西太多太快，<b>看不过来</b></td><td>美景令人目不暇接 / 新品目不暇接</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">眼花缭乱</td><td data-label="核心侧重">看着迷乱，<b>分不清</b></td><td data-label="典型搭配">令人眼花缭乱 / 看得眼花缭乱</td></tr>
+                <tr><td data-label="词语">扑朔迷离</td><td data-label="核心侧重">错综复杂，<b>真相难明</b></td><td data-label="典型搭配">案情扑朔迷离 / 局势扑朔迷离</td></tr>
+                <tr><td data-label="词语">目不暇接</td><td data-label="核心侧重">东西太多太快，<b>看不过来</b></td><td data-label="典型搭配">美景令人目不暇接 / 新品目不暇接</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>眼花缭乱</b>　直播间里灯光闪烁、话术翻飞，看得人<em>眼花缭乱</em>。</div>

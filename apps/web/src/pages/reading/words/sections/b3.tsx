@@ -18,10 +18,12 @@ export default function S39(): ReactElement {
               <BlockTitle>9. 大相径庭 / 相去甚远 / 截然相反</BlockTitle>
               <div className="diff"><b>一句话区别：</b>大相径庭＝<b>大不相同</b>（多指说法、做法、结果彼此差得远）；相去甚远＝<b>差距很大</b>（多指数量、水平、程度）；截然相反＝<b>完全对立</b>（多指观点、方向、性质正相反）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>大相径庭</td><td>彼此差别很大（不一致）</td><td>说法大相径庭 / 结论大相径庭</td></tr>
-                <tr><td>相去甚远</td><td>距离、差距很大（有刻度）</td><td>与目标相去甚远 / 水平相去甚远</td></tr>
-                <tr><td>截然相反</td><td>完全对立（正相反）</td><td>结论截然相反 / 态度截然相反</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">大相径庭</td><td data-label="核心侧重">彼此差别很大（不一致）</td><td data-label="典型搭配">说法大相径庭 / 结论大相径庭</td></tr>
+                <tr><td data-label="词语">相去甚远</td><td data-label="核心侧重">距离、差距很大（有刻度）</td><td data-label="典型搭配">与目标相去甚远 / 水平相去甚远</td></tr>
+                <tr><td data-label="词语">截然相反</td><td data-label="核心侧重">完全对立（正相反）</td><td data-label="典型搭配">结论截然相反 / 态度截然相反</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>大相径庭</b>　同一份材料，两位学者的解读<em>大相径庭</em>，一个看到衰退，一个看到转型。</div>
@@ -42,11 +44,13 @@ export default function S39(): ReactElement {
               <BlockTitle>10. 独树一帜 / 标新立异 / 别出心裁 / 不拘一格</BlockTitle>
               <div className="diff"><b>一句话区别：</b>独树一帜＝<b>风格自成一家</b>（画风、流派、学派）；标新立异＝<b>提出新奇主张</b>（可褒可贬，看语境）；别出心裁＝<b>构思巧妙独特</b>（设计、办法、布局）；不拘一格＝<b>不局限于一种规格</b>（多指选拔人才、用人）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>独树一帜</td><td>风格独立，自成一家</td><td>画风独树一帜 / 独树一帜的流派</td></tr>
-                <tr><td>标新立异</td><td>提出新奇主张以示不同</td><td>刻意标新立异 / 标新立异的提法</td></tr>
-                <tr><td>别出心裁</td><td>构思、设计与众不同</td><td>别出心裁的设计 / 别出心裁的布置</td></tr>
-                <tr><td>不拘一格</td><td>打破规格，不限一种</td><td>不拘一格降人才 / 不拘一格选人</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">独树一帜</td><td data-label="核心侧重">风格独立，自成一家</td><td data-label="典型搭配">画风独树一帜 / 独树一帜的流派</td></tr>
+                <tr><td data-label="词语">标新立异</td><td data-label="核心侧重">提出新奇主张以示不同</td><td data-label="典型搭配">刻意标新立异 / 标新立异的提法</td></tr>
+                <tr><td data-label="词语">别出心裁</td><td data-label="核心侧重">构思、设计与众不同</td><td data-label="典型搭配">别出心裁的设计 / 别出心裁的布置</td></tr>
+                <tr><td data-label="词语">不拘一格</td><td data-label="核心侧重">打破规格，不限一种</td><td data-label="典型搭配">不拘一格降人才 / 不拘一格选人</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>独树一帜</b>　他的山水画<em>独树一帜</em>，苍茫中见温润。</div>
@@ -68,10 +72,12 @@ export default function S39(): ReactElement {
               <BlockTitle>11. 不落窠臼 / 别具一格 / 自成一家</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不落窠臼＝<b>不落旧格式</b>（多指文章、艺术，重「不俗套」）；别具一格＝<b>另有一种风格</b>（多指设计、建筑、文风，重「风格新」）；自成一家＝<b>形成了自己的体系</b>（多指学问、技艺，重「成体系」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不落窠臼</td><td>不落俗套、跳出旧格</td><td>构思不落窠臼 / 叙事不落窠臼</td></tr>
-                <tr><td>别具一格</td><td>另有一种独特风格</td><td>设计别具一格 / 建筑别具一格</td></tr>
-                <tr><td>自成一家</td><td>学问技艺形成体系</td><td>书法自成一家 / 画风自成一家</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不落窠臼</td><td data-label="核心侧重">不落俗套、跳出旧格</td><td data-label="典型搭配">构思不落窠臼 / 叙事不落窠臼</td></tr>
+                <tr><td data-label="词语">别具一格</td><td data-label="核心侧重">另有一种独特风格</td><td data-label="典型搭配">设计别具一格 / 建筑别具一格</td></tr>
+                <tr><td data-label="词语">自成一家</td><td data-label="核心侧重">学问技艺形成体系</td><td data-label="典型搭配">书法自成一家 / 画风自成一家</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不落窠臼</b>　这部小说的叙事<em>不落窠臼</em>，读来毫不腻味。</div>
@@ -92,11 +98,13 @@ export default function S39(): ReactElement {
               <BlockTitle>12. 移花接木 / 偷梁换柱 / 混淆是非 / 牵强附会</BlockTitle>
               <div className="diff"><b>一句话区别：</b>移花接木＝<b>暗中换掉人或物</b>（调包，贬）；偷梁换柱＝<b>暗中改变事物的内容性质</b>（比移花接木更重，含欺骗）；混淆是非＝<b>把对的说成错的</b>（搅乱判断）；牵强附会＝<b>把不相干的硬拉到一起</b>（多指解释、论证）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>移花接木</td><td>暗中调换对象</td><td>移花接木，偷换概念</td></tr>
-                <tr><td>偷梁换柱</td><td>暗中改变内容、性质</td><td>偷梁换柱，以次充好</td></tr>
-                <tr><td>混淆是非</td><td>搅乱对错界限</td><td>混淆是非，颠倒黑白</td></tr>
-                <tr><td>牵强附会</td><td>硬把无关的说成有关</td><td>解释牵强附会 / 论证牵强附会</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">移花接木</td><td data-label="核心侧重">暗中调换对象</td><td data-label="典型搭配">移花接木，偷换概念</td></tr>
+                <tr><td data-label="词语">偷梁换柱</td><td data-label="核心侧重">暗中改变内容、性质</td><td data-label="典型搭配">偷梁换柱，以次充好</td></tr>
+                <tr><td data-label="词语">混淆是非</td><td data-label="核心侧重">搅乱对错界限</td><td data-label="典型搭配">混淆是非，颠倒黑白</td></tr>
+                <tr><td data-label="词语">牵强附会</td><td data-label="核心侧重">硬把无关的说成有关</td><td data-label="典型搭配">解释牵强附会 / 论证牵强附会</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>移花接木</b>　他把别人的实验数据<em>移花接木</em>到自己论文里，很快被查了出来。</div>

@@ -17,10 +17,12 @@ export default function S51(): ReactElement {
               <BlockTitle>25. 判若云泥 / 天壤之别 / 泾渭分明</BlockTitle>
               <div className="diff"><b>一句话区别：</b>判若云泥＝<b>像云和泥那样高下悬殊</b>（多指人、境界、水平）；天壤之别＝<b>差别极大</b>（最通用，可指任何事物）；泾渭分明＝<b>界限清楚、不混淆</b>（不是「差别大」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>判若云泥</td><td>高下悬殊（多指人、境界）</td><td>含「一高一低」</td></tr>
-                <tr><td>天壤之别</td><td>差别极大（最通用）</td><td>只讲差别，不讲高下</td></tr>
-                <tr><td>泾渭分明</td><td>界限清楚（褒）</td><td>强调「分得清」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">判若云泥</td><td data-label="核心侧重">高下悬殊（多指人、境界）</td><td data-label="典型搭配">含「一高一低」</td></tr>
+                <tr><td data-label="词语">天壤之别</td><td data-label="核心侧重">差别极大（最通用）</td><td data-label="典型搭配">只讲差别，不讲高下</td></tr>
+                <tr><td data-label="词语">泾渭分明</td><td data-label="核心侧重">界限清楚（褒）</td><td data-label="典型搭配">强调「分得清」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>判若云泥</b>　十年之后，两家企业的境遇已<b>判若云泥</b>。</div>
@@ -41,10 +43,12 @@ export default function S51(): ReactElement {
               <BlockTitle>26. 迥然不同 / 截然不同 / 大相径庭</BlockTitle>
               <div className="diff"><b>一句话区别：</b>迥然不同＝<b>差别很大、明显不一样</b>（中性，程度中等）；截然不同＝<b>完全不一样，像被切断一样分明</b>（程度最重，多指性质、结论）；大相径庭＝<b>彼此相差很远、不一致</b>（多指说法、做法、结果）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>迥然不同</td><td>明显不一样（中性）</td><td>风格、气质、面貌</td></tr>
-                <tr><td>截然不同</td><td>完全不同（最重）</td><td>性质、结论、态度</td></tr>
-                <tr><td>大相径庭</td><td>相差很远、不一致</td><td>说法、做法、结论</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">迥然不同</td><td data-label="核心侧重">明显不一样（中性）</td><td data-label="典型搭配">风格、气质、面貌</td></tr>
+                <tr><td data-label="词语">截然不同</td><td data-label="核心侧重">完全不同（最重）</td><td data-label="典型搭配">性质、结论、态度</td></tr>
+                <tr><td data-label="词语">大相径庭</td><td data-label="核心侧重">相差很远、不一致</td><td data-label="典型搭配">说法、做法、结论</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>迥然不同</b>　两代人的审美<b>迥然不同</b>。</div>
@@ -65,11 +69,13 @@ export default function S51(): ReactElement {
               <BlockTitle>27. 目无全牛 / 炉火纯青 / 登峰造极 / 登堂入室</BlockTitle>
               <div className="diff"><b>一句话区别：</b>目无全牛＝<b>技艺纯熟到得心应手</b>（<b>不是「没有全局观」</b>）；炉火纯青＝<b>功夫达到纯熟完美的境界</b>；登峰造极＝<b>达到最高点</b>（可褒可贬）；登堂入室＝<b>由浅入深，进入更高境界</b>（多指学问、技艺刚入门到精深的阶段）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>目无全牛</td><td>技艺纯熟（不是没有全局）</td><td>多指手艺、刀法</td></tr>
-                <tr><td>炉火纯青</td><td>功夫纯熟完美</td><td>可指技艺、修养</td></tr>
-                <tr><td>登峰造极</td><td>达到顶点（可褒可贬）</td><td>技艺到极致 / 坏事到极点</td></tr>
-                <tr><td>登堂入室</td><td>由浅入深达到高境</td><td>学问、技艺的阶段</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">目无全牛</td><td data-label="核心侧重">技艺纯熟（不是没有全局）</td><td data-label="典型搭配">多指手艺、刀法</td></tr>
+                <tr><td data-label="词语">炉火纯青</td><td data-label="核心侧重">功夫纯熟完美</td><td data-label="典型搭配">可指技艺、修养</td></tr>
+                <tr><td data-label="词语">登峰造极</td><td data-label="核心侧重">达到顶点（可褒可贬）</td><td data-label="典型搭配">技艺到极致 / 坏事到极点</td></tr>
+                <tr><td data-label="词语">登堂入室</td><td data-label="核心侧重">由浅入深达到高境</td><td data-label="典型搭配">学问、技艺的阶段</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>目无全牛</b>　老师傅刀法纯熟，早已<b>目无全牛</b>。</div>
@@ -91,11 +97,13 @@ export default function S51(): ReactElement {
               <BlockTitle>28. 巧夺天工 / 鬼斧神工 / 精雕细琢 / 匠心独运</BlockTitle>
               <div className="diff"><b>一句话区别：</b>巧夺天工＝<b>人工的精巧胜过天然</b>（<b>只能形容人工制品</b>）；鬼斧神工＝<b>技艺神奇，非人力所能</b>（多指自然景观或非凡技艺）；精雕细琢＝<b>精心细致地加工</b>；匠心独运＝<b>构思独到巧妙</b>。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>巧夺天工</td><td>人工胜过天然（只指人工制品）</td><td>玉雕、木雕、刺绣</td></tr>
-                <tr><td>鬼斧神工</td><td>神奇非凡（多指自然景观）</td><td>峡谷、石林</td></tr>
-                <tr><td>精雕细琢</td><td>精心细致地加工</td><td>也比喻做事细致</td></tr>
-                <tr><td>匠心独运</td><td>构思独到（多指艺术）</td><td>布局、设计</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">巧夺天工</td><td data-label="核心侧重">人工胜过天然（只指人工制品）</td><td data-label="典型搭配">玉雕、木雕、刺绣</td></tr>
+                <tr><td data-label="词语">鬼斧神工</td><td data-label="核心侧重">神奇非凡（多指自然景观）</td><td data-label="典型搭配">峡谷、石林</td></tr>
+                <tr><td data-label="词语">精雕细琢</td><td data-label="核心侧重">精心细致地加工</td><td data-label="典型搭配">也比喻做事细致</td></tr>
+                <tr><td data-label="词语">匠心独运</td><td data-label="核心侧重">构思独到（多指艺术）</td><td data-label="典型搭配">布局、设计</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>巧夺天工</b>　这件木雕<b>巧夺天工</b>，连叶脉都清晰可见。</div>

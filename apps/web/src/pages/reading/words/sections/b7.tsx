@@ -18,10 +18,12 @@ export default function S43(): ReactElement {
               <BlockTitle>25. 息息相关 / 休戚与共 / 唇齿相依</BlockTitle>
               <div className="diff"><b>一句话区别：</b>息息相关＝<b>关系非常密切</b>（中性，可用于事物）；休戚与共＝<b>同甘共苦、利害一致</b>（多指人、国家，带感情）；唇齿相依＝<b>像嘴唇和牙齿一样互相依存</b>（多指地理、安全上的依存）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>息息相关</td><td>关联紧密</td><td>与……息息相关 / 息息相关的生活</td></tr>
-                <tr><td>休戚与共</td><td>祸福相同，利害一致</td><td>休戚与共的命运共同体</td></tr>
-                <tr><td>唇齿相依</td><td>互相依存，缺一不可</td><td>唇齿相依，唇亡齿寒</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">息息相关</td><td data-label="核心侧重">关联紧密</td><td data-label="典型搭配">与……息息相关 / 息息相关的生活</td></tr>
+                <tr><td data-label="词语">休戚与共</td><td data-label="核心侧重">祸福相同，利害一致</td><td data-label="典型搭配">休戚与共的命运共同体</td></tr>
+                <tr><td data-label="词语">唇齿相依</td><td data-label="核心侧重">互相依存，缺一不可</td><td data-label="典型搭配">唇齿相依，唇亡齿寒</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>息息相关</b>　空气质量与每个人的健康<em>息息相关</em>。</div>
@@ -42,10 +44,12 @@ export default function S43(): ReactElement {
               <BlockTitle>26. 琳琅满目 / 汗牛充栋 / 浩如烟海</BlockTitle>
               <div className="diff"><b>一句话区别：</b>琳琅满目＝<b>好东西多而美</b>（多指商品、展品）；汗牛充栋＝<b>书多得搬不动</b>（<b>只指书</b>）；浩如烟海＝<b>文献典籍浩繁</b>（多指典籍、史料，重「读不完」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>琳琅满目</td><td>美好之物多而杂</td><td>商品琳琅满目 / 展品琳琅满目</td></tr>
-                <tr><td>汗牛充栋</td><td>书籍极多</td><td>著述汗牛充栋</td></tr>
-                <tr><td>浩如烟海</td><td>文献典籍浩繁</td><td>古籍浩如烟海</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">琳琅满目</td><td data-label="核心侧重">美好之物多而杂</td><td data-label="典型搭配">商品琳琅满目 / 展品琳琅满目</td></tr>
+                <tr><td data-label="词语">汗牛充栋</td><td data-label="核心侧重">书籍极多</td><td data-label="典型搭配">著述汗牛充栋</td></tr>
+                <tr><td data-label="词语">浩如烟海</td><td data-label="核心侧重">文献典籍浩繁</td><td data-label="典型搭配">古籍浩如烟海</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>琳琅满目</b>　展柜里的文创产品<em>琳琅满目</em>，几乎每样都想带走。</div>
@@ -66,10 +70,12 @@ export default function S43(): ReactElement {
               <BlockTitle>27. 泰然自若 / 安之若素 / 随遇而安</BlockTitle>
               <div className="diff"><b>一句话区别：</b>泰然自若＝<b>遇到紧急情况仍镇定如常</b>（重「临事不乱」）；安之若素＝<b>遇到反常或不利的情况，像平常一样对待</b>（重「不以为意」）；随遇而安＝<b>到哪都能适应</b>（重「适应环境」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>泰然自若</td><td>危急时神色不变</td><td>泰然自若地应对</td></tr>
-                <tr><td>安之若素</td><td>对反常、困境毫不在意</td><td>安之若素，处之泰然</td></tr>
-                <tr><td>随遇而安</td><td>顺应环境，到哪都能安</td><td>随遇而安的性格</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">泰然自若</td><td data-label="核心侧重">危急时神色不变</td><td data-label="典型搭配">泰然自若地应对</td></tr>
+                <tr><td data-label="词语">安之若素</td><td data-label="核心侧重">对反常、困境毫不在意</td><td data-label="典型搭配">安之若素，处之泰然</td></tr>
+                <tr><td data-label="词语">随遇而安</td><td data-label="核心侧重">顺应环境，到哪都能安</td><td data-label="典型搭配">随遇而安的性格</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>泰然自若</b>　检查组的车刚进院，他仍在会客室里<em>泰然自若</em>地泡茶。</div>
@@ -90,10 +96,12 @@ export default function S43(): ReactElement {
               <BlockTitle>28. 顾此失彼 / 捉襟见肘 / 左支右绌</BlockTitle>
               <div className="diff"><b>一句话区别：</b>顾此失彼＝<b>顾了这个丢了那个</b>（重「两头顾不上」）；捉襟见肘＝<b>拉一下衣襟就露胳膊肘</b>（原指衣服破烂，比喻<b>困难重重、穷于应付</b>，多指财力、能力不足）；左支右绌＝<b>应付了这边那边又出问题</b>（重「力量不足、处处漏洞」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>顾此失彼</td><td>照顾不周，丢一头</td><td>顾此失彼，疲于奔命</td></tr>
-                <tr><td>捉襟见肘</td><td>资源匮乏，难以应付</td><td>资金捉襟见肘 / 人力捉襟见肘</td></tr>
-                <tr><td>左支右绌</td><td>力量不足，处处出问题</td><td>左支右绌，疲于应付</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">顾此失彼</td><td data-label="核心侧重">照顾不周，丢一头</td><td data-label="典型搭配">顾此失彼，疲于奔命</td></tr>
+                <tr><td data-label="词语">捉襟见肘</td><td data-label="核心侧重">资源匮乏，难以应付</td><td data-label="典型搭配">资金捉襟见肘 / 人力捉襟见肘</td></tr>
+                <tr><td data-label="词语">左支右绌</td><td data-label="核心侧重">力量不足，处处出问题</td><td data-label="典型搭配">左支右绌，疲于应付</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>顾此失彼</b>　既要抓进度又要抓安全，人手不够就容易<em>顾此失彼</em>。</div>

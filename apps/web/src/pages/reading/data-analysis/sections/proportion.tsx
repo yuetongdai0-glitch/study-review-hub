@@ -217,12 +217,14 @@ export default function S10(): ReactElement {
             <h4>10. 比重差 vs 比值差 vs 比值增长率（最容易混的三兄弟）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>对比项</th><th>比重差</th><th>比值差</th><th>比值增长率</th></tr>
-                <tr><td>分子分母单位</td><td>相同</td><td>一般不同</td><td>一般不同</td></tr>
-                <tr><td>选项单位</td><td>百分点</td><td>实际量（元 / 人、元 / 吨）</td><td>%</td></tr>
-                <tr><td>问法特征</td><td>「…比重，与上年相比」</td><td>「人均收入比上年增加多少元」</td><td>「平均…的增长率」</td></tr>
-                <tr><td>公式</td><td>(A基÷B现) × (R₂−R₁)</td><td>(A基÷B现) × (R₁−R₂)</td><td>(R₁−R₂) ÷ (1+R₂)</td></tr>
-                <tr><td>能否秒杀</td><td><b>✅ |比重差| &lt; |增速差|</b></td><td>❌ 需代入算</td><td>❌ 需代入算</td></tr>
+                <thead><tr><th>对比项</th><th>比重差</th><th>比值差</th><th>比值增长率</th></tr></thead>
+                <tbody>
+                <tr><td data-label="对比项">分子分母单位</td><td data-label="比重差">相同</td><td data-label="比值差">一般不同</td><td data-label="比值增长率">一般不同</td></tr>
+                <tr><td data-label="对比项">选项单位</td><td data-label="比重差">百分点</td><td data-label="比值差">实际量（元 / 人、元 / 吨）</td><td data-label="比值增长率">%</td></tr>
+                <tr><td data-label="对比项">问法特征</td><td data-label="比重差">「…比重，与上年相比」</td><td data-label="比值差">「人均收入比上年增加多少元」</td><td data-label="比值增长率">「平均…的增长率」</td></tr>
+                <tr><td data-label="对比项">公式</td><td data-label="比重差">(A基÷B现) × (R₂−R₁)</td><td data-label="比值差">(A基÷B现) × (R₁−R₂)</td><td data-label="比值增长率">(R₁−R₂) ÷ (1+R₂)</td></tr>
+                <tr><td data-label="对比项">能否秒杀</td><td data-label="比重差"><b>✅ |比重差| &lt; |增速差|</b></td><td data-label="比值差">❌ 需代入算</td><td data-label="比值增长率">❌ 需代入算</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="warn">

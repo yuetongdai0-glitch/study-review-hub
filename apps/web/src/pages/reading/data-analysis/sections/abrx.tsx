@@ -64,13 +64,15 @@ export default function S4(): ReactElement {
             <h4>2. 六种已知组合（考频「4334」）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">已知</th><th>求</th><th>做法</th><th className="nowrap">出现场合</th></tr>
-                <tr><td className="nowrap">A、B</td><td>X、R</td><td>X = B − A；R = X/A（分子小分母大，用拆分法）</td><td className="nowrap">图表型材料</td></tr>
-                <tr><td className="nowrap">A、X</td><td>B、R</td><td>B = A + X；R = X/A</td><td className="nowrap">文字材料</td></tr>
-                <tr><td className="nowrap">B、X</td><td>A、R</td><td>A = B − X；R = X/A</td><td className="nowrap">文字材料</td></tr>
-                <tr><td className="nowrap">B、R</td><td>A、X</td><td><b>用 415 或假设分配</b>（直除也可，但慢）</td><td className="nowrap">最高频</td></tr>
-                <tr><td className="nowrap">A、R</td><td>X、B</td><td>X = A × R；B = A + X</td><td className="nowrap">文字材料</td></tr>
-                <tr><td className="nowrap">X、R</td><td>A、B</td><td>A = X ÷ R；B = A + X</td><td className="nowrap">特殊情况，记住即可</td></tr>
+                <thead><tr><th className="nowrap">已知</th><th>求</th><th>做法</th><th className="nowrap">出现场合</th></tr></thead>
+                <tbody>
+                <tr><td data-label="已知" className="nowrap">A、B</td><td data-label="求">X、R</td><td data-label="做法">X = B − A；R = X/A（分子小分母大，用拆分法）</td><td data-label="出现场合" className="nowrap">图表型材料</td></tr>
+                <tr><td data-label="已知" className="nowrap">A、X</td><td data-label="求">B、R</td><td data-label="做法">B = A + X；R = X/A</td><td data-label="出现场合" className="nowrap">文字材料</td></tr>
+                <tr><td data-label="已知" className="nowrap">B、X</td><td data-label="求">A、R</td><td data-label="做法">A = B − X；R = X/A</td><td data-label="出现场合" className="nowrap">文字材料</td></tr>
+                <tr><td data-label="已知" className="nowrap">B、R</td><td data-label="求">A、X</td><td data-label="做法"><b>用 415 或假设分配</b>（直除也可，但慢）</td><td data-label="出现场合" className="nowrap">最高频</td></tr>
+                <tr><td data-label="已知" className="nowrap">A、R</td><td data-label="求">X、B</td><td data-label="做法">X = A × R；B = A + X</td><td data-label="出现场合" className="nowrap">文字材料</td></tr>
+                <tr><td data-label="已知" className="nowrap">X、R</td><td data-label="求">A、B</td><td data-label="做法">A = X ÷ R；B = A + X</td><td data-label="出现场合" className="nowrap">特殊情况，记住即可</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -138,12 +140,14 @@ export default function S4(): ReactElement {
             <h4>5. 「最值」类问法的三种口径</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>题干怎么写</th><th>比什么</th></tr>
-                <tr><td>增加（长）<b>最多</b> / 增量最大</td><td>比 <b>增长量 X</b>（绝对值，「多少」）</td></tr>
-                <tr><td>增加（长）<b>最快</b> / 增速最高</td><td>比 <b>增长率 R</b> 的实际值（「快慢」）</td></tr>
-                <tr><td><b>变化幅度</b>最大</td><td>比增长率 R 的 <b>绝对值 |R|</b></td></tr>
-                <tr><td><b>增长幅度</b>最大</td><td>比增长率 R 的 <b>实际值</b></td></tr>
-                <tr><td>降幅最大</td><td>只看负值里 R 最小的那个</td></tr>
+                <thead><tr><th>题干怎么写</th><th>比什么</th></tr></thead>
+                <tbody>
+                <tr><td data-label="题干怎么写">增加（长）<b>最多</b> / 增量最大</td><td data-label="比什么">比 <b>增长量 X</b>（绝对值，「多少」）</td></tr>
+                <tr><td data-label="题干怎么写">增加（长）<b>最快</b> / 增速最高</td><td data-label="比什么">比 <b>增长率 R</b> 的实际值（「快慢」）</td></tr>
+                <tr><td data-label="题干怎么写"><b>变化幅度</b>最大</td><td data-label="比什么">比增长率 R 的 <b>绝对值 |R|</b></td></tr>
+                <tr><td data-label="题干怎么写"><b>增长幅度</b>最大</td><td data-label="比什么">比增长率 R 的 <b>实际值</b></td></tr>
+                <tr><td data-label="题干怎么写">降幅最大</td><td data-label="比什么">只看负值里 R 最小的那个</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

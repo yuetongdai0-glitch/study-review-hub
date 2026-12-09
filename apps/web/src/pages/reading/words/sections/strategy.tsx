@@ -18,10 +18,12 @@ export default function S58(): ReactElement {
             <Block>
               <BlockTitle>1. 三步辨词法</BlockTitle>
               <DataTable>
-                <tr><th>步骤</th><th>动作</th><th>示例</th></tr>
-                <tr><td>① 找提示</td><td>圈出与空处呼应的词、分句、标点</td><td>「没有宣传，没有推广」→ 指向「悄然」</td></tr>
-                <tr><td>② 定维度</td><td>判断命题人在考哪把尺子：<b>侧重 / 对象 / 褒贬 / 搭配 / 语法</b></td><td>「汗牛充栋」形容商品 → 对象错</td></tr>
-                <tr><td>③ 排干扰</td><td>先排「对象不对」「褒贬不对」的，再比「侧重」</td><td>剩两个近义词时，看<b>谁能带宾语、谁只能作定语</b></td></tr>
+                <thead><tr><th>步骤</th><th>动作</th><th>示例</th></tr></thead>
+                <tbody>
+                <tr><td data-label="步骤">① 找提示</td><td data-label="动作">圈出与空处呼应的词、分句、标点</td><td data-label="示例">「没有宣传，没有推广」→ 指向「悄然」</td></tr>
+                <tr><td data-label="步骤">② 定维度</td><td data-label="动作">判断命题人在考哪把尺子：<b>侧重 / 对象 / 褒贬 / 搭配 / 语法</b></td><td data-label="示例">「汗牛充栋」形容商品 → 对象错</td></tr>
+                <tr><td data-label="步骤">③ 排干扰</td><td data-label="动作">先排「对象不对」「褒贬不对」的，再比「侧重」</td><td data-label="示例">剩两个近义词时，看<b>谁能带宾语、谁只能作定语</b></td></tr>
+                </tbody>
               </DataTable>
               <div className="memo">
                 <b>考场口诀：</b>先看搭配对不对，再看对象配不配，最后才比意思近不近。
@@ -32,27 +34,29 @@ export default function S58(): ReactElement {
             <Block>
               <BlockTitle>2. 高频「一句口诀」总表（考前 10 分钟扫）</BlockTitle>
               <DataTable>
-                <tr><th>易混组</th><th>一句话锁死</th></tr>
-                <tr><td>潜移默化 / 耳濡目染</td><td>变了 / 染上了</td></tr>
-                <tr><td>走马观花 / 浮光掠影</td><td>看得快 / 印象浅</td></tr>
-                <tr><td>层出不穷 / 此消彼长</td><td>不断出新 / 一涨一落</td></tr>
-                <tr><td>方兴未艾 / 悄然兴起</td><td>势头正盛 / 无声无息</td></tr>
-                <tr><td>一蹴而就 / 一劳永逸</td><td>一步就成 / 一劳永逸（都多用于否定）</td></tr>
-                <tr><td>大相径庭 / 截然相反</td><td>差得远 / 正相反</td></tr>
-                <tr><td>别出心裁 / 独树一帜</td><td>构思巧 / 风格独立</td></tr>
-                <tr><td>迫在眉睫 / 当务之急</td><td>形容词 / 名词（作宾语）</td></tr>
-                <tr><td>好大喜功 / 贪大求全</td><td>爱立大功 / 贪大而全</td></tr>
-                <tr><td>因地制宜 / 因势利导</td><td>按地点 / 顺趋势</td></tr>
-                <tr><td>望其项背 / 望尘莫及</td><td>只否定 / 可肯定</td></tr>
-                <tr><td>汗牛充栋 / 琳琅满目</td><td>只指书 / 多指商品</td></tr>
-                <tr><td>相辅相成 / 相得益彰</td><td>缺一不可 / 1+1 大于 2</td></tr>
-                <tr><td>本末倒置 / 舍本逐末</td><td>摆错了 / 主动弃</td></tr>
-                <tr><td>寅吃卯粮 / 杀鸡取卵</td><td>透支未来 / 毁掉根基</td></tr>
-                <tr><td>泰然自若 / 随遇而安</td><td>临事不乱 / 到哪都能安</td></tr>
-                <tr><td>猝不及防 / 措手不及</td><td>事太突然 / 人应对不上</td></tr>
-                <tr><td>实至名归 / 众望所归</td><td>名副其实 / 人心所向</td></tr>
-                <tr><td>言传身教 / 耳提面命</td><td>说做一致 / 当面叮嘱</td></tr>
-                <tr><td>启用 / 起用</td><td>对物 / 对人</td></tr>
+                <thead><tr><th>易混组</th><th>一句话锁死</th></tr></thead>
+                <tbody>
+                <tr><td data-label="易混组">潜移默化 / 耳濡目染</td><td data-label="一句话锁死">变了 / 染上了</td></tr>
+                <tr><td data-label="易混组">走马观花 / 浮光掠影</td><td data-label="一句话锁死">看得快 / 印象浅</td></tr>
+                <tr><td data-label="易混组">层出不穷 / 此消彼长</td><td data-label="一句话锁死">不断出新 / 一涨一落</td></tr>
+                <tr><td data-label="易混组">方兴未艾 / 悄然兴起</td><td data-label="一句话锁死">势头正盛 / 无声无息</td></tr>
+                <tr><td data-label="易混组">一蹴而就 / 一劳永逸</td><td data-label="一句话锁死">一步就成 / 一劳永逸（都多用于否定）</td></tr>
+                <tr><td data-label="易混组">大相径庭 / 截然相反</td><td data-label="一句话锁死">差得远 / 正相反</td></tr>
+                <tr><td data-label="易混组">别出心裁 / 独树一帜</td><td data-label="一句话锁死">构思巧 / 风格独立</td></tr>
+                <tr><td data-label="易混组">迫在眉睫 / 当务之急</td><td data-label="一句话锁死">形容词 / 名词（作宾语）</td></tr>
+                <tr><td data-label="易混组">好大喜功 / 贪大求全</td><td data-label="一句话锁死">爱立大功 / 贪大而全</td></tr>
+                <tr><td data-label="易混组">因地制宜 / 因势利导</td><td data-label="一句话锁死">按地点 / 顺趋势</td></tr>
+                <tr><td data-label="易混组">望其项背 / 望尘莫及</td><td data-label="一句话锁死">只否定 / 可肯定</td></tr>
+                <tr><td data-label="易混组">汗牛充栋 / 琳琅满目</td><td data-label="一句话锁死">只指书 / 多指商品</td></tr>
+                <tr><td data-label="易混组">相辅相成 / 相得益彰</td><td data-label="一句话锁死">缺一不可 / 1+1 大于 2</td></tr>
+                <tr><td data-label="易混组">本末倒置 / 舍本逐末</td><td data-label="一句话锁死">摆错了 / 主动弃</td></tr>
+                <tr><td data-label="易混组">寅吃卯粮 / 杀鸡取卵</td><td data-label="一句话锁死">透支未来 / 毁掉根基</td></tr>
+                <tr><td data-label="易混组">泰然自若 / 随遇而安</td><td data-label="一句话锁死">临事不乱 / 到哪都能安</td></tr>
+                <tr><td data-label="易混组">猝不及防 / 措手不及</td><td data-label="一句话锁死">事太突然 / 人应对不上</td></tr>
+                <tr><td data-label="易混组">实至名归 / 众望所归</td><td data-label="一句话锁死">名副其实 / 人心所向</td></tr>
+                <tr><td data-label="易混组">言传身教 / 耳提面命</td><td data-label="一句话锁死">说做一致 / 当面叮嘱</td></tr>
+                <tr><td data-label="易混组">启用 / 起用</td><td data-label="一句话锁死">对物 / 对人</td></tr>
+                </tbody>
               </DataTable>
             </Block>
       

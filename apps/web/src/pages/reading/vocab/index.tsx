@@ -1,35 +1,9 @@
-import { Input, Segmented } from 'antd'
-import { ChevronRight, Search } from 'lucide-react'
-import { useEffect, useMemo, useState } from 'react'
-import { findModuleByPath } from '@/router/routeRegistry'
-import { useSectionStore } from '@/store/sectionStore'
+import { Input } from 'antd'
+import { Check, ChevronRight, ChevronsDownUp, ChevronsUpDown, Copy, Search } from 'lucide-react'
+import { type ReactNode, useRef } from 'react'
 import { accentTokens } from '@/theme/tokens'
-import type { NavSection } from '@/types/content'
-import rawGroups from './vocabData.json'
-
-/** 词条（entry 型）。 */
-type EntryItem = { t: string; use: string; eg: string }
-
-/** 状态词（suffix 型）。 */
-type SuffixItem = { k: string; v: string }
-
-/** 万能句（tag 型，三元组：类别、内容、色调）。 */
-type TagItem = [string, string, string?]
-
-/** 分组。 */
-type Group = {
-  id: string
-  color: string
-  title: string
-  sub: string
-  kind: 'entry' | 'suffix' | 'tag'
-  items?: EntryItem[]
-  head?: string[]
-  tags?: TagItem[]
-  note?: string
-}
-
-const groups = rawGroups as Group[]
+import { useVocabLookup } from './useVocabLookup'
+import './module.css'
 
 /**
  * 高亮命中关键词的片段。
@@ -38,7 +12,7 @@ const groups = rawGroups as Group[]
  * @param keyword 关键词。
  * @returns 带 `<mark>` 的节点数组。
  */
-function highlight(text: string, keyword: string) {
+function highlight(text: string, keyword: string): ReactNode {
   const query = keyword.trim()
   if (!query) return text
   const parts = text.split(new RegExp(`(${query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi'))
@@ -48,189 +22,268 @@ function highlight(text: string, keyword: string) {
 }
 
 /**
+ * 渲染说明中的轻量加粗片段（把 `<b>...</b>` 转为语义化 `<strong>`，避免原样输出 HTML 标签）。
+ *
+ * @param text 原始说明文本。
+ * @param keyword 搜索关键词。
+ * @returns 安全渲染的 React 节点。
+ */
+function renderRichNote(text: string, keyword: string): ReactNode {
+  const parts = text.split(/(<b>.*?<\/b>)/g)
+  return parts.map((segment, index) => {
+    if (segment.startsWith('<b>') && segment.endsWith('</b>')) {
+      const inner = segment.slice(3, -4)
+      return <strong key={`b-${index}`}>{highlight(inner, keyword)}</strong>
+    }
+    return <span key={`t-${index}`}>{highlight(segment, keyword)}</span>
+  })
+}
+
+/**
  * 规范词速查页。
  *
- * @returns 搜索 + 题型筛选 + 分组折叠列表。
- * @remarks 这页信息密度最高，主交互是全文搜索与题型筛选，
- * 因此不复用阅读页骨架，但仍复用同一套颜色令牌与排版。
+ * @returns 搜索 + 题型横向筛选 + 折叠分组 + 点击复制。
+ * @remarks 逻辑全部托管于 {@link useVocabLookup}，本组件只承载 UI 渲染。
  */
 export default function VocabPage() {
-  const meta = findModuleByPath('/vocab')
-  const register = useSectionStore((state) => state.register)
-  const clear = useSectionStore((state) => state.clear)
-  const [keyword, setKeyword] = useState('')
-  const [filter, setFilter] = useState('all')
-  const [closed, setClosed] = useState<Record<string, boolean>>({})
+  const {
+    meta,
+    groups,
+    keyword,
+    setKeyword,
+    filter,
+    setFilter,
+    closed,
+    searching,
+    visible,
+    total,
+    copiedId,
+    isStuck,
+    sentinelRef,
+    allCollapsed,
+    toggleGroup,
+    toggleAllGroups,
+    handleCopy,
+  } = useVocabLookup()
 
-  const navSections = useMemo<NavSection[]>(
-    () => groups.map((group) => ({ id: `g-${group.id}`, title: group.title })),
-    [],
-  )
-
-  useEffect(() => {
-    register('/vocab', navSections)
-    return () => clear('/vocab')
-  }, [navSections, register, clear])
-
-  /* 搜索时强制展开，避免用户以为没搜到。 */
-  const searching = keyword.trim().length > 0
-
-  const visible = useMemo(() => {
-    const query = keyword.trim().toLowerCase()
-    return groups
-      .filter((group) => filter === 'all' || group.id === filter)
-      .map((group) => {
-        const hit = (values: Array<string | undefined>) =>
-          !query || values.some((value) => (value ?? '').toLowerCase().includes(query))
-
-        if (group.kind === 'suffix') {
-          const suffixes = (group.items as unknown as SuffixItem[]).filter((item) => hit([item.k, item.v]))
-          return { group, items: [] as EntryItem[], suffixes, tags: [] as TagItem[], count: suffixes.length }
-        }
-        if (group.kind === 'tag') {
-          const tags = (group.tags ?? []).filter((item) => hit([item[0], item[1]]))
-          return { group, items: [] as EntryItem[], suffixes: [] as SuffixItem[], tags, count: tags.length }
-        }
-        const items = (group.items ?? []).filter((item) => hit([item.t, item.use, item.eg]))
-        return { group, items, suffixes: [] as SuffixItem[], tags: [] as TagItem[], count: items.length }
-      })
-      .filter((entry) => !query || entry.count > 0)
-  }, [filter, keyword])
-
-  const total = visible.reduce((sum, entry) => sum + entry.count, 0)
+  const filterScrollRef = useRef<HTMLDivElement | null>(null)
   const accent = meta ? accentTokens[meta.accent] : accentTokens.teal
+
+  const selectFilter = (value: string, target: HTMLButtonElement) => {
+    setFilter(value)
+    target.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' })
+  }
 
   return (
     <div
-      className="app-content"
+      className="app-content vocab-page"
       style={{
         ['--accent' as string]: accent.color,
         ['--accent-soft' as string]: accent.soft,
         ['--accent-ink' as string]: accent.ink,
       }}
     >
-      <header className="mb-4">
-        <p className="mb-1.5 font-num text-[11px] uppercase tracking-[0.24em] text-ink-3">QUICK REFERENCE</p>
-        <h1 className="m-0 text-[24px] font-bold tracking-tight">{meta?.title ?? '综应A 规范词速查'}</h1>
-        <p className="mt-1.5 text-[13px] text-ink-3">
-          作答时随手查：先按题型筛，再搜关键词。共 {groups.length} 组 · 当前命中 {total} 条
-        </p>
+      <header className="vocab-header">
+        <div>
+          <p className="vocab-header-eyebrow">QUICK REFERENCE</p>
+          <h1 className="vocab-header-title">{meta?.title ?? '综应A 规范词速查'}</h1>
+          <p className="vocab-header-sub">
+            先按题型筛选，再搜关键词；点击词条或示例句即可复制 · 共 {groups.length} 组 · 命中 {total} 条
+          </p>
+        </div>
+        {!searching && visible.length > 0 ? (
+          <button
+            type="button"
+            className="vocab-collapse-btn"
+            onClick={toggleAllGroups}
+            aria-label={allCollapsed ? '展开全部分组' : '收起全部分组'}
+          >
+            {allCollapsed ? <ChevronsUpDown size={14} aria-hidden="true" /> : <ChevronsDownUp size={14} aria-hidden="true" />}
+            {allCollapsed ? '展开全部' : '收起全部'}
+          </button>
+        ) : null}
       </header>
 
-      <div className="sticky top-[var(--header-height)] z-10 -mx-1 mb-4 bg-page/95 px-1 py-2 backdrop-blur">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
+      <div ref={sentinelRef} className="vocab-sentinel" aria-hidden="true" />
+
+      <div className="vocab-toolbar" data-stuck={isStuck ? 'true' : 'false'}>
+        <div className="vocab-toolbar-inner">
           <Input
             allowClear
+            size="middle"
             value={keyword}
             onChange={(event) => setKeyword(event.target.value)}
-            prefix={<Search size={14} className="text-ink-3" />}
+            prefix={<Search size={15} className="text-ink-3" />}
             placeholder="搜索：宣传 / 监管 / 队伍 / 应急…"
+            aria-label="搜索规范词或适用场景"
           />
-          <div className="shrink-0 overflow-x-auto scrollbar-none">
-            <Segmented
-              size="small"
-              value={filter}
-              onChange={(value) => setFilter(String(value))}
-              options={[
-                { label: '全部', value: 'all' },
-                ...groups.map((group) => ({
-                  label: group.title.replace(/^[一二三四五六七]、/, '').split('·')[0].slice(0, 6),
-                  value: group.id,
-                })),
-              ]}
-            />
+
+          <div
+            ref={filterScrollRef}
+            className="vocab-filter-scroll"
+            role="tablist"
+            aria-label="按题型筛选规范词"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={filter === 'all'}
+              className={filter === 'all' ? 'vocab-filter-pill is-active' : 'vocab-filter-pill'}
+              onClick={(event) => selectFilter('all', event.currentTarget)}
+            >
+              全部
+            </button>
+            {groups.map((group) => {
+              const label = group.title.replace(/^[一二三四五六七]、/, '').split('·')[0].slice(0, 6)
+              const active = filter === group.id
+              return (
+                <button
+                  key={group.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  className={active ? 'vocab-filter-pill is-active' : 'vocab-filter-pill'}
+                  onClick={(event) => selectFilter(group.id, event.currentTarget)}
+                >
+                  <span className="vocab-filter-dot" style={{ background: group.color }} aria-hidden="true" />
+                  {label}
+                </button>
+              )
+            })}
           </div>
         </div>
       </div>
 
       {visible.length === 0 ? (
-        <p className="py-12 text-center text-[13.5px] text-ink-3">没有找到匹配的词条，换个关键词试试</p>
+        <p className="vocab-empty">没有找到匹配的词条，换个关键词试试</p>
       ) : null}
 
-      <div className="flex flex-col gap-3">
+      <div className="vocab-group-list">
         {visible.map(({ group, items, suffixes, tags, count }) => {
           const open = searching || !closed[group.id]
           return (
             <section
               key={group.id}
               id={`g-${group.id}`}
-              className="overflow-hidden rounded-[14px] border border-line bg-surface"
+              className="vocab-group-card"
               style={{ ['--c' as string]: group.color }}
             >
               <button
                 type="button"
-                className="flex w-full items-center gap-2.5 px-4 py-3 text-left"
+                className="vocab-group-head"
                 aria-expanded={open}
-                onClick={() => setClosed((state) => ({ ...state, [group.id]: !state[group.id] }))}
+                onClick={() => toggleGroup(group.id)}
               >
-                <span className="h-8 w-2 shrink-0 rounded" style={{ background: group.color }} aria-hidden="true" />
-                <span className="min-w-0 flex-1">
-                  <b className="block text-[14.5px] tracking-tight">{group.title}</b>
-                  <span className="block text-[12px] text-ink-3">{group.sub}</span>
+                <span className="vocab-group-bar" style={{ background: group.color }} aria-hidden="true" />
+                <span className="vocab-group-meta">
+                  <b className="vocab-group-title">{group.title}</b>
+                  <span className="vocab-group-sub">{group.sub}</span>
                 </span>
-                <span className="shrink-0 font-num text-[12px] text-ink-3">{count}</span>
+                <span className="vocab-group-count">{count}</span>
                 <ChevronRight
-                  size={14}
+                  size={15}
                   className="shrink-0 text-ink-3 transition-transform"
                   style={{ transform: open ? 'rotate(90deg)' : undefined }}
+                  aria-hidden="true"
                 />
               </button>
 
               {open ? (
-                <div className="px-4 pb-3">
+                <div className="vocab-group-body">
                   {group.kind === 'suffix' ? (
-                    <dl className="m-0">
-                      {suffixes.map((item) => (
-                        <div
-                          key={item.k}
-                          className="grid grid-cols-[5.6rem_1fr] gap-x-3 border-t border-line-subtle py-1.5 first:border-t-0"
-                        >
-                          <dt className="font-semibold text-danger">{highlight(item.k, keyword)}</dt>
-                          <dd className="m-0 text-[13px] text-ink-2">{highlight(item.v, keyword)}</dd>
-                        </div>
-                      ))}
-                    </dl>
+                    <div className="vocab-suffix-list">
+                      {suffixes.map((item) => {
+                        const rowId = `suffix-${group.id}-${item.k}`
+                        const copied = copiedId === rowId
+                        return (
+                          <button
+                            key={item.k}
+                            type="button"
+                            className={copied ? 'vocab-suffix-row is-copied' : 'vocab-suffix-row'}
+                            onClick={() => handleCopy(rowId, `${item.k}（${item.v}）`, item.k)}
+                            title="点击复制该状态词"
+                          >
+                            <span className="vocab-suffix-key">{highlight(item.k, keyword)}</span>
+                            <span className="vocab-suffix-val">{highlight(item.v, keyword)}</span>
+                            <span className={copied ? 'vocab-copy-btn is-copied' : 'vocab-copy-btn'}>
+                              {copied ? <Check size={12} aria-hidden="true" /> : <Copy size={12} aria-hidden="true" />}
+                              {copied ? '已复制' : '复制'}
+                            </span>
+                          </button>
+                        )
+                      })}
+                    </div>
                   ) : null}
 
                   {group.kind === 'tag' ? (
-                    <div className="flex flex-wrap gap-1.5 pt-1">
-                      {tags.map((tag) => (
-                        <span
-                          key={tag[0]}
-                          className="rounded-md bg-sunken px-2 py-1 text-[12.5px] text-ink-2"
-                          title={tag[1]}
-                        >
-                          <b className="font-semibold text-ink">{highlight(tag[0], keyword)}</b>：
-                          {highlight(tag[1], keyword)}
-                        </span>
-                      ))}
+                    <div className="vocab-tag-wrap">
+                      {tags.map((tag) => {
+                        const tagId = `tag-${group.id}-${tag[0]}`
+                        const copied = copiedId === tagId
+                        return (
+                          <button
+                            key={tag[0]}
+                            type="button"
+                            className={copied ? 'vocab-tag-btn is-copied' : 'vocab-tag-btn'}
+                            onClick={() => handleCopy(tagId, tag[1], tag[0])}
+                            title={`点击复制：${tag[1]}`}
+                          >
+                            <span>
+                              <b className="vocab-tag-name">{highlight(tag[0], keyword)}</b>：
+                              {highlight(tag[1], keyword)}
+                            </span>
+                            <span className={copied ? 'vocab-copy-btn is-copied' : 'vocab-copy-btn'}>
+                              {copied ? <Check size={12} aria-hidden="true" /> : <Copy size={12} aria-hidden="true" />}
+                              {copied ? '已复制' : '复制'}
+                            </span>
+                          </button>
+                        )
+                      })}
                     </div>
                   ) : null}
 
                   {group.kind === 'entry' ? (
-                    <div className="pt-0.5">
-                      {items.map((item) => (
-                        <article key={item.t} className="border-t border-line-subtle py-2.5 first:border-t-0">
-                          <h3 className="m-0 text-[14.5px] font-bold tracking-tight">{highlight(item.t, keyword)}</h3>
-                          <p className="mt-0.5 text-[12.5px] text-ink-2">
-                            <span className="text-ink-3">适用：</span>
-                            {highlight(item.use, keyword)}
-                          </p>
-                          <p
-                            className="mt-1.5 rounded-md border-l-[3px] bg-sunken px-2.5 py-1.5 text-[12.5px] leading-relaxed text-ink-2"
-                            style={{ borderColor: group.color }}
-                          >
-                            {highlight(item.eg, keyword)}
-                          </p>
-                        </article>
-                      ))}
+                    <div>
+                      {items.map((item) => {
+                        const titleId = `title-${group.id}-${item.t}`
+                        const egId = `eg-${group.id}-${item.t}`
+                        const titleCopied = copiedId === titleId
+                        const egCopied = copiedId === egId
+                        return (
+                          <article key={item.t} className="vocab-entry">
+                            <div className="vocab-entry-top">
+                              <h3 className="vocab-entry-title">{highlight(item.t, keyword)}</h3>
+                              <button
+                                type="button"
+                                className={titleCopied ? 'vocab-copy-btn is-copied' : 'vocab-copy-btn'}
+                                onClick={() => handleCopy(titleId, `${item.t}。${item.eg}`, item.t)}
+                                aria-label={`复制「${item.t}」及规范表述`}
+                              >
+                                {titleCopied ? <Check size={12} aria-hidden="true" /> : <Copy size={12} aria-hidden="true" />}
+                                {titleCopied ? '已复制' : '复制整条'}
+                              </button>
+                            </div>
+                            <p className="vocab-entry-use">
+                              <span className="vocab-entry-use-label">适用：</span>
+                              {highlight(item.use, keyword)}
+                            </p>
+                            <button
+                              type="button"
+                              className={egCopied ? 'vocab-entry-eg is-copied' : 'vocab-entry-eg'}
+                              style={{ borderLeftColor: group.color }}
+                              onClick={() => handleCopy(egId, item.eg, '规范句式')}
+                              title="点击仅复制例句"
+                            >
+                              {highlight(item.eg, keyword)}
+                            </button>
+                          </article>
+                        )
+                      })}
                     </div>
                   ) : null}
 
                   {group.note ? (
-                    <p className="mt-2 rounded-md bg-[#fdf5e3] px-2.5 py-2 text-[12.5px] leading-relaxed text-[#7a530f]">
-                      {group.note}
-                    </p>
+                    <p className="vocab-note">{renderRichNote(group.note, keyword)}</p>
                   ) : null}
                 </div>
               ) : null}

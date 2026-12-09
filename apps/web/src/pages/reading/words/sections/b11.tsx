@@ -17,9 +17,11 @@ export default function S47(): ReactElement {
               <BlockTitle>9. 不胫而走 / 不翼而飞</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不胫而走＝<b>没有腿却跑得飞快</b>，专指<b>消息、传闻</b>迅速传开；不翼而飞＝<b>没有翅膀却飞走了</b>，① 指<b>东西突然不见</b> ② 也指言论传得极快。看到「消息、传闻」选前者，看到「财物、物品丢了」选后者。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不胫而走</td><td>消息、传闻迅速传播</td><td>胫＝小腿，无腿而跑</td></tr>
-                <tr><td>不翼而飞</td><td>① 东西突然不见 ② 言论迅速传开</td><td>翼＝翅膀，无翅而飞</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不胫而走</td><td data-label="核心侧重">消息、传闻迅速传播</td><td data-label="典型搭配">胫＝小腿，无腿而跑</td></tr>
+                <tr><td data-label="词语">不翼而飞</td><td data-label="核心侧重">① 东西突然不见 ② 言论迅速传开</td><td data-label="典型搭配">翼＝翅膀，无翅而飞</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不胫而走</b>　新政策刚一发布，消息便<b>不胫而走</b>。</div>
@@ -39,10 +41,12 @@ export default function S47(): ReactElement {
               <BlockTitle>10. 风靡一时 / 蔚然成风 / 大行其道</BlockTitle>
               <div className="diff"><b>一句话区别：</b>风靡一时＝<b>一个时期内非常流行</b>（中性，可指歌曲、服饰）；蔚然成风＝<b>形成良好风气</b>（褒，只用于好事）；大行其道＝<b>某种风气、做法广泛流行</b>（多含贬义）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>风靡一时</td><td>一时流行（中性）</td><td>歌曲、服饰、游戏</td></tr>
-                <tr><td>蔚然成风</td><td>形成良好风气（褒）</td><td>志愿服务、读书</td></tr>
-                <tr><td>大行其道</td><td>广泛流行（多贬）</td><td>「流量至上」、投机炒作</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">风靡一时</td><td data-label="核心侧重">一时流行（中性）</td><td data-label="典型搭配">歌曲、服饰、游戏</td></tr>
+                <tr><td data-label="词语">蔚然成风</td><td data-label="核心侧重">形成良好风气（褒）</td><td data-label="典型搭配">志愿服务、读书</td></tr>
+                <tr><td data-label="词语">大行其道</td><td data-label="核心侧重">广泛流行（多贬）</td><td data-label="典型搭配">「流量至上」、投机炒作</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>风靡一时</b>　这首歌曾<b>风靡一时</b>，街头巷尾都在放。</div>
@@ -63,10 +67,12 @@ export default function S47(): ReactElement {
               <BlockTitle>11. 道听途说 / 街谈巷议 / 以讹传讹</BlockTitle>
               <div className="diff"><b>一句话区别：</b>道听途说＝<b>路上听来的（不可靠）</b>，含「不该轻信」；街谈巷议＝<b>大街小巷的议论</b>（中性，只讲「民间在谈」）；以讹传讹＝<b>把错的越传越错</b>（强调「越传越错」的过程）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>道听途说</td><td>传闻没有根据</td><td>贬，含「不可信」</td></tr>
-                <tr><td>街谈巷议</td><td>民间的议论</td><td>中性，只讲议论本身</td></tr>
-                <tr><td>以讹传讹</td><td>错误信息越传越错</td><td>强调「传」的过程</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">道听途说</td><td data-label="核心侧重">传闻没有根据</td><td data-label="典型搭配">贬，含「不可信」</td></tr>
+                <tr><td data-label="词语">街谈巷议</td><td data-label="核心侧重">民间的议论</td><td data-label="典型搭配">中性，只讲议论本身</td></tr>
+                <tr><td data-label="词语">以讹传讹</td><td data-label="核心侧重">错误信息越传越错</td><td data-label="典型搭配">强调「传」的过程</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>道听途说</b>　<b>道听途说</b>的小道消息，别当依据。</div>
@@ -87,11 +93,13 @@ export default function S47(): ReactElement {
               <BlockTitle>12. 名噪一时 / 闻名遐迩 / 如雷贯耳 / 炙手可热</BlockTitle>
               <div className="diff"><b>一句话区别：</b>名噪一时＝<b>一时名声很大</b>（可能已过气）；闻名遐迩＝<b>远近都知道</b>（持续、褒）；如雷贯耳＝<b>早就听说您的大名</b>（多作客套）；炙手可热＝<b>权势大、气焰盛</b>（贬，<b>不是「热门」</b>）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>名噪一时</td><td>一时名声很大</td><td>中性，含「已过去」</td></tr>
-                <tr><td>闻名遐迩</td><td>远近闻名（持续）</td><td>褒，多指地方、品牌</td></tr>
-                <tr><td>如雷贯耳</td><td>名声极大（多作客套）</td><td>用于当面称呼对方</td></tr>
-                <tr><td>炙手可热</td><td>权势大、气焰盛（贬）</td><td>不是「抢手、热门」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">名噪一时</td><td data-label="核心侧重">一时名声很大</td><td data-label="典型搭配">中性，含「已过去」</td></tr>
+                <tr><td data-label="词语">闻名遐迩</td><td data-label="核心侧重">远近闻名（持续）</td><td data-label="典型搭配">褒，多指地方、品牌</td></tr>
+                <tr><td data-label="词语">如雷贯耳</td><td data-label="核心侧重">名声极大（多作客套）</td><td data-label="典型搭配">用于当面称呼对方</td></tr>
+                <tr><td data-label="词语">炙手可热</td><td data-label="核心侧重">权势大、气焰盛（贬）</td><td data-label="典型搭配">不是「抢手、热门」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>名噪一时</b>　这部话剧让他<b>名噪一时</b>。</div>

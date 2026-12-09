@@ -68,9 +68,13 @@ export default function Cd10(): ReactElement {
       <Block>
         <BlockTitle>3. 教师法 &amp; 教师资格条例：权利、义务、撤销</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>教师六项权利</th><th>教师六项义务</th></tr>
-          <tr><td>教育教学权；科研学术交流权；<b>管理学生权</b>；获取报酬待遇权；民主管理权；进修培训权</td><td>遵纪守法；<b>为人师表</b>；关爱学生、尊重人格；制止有害学生行为；提高业务水平；参与学校民主管理</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="教师六项权利">教育教学权；科研学术交流权；<b>管理学生权</b>；获取报酬待遇权；民主管理权；进修培训权</td><td data-label="教师六项义务">遵纪守法；<b>为人师表</b>；关爱学生、尊重人格；制止有害学生行为；提高业务水平；参与学校民主管理</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>「教师有为人师表的义务」体现教师职业的<b>示范性</b>。</li>
           <li>教师是履行教育教学职责的<b>专业人员</b>，国家实行<b>教师资格制度</b>。</li>
@@ -90,14 +94,18 @@ export default function Cd10(): ReactElement {
       <Block>
         <BlockTitle>4. 未成年人保护法：六大保护 + 三个数字</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>六大保护</th><th>关键点</th></tr>
-          <tr><td>家庭保护</td><td>监护人不得使未满 <b>16 周岁</b>的未成年人脱离监护<b>单独生活</b></td></tr>
-          <tr><td>学校保护</td><td>不得违反规定<b>开除、变相开除</b>；不得体罚；突发事件<b>优先救护</b>未成年人</td></tr>
-          <tr><td>社会保护</td><td>禁止在未成年人集中活动场所<b>吸烟、饮酒</b>；营业性娱乐场所不得接纳未成年人</td></tr>
-          <tr><td>网络保护</td><td>防沉迷；不得为未成年人提供「打赏、充值」诱导</td></tr>
-          <tr><td>政府保护</td><td>民政部门承担临时监护、长期监护</td></tr>
-          <tr><td>司法保护</td><td>对违法犯罪未成年人：<b>教育、感化、挽救</b>的<b>方针</b>；<b>教育为主、惩罚为辅</b>的<b>原则</b></td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="六大保护">家庭保护</td><td data-label="关键点">监护人不得使未满 <b>16 周岁</b>的未成年人脱离监护<b>单独生活</b></td></tr>
+          <tr><td data-label="六大保护">学校保护</td><td data-label="关键点">不得违反规定<b>开除、变相开除</b>；不得体罚；突发事件<b>优先救护</b>未成年人</td></tr>
+          <tr><td data-label="六大保护">社会保护</td><td data-label="关键点">禁止在未成年人集中活动场所<b>吸烟、饮酒</b>；营业性娱乐场所不得接纳未成年人</td></tr>
+          <tr><td data-label="六大保护">网络保护</td><td data-label="关键点">防沉迷；不得为未成年人提供「打赏、充值」诱导</td></tr>
+          <tr><td data-label="六大保护">政府保护</td><td data-label="关键点">民政部门承担临时监护、长期监护</td></tr>
+          <tr><td data-label="六大保护">司法保护</td><td data-label="关键点">对违法犯罪未成年人：<b>教育、感化、挽救</b>的<b>方针</b>；<b>教育为主、惩罚为辅</b>的<b>原则</b></td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn"><b>方针 ≠ 原则：</b>「教育、感化、挽救」是<b>方针</b>；「教育为主、惩罚为辅」是<b>原则</b>。选项经常把两个词对调。<br />另外：<b>审理时不满 18 周岁</b>的案件不公开审理；<b>犯罪记录封存</b>适用于<b>犯罪时不满 18 周岁、被判处五年有期徒刑以下刑罚</b>的。</Callout>
       </Block>
       <Example>
@@ -112,11 +120,15 @@ export default function Cd10(): ReactElement {
       <Block>
         <BlockTitle>5. 预防未成年人犯罪法：不良行为分级</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>类别</th><th>典型表现</th><th>谁来管</th></tr>
-          <tr><td><b>不良行为</b></td><td>旷课、夜不归宿、吸烟饮酒、沉迷网络、与社会不良人员交往</td><td>学校、父母管教</td></tr>
-          <tr><td><b>严重不良行为</b></td><td>纠集他人结伙滋事、<b>多次</b>拦截殴打他人或强行索要财物、多次偷窃、参与赌博屡教不改、吸食注射毒品</td><td>公安 + 专门学校（<b>专门教育</b>）</td></tr>
-          <tr><td><b>重新犯罪</b></td><td>已构成犯罪</td><td>司法程序</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="类别"><b>不良行为</b></td><td data-label="典型表现">旷课、夜不归宿、吸烟饮酒、沉迷网络、与社会不良人员交往</td><td data-label="谁来管">学校、父母管教</td></tr>
+          <tr><td data-label="类别"><b>严重不良行为</b></td><td data-label="典型表现">纠集他人结伙滋事、<b>多次</b>拦截殴打他人或强行索要财物、多次偷窃、参与赌博屡教不改、吸食注射毒品</td><td data-label="谁来管">公安 + 专门学校（<b>专门教育</b>）</td></tr>
+          <tr><td data-label="类别"><b>重新犯罪</b></td><td data-label="典型表现">已构成犯罪</td><td data-label="谁来管">司法程序</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>父母对未成年人的预防犯罪教育负有<b>直接责任</b>；学校是<b>协助</b>，不是全责。</li>
           <li>学校可聘请<b>法治副校长、校外法治辅导员</b>；不得对学生<b>置之不理、开除、体罚</b>。</li>
@@ -154,9 +166,13 @@ export default function Cd10(): ReactElement {
       <Block>
         <BlockTitle>7. 教育惩戒：能做三件、不能做四件</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>合法惩戒（《中小学教育惩戒规则（试行）》）</th><th>明令禁止</th></tr>
-          <tr><td>点名批评；责令赔礼道歉、做口头或书面检讨；<b>一节课内的教室内站立</b>；<b>适当增加额外的教学或公益服务任务</b>；课后教导</td><td><b>因学业成绩差</b>而惩戒；<b>连坐式</b>惩罚（一人违规罚全班）；让学生<b>惩戒学生</b>；体罚或变相体罚</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="合法惩戒（《中小学教育惩戒规则（试行）》）">点名批评；责令赔礼道歉、做口头或书面检讨；<b>一节课内的教室内站立</b>；<b>适当增加额外的教学或公益服务任务</b>；课后教导</td><td data-label="明令禁止"><b>因学业成绩差</b>而惩戒；<b>连坐式</b>惩罚（一人违规罚全班）；让学生<b>惩戒学生</b>；体罚或变相体罚</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>较重惩戒：<b>德育工作负责人训导</b>、承担校内公益服务、暂停参加集体活动。</li>
           <li>严重惩戒：<b>停课、停学</b>（须告知家长，期限一般<b>不超过一周</b>），或由法治副校长训诫。</li>
@@ -177,12 +193,16 @@ export default function Cd10(): ReactElement {
       <Block>
         <BlockTitle>8. 教师资格四件事 + 学校设立与教科书审定</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>学段</th><th>最低学历要求</th></tr>
-          <tr><td>幼儿园</td><td>幼儿师范学校毕业及以上</td></tr>
-          <tr><td>小学</td><td><b>中等师范学校</b>毕业及以上</td></tr>
-          <tr><td>初中</td><td><b>高等师范专科</b>或其他大学专科及以上</td></tr>
-          <tr><td>高中 / 中职文化课、专业课</td><td><b>高等师范院校本科</b>或其他大学本科及以上</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="学段">幼儿园</td><td data-label="最低学历要求">幼儿师范学校毕业及以上</td></tr>
+          <tr><td data-label="学段">小学</td><td data-label="最低学历要求"><b>中等师范学校</b>毕业及以上</td></tr>
+          <tr><td data-label="学段">初中</td><td data-label="最低学历要求"><b>高等师范专科</b>或其他大学专科及以上</td></tr>
+          <tr><td data-label="学段">高中 / 中职文化课、专业课</td><td data-label="最低学历要求"><b>高等师范院校本科</b>或其他大学本科及以上</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>认定机关</b>：中小学教师资格由<b>县级以上地方人民政府教育行政部门</b>认定（不是国务院，也不是省级政府）。</li>
           <li><b>撤销</b>（弄虚作假骗取资格、品行不良侮辱学生影响恶劣）→ <b>5 年</b>内不得重新申请；<b>丧失</b>（剥夺政治权利、故意犯罪被判有期徒刑以上）→ <b>不能</b>重新取得。</li>
@@ -213,12 +233,16 @@ export default function Cd10(): ReactElement {
           <li><b>学校安全</b>：不得组织学生参加<b>商业性活动</b>；不得将校舍场地出租用于危害学生安全的活动；组织校外活动须<b>报批</b>并做好安全预案。</li>
         </PointList>
         <DataTable>
+          <thead>
           <tr><th>救济途径</th><th>适用情形</th></tr>
-          <tr><td><b>申诉</b></td><td>教师/学生对学校处理不服，向<b>教育行政部门</b>申诉（部门应在 <b>30 日</b>内处理）</td></tr>
-          <tr><td><b>行政复议</b></td><td>对教育行政部门的<b>具体行政行为</b>不服，向其<b>上一级</b>或本级人民政府申请</td></tr>
-          <tr><td><b>行政诉讼</b></td><td>对复议结果或行政行为不服，向<b>法院</b>起诉</td></tr>
-          <tr><td><b>人事争议仲裁</b></td><td>教师与学校因<b>聘用合同</b>发生争议</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="救济途径"><b>申诉</b></td><td data-label="适用情形">教师/学生对学校处理不服，向<b>教育行政部门</b>申诉（部门应在 <b>30 日</b>内处理）</td></tr>
+          <tr><td data-label="救济途径"><b>行政复议</b></td><td data-label="适用情形">对教育行政部门的<b>具体行政行为</b>不服，向其<b>上一级</b>或本级人民政府申请</td></tr>
+          <tr><td data-label="救济途径"><b>行政诉讼</b></td><td data-label="适用情形">对复议结果或行政行为不服，向<b>法院</b>起诉</td></tr>
+          <tr><td data-label="救济途径"><b>人事争议仲裁</b></td><td data-label="适用情形">教师与学校因<b>聘用合同</b>发生争议</td></tr>
+        
+        </tbody></DataTable>
         <Callout variant="warn"><b>「先申诉、再复议、后诉讼」</b>是常见排序题；校内申诉不成功才走行政渠道。看到「直接起诉」一般要谨慎——多数情形需<b>先经申诉/复议</b>。</Callout>
       </Block>
       <Example>

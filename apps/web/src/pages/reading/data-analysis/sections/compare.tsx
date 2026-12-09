@@ -125,11 +125,13 @@ export default function S13(): ReactElement {
             <h4>5. 替代比较（换个式子比，顺序不变但更好算）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>原本要比</th><th>可以替代成</th><th>为什么能替代</th></tr>
-                <tr><td>年均增长率</td><td>末期 ÷ 基期（B ÷ A）</td><td>年份差 n 相同时，B/A 越大年均增长率越大</td></tr>
-                <tr><td>增速 R = X ÷ A</td><td>B ÷ A</td><td>B/A = 1 + R，随 R 单调递增</td></tr>
-                <tr><td>增速 R = X ÷ A</td><td>X ÷ B</td><td>X/B = R ÷ (1+R)，同样单调递增；<b>现期量最好找</b></td></tr>
-                <tr><td>比重 A ÷ 整体</td><td>A ÷ 非A</td><td>A/非A = 比重 ÷ (1 − 比重)，随比重单调递增</td></tr>
+                <thead><tr><th>原本要比</th><th>可以替代成</th><th>为什么能替代</th></tr></thead>
+                <tbody>
+                <tr><td data-label="原本要比">年均增长率</td><td data-label="可以替代成">末期 ÷ 基期（B ÷ A）</td><td data-label="为什么能替代">年份差 n 相同时，B/A 越大年均增长率越大</td></tr>
+                <tr><td data-label="原本要比">增速 R = X ÷ A</td><td data-label="可以替代成">B ÷ A</td><td data-label="为什么能替代">B/A = 1 + R，随 R 单调递增</td></tr>
+                <tr><td data-label="原本要比">增速 R = X ÷ A</td><td data-label="可以替代成">X ÷ B</td><td data-label="为什么能替代">X/B = R ÷ (1+R)，同样单调递增；<b>现期量最好找</b></td></tr>
+                <tr><td data-label="原本要比">比重 A ÷ 整体</td><td data-label="可以替代成">A ÷ 非A</td><td data-label="为什么能替代">A/非A = 比重 ÷ (1 − 比重)，随比重单调递增</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -234,12 +236,14 @@ export default function S13(): ReactElement {
             <h4>10. 基期量比较与「最值」问法关键词</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>题干怎么写</th><th>比什么</th></tr>
-                <tr><td>增加（长）最多</td><td>增长量 X</td></tr>
-                <tr><td>增加（长）最快</td><td>增长率 R 的实际值</td></tr>
-                <tr><td><b>变化幅度</b>最大</td><td>增长率 R 的<b>绝对值</b></td></tr>
-                <tr><td><b>增长幅度</b>最大</td><td>增长率 R 的<b>实际值</b></td></tr>
-                <tr><td>降幅最大</td><td>负值里 R 最小的</td></tr>
+                <thead><tr><th>题干怎么写</th><th>比什么</th></tr></thead>
+                <tbody>
+                <tr><td data-label="题干怎么写">增加（长）最多</td><td data-label="比什么">增长量 X</td></tr>
+                <tr><td data-label="题干怎么写">增加（长）最快</td><td data-label="比什么">增长率 R 的实际值</td></tr>
+                <tr><td data-label="题干怎么写"><b>变化幅度</b>最大</td><td data-label="比什么">增长率 R 的<b>绝对值</b></td></tr>
+                <tr><td data-label="题干怎么写"><b>增长幅度</b>最大</td><td data-label="比什么">增长率 R 的<b>实际值</b></td></tr>
+                <tr><td data-label="题干怎么写">降幅最大</td><td data-label="比什么">负值里 R 最小的</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

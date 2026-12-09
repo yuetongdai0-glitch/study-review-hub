@@ -17,10 +17,12 @@ export default function S49(): ReactElement {
               <BlockTitle>17. 不容置疑 / 不容置喙 / 毋庸置疑</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不容置疑＝<b>不允许怀疑</b>（强调「确定」）；不容置喙＝<b>不允许插嘴</b>（喙＝嘴，强调「没资格说话」）；毋庸置疑＝<b>不必怀疑</b>（用于句首或插入语，语气稍缓）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不容置疑</td><td>不允许怀疑，绝对可信</td><td>作谓语、定语</td></tr>
-                <tr><td>不容置喙</td><td>不允许插嘴</td><td>强调「轮不到你说」</td></tr>
-                <tr><td>毋庸置疑</td><td>不必怀疑</td><td>多作插入语，句首用</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不容置疑</td><td data-label="核心侧重">不允许怀疑，绝对可信</td><td data-label="典型搭配">作谓语、定语</td></tr>
+                <tr><td data-label="词语">不容置喙</td><td data-label="核心侧重">不允许插嘴</td><td data-label="典型搭配">强调「轮不到你说」</td></tr>
+                <tr><td data-label="词语">毋庸置疑</td><td data-label="核心侧重">不必怀疑</td><td data-label="典型搭配">多作插入语，句首用</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不容置疑</b>　证据链完整，结论<b>不容置疑</b>。</div>
@@ -41,10 +43,12 @@ export default function S49(): ReactElement {
               <BlockTitle>18. 无可厚非 / 无可非议 / 差强人意</BlockTitle>
               <div className="diff"><b>一句话区别：</b>无可厚非＝<b>虽有缺点但可以谅解，不必过分责难</b>；无可非议＝<b>完全正当，没什么可指责</b>（比前者更正面）；差强人意＝<b>大体上还能使人满意</b>（<b>不是「不满意」</b>）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>无可厚非</td><td>可以谅解（有缺点但情有可原）</td><td>常与「虽然……但」呼应</td></tr>
-                <tr><td>无可非议</td><td>完全正当，无可指责</td><td>比前者更肯定</td></tr>
-                <tr><td>差强人意</td><td>勉强令人满意</td><td>差＝尚、略</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">无可厚非</td><td data-label="核心侧重">可以谅解（有缺点但情有可原）</td><td data-label="典型搭配">常与「虽然……但」呼应</td></tr>
+                <tr><td data-label="词语">无可非议</td><td data-label="核心侧重">完全正当，无可指责</td><td data-label="典型搭配">比前者更肯定</td></tr>
+                <tr><td data-label="词语">差强人意</td><td data-label="核心侧重">勉强令人满意</td><td data-label="典型搭配">差＝尚、略</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>无可厚非</b>　年轻人想多挣点钱，<b>无可厚非</b>。</div>
@@ -65,10 +69,12 @@ export default function S49(): ReactElement {
               <BlockTitle>19. 不孚众望 / 不负众望 / 众望所归</BlockTitle>
               <div className="diff"><b>一句话区别：</b>不孚众望＝<b>不能使大家信服</b>（孚＝信服，<b>贬</b>）；不负众望＝<b>没有辜负大家的期望</b>（<b>褒</b>）；众望所归＝<b>大家一致期望他得到某位置</b>（褒，多指任职）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>不孚众望</td><td>不能使人信服（贬）</td><td>孚＝信服</td></tr>
-                <tr><td>不负众望</td><td>没辜负期望（褒）</td><td>负＝辜负</td></tr>
-                <tr><td>众望所归</td><td>众人期望所归</td><td>多指担任某职</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">不孚众望</td><td data-label="核心侧重">不能使人信服（贬）</td><td data-label="典型搭配">孚＝信服</td></tr>
+                <tr><td data-label="词语">不负众望</td><td data-label="核心侧重">没辜负期望（褒）</td><td data-label="典型搭配">负＝辜负</td></tr>
+                <tr><td data-label="词语">众望所归</td><td data-label="核心侧重">众人期望所归</td><td data-label="典型搭配">多指担任某职</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>不孚众望</b>　这位负责人<b>不孚众望</b>，半年就被调整。</div>
@@ -89,10 +95,12 @@ export default function S49(): ReactElement {
               <BlockTitle>20. 无可比拟 / 无与伦比 / 不可同日而语</BlockTitle>
               <div className="diff"><b>一句话区别：</b>无可比拟＝<b>没有可以相比的</b>（多指水平、价值）；无与伦比＝<b>没有能与之相比的</b>（程度最重，褒）；不可同日而语＝<b>不能放在同一时间谈论，前后差距大</b>（用于今昔对比）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>无可比拟</td><td>没有可与之相比的</td><td>多指优势、价值</td></tr>
-                <tr><td>无与伦比</td><td>没有能比的（程度最重）</td><td>多指美、成就</td></tr>
-                <tr><td>不可同日而语</td><td>前后差距大，不能相提并论</td><td>必须有一前一后两个时点</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">无可比拟</td><td data-label="核心侧重">没有可与之相比的</td><td data-label="典型搭配">多指优势、价值</td></tr>
+                <tr><td data-label="词语">无与伦比</td><td data-label="核心侧重">没有能比的（程度最重）</td><td data-label="典型搭配">多指美、成就</td></tr>
+                <tr><td data-label="词语">不可同日而语</td><td data-label="核心侧重">前后差距大，不能相提并论</td><td data-label="典型搭配">必须有一前一后两个时点</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>无可比拟</b>　这项技术带来的效率提升<b>无可比拟</b>。</div>

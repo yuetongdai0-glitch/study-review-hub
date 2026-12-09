@@ -17,10 +17,12 @@ export default function S50(): ReactElement {
               <BlockTitle>21. 李代桃僵 / 张冠李戴 / 冒名顶替</BlockTitle>
               <div className="diff"><b>一句话区别：</b>李代桃僵＝<b>代人受过</b>（替别人承担）；张冠李戴＝<b>弄错了对象或事实</b>（把甲的算到乙头上）；冒名顶替＝<b>冒用他人身份</b>（具体行为，多指考试、入职）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>李代桃僵</td><td>代人受过、互相顶替</td><td>多指承担责任</td></tr>
-                <tr><td>张冠李戴</td><td>弄错对象、弄混事实</td><td>多指记述、引用出错</td></tr>
-                <tr><td>冒名顶替</td><td>冒用他人名义</td><td>具体身份行为</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">李代桃僵</td><td data-label="核心侧重">代人受过、互相顶替</td><td data-label="典型搭配">多指承担责任</td></tr>
+                <tr><td data-label="词语">张冠李戴</td><td data-label="核心侧重">弄错对象、弄混事实</td><td data-label="典型搭配">多指记述、引用出错</td></tr>
+                <tr><td data-label="词语">冒名顶替</td><td data-label="核心侧重">冒用他人名义</td><td data-label="典型搭配">具体身份行为</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>李代桃僵</b>　他替朋友顶了这桩事，是<b>李代桃僵</b>。</div>
@@ -41,11 +43,13 @@ export default function S50(): ReactElement {
               <BlockTitle>22. 弹冠相庆 / 额手相庆 / 拍手称快 / 幸灾乐祸</BlockTitle>
               <div className="diff"><b>一句话区别：</b>弹冠相庆＝<b>坏人因即将得势而互相庆贺</b>（贬）；额手相庆＝<b>众人把手放额上庆幸</b>（中性，多指渡过难关）；拍手称快＝<b>坏人受罚、正义得伸而痛快</b>（褒）；幸灾乐祸＝<b>别人遭殃自己高兴</b>（贬）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>弹冠相庆</td><td>坏人得势互相庆贺（贬）</td><td>同伙、同党作主语</td></tr>
-                <tr><td>额手相庆</td><td>众人庆幸（中性）</td><td>多指灾后、难关后</td></tr>
-                <tr><td>拍手称快</td><td>坏人受惩而痛快（褒）</td><td>群众作主语</td></tr>
-                <tr><td>幸灾乐祸</td><td>见人遭难而高兴（贬）</td><td>含「心术不正」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">弹冠相庆</td><td data-label="核心侧重">坏人得势互相庆贺（贬）</td><td data-label="典型搭配">同伙、同党作主语</td></tr>
+                <tr><td data-label="词语">额手相庆</td><td data-label="核心侧重">众人庆幸（中性）</td><td data-label="典型搭配">多指灾后、难关后</td></tr>
+                <tr><td data-label="词语">拍手称快</td><td data-label="核心侧重">坏人受惩而痛快（褒）</td><td data-label="典型搭配">群众作主语</td></tr>
+                <tr><td data-label="词语">幸灾乐祸</td><td data-label="核心侧重">见人遭难而高兴（贬）</td><td data-label="典型搭配">含「心术不正」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>弹冠相庆</b>　案件尚未了结，几个同伙已在<b>弹冠相庆</b>。</div>
@@ -67,10 +71,12 @@ export default function S50(): ReactElement {
               <BlockTitle>23. 越俎代庖 / 包办代替 / 各司其职</BlockTitle>
               <div className="diff"><b>一句话区别：</b>越俎代庖＝<b>越过自己的职权去管别人的事</b>（贬）；包办代替＝<b>一手包揽、不让别人参与</b>（贬）；各司其职＝<b>各自做好分内的事</b>（褒，正面对照）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>越俎代庖</td><td>越权代办（贬）</td><td>强调「越界」</td></tr>
-                <tr><td>包办代替</td><td>全部包揽（贬）</td><td>强调「不给别人空间」</td></tr>
-                <tr><td>各司其职</td><td>各做分内事（褒）</td><td>常作正面对照</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">越俎代庖</td><td data-label="核心侧重">越权代办（贬）</td><td data-label="典型搭配">强调「越界」</td></tr>
+                <tr><td data-label="词语">包办代替</td><td data-label="核心侧重">全部包揽（贬）</td><td data-label="典型搭配">强调「不给别人空间」</td></tr>
+                <tr><td data-label="词语">各司其职</td><td data-label="核心侧重">各做分内事（褒）</td><td data-label="典型搭配">常作正面对照</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>越俎代庖</b>　该企业自己决定的事，部门不宜<b>越俎代庖</b>。</div>
@@ -91,10 +97,12 @@ export default function S50(): ReactElement {
               <BlockTitle>24. 移花接木 / 偷梁换柱 / 改头换面</BlockTitle>
               <div className="diff"><b>一句话区别：</b>移花接木＝<b>暗中换掉人或物</b>（调包，多指具体对象）；偷梁换柱＝<b>暗中改变事物的内容、性质</b>（比前者更重，含欺骗）；改头换面＝<b>只换外表、内容不变</b>（贬，多指文章、做法）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>移花接木</td><td>暗中调换对象</td><td>多指具体的人或物</td></tr>
-                <tr><td>偷梁换柱</td><td>暗中改变内容性质</td><td>多指方案、合同、概念</td></tr>
-                <tr><td>改头换面</td><td>只换形式、内容照旧</td><td>多指文章、做法</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">移花接木</td><td data-label="核心侧重">暗中调换对象</td><td data-label="典型搭配">多指具体的人或物</td></tr>
+                <tr><td data-label="词语">偷梁换柱</td><td data-label="核心侧重">暗中改变内容性质</td><td data-label="典型搭配">多指方案、合同、概念</td></tr>
+                <tr><td data-label="词语">改头换面</td><td data-label="核心侧重">只换形式、内容照旧</td><td data-label="典型搭配">多指文章、做法</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>移花接木</b>　他把别人的实验数据<b>移花接木</b>到自己论文里。</div>

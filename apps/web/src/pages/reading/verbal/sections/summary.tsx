@@ -1,62 +1,140 @@
 import type { ReactElement } from 'react'
 
 /**
- * summary
+ * 速记口诀：考前 5 分钟速扫 33555、264111、逻辑填空四维度与终极原则。
  *
  * @returns 该节正文。
  */
 export default function S10(): ReactElement {
   return (
     <>
-      <h2><span className="icon">🧠</span> 速记口诀</h2>
-      
-          <div className="framework-box" data-label="中心理解·33555">
-            <table>
-              <tr><th>代号</th><th>内容</th><th>速记</th></tr>
-              <tr><td>3</td><td>三类文段</td><td>说理选对策、科普选中性、新闻突出"新"</td></tr>
-              <tr><td>3</td><td>三个关键信息</td><td>高频词定主题、主体要一致、首句定方向</td></tr>
-              <tr><td>5</td><td>五种引出话题</td><td>开门见山、转折对比、背景略读、由大引小、设问引出</td></tr>
-              <tr><td>5</td><td>五种对策表达</td><td>祈使建议、禁止型、逻辑关联词、必要条件、语义表对策</td></tr>
-              <tr><td>5</td><td>五种行文结构</td><td>后对策、前对策、总分分总、并列大并列、二层结构</td></tr>
-            </table>
-          </div>
-      
-          <div className="framework-box" data-label="选项分析·264111">
-            <table>
-              <tr><th>代号</th><th>内容</th><th>速记</th></tr>
-              <tr><td>2</td><td>两出处</td><td>转折之前不选、例子背景不选</td></tr>
-              <tr><td>6</td><td>六有误</td><td>片面、杂糅、下定义、绝对化、无中生有、本身有误</td></tr>
-              <tr><td>4</td><td>四大类</td><td>历程有时间轴、区别双主语、原因果因、具体有层次</td></tr>
-              <tr><td>1</td><td>一正确</td><td>A且B概括全面</td></tr>
-              <tr><td>1</td><td>一比较</td><td>具体优于宽泛</td></tr>
-              <tr><td>1</td><td>一验证</td><td>反推文段验证</td></tr>
-            </table>
-          </div>
-      
-          <div className="framework-box" data-label="逻辑填空·四维度">
-            <table>
-              <tr><th>维度</th><th>核心</th></tr>
-              <tr><td>词义辨析</td><td>固定用法 + 程度轻重 + 感情色彩 + 语法正确</td></tr>
-              <tr><td>词句对应</td><td>深刻逻辑对应，非字面对应</td></tr>
-              <tr><td>揣摩意图</td><td>作者想表达什么 + 对象有什么特征</td></tr>
-              <tr><td>实用技巧</td><td>比喻一致 + 政治觉悟 + 成语提示</td></tr>
-            </table>
-          </div>
-      
-          <div className="framework-box" data-label="终极原则">
-            <ul className="check">
-              <li><strong>词语积累是根本，技巧只是辅助</strong></li>
-              <li><strong>重在理解，不是读得顺不顺</strong></li>
-              <li><strong>看正确选项为什么对，不要看错误选项怎么错</strong></li>
-              <li><strong>不会的词一定要查</strong>，不要只看解析</li>
-              <li><strong>保持客观！保持理性！保持有底线包容！对比择优！</strong></li>
-            </ul>
-          </div>
-      
-          <div style={{ textAlign: 'center', marginTop: '40px', color: 'var(--text-light)', fontSize: '13px' }}>
-            <p>🥜 本笔记基于全网公开资料整理，仅供学习复习使用</p>
-            <p>祝考试顺利，成功上岸！</p>
-          </div>
+      <p className="sec-desc">
+        <b>使用方式：</b>考前 5 分钟快速通览全表，把「文段结构抓手」「选项排错尺子」与「逻辑填空四维」一次性调出。
+      </p>
+
+      <div className="framework-box" data-label="中心理解 · 33555">
+        <table>
+          <thead>
+            <tr>
+              <th>代号</th>
+              <th>内容</th>
+              <th>速记要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>3</b></td>
+              <td data-label="内容">三类文段</td>
+              <td data-label="速记要点">说理选对策/观点、科普选中性客观、新闻突出一个「新」</td>
+            </tr>
+            <tr>
+              <td><b>3</b></td>
+              <td data-label="内容">三个关键信息</td>
+              <td data-label="速记要点">高频词定主题、主体必须一致、首句定全文方向</td>
+            </tr>
+            <tr>
+              <td><b>5</b></td>
+              <td data-label="内容">五种引出话题</td>
+              <td data-label="速记要点">开门见山、转折对比、背景略读、由大引小、设问引出</td>
+            </tr>
+            <tr>
+              <td><b>5</b></td>
+              <td data-label="内容">五种对策表达</td>
+              <td data-label="速记要点">祈使建议、禁止型、逻辑关联词、必要条件、语义表对策</td>
+            </tr>
+            <tr>
+              <td><b>5</b></td>
+              <td data-label="内容">五种行文结构</td>
+              <td data-label="速记要点">后对策、前对策、总分/分总、并列/大并列、二层结构</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div className="framework-box" data-label="选项分析 · 264111">
+        <table>
+          <thead>
+            <tr>
+              <th>代号</th>
+              <th>内容</th>
+              <th>速记要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>2</b></td>
+              <td data-label="内容">两出处（不选）</td>
+              <td data-label="速记要点">重点前/否定层（转折前、「不是…而是…」的「不是」）、例子/论证/背景</td>
+            </tr>
+            <tr>
+              <td><b>6</b></td>
+              <td data-label="内容">六有误（排错）</td>
+              <td data-label="速记要点">片面、杂糅、下定义、绝对化、无中生有、本身有误</td>
+            </tr>
+            <tr>
+              <td><b>4</b></td>
+              <td data-label="内容">四大类（选对）</td>
+              <td data-label="速记要点">历程看时间轴、区别看双主语、原因看果因、具体看「12345」层次</td>
+            </tr>
+            <tr>
+              <td><b>1</b></td>
+              <td data-label="内容">一正确</td>
+              <td data-label="速记要点">并列结构优先选「A 且 B」概括全面项</td>
+            </tr>
+            <tr>
+              <td><b>1</b></td>
+              <td data-label="内容">一比较</td>
+              <td data-label="速记要点">都能对应时，具体精准优于空泛万能</td>
+            </tr>
+            <tr>
+              <td><b>1</b></td>
+              <td data-label="内容">一验证</td>
+              <td data-label="速记要点">二选一纠结时，按选项反推文段结构检验</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div className="framework-box" data-label="逻辑填空 · 四维度">
+        <table>
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>核心抓手</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>词义辨析</b></td>
+              <td data-label="核心抓手">固定搭配 + 程度轻重 + 感情色彩 + 语法主被动 + 主体数量</td>
+            </tr>
+            <tr>
+              <td><b>词句对应</b></td>
+              <td data-label="核心抓手">深层逻辑呼应（因果/递进/转折/解释），不机械找字面重复</td>
+            </tr>
+            <tr>
+              <td><b>揣摩意图</b></td>
+              <td data-label="核心抓手">作者想表达什么态度 + 对象自身具备什么本质属性</td>
+            </tr>
+            <tr>
+              <td><b>实用技巧</b></td>
+              <td data-label="核心抓手">比喻一致 + 语体色彩得体 + 熟语成语提示 + 从易空入手</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div className="framework-box" data-label="考场终极纪律">
+        <ul className="check">
+          <li><b>词语积累是根本，技巧只是提速工具。</b></li>
+          <li><b>重在理解逻辑对应，不靠「读着顺口」盲选。</b></li>
+          <li><b>优先看正确选项为何贴合语境，少钻干扰项死胡同。</b></li>
+          <li><b>遇到生词务必查词典释义与地道例句，不能只看简短解析。</b></li>
+          <li><b>保持客观理性、对比择优，不带主观脑补解题！</b></li>
+        </ul>
+      </div>
+
+      <div className="summary-foot">先定结构抓重心，再凭逻辑排硬伤，二选一对比择优！</div>
     </>
   )
 }

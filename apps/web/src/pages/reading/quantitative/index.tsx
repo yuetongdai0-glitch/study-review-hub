@@ -41,7 +41,7 @@ const sections: SectionContent[] = [
   },
   {
     id: 's0',
-    title: "零、速解四法（贯穿所有题型的方法）",
+    title: "零、速解四法（通用方法）",
     icon: "⚡",
     tag: "先学这个",
     content: <S2 />,
@@ -202,5 +202,5 @@ const sections: SectionContent[] = [
  */
 export default function Page(): ReactNode {
   if (!meta) return null
-  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-quantitative" />
+  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-quantitative" enhanced enableStudyMode />
 }

@@ -112,5 +112,5 @@ const sections: SectionContent[] = [
  */
 export default function Page(): ReactNode {
   if (!meta) return null
-  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-comprehensive-d" />
+  return <ReadingPage meta={meta} sections={sections} scopeClass="legacy-comprehensive-d" enhanced enableStudyMode />
 }

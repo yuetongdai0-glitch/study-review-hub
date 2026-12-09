@@ -17,10 +17,12 @@ export default function S48(): ReactElement {
               <BlockTitle>13. 无所不至 / 无微不至 / 无所不为</BlockTitle>
               <div className="diff"><b>一句话区别：</b>无所不至＝<b>什么坏事都干得出来</b>（贬）；无微不至＝<b>关怀细致到没有一处不到</b>（褒）；无所不为＝<b>什么坏事都做</b>（贬，与无所不至近义，更强调「做」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>无所不至</td><td>坏事做绝（贬）</td><td>常与「敲诈、陷害」搭配</td></tr>
-                <tr><td>无微不至</td><td>关怀细致周到（褒）</td><td>只用于关心、照顾</td></tr>
-                <tr><td>无所不为</td><td>什么坏事都干（贬）</td><td>强调行为</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">无所不至</td><td data-label="核心侧重">坏事做绝（贬）</td><td data-label="典型搭配">常与「敲诈、陷害」搭配</td></tr>
+                <tr><td data-label="词语">无微不至</td><td data-label="核心侧重">关怀细致周到（褒）</td><td data-label="典型搭配">只用于关心、照顾</td></tr>
+                <tr><td data-label="词语">无所不为</td><td data-label="核心侧重">什么坏事都干（贬）</td><td data-label="典型搭配">强调行为</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>无所不至</b>　这伙人敲诈勒索，<b>无所不至</b>。</div>
@@ -41,10 +43,12 @@ export default function S48(): ReactElement {
               <BlockTitle>14. 变本加厉 / 雪上加霜 / 火上浇油</BlockTitle>
               <div className="diff"><b>一句话区别：</b>变本加厉＝<b>情况比原来更严重（主观上更凶）</b>；雪上加霜＝<b>接连遭受打击（客观上更糟）</b>；火上浇油＝<b>用言行使事态更激化</b>（多指人为刺激情绪）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>变本加厉</td><td>比原来更加严重（贬）</td><td>主语多是不良行为</td></tr>
-                <tr><td>雪上加霜</td><td>灾祸之上再添灾祸</td><td>强调「接连」</td></tr>
-                <tr><td>火上浇油</td><td>使人更加愤怒、事态更激化</td><td>强调「人为激化」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">变本加厉</td><td data-label="核心侧重">比原来更加严重（贬）</td><td data-label="典型搭配">主语多是不良行为</td></tr>
+                <tr><td data-label="词语">雪上加霜</td><td data-label="核心侧重">灾祸之上再添灾祸</td><td data-label="典型搭配">强调「接连」</td></tr>
+                <tr><td data-label="词语">火上浇油</td><td data-label="核心侧重">使人更加愤怒、事态更激化</td><td data-label="典型搭配">强调「人为激化」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>变本加厉</b>　制止之后，他反而<b>变本加厉</b>。</div>
@@ -65,10 +69,12 @@ export default function S48(): ReactElement {
               <BlockTitle>15. 耸人听闻 / 骇人听闻 / 危言耸听</BlockTitle>
               <div className="diff"><b>一句话区别：</b>耸人听闻＝<b>故意夸大使人震惊</b>（多指言论、标题）；骇人听闻＝<b>事实本身惊人、恶劣到让人害怕</b>；危言耸听＝<b>故意说吓人的话</b>（多作谓语，主语是人）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>耸人听闻</td><td>故意夸大（贬）</td><td>修饰标题、说法</td></tr>
-                <tr><td>骇人听闻</td><td>事实惊人恶劣（贬）</td><td>修饰事件、罪行</td></tr>
-                <tr><td>危言耸听</td><td>故意说吓人的话</td><td>多作谓语（有人危言耸听）</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">耸人听闻</td><td data-label="核心侧重">故意夸大（贬）</td><td data-label="典型搭配">修饰标题、说法</td></tr>
+                <tr><td data-label="词语">骇人听闻</td><td data-label="核心侧重">事实惊人恶劣（贬）</td><td data-label="典型搭配">修饰事件、罪行</td></tr>
+                <tr><td data-label="词语">危言耸听</td><td data-label="核心侧重">故意说吓人的话</td><td data-label="典型搭配">多作谓语（有人危言耸听）</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>耸人听闻</b>　标题<b>耸人听闻</b>，内容却站不住脚。</div>
@@ -89,10 +95,12 @@ export default function S48(): ReactElement {
               <BlockTitle>16. 大惊小怪 / 少见多怪 / 见怪不怪</BlockTitle>
               <div className="diff"><b>一句话区别：</b>大惊小怪＝<b>对小事过分惊讶</b>（含「不必如此」）；少见多怪＝<b>见得太少，所以觉得奇怪</b>（含「见识少」）；见怪不怪＝<b>怪事见多了就不觉得怪</b>（中性，多含无奈）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>大惊小怪</td><td>对小事过分惊讶</td><td>贬，含「不必」</td></tr>
-                <tr><td>少见多怪</td><td>见识少，觉得什么都新鲜</td><td>贬，含「见识少」</td></tr>
-                <tr><td>见怪不怪</td><td>见多了就不觉奇怪</td><td>中性，含「习惯」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">大惊小怪</td><td data-label="核心侧重">对小事过分惊讶</td><td data-label="典型搭配">贬，含「不必」</td></tr>
+                <tr><td data-label="词语">少见多怪</td><td data-label="核心侧重">见识少，觉得什么都新鲜</td><td data-label="典型搭配">贬，含「见识少」</td></tr>
+                <tr><td data-label="词语">见怪不怪</td><td data-label="核心侧重">见多了就不觉奇怪</td><td data-label="典型搭配">中性，含「习惯」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>大惊小怪</b>　不过是忘带工牌，何必<b>大惊小怪</b>。</div>

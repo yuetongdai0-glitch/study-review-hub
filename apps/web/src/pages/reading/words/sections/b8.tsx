@@ -18,9 +18,11 @@ export default function S44(): ReactElement {
               <BlockTitle>29. 含糊其辞 / 闪烁其词</BlockTitle>
               <div className="diff"><b>一句话区别：</b>含糊其辞＝<b>话说得内容不清</b>（有意模糊，重「不清」）；闪烁其词＝<b>说话吞吞吐吐、躲躲闪闪</b>（重「不敢明说」，常伴「回避」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>含糊其辞</td><td>表达模糊，不明确</td><td>含糊其辞，语焉不详</td></tr>
-                <tr><td>闪烁其词</td><td>躲闪回避，不肯明说</td><td>闪烁其词，避而不答</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">含糊其辞</td><td data-label="核心侧重">表达模糊，不明确</td><td data-label="典型搭配">含糊其辞，语焉不详</td></tr>
+                <tr><td data-label="词语">闪烁其词</td><td data-label="核心侧重">躲闪回避，不肯明说</td><td data-label="典型搭配">闪烁其词，避而不答</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>含糊其辞</b>　报告里对这一笔支出<em>含糊其辞</em>，只写「其他费用」四个字。</div>
@@ -40,11 +42,13 @@ export default function S44(): ReactElement {
               <BlockTitle>30. 猝不及防 / 始料不及 / 出其不意 / 措手不及</BlockTitle>
               <div className="diff"><b>一句话区别：</b>猝不及防＝<b>事来得太突然，来不及防</b>（客观突发）；始料不及＝<b>事先没料到</b>（主观预判落空）；出其不意＝<b>趁对方不注意出手</b>（主动战术，多指一方对另一方）；措手不及＝<b>被弄得手忙脚乱</b>（重「应对不上」的结果）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>猝不及防</td><td>突然发生，来不及防</td><td>令人猝不及防 / 猝不及防的打击</td></tr>
-                <tr><td>始料不及</td><td>事先没料到</td><td>结果始料不及</td></tr>
-                <tr><td>出其不意</td><td>趁人不备，主动出手</td><td>出其不意，攻其不备</td></tr>
-                <tr><td>措手不及</td><td>临时应付不了</td><td>打得措手不及</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">猝不及防</td><td data-label="核心侧重">突然发生，来不及防</td><td data-label="典型搭配">令人猝不及防 / 猝不及防的打击</td></tr>
+                <tr><td data-label="词语">始料不及</td><td data-label="核心侧重">事先没料到</td><td data-label="典型搭配">结果始料不及</td></tr>
+                <tr><td data-label="词语">出其不意</td><td data-label="核心侧重">趁人不备，主动出手</td><td data-label="典型搭配">出其不意，攻其不备</td></tr>
+                <tr><td data-label="词语">措手不及</td><td data-label="核心侧重">临时应付不了</td><td data-label="典型搭配">打得措手不及</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>猝不及防</b>　暴雨在凌晨突袭，山洪来得<em>猝不及防</em>，村民们还在睡梦中。</div>
@@ -66,9 +70,11 @@ export default function S44(): ReactElement {
               <BlockTitle>31. 众望所归 / 实至名归</BlockTitle>
               <div className="diff"><b>一句话区别：</b>众望所归＝<b>大家一致期望他得到</b>（重「人心所向」，多指担任某职）；实至名归＝<b>有了真本事，名誉自然来</b>（重「名副其实」，多指获奖、称号）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>众望所归</td><td>众人期望，人心所向</td><td>当选是众望所归</td></tr>
-                <tr><td>实至名归</td><td>名副其实，荣誉配得上</td><td>获此殊荣，实至名归</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">众望所归</td><td data-label="核心侧重">众人期望，人心所向</td><td data-label="典型搭配">当选是众望所归</td></tr>
+                <tr><td data-label="词语">实至名归</td><td data-label="核心侧重">名副其实，荣誉配得上</td><td data-label="典型搭配">获此殊荣，实至名归</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>众望所归</b>　他德高望重，出任理事长是<em>众望所归</em>。</div>
@@ -88,10 +94,12 @@ export default function S44(): ReactElement {
               <BlockTitle>32. 耳提面命 / 言传身教 / 春风化雨</BlockTitle>
               <div className="diff"><b>一句话区别：</b>耳提面命＝<b>当面恳切教导</b>（重「说」，上对下）；言传身教＝<b>既讲道理又做示范</b>（重「说做一致」）；春风化雨＝<b>良好的教育像春风细雨滋润人心</b>（重「潜移默化的教化」，多作定语或宾语）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>耳提面命</td><td>当面教诲，恳切叮嘱</td><td>耳提面命，谆谆告诫</td></tr>
-                <tr><td>言传身教</td><td>言语教导＋行动示范</td><td>言传身教，以身作则</td></tr>
-                <tr><td>春风化雨</td><td>教化滋润，润物无声</td><td>春风化雨般的教育</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">耳提面命</td><td data-label="核心侧重">当面教诲，恳切叮嘱</td><td data-label="典型搭配">耳提面命，谆谆告诫</td></tr>
+                <tr><td data-label="词语">言传身教</td><td data-label="核心侧重">言语教导＋行动示范</td><td data-label="典型搭配">言传身教，以身作则</td></tr>
+                <tr><td data-label="词语">春风化雨</td><td data-label="核心侧重">教化滋润，润物无声</td><td data-label="典型搭配">春风化雨般的教育</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>耳提面命</b>　临行前父亲<em>耳提面命</em>，叮嘱再三。</div>

@@ -71,13 +71,15 @@ export default function S6(): ReactElement {
             <h4>2. 第二步怎么分：R ≤ 25% 用 10% / 20% 修正，R &gt; 25% 用 415</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">R 的大小</th><th>第二步（对剩余量的分配）方法</th></tr>
-                <tr><td className="nowrap">R 在 30% 以下</td><td>用此时被分配数的 10%、20% 上下修正（最常用）</td></tr>
-                <tr><td className="nowrap">R 在 33% 左右</td><td>X = B ÷ 4</td></tr>
-                <tr><td className="nowrap">R = 42.9% 左右</td><td>X = 0.3 B</td></tr>
-                <tr><td className="nowrap">R 在 50% 左右</td><td>X = B ÷ 3</td></tr>
-                <tr><td className="nowrap">R 在 66% 左右</td><td>X = 0.4 B</td></tr>
-                <tr><td className="nowrap">R 在 80%～100% 以上</td><td>X = B ÷ 2</td></tr>
+                <thead><tr><th className="nowrap">R 的大小</th><th>第二步（对剩余量的分配）方法</th></tr></thead>
+                <tbody>
+                <tr><td data-label="R 的大小" className="nowrap">R 在 30% 以下</td><td data-label="第二步（对剩余量的分配）方法">用此时被分配数的 10%、20% 上下修正（最常用）</td></tr>
+                <tr><td data-label="R 的大小" className="nowrap">R 在 33% 左右</td><td data-label="第二步（对剩余量的分配）方法">X = B ÷ 4</td></tr>
+                <tr><td data-label="R 的大小" className="nowrap">R = 42.9% 左右</td><td data-label="第二步（对剩余量的分配）方法">X = 0.3 B</td></tr>
+                <tr><td data-label="R 的大小" className="nowrap">R 在 50% 左右</td><td data-label="第二步（对剩余量的分配）方法">X = B ÷ 3</td></tr>
+                <tr><td data-label="R 的大小" className="nowrap">R 在 66% 左右</td><td data-label="第二步（对剩余量的分配）方法">X = 0.4 B</td></tr>
+                <tr><td data-label="R 的大小" className="nowrap">R 在 80%～100% 以上</td><td data-label="第二步（对剩余量的分配）方法">X = B ÷ 2</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="key">
@@ -101,14 +103,16 @@ export default function S6(): ReactElement {
             <h4>3. R 与 X 的快速参考（估增量时先想这张表）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">增长率 R 范围</th><th>X 的快速估值</th><th>说明</th></tr>
-                <tr><td className="nowrap">0 ~ 20%</td><td>用 10%、20% 上下修正</td><td>最常用区间</td></tr>
-                <tr><td className="nowrap">25% 左右</td><td>X ≈ B ÷ 5</td><td>即 415 份数法</td></tr>
-                <tr><td className="nowrap">33% 左右</td><td>X ≈ B ÷ 4</td><td>≈ 1/3</td></tr>
-                <tr><td className="nowrap">42.9% 左右</td><td>X ≈ 0.3 B</td><td>≈ 3/7</td></tr>
-                <tr><td className="nowrap">50% 左右</td><td>X ≈ B ÷ 3</td><td>≈ 1/2</td></tr>
-                <tr><td className="nowrap">66% 左右</td><td>X ≈ 0.4 B</td><td>≈ 2/3</td></tr>
-                <tr><td className="nowrap">80% ~ 100% 以上</td><td>X ≈ B ÷ 2</td><td>接近翻倍</td></tr>
+                <thead><tr><th className="nowrap">增长率 R 范围</th><th>X 的快速估值</th><th>说明</th></tr></thead>
+                <tbody>
+                <tr><td data-label="增长率 R 范围" className="nowrap">0 ~ 20%</td><td data-label="X 的快速估值">用 10%、20% 上下修正</td><td data-label="说明">最常用区间</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">25% 左右</td><td data-label="X 的快速估值">X ≈ B ÷ 5</td><td data-label="说明">即 415 份数法</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">33% 左右</td><td data-label="X 的快速估值">X ≈ B ÷ 4</td><td data-label="说明">≈ 1/3</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">42.9% 左右</td><td data-label="X 的快速估值">X ≈ 0.3 B</td><td data-label="说明">≈ 3/7</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">50% 左右</td><td data-label="X 的快速估值">X ≈ B ÷ 3</td><td data-label="说明">≈ 1/2</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">66% 左右</td><td data-label="X 的快速估值">X ≈ 0.4 B</td><td data-label="说明">≈ 2/3</td></tr>
+                <tr><td data-label="增长率 R 范围" className="nowrap">80% ~ 100% 以上</td><td data-label="X 的快速估值">X ≈ B ÷ 2</td><td data-label="说明">接近翻倍</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -240,10 +244,12 @@ export default function S6(): ReactElement {
             <h4>7. 三种方法怎么选：直除 / 415 / 假设分配</h4>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">方法</th><th>适合场景</th><th>优点</th><th>缺点</th></tr>
-                <tr><td className="nowrap">直除</td><td>选项差距大、只求量级</td><td>不需要判断，机械执行</td><td>慢，且容易在中间步骤出错</td></tr>
-                <tr><td className="nowrap">415 份数法</td><td>R 靠近某个分数</td><td>一步出 A 和 X，最快</td><td>R 不像分数就用不了</td></tr>
-                <tr><td className="nowrap">假设分配</td><td>任意 R（尤其 R &lt; 10%）</td><td>万能，心算即可</td><td>要多分一轮，需要练</td></tr>
+                <thead><tr><th className="nowrap">方法</th><th>适合场景</th><th>优点</th><th>缺点</th></tr></thead>
+                <tbody>
+                <tr><td data-label="方法" className="nowrap">直除</td><td data-label="适合场景">选项差距大、只求量级</td><td data-label="优点">不需要判断，机械执行</td><td data-label="缺点">慢，且容易在中间步骤出错</td></tr>
+                <tr><td data-label="方法" className="nowrap">415 份数法</td><td data-label="适合场景">R 靠近某个分数</td><td data-label="优点">一步出 A 和 X，最快</td><td data-label="缺点">R 不像分数就用不了</td></tr>
+                <tr><td data-label="方法" className="nowrap">假设分配</td><td data-label="适合场景">任意 R（尤其 R &lt; 10%）</td><td data-label="优点">万能，心算即可</td><td data-label="缺点">要多分一轮，需要练</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="tip">

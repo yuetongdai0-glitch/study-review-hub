@@ -18,11 +18,13 @@ export default function S41(): ReactElement {
               <BlockTitle>17. 脱颖而出 / 与众不同 / 出类拔萃 / 卓尔不群</BlockTitle>
               <div className="diff"><b>一句话区别：</b>脱颖而出＝<b>在竞争中冒出来</b>（重「显露」，强调从人群里出头）；与众不同＝<b>跟别人不一样</b>（中性，不一定更好）；出类拔萃＝<b>才能高出同类</b>（褒，重「高出」）；卓尔不群＝<b>才德超群、不随流俗</b>（褒，重「超然独立」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>脱颖而出</td><td>从众人中显露出来</td><td>在……中脱颖而出</td></tr>
-                <tr><td>与众不同</td><td>跟别人不一样</td><td>与众不同的设计 / 与众不同的人</td></tr>
-                <tr><td>出类拔萃</td><td>才能超过同类</td><td>出类拔萃的人才</td></tr>
-                <tr><td>卓尔不群</td><td>才德超群，独立不随</td><td>卓尔不群的品格</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">脱颖而出</td><td data-label="核心侧重">从众人中显露出来</td><td data-label="典型搭配">在……中脱颖而出</td></tr>
+                <tr><td data-label="词语">与众不同</td><td data-label="核心侧重">跟别人不一样</td><td data-label="典型搭配">与众不同的设计 / 与众不同的人</td></tr>
+                <tr><td data-label="词语">出类拔萃</td><td data-label="核心侧重">才能超过同类</td><td data-label="典型搭配">出类拔萃的人才</td></tr>
+                <tr><td data-label="词语">卓尔不群</td><td data-label="核心侧重">才德超群，独立不随</td><td data-label="典型搭配">卓尔不群的品格</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>脱颖而出</b>　她在千人海选中<em>脱颖而出</em>，拿下唯一的名额。</div>
@@ -44,10 +46,12 @@ export default function S41(): ReactElement {
               <BlockTitle>18. 相形见绌 / 望尘莫及 / 望其项背</BlockTitle>
               <div className="diff"><b>一句话区别：</b>相形见绌＝<b>和同类一比就下去</b>（后面不能带宾语）；望尘莫及＝<b>远远追不上</b>（<b>可用于肯定句</b>）；望其项背＝<b>赶得上</b>（<b>只用于否定</b>：难以望其项背）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>相形见绌</td><td>与同类相比显得不足</td><td>与……相比相形见绌</td></tr>
-                <tr><td>望尘莫及</td><td>落后很远，赶不上</td><td>令人望尘莫及 / 只能望尘莫及</td></tr>
-                <tr><td>望其项背</td><td>能赶得上（多否定）</td><td>难以望其项背 / 不能望其项背</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">相形见绌</td><td data-label="核心侧重">与同类相比显得不足</td><td data-label="典型搭配">与……相比相形见绌</td></tr>
+                <tr><td data-label="词语">望尘莫及</td><td data-label="核心侧重">落后很远，赶不上</td><td data-label="典型搭配">令人望尘莫及 / 只能望尘莫及</td></tr>
+                <tr><td data-label="词语">望其项背</td><td data-label="核心侧重">能赶得上（多否定）</td><td data-label="典型搭配">难以望其项背 / 不能望其项背</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>相形见绌</b>　与新款相比，旧机型<em>相形见绌</em>。</div>
@@ -68,10 +72,12 @@ export default function S41(): ReactElement {
               <BlockTitle>19. 独一无二 / 无与伦比 / 不可替代</BlockTitle>
               <div className="diff"><b>一句话区别：</b>独一无二＝<b>只有这一个</b>（唯一性，重「没有第二个」）；无与伦比＝<b>没有能比的</b>（程度最高，重「最好」）；不可替代＝<b>换不了</b>（功能性，重「不可被取代」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>独一无二</td><td>唯一，没有第二个</td><td>独一无二的优势 / 独一无二的存在</td></tr>
-                <tr><td>无与伦比</td><td>没有能与之相比的</td><td>无与伦比的价值 / 美得无与伦比</td></tr>
-                <tr><td>不可替代</td><td>不能被别的取代</td><td>不可替代的作用 / 不可替代性</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">独一无二</td><td data-label="核心侧重">唯一，没有第二个</td><td data-label="典型搭配">独一无二的优势 / 独一无二的存在</td></tr>
+                <tr><td data-label="词语">无与伦比</td><td data-label="核心侧重">没有能与之相比的</td><td data-label="典型搭配">无与伦比的价值 / 美得无与伦比</td></tr>
+                <tr><td data-label="词语">不可替代</td><td data-label="核心侧重">不能被别的取代</td><td data-label="典型搭配">不可替代的作用 / 不可替代性</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>独一无二</b>　这里的丹霞地貌在全世界都是<em>独一无二</em>的。</div>
@@ -92,10 +98,12 @@ export default function S41(): ReactElement {
               <BlockTitle>20. 本末倒置 / 舍本逐末 / 喧宾夺主</BlockTitle>
               <div className="diff"><b>一句话区别：</b>本末倒置＝<b>主次弄颠倒了</b>（重「颠倒」，客观上摆错了位置）；舍本逐末＝<b>主动放弃根本去追枝节</b>（重「主动」）；喧宾夺主＝<b>次要的压过主要的</b>（重「抢位」，多指外来者或陪衬）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>本末倒置</td><td>轻重位置颠倒</td><td>重形式轻内容，本末倒置</td></tr>
-                <tr><td>舍本逐末</td><td>放弃根本，追求枝节</td><td>舍本逐末的做法</td></tr>
-                <tr><td>喧宾夺主</td><td>次要的抢了主要的位置</td><td>配乐喧宾夺主 / 广告喧宾夺主</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">本末倒置</td><td data-label="核心侧重">轻重位置颠倒</td><td data-label="典型搭配">重形式轻内容，本末倒置</td></tr>
+                <tr><td data-label="词语">舍本逐末</td><td data-label="核心侧重">放弃根本，追求枝节</td><td data-label="典型搭配">舍本逐末的做法</td></tr>
+                <tr><td data-label="词语">喧宾夺主</td><td data-label="核心侧重">次要的抢了主要的位置</td><td data-label="典型搭配">配乐喧宾夺主 / 广告喧宾夺主</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>本末倒置</b>　总结会上 PPT 做了八十页，实际工作只讲了五分钟，实在<em>本末倒置</em>。</div>

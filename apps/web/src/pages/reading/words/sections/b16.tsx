@@ -17,10 +17,12 @@ export default function S52(): ReactElement {
               <BlockTitle>29. 半途而废 / 浅尝辄止 / 一曝十寒</BlockTitle>
               <div className="diff"><b>一句话区别：</b>半途而废＝<b>事情做到一半就停下</b>（重「停止」，事情本来能做）；浅尝辄止＝<b>稍微尝试就放弃深入</b>（重「不深入」，多指学习研究）；一曝十寒＝<b>做一天歇十天，不能坚持</b>（重「不持续」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>半途而废</td><td>中途停止（事情没做完）</td><td>多指工程、计划、学业</td></tr>
-                <tr><td>浅尝辄止</td><td>稍试即止（不深入）</td><td>多指学习、研究、尝试</td></tr>
-                <tr><td>一曝十寒</td><td>勤奋一天、懈怠十天</td><td>强调「间断」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">半途而废</td><td data-label="核心侧重">中途停止（事情没做完）</td><td data-label="典型搭配">多指工程、计划、学业</td></tr>
+                <tr><td data-label="词语">浅尝辄止</td><td data-label="核心侧重">稍试即止（不深入）</td><td data-label="典型搭配">多指学习、研究、尝试</td></tr>
+                <tr><td data-label="词语">一曝十寒</td><td data-label="核心侧重">勤奋一天、懈怠十天</td><td data-label="典型搭配">强调「间断」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>半途而废</b>　修渠修到一半停了，<b>半途而废</b>最伤民心。</div>
@@ -41,10 +43,12 @@ export default function S52(): ReactElement {
               <BlockTitle>30. 因噎废食 / 矫枉过正 / 过犹不及</BlockTitle>
               <div className="diff"><b>一句话区别：</b>因噎废食＝<b>因为一次小挫折就否定整件事</b>（重「不敢做了」）；矫枉过正＝<b>纠正偏差时超过了限度</b>（重「纠过头」）；过犹不及＝<b>做过头跟不做一样不好</b>（重「分寸」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>因噎废食</td><td>因小挫折否定全盘（贬）</td><td>多指「不敢再做」</td></tr>
-                <tr><td>矫枉过正</td><td>纠偏超过限度</td><td>前提是「原来有偏差」</td></tr>
-                <tr><td>过犹不及</td><td>做过头与不做一样不好</td><td>讲「分寸」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">因噎废食</td><td data-label="核心侧重">因小挫折否定全盘（贬）</td><td data-label="典型搭配">多指「不敢再做」</td></tr>
+                <tr><td data-label="词语">矫枉过正</td><td data-label="核心侧重">纠偏超过限度</td><td data-label="典型搭配">前提是「原来有偏差」</td></tr>
+                <tr><td data-label="词语">过犹不及</td><td data-label="核心侧重">做过头与不做一样不好</td><td data-label="典型搭配">讲「分寸」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>因噎废食</b>　一次失败就停掉全部试点，无异于<b>因噎废食</b>。</div>
@@ -65,10 +69,12 @@ export default function S52(): ReactElement {
               <BlockTitle>31. 功亏一篑 / 功败垂成 / 前功尽弃</BlockTitle>
               <div className="diff"><b>一句话区别：</b>功亏一篑＝<b>只差最后一点而失败</b>（篑＝一筐土）；功败垂成＝<b>快要成功时失败</b>（垂成＝将近成功）；前功尽弃＝<b>以前的努力全部白费</b>（重「之前全白」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>功亏一篑</td><td>差最后一点没成</td><td>含「只差一步」</td></tr>
-                <tr><td>功败垂成</td><td>将要成功时失败</td><td>含「几乎成功」</td></tr>
-                <tr><td>前功尽弃</td><td>以前的努力全白费</td><td>含「全部」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">功亏一篑</td><td data-label="核心侧重">差最后一点没成</td><td data-label="典型搭配">含「只差一步」</td></tr>
+                <tr><td data-label="词语">功败垂成</td><td data-label="核心侧重">将要成功时失败</td><td data-label="典型搭配">含「几乎成功」</td></tr>
+                <tr><td data-label="词语">前功尽弃</td><td data-label="核心侧重">以前的努力全白费</td><td data-label="典型搭配">含「全部」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>功亏一篑</b>　工程扫尾时出了事故，<b>功亏一篑</b>。</div>
@@ -89,10 +95,12 @@ export default function S52(): ReactElement {
               <BlockTitle>32. 事与愿违 / 适得其反 / 南辕北辙</BlockTitle>
               <div className="diff"><b>一句话区别：</b>事与愿违＝<b>事情发展与愿望相反</b>（中性，只讲「不如意」）；适得其反＝<b>结果与预期正好相反</b>（强调「反了」）；南辕北辙＝<b>行动和目的完全相反</b>（<b>做法把事情推向反面</b>，程度最重，多指方向性错误）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>事与愿违</td><td>发展不如所愿（中性）</td><td>不强调「反向」</td></tr>
-                <tr><td>适得其反</td><td>结果与预期相反</td><td>强调「反了」</td></tr>
-                <tr><td>南辕北辙</td><td>行动与目的相反（最重）</td><td>含「越努力越远」</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">事与愿违</td><td data-label="核心侧重">发展不如所愿（中性）</td><td data-label="典型搭配">不强调「反向」</td></tr>
+                <tr><td data-label="词语">适得其反</td><td data-label="核心侧重">结果与预期相反</td><td data-label="典型搭配">强调「反了」</td></tr>
+                <tr><td data-label="词语">南辕北辙</td><td data-label="核心侧重">行动与目的相反（最重）</td><td data-label="典型搭配">含「越努力越远」</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>事与愿违</b>　管得越细，<b>事与愿违</b>，基层更不敢干。</div>

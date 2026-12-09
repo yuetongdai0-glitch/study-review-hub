@@ -37,22 +37,26 @@ export default function S1(): ReactElement {
             <Block>
               <BlockTitle>2. 六大误用陷阱（辨析题的六个出题口）</BlockTitle>
               <DataTable>
-                <tr><th>陷阱</th><th>怎么考</th><th>典型例子</th></tr>
-                <tr><td>望文生义</td><td>按字面理解，与真义相反</td><td>七月流火（天气转凉）、差强人意（大体满意）、不刊之论（不能改动）、空穴来风（事出有因）</td></tr>
-                <tr><td>褒贬误用</td><td>贬词褒用 / 褒词贬用</td><td>无所不至（贬）、处心积虑（贬）、叹为观止（褒）、蔚然成风（褒）</td></tr>
-                <tr><td>对象误用</td><td>适用对象不对</td><td>汗牛充栋（只指书）、豆蔻年华（只指少女）、相敬如宾（只指夫妻）、罄竹难书（只指罪恶）</td></tr>
-                <tr><td>语义重复</td><td>与句中某词意思重叠</td><td>「更加弥足珍贵」「被人贻笑大方」「让人望其项背」</td></tr>
-                <tr><td>语法不合</td><td>不及物、不能带宾语</td><td>「望其项背」多用于否定；「相形见绌」后不能带宾语；「首当其冲」不能当「首先」</td></tr>
-                <tr><td>谦敬错位</td><td>敬辞用于自己 / 谦辞用于他人</td><td>蓬荜生辉（谦）、抛砖引玉（谦）、鼎力相助（敬）</td></tr>
+                <thead><tr><th>陷阱</th><th>怎么考</th><th>典型例子</th></tr></thead>
+                <tbody>
+                <tr><td data-label="陷阱">望文生义</td><td data-label="怎么考">按字面理解，与真义相反</td><td data-label="典型例子">七月流火（天气转凉）、差强人意（大体满意）、不刊之论（不能改动）、空穴来风（事出有因）</td></tr>
+                <tr><td data-label="陷阱">褒贬误用</td><td data-label="怎么考">贬词褒用 / 褒词贬用</td><td data-label="典型例子">无所不至（贬）、处心积虑（贬）、叹为观止（褒）、蔚然成风（褒）</td></tr>
+                <tr><td data-label="陷阱">对象误用</td><td data-label="怎么考">适用对象不对</td><td data-label="典型例子">汗牛充栋（只指书）、豆蔻年华（只指少女）、相敬如宾（只指夫妻）、罄竹难书（只指罪恶）</td></tr>
+                <tr><td data-label="陷阱">语义重复</td><td data-label="怎么考">与句中某词意思重叠</td><td data-label="典型例子">「更加弥足珍贵」「被人贻笑大方」「让人望其项背」</td></tr>
+                <tr><td data-label="陷阱">语法不合</td><td data-label="怎么考">不及物、不能带宾语</td><td data-label="典型例子">「望其项背」多用于否定；「相形见绌」后不能带宾语；「首当其冲」不能当「首先」</td></tr>
+                <tr><td data-label="陷阱">谦敬错位</td><td data-label="怎么考">敬辞用于自己 / 谦辞用于他人</td><td data-label="典型例子">蓬荜生辉（谦）、抛砖引玉（谦）、鼎力相助（敬）</td></tr>
+                </tbody>
               </DataTable>
             </Block>
       
             <Block>
               <BlockTitle>3. 例题怎么看：原题 vs 仿题</BlockTitle>
               <DataTable>
-                <tr><th>标题写法</th><th>含义</th><th>用法</th></tr>
-                <tr><td>真题 + 年份地区</td><td>往年<b>公考原题</b>，题目与选项按原卷</td><td>先按考场节奏做，做完再对解析；这类题的选项设置最「毒」</td></tr>
-                <tr><td>真题改编 · 同考点仿题</td><td>按同一考点<b>改写</b>的仿题，题干换了、考点没换</td><td>用来「定点练」，专治某一个词的错用</td></tr>
+                <thead><tr><th>标题写法</th><th>含义</th><th>用法</th></tr></thead>
+                <tbody>
+                <tr><td data-label="标题写法">真题 + 年份地区</td><td data-label="含义">往年<b>公考原题</b>，题目与选项按原卷</td><td data-label="用法">先按考场节奏做，做完再对解析；这类题的选项设置最「毒」</td></tr>
+                <tr><td data-label="标题写法">真题改编 · 同考点仿题</td><td data-label="含义">按同一考点<b>改写</b>的仿题，题干换了、考点没换</td><td data-label="用法">用来「定点练」，专治某一个词的错用</td></tr>
+                </tbody>
               </DataTable>
               <Callout variant="tip">
                 <b>答案与解析默认收起</b>：题干和选项一直摆着，先自己选，选完再点「查看答案与解析」对照——
@@ -67,15 +71,17 @@ export default function S1(): ReactElement {
             <Block>
               <BlockTitle>4. 本页结构（58 个板块 · 176 道例题）</BlockTitle>
               <DataTable>
-                <tr><th>部分</th><th>内容</th><th>怎么练</th></tr>
-                <tr><td>词群 · 29 讲</td><td><b>722 个成语</b>，每词一句例句（另有 115 条跳转索引）</td><td>先遮住释义，只看例句猜词；猜错再回头看释义</td></tr>
-                <tr><td>辨析精讲 · 16 组</td><td><b>64 组易混成语</b>，每组一句区别 + 侧重表 + 例句 + 一题</td><td>读完区别立刻做题，做完再读一遍区别</td></tr>
-                <tr><td>补遗词群 · 6 板块</td><td><b>341 个词 / 组</b>：学习认知、数量变化、处境对错、实词比喻词、成语剩余、实词剩余组</td><td>只在索引里出现过的词，这里补齐例句</td></tr>
-                <tr><td>高频 62 题</td><td>从 200 组里挑最高频的，每题一个判据</td><td>掐时间刷，错题只记一句错因</td></tr>
-                <tr><td>总索引 · 200 组</td><td>原书辨析篇<b>完整 200 组</b>，一组一行「一句话锁死」</td><td>遮住右列自测；能说出区别就算过</td></tr>
-                <tr><td>总索引 · 实词 60 组</td><td>实词篇完整 60 组 + 比喻类词语 10 组</td><td>按「跟人还是跟物」判</td></tr>
-                <tr><td>实词 · 18 组</td><td>54 个高频实词，按「搭配」分组</td><td>背搭配，不背意思</td></tr>
-                <tr><td>望文生义 · 24 例</td><td>最容易按字面理解的成语速查表</td><td>考前 10 分钟扫一遍</td></tr>
+                <thead><tr><th>部分</th><th>内容</th><th>怎么练</th></tr></thead>
+                <tbody>
+                <tr><td data-label="部分">词群 · 29 讲</td><td data-label="内容"><b>722 个成语</b>，每词一句例句（另有 115 条跳转索引）</td><td data-label="怎么练">先遮住释义，只看例句猜词；猜错再回头看释义</td></tr>
+                <tr><td data-label="部分">辨析精讲 · 16 组</td><td data-label="内容"><b>64 组易混成语</b>，每组一句区别 + 侧重表 + 例句 + 一题</td><td data-label="怎么练">读完区别立刻做题，做完再读一遍区别</td></tr>
+                <tr><td data-label="部分">补遗词群 · 6 板块</td><td data-label="内容"><b>341 个词 / 组</b>：学习认知、数量变化、处境对错、实词比喻词、成语剩余、实词剩余组</td><td data-label="怎么练">只在索引里出现过的词，这里补齐例句</td></tr>
+                <tr><td data-label="部分">高频 62 题</td><td data-label="内容">从 200 组里挑最高频的，每题一个判据</td><td data-label="怎么练">掐时间刷，错题只记一句错因</td></tr>
+                <tr><td data-label="部分">总索引 · 200 组</td><td data-label="内容">原书辨析篇<b>完整 200 组</b>，一组一行「一句话锁死」</td><td data-label="怎么练">遮住右列自测；能说出区别就算过</td></tr>
+                <tr><td data-label="部分">总索引 · 实词 60 组</td><td data-label="内容">实词篇完整 60 组 + 比喻类词语 10 组</td><td data-label="怎么练">按「跟人还是跟物」判</td></tr>
+                <tr><td data-label="部分">实词 · 18 组</td><td data-label="内容">54 个高频实词，按「搭配」分组</td><td data-label="怎么练">背搭配，不背意思</td></tr>
+                <tr><td data-label="部分">望文生义 · 24 例</td><td data-label="内容">最容易按字面理解的成语速查表</td><td data-label="怎么练">考前 10 分钟扫一遍</td></tr>
+                </tbody>
               </DataTable>
               <div className="memo">
                 <b>一句话总纲：</b>辨析题的答案，八成不在「意思」，而在<b>侧重、对象、褒贬、搭配</b>这四把尺子上。

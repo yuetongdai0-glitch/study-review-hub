@@ -18,11 +18,13 @@ export default function S40(): ReactElement {
               <BlockTitle>13. 迫在眉睫 / 当务之急 / 时不我待 / 迫不及待</BlockTitle>
               <div className="diff"><b>一句话区别：</b>迫在眉睫＝<b>事情已逼到眼前</b>（形容词性，形容「事」）；当务之急＝<b>当前最急要办的事</b>（名词性，作宾语）；时不我待＝<b>时间不等人</b>（多用于勉励、抓紧）；迫不及待＝<b>急得等不了</b>（主语是人，形容心情）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>迫在眉睫</td><td>事情紧迫，就在眼前</td><td>形势迫在眉睫 / 迫在眉睫的任务</td></tr>
-                <tr><td>当务之急</td><td>当前最急迫的事（名词）</td><td>当务之急是…… / 成为当务之急</td></tr>
-                <tr><td>时不我待</td><td>时间不等人</td><td>时不我待，只争朝夕</td></tr>
-                <tr><td>迫不及待</td><td>心情急切，等不了</td><td>迫不及待地打开 / 迫不及待想知道</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">迫在眉睫</td><td data-label="核心侧重">事情紧迫，就在眼前</td><td data-label="典型搭配">形势迫在眉睫 / 迫在眉睫的任务</td></tr>
+                <tr><td data-label="词语">当务之急</td><td data-label="核心侧重">当前最急迫的事（名词）</td><td data-label="典型搭配">当务之急是…… / 成为当务之急</td></tr>
+                <tr><td data-label="词语">时不我待</td><td data-label="核心侧重">时间不等人</td><td data-label="典型搭配">时不我待，只争朝夕</td></tr>
+                <tr><td data-label="词语">迫不及待</td><td data-label="核心侧重">心情急切，等不了</td><td data-label="典型搭配">迫不及待地打开 / 迫不及待想知道</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>迫在眉睫</b>　汛期将至，加固堤防已是<em>迫在眉睫</em>的任务。</div>
@@ -44,11 +46,13 @@ export default function S40(): ReactElement {
               <BlockTitle>14. 急功近利 / 好高骛远 / 好大喜功 / 贪大求全</BlockTitle>
               <div className="diff"><b>一句话区别：</b>急功近利＝<b>急于要眼前的好处</b>（重「快」）；好高骛远＝<b>目标定得不切实际</b>（重「高」，多指个人）；好大喜功＝<b>喜欢做大事、立大功</b>（重「显绩」，多指当政者）；贪大求全＝<b>贪规模大、门类全</b>（重「大而全」，多指项目、规划）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>急功近利</td><td>急于求成，图眼前</td><td>急功近利的做法 / 短视而急功近利</td></tr>
-                <tr><td>好高骛远</td><td>目标过高，不切实际</td><td>好高骛远，不切实际</td></tr>
-                <tr><td>好大喜功</td><td>爱做大事、立大功</td><td>好大喜功的政绩工程</td></tr>
-                <tr><td>贪大求全</td><td>贪图规模大、门类全</td><td>贪大求全的产业园</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">急功近利</td><td data-label="核心侧重">急于求成，图眼前</td><td data-label="典型搭配">急功近利的做法 / 短视而急功近利</td></tr>
+                <tr><td data-label="词语">好高骛远</td><td data-label="核心侧重">目标过高，不切实际</td><td data-label="典型搭配">好高骛远，不切实际</td></tr>
+                <tr><td data-label="词语">好大喜功</td><td data-label="核心侧重">爱做大事、立大功</td><td data-label="典型搭配">好大喜功的政绩工程</td></tr>
+                <tr><td data-label="词语">贪大求全</td><td data-label="核心侧重">贪图规模大、门类全</td><td data-label="典型搭配">贪大求全的产业园</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>急功近利</b>　基础研究最忌<em>急功近利</em>，出成果往往要十年。</div>
@@ -70,11 +74,13 @@ export default function S40(): ReactElement {
               <BlockTitle>15. 有的放矢 / 一针见血 / 对症下药 / 量体裁衣</BlockTitle>
               <div className="diff"><b>一句话区别：</b>有的放矢＝<b>有目标才射箭</b>（办事、措施有针对性）；一针见血＝<b>话说到要害</b>（评论、批评）；对症下药＝<b>针对问题开方子</b>（解决具体毛病）；量体裁衣＝<b>照身材做衣服</b>（按实际情况定方案）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>有的放矢</td><td>有目标、有针对性</td><td>有的放矢地开展工作</td></tr>
-                <tr><td>一针见血</td><td>说话直击要害</td><td>批评一针见血 / 指出得一针见血</td></tr>
-                <tr><td>对症下药</td><td>针对病症给方案</td><td>对症下药，精准施策</td></tr>
-                <tr><td>量体裁衣</td><td>按实际条件量身定制</td><td>量体裁衣式的帮扶</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">有的放矢</td><td data-label="核心侧重">有目标、有针对性</td><td data-label="典型搭配">有的放矢地开展工作</td></tr>
+                <tr><td data-label="词语">一针见血</td><td data-label="核心侧重">说话直击要害</td><td data-label="典型搭配">批评一针见血 / 指出得一针见血</td></tr>
+                <tr><td data-label="词语">对症下药</td><td data-label="核心侧重">针对病症给方案</td><td data-label="典型搭配">对症下药，精准施策</td></tr>
+                <tr><td data-label="词语">量体裁衣</td><td data-label="核心侧重">按实际条件量身定制</td><td data-label="典型搭配">量体裁衣式的帮扶</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>有的放矢</b>　只有把问题摸清，调研才能<em>有的放矢</em>。</div>
@@ -96,10 +102,12 @@ export default function S40(): ReactElement {
               <BlockTitle>16. 因地制宜 / 因势利导 / 因时制宜</BlockTitle>
               <div className="diff"><b>一句话区别：</b>因地制宜＝<b>按地点条件</b>办（空间）；因势利导＝<b>顺着趋势引导</b>（方向）；因时制宜＝<b>按时期不同</b>办（时间）。三个词的差别只在「因」的那个字后面——<b>地 / 势 / 时</b>。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>因地制宜</td><td>依各地条件不同而变</td><td>因地制宜，宜林则林</td></tr>
-                <tr><td>因势利导</td><td>顺着趋势加以引导</td><td>因势利导，化危为机</td></tr>
-                <tr><td>因时制宜</td><td>依时期不同而调整</td><td>因时制宜，动态调整</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">因地制宜</td><td data-label="核心侧重">依各地条件不同而变</td><td data-label="典型搭配">因地制宜，宜林则林</td></tr>
+                <tr><td data-label="词语">因势利导</td><td data-label="核心侧重">顺着趋势加以引导</td><td data-label="典型搭配">因势利导，化危为机</td></tr>
+                <tr><td data-label="词语">因时制宜</td><td data-label="核心侧重">依时期不同而调整</td><td data-label="典型搭配">因时制宜，动态调整</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>因地制宜</b>　山区发展产业要<em>因地制宜</em>，宜林则林、宜牧则牧。</div>

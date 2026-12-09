@@ -42,13 +42,15 @@ export default function S11(): ReactElement {
             <h4>2. 适用场景识别（见到这些立刻想盐水）</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>类型</th><th>示例</th></tr>
-                <tr><td>整体增长率 vs 两部分增长率</td><td>进出口额增速 vs 进口额、出口额增速</td></tr>
-                <tr><td>累计增速 vs 两部分增速</td><td>1-12 月增速 vs 1-11 月、12 月增速</td></tr>
-                <tr><td>整体时间增速 vs 两部分时间增速</td><td>上半年增速 vs 一季度、二季度增速</td></tr>
-                <tr><td>主体相加关系的增速</td><td>出口额增速 vs 贸易顺差、进口额增速（出口 = 顺差 + 进口）</td></tr>
-                <tr><td>整体平均数 vs 两部分平均数</td><td>全国人均收入 vs 城镇、农村人均收入</td></tr>
-                <tr><td>整体比重 vs 两部分比重</td><td>全国城镇化率 vs 东部、西部城镇化率</td></tr>
+                <thead><tr><th>类型</th><th>示例</th></tr></thead>
+                <tbody>
+                <tr><td data-label="类型">整体增长率 vs 两部分增长率</td><td data-label="示例">进出口额增速 vs 进口额、出口额增速</td></tr>
+                <tr><td data-label="类型">累计增速 vs 两部分增速</td><td data-label="示例">1-12 月增速 vs 1-11 月、12 月增速</td></tr>
+                <tr><td data-label="类型">整体时间增速 vs 两部分时间增速</td><td data-label="示例">上半年增速 vs 一季度、二季度增速</td></tr>
+                <tr><td data-label="类型">主体相加关系的增速</td><td data-label="示例">出口额增速 vs 贸易顺差、进口额增速（出口 = 顺差 + 进口）</td></tr>
+                <tr><td data-label="类型">整体平均数 vs 两部分平均数</td><td data-label="示例">全国人均收入 vs 城镇、农村人均收入</td></tr>
+                <tr><td data-label="类型">整体比重 vs 两部分比重</td><td data-label="示例">全国城镇化率 vs 东部、西部城镇化率</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -208,10 +210,12 @@ export default function S11(): ReactElement {
             <h4>7. 盐水三大考法总结</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>考法</th><th>已知</th><th>方法</th><th>口诀</th></tr>
-                <tr><td>定性判断</td><td>2 个 R + 量的大小</td><td>在中间不在正中间</td><td>靠近量大的</td></tr>
-                <tr><td>求量之比</td><td>3 个 R</td><td>十字交叉法</td><td>求人数，想盐水</td></tr>
-                <tr><td>求另一个 R</td><td>2 个 R + 量之比</td><td>十字交叉法 / 线段法</td><td>画线标点，按比例分段</td></tr>
+                <thead><tr><th>考法</th><th>已知</th><th>方法</th><th>口诀</th></tr></thead>
+                <tbody>
+                <tr><td data-label="考法">定性判断</td><td data-label="已知">2 个 R + 量的大小</td><td data-label="方法">在中间不在正中间</td><td data-label="口诀">靠近量大的</td></tr>
+                <tr><td data-label="考法">求量之比</td><td data-label="已知">3 个 R</td><td data-label="方法">十字交叉法</td><td data-label="口诀">求人数，想盐水</td></tr>
+                <tr><td data-label="考法">求另一个 R</td><td data-label="已知">2 个 R + 量之比</td><td data-label="方法">十字交叉法 / 线段法</td><td data-label="口诀">画线标点，按比例分段</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

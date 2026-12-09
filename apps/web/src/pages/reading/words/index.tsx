@@ -486,7 +486,7 @@ export default function Page(): ReactNode {
   if (!meta) return null
   return (
     <AnswerCollapsible>
-      <ReadingPage meta={meta} sections={sections} scopeClass="legacy-words" />
+      <ReadingPage meta={meta} sections={sections} scopeClass="legacy-words" enhanced />
     </AnswerCollapsible>
   )
 }

@@ -103,15 +103,17 @@ export default function S5(): ReactElement {
             </Callout>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">R</th><th className="nowrap">写成 1/n</th><th className="nowrap">X = B÷(n+1)</th><th className="nowrap">X ÷ B</th></tr>
-                <tr><td className="nowrap">25%</td><td className="nowrap">1/4</td><td className="nowrap">B ÷ 5</td><td className="nowrap">0.20</td></tr>
-                <tr><td className="nowrap">20%</td><td className="nowrap">1/5</td><td className="nowrap">B ÷ 6</td><td className="nowrap">0.167</td></tr>
-                <tr><td className="nowrap">16.7%</td><td className="nowrap">1/6</td><td className="nowrap">B ÷ 7</td><td className="nowrap">0.143</td></tr>
-                <tr><td className="nowrap">14.3%</td><td className="nowrap">1/7</td><td className="nowrap">B ÷ 8</td><td className="nowrap">0.125</td></tr>
-                <tr><td className="nowrap">11.1%</td><td className="nowrap">1/9</td><td className="nowrap">B ÷ 10</td><td className="nowrap">0.10</td></tr>
-                <tr><td className="nowrap">33.3%</td><td className="nowrap">1/3</td><td className="nowrap">B ÷ 4</td><td className="nowrap">0.25</td></tr>
-                <tr><td className="nowrap">66.6%</td><td className="nowrap">2/3</td><td className="nowrap">B × 0.4</td><td className="nowrap">0.40</td></tr>
-                <tr><td className="nowrap">43%</td><td className="nowrap">3/7</td><td className="nowrap">B × 0.3</td><td className="nowrap">0.30</td></tr>
+                <thead><tr><th className="nowrap">R</th><th className="nowrap">写成 1/n</th><th className="nowrap">X = B÷(n+1)</th><th className="nowrap">X ÷ B</th></tr></thead>
+                <tbody>
+                <tr><td data-label="R" className="nowrap">25%</td><td data-label="写成 1/n" className="nowrap">1/4</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 5</td><td data-label="X ÷ B" className="nowrap">0.20</td></tr>
+                <tr><td data-label="R" className="nowrap">20%</td><td data-label="写成 1/n" className="nowrap">1/5</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 6</td><td data-label="X ÷ B" className="nowrap">0.167</td></tr>
+                <tr><td data-label="R" className="nowrap">16.7%</td><td data-label="写成 1/n" className="nowrap">1/6</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 7</td><td data-label="X ÷ B" className="nowrap">0.143</td></tr>
+                <tr><td data-label="R" className="nowrap">14.3%</td><td data-label="写成 1/n" className="nowrap">1/7</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 8</td><td data-label="X ÷ B" className="nowrap">0.125</td></tr>
+                <tr><td data-label="R" className="nowrap">11.1%</td><td data-label="写成 1/n" className="nowrap">1/9</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 10</td><td data-label="X ÷ B" className="nowrap">0.10</td></tr>
+                <tr><td data-label="R" className="nowrap">33.3%</td><td data-label="写成 1/n" className="nowrap">1/3</td><td data-label="X = B÷(n+1)" className="nowrap">B ÷ 4</td><td data-label="X ÷ B" className="nowrap">0.25</td></tr>
+                <tr><td data-label="R" className="nowrap">66.6%</td><td data-label="写成 1/n" className="nowrap">2/3</td><td data-label="X = B÷(n+1)" className="nowrap">B × 0.4</td><td data-label="X ÷ B" className="nowrap">0.40</td></tr>
+                <tr><td data-label="R" className="nowrap">43%</td><td data-label="写成 1/n" className="nowrap">3/7</td><td data-label="X = B÷(n+1)" className="nowrap">B × 0.3</td><td data-label="X ÷ B" className="nowrap">0.30</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -176,11 +178,13 @@ export default function S5(): ReactElement {
             <h4>6. 使用时机：什么时候用 415，什么时候换假设分配</h4>
             <div className="tw">
               <DataTable>
-                <tr><th>条件</th><th>推荐方法</th><th>说明</th></tr>
-                <tr><td>R &gt; 10% 且靠近某个分数</td><td><b>415 份数法</b>（+误差修正）</td><td>如 R = 24.8% ≈ 1/4、68.37% ≈ 2/3</td></tr>
-                <tr><td>R &lt; 10%</td><td><b>假设分配法</b></td><td>熟练后万能，不受「像不像分数」限制</td></tr>
-                <tr><td>R 非常小（&lt; 5%）且选项差距大</td><td>X ≈ B × R</td><td>用现期代替基期，误差可忽略</td></tr>
-                <tr><td>R = 1/n 且只求增量</td><td>「除 n+1」一步出</td><td>X = B ÷ (n+1)</td></tr>
+                <thead><tr><th>条件</th><th>推荐方法</th><th>说明</th></tr></thead>
+                <tbody>
+                <tr><td data-label="条件">R &gt; 10% 且靠近某个分数</td><td data-label="推荐方法"><b>415 份数法</b>（+误差修正）</td><td data-label="说明">如 R = 24.8% ≈ 1/4、68.37% ≈ 2/3</td></tr>
+                <tr><td data-label="条件">R &lt; 10%</td><td data-label="推荐方法"><b>假设分配法</b></td><td data-label="说明">熟练后万能，不受「像不像分数」限制</td></tr>
+                <tr><td data-label="条件">R 非常小（&lt; 5%）且选项差距大</td><td data-label="推荐方法">X ≈ B × R</td><td data-label="说明">用现期代替基期，误差可忽略</td></tr>
+                <tr><td data-label="条件">R = 1/n 且只求增量</td><td data-label="推荐方法">「除 n+1」一步出</td><td data-label="说明">X = B ÷ (n+1)</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Callout variant="warn">

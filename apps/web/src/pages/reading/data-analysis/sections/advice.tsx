@@ -21,11 +21,13 @@ export default function S17(): ReactElement {
               <BlockTitle>错题本四色分类法</BlockTitle>
               <div className="tw">
                 <DataTable>
-                  <tr><th className="nowrap">颜色</th><th className="nowrap">类型</th><th>对策</th></tr>
-                  <tr><td className="nowrap">🔴 红色</td><td className="nowrap">计算错误</td><td>回去练速算，把 415 / 假设分配练到不用想</td></tr>
-                  <tr><td className="nowrap">🟡 黄色</td><td className="nowrap">思维错误</td><td>重读对应考点，重点看「公式用错」还是「题型认错」</td></tr>
-                  <tr><td className="nowrap">🔵 蓝色</td><td className="nowrap">知识盲区</td><td>补本页对应小节，抄一遍公式再练 3 题</td></tr>
-                  <tr><td className="nowrap">🟢 绿色</td><td className="nowrap">心态问题</td><td>限时训练，把「看错 / 赶时间」这类问题暴露出来</td></tr>
+                  <thead><tr><th className="nowrap">颜色</th><th className="nowrap">类型</th><th>对策</th></tr></thead>
+                  <tbody>
+                  <tr><td data-label="颜色" className="nowrap">🔴 红色</td><td data-label="类型" className="nowrap">计算错误</td><td data-label="对策">回去练速算，把 415 / 假设分配练到不用想</td></tr>
+                  <tr><td data-label="颜色" className="nowrap">🟡 黄色</td><td data-label="类型" className="nowrap">思维错误</td><td data-label="对策">重读对应考点，重点看「公式用错」还是「题型认错」</td></tr>
+                  <tr><td data-label="颜色" className="nowrap">🔵 蓝色</td><td data-label="类型" className="nowrap">知识盲区</td><td data-label="对策">补本页对应小节，抄一遍公式再练 3 题</td></tr>
+                  <tr><td data-label="颜色" className="nowrap">🟢 绿色</td><td data-label="类型" className="nowrap">心态问题</td><td data-label="对策">限时训练，把「看错 / 赶时间」这类问题暴露出来</td></tr>
+                  </tbody>
                 </DataTable>
               </div>
             </Block>

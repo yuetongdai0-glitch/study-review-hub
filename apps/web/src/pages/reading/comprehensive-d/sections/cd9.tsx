@@ -45,11 +45,15 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>1. 注意：三种分类 + 四个品质</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>分类</th><th>有无目的</th><th>是否需要意志努力</th><th>例子</th></tr>
-          <tr><td><b>无意注意</b>（不随意）</td><td>无</td><td>不需要</td><td>窗外汽车鸣笛引起注意</td></tr>
-          <tr><td><b>有意注意</b>（随意）</td><td>有</td><td><b>需要</b></td><td>硬着头皮听枯燥的课</td></tr>
-          <tr><td><b>有意后注意</b>（随意后）</td><td>有</td><td><b>不需要</b></td><td>熟练后边开车边聊天</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="分类"><b>无意注意</b>（不随意）</td><td data-label="有无目的">无</td><td data-label="是否需要意志努力">不需要</td><td data-label="例子">窗外汽车鸣笛引起注意</td></tr>
+          <tr><td data-label="分类"><b>有意注意</b>（随意）</td><td data-label="有无目的">有</td><td data-label="是否需要意志努力"><b>需要</b></td><td data-label="例子">硬着头皮听枯燥的课</td></tr>
+          <tr><td data-label="分类"><b>有意后注意</b>（随意后）</td><td data-label="有无目的">有</td><td data-label="是否需要意志努力"><b>不需要</b></td><td data-label="例子">熟练后边开车边聊天</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>四个品质</b>：注意的广度（范围）、稳定性（时间）、分配（同时干几件事）、转移（主动换对象）。</li>
           <li><b>注意的分散（分心）不是品质</b>，是被无关事物吸引走的<b>现象</b>，与「转移」的区别是：转移是<b>主动</b>的，分散是<b>被动</b>的。</li>
@@ -68,12 +72,16 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>2. 感觉与知觉：四性 + 四种现象</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>知觉的特性</th><th>一句话</th><th>典型例子</th></tr>
-          <tr><td><b>选择性</b></td><td>把对象从背景中挑出来</td><td>用红笔标偏旁，让学生先看这一块</td></tr>
-          <tr><td><b>整体性</b></td><td>从整体理解部分</td><td>草书字认得出来、残缺字能补全</td></tr>
-          <tr><td><b>理解性</b></td><td>用已有经验解释</td><td>同一张模糊图，不同人看出不同东西</td></tr>
-          <tr><td><b>恒常性</b></td><td>条件变了，知觉不变</td><td>晚上看红旗仍觉得是红的</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="知觉的特性"><b>选择性</b></td><td data-label="一句话">把对象从背景中挑出来</td><td data-label="典型例子">用红笔标偏旁，让学生先看这一块</td></tr>
+          <tr><td data-label="知觉的特性"><b>整体性</b></td><td data-label="一句话">从整体理解部分</td><td data-label="典型例子">草书字认得出来、残缺字能补全</td></tr>
+          <tr><td data-label="知觉的特性"><b>理解性</b></td><td data-label="一句话">用已有经验解释</td><td data-label="典型例子">同一张模糊图，不同人看出不同东西</td></tr>
+          <tr><td data-label="知觉的特性"><b>恒常性</b></td><td data-label="一句话">条件变了，知觉不变</td><td data-label="典型例子">晚上看红旗仍觉得是红的</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>感觉适应</b>：同一刺激持续作用导致感受性变化（进黑屋子慢慢能看见）。</li>
           <li><b>感觉对比</b>：不同刺激作用于同一感官。<b>同时对比</b>＝月明星稀；<b>继时对比</b>＝吃完糖再喝中药更苦。</li>
@@ -93,11 +101,15 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>3. 记忆：三个系统 + 两条曲线</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>系统</th><th>时间</th><th>容量</th><th>特点</th></tr>
-          <tr><td><b>瞬时记忆</b>（感觉登记）</td><td>0.25–4 秒</td><td>较大</td><td>时间极短、形象鲜明、<b>信息原始、无加工</b></td></tr>
-          <tr><td><b>短时记忆</b>（工作记忆）</td><td>＜1 分钟</td><td><b>7±2 组块</b></td><td>意识清晰、<b>可操作</b>、易受干扰</td></tr>
-          <tr><td><b>长时记忆</b></td><td>1 分钟以上～终身</td><td><b>无限</b></td><td>容量无限、保持时间长</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="系统"><b>瞬时记忆</b>（感觉登记）</td><td data-label="时间">0.25–4 秒</td><td data-label="容量">较大</td><td data-label="特点">时间极短、形象鲜明、<b>信息原始、无加工</b></td></tr>
+          <tr><td data-label="系统"><b>短时记忆</b>（工作记忆）</td><td data-label="时间">＜1 分钟</td><td data-label="容量"><b>7±2 组块</b></td><td data-label="特点">意识清晰、<b>可操作</b>、易受干扰</td></tr>
+          <tr><td data-label="系统"><b>长时记忆</b></td><td data-label="时间">1 分钟以上～终身</td><td data-label="容量"><b>无限</b></td><td data-label="特点">容量无限、保持时间长</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li>按内容分：<b>陈述性记忆</b>（是什么，如「首都是北京」）、<b>程序性记忆</b>（怎么做，如骑车、游泳）。</li>
           <li><b>艾宾浩斯遗忘曲线</b>：先快后慢，所以复习要「<b>及时</b>」。</li>
@@ -134,11 +146,15 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>5. 情绪、需要与动机</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>情绪状态</th><th>特点</th><th>例子</th></tr>
-          <tr><td>心境</td><td>微弱、持久、<b>弥散性</b></td><td>心情好，看什么都顺眼</td></tr>
-          <tr><td>激情</td><td>爆发式、强烈、<b>短暂</b></td><td>狂喜、暴怒</td></tr>
-          <tr><td>应激</td><td>出乎意料的<b>紧迫</b>情况</td><td>开车突然遇到危险</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="情绪状态">心境</td><td data-label="特点">微弱、持久、<b>弥散性</b></td><td data-label="例子">心情好，看什么都顺眼</td></tr>
+          <tr><td data-label="情绪状态">激情</td><td data-label="特点">爆发式、强烈、<b>短暂</b></td><td data-label="例子">狂喜、暴怒</td></tr>
+          <tr><td data-label="情绪状态">应激</td><td data-label="特点">出乎意料的<b>紧迫</b>情况</td><td data-label="例子">开车突然遇到危险</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>动机冲突</b>：双趋（两个都想要）、双避（两个都不想要）、趋避（同一个目标又想又怕）、多重趋避。</li>
           <li><b>马斯洛需要层次</b>：生理 → 安全 → 归属与爱 → 尊重 → <b>认知/审美</b> → 自我实现；前四层为<b>缺失性需要</b>，后三层为<b>成长性需要</b>。</li>
@@ -158,12 +174,16 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>6. 人格：气质四型 + 人格六性</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>气质类型</th><th>特点</th><th>代表人物说法</th></tr>
-          <tr><td><b>胆汁质</b></td><td>精力旺盛、冲动、情绪爆发快</td><td>张飞、李逵</td></tr>
-          <tr><td><b>多血质</b></td><td>活泼好动、反应快、兴趣易变</td><td>王熙凤</td></tr>
-          <tr><td><b>黏液质</b></td><td>安静稳重、反应慢、耐受性强</td><td>林冲</td></tr>
-          <tr><td><b>抑郁质</b></td><td>敏感、细腻、易多愁善感</td><td>林黛玉</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="气质类型"><b>胆汁质</b></td><td data-label="特点">精力旺盛、冲动、情绪爆发快</td><td data-label="代表人物说法">张飞、李逵</td></tr>
+          <tr><td data-label="气质类型"><b>多血质</b></td><td data-label="特点">活泼好动、反应快、兴趣易变</td><td data-label="代表人物说法">王熙凤</td></tr>
+          <tr><td data-label="气质类型"><b>黏液质</b></td><td data-label="特点">安静稳重、反应慢、耐受性强</td><td data-label="代表人物说法">林冲</td></tr>
+          <tr><td data-label="气质类型"><b>抑郁质</b></td><td data-label="特点">敏感、细腻、易多愁善感</td><td data-label="代表人物说法">林黛玉</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>气质无好坏</b>，受遗传影响大；<b>性格有优劣</b>，是人格的<b>核心</b>。</li>
           <li><b>人格六性</b>：独特性（人心不同各如其面）、稳定性（江山易改本性难移）、<b>统合性</b>（内在一致性，是心理健康的重要指标）、功能性（性格决定命运）、社会性、可塑性。</li>
@@ -183,12 +203,16 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>7. 学习理论：四派一条线</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>流派</th><th>代表人物 / 实验</th><th>核心观点</th></tr>
-          <tr><td><b>行为主义</b></td><td>巴甫洛夫（狗唾液）、桑代克（猫开笼）、斯金纳（斯金纳箱）、班杜拉（波波玩偶）</td><td>学习＝刺激与反应的联结；强化决定行为</td></tr>
-          <tr><td><b>认知主义</b></td><td>苛勒（黑猩猩取香蕉）、布鲁纳、奥苏贝尔</td><td>学习＝<b>认知结构的重组</b>；布鲁纳主张<b>发现学习</b>，奥苏贝尔主张<b>有意义接受学习</b></td></tr>
-          <tr><td><b>建构主义</b></td><td>皮亚杰、维果茨基</td><td>知识是学习者主动<b>建构</b>的；强调情境、协作、会话、意义建构</td></tr>
-          <tr><td><b>人本主义</b></td><td>罗杰斯、马斯洛</td><td>学习是<b>自我实现</b>的过程；主张<b>非指导性教学</b>、学生中心</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="流派"><b>行为主义</b></td><td data-label="代表人物 / 实验">巴甫洛夫（狗唾液）、桑代克（猫开笼）、斯金纳（斯金纳箱）、班杜拉（波波玩偶）</td><td data-label="核心观点">学习＝刺激与反应的联结；强化决定行为</td></tr>
+          <tr><td data-label="流派"><b>认知主义</b></td><td data-label="代表人物 / 实验">苛勒（黑猩猩取香蕉）、布鲁纳、奥苏贝尔</td><td data-label="核心观点">学习＝<b>认知结构的重组</b>；布鲁纳主张<b>发现学习</b>，奥苏贝尔主张<b>有意义接受学习</b></td></tr>
+          <tr><td data-label="流派"><b>建构主义</b></td><td data-label="代表人物 / 实验">皮亚杰、维果茨基</td><td data-label="核心观点">知识是学习者主动<b>建构</b>的；强调情境、协作、会话、意义建构</td></tr>
+          <tr><td data-label="流派"><b>人本主义</b></td><td data-label="代表人物 / 实验">罗杰斯、马斯洛</td><td data-label="核心观点">学习是<b>自我实现</b>的过程；主张<b>非指导性教学</b>、学生中心</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>加涅学习水平</b>（由低到高）：信号 → 刺激-反应 → 连锁 → 言语联想 → 辨别 → 概念 → 规则 → 解决问题。</li>
           <li><b>布鲁姆认知目标</b>（由低到高）：知识 → 领会 → 应用 → 分析 → 综合 → 评价。</li>
@@ -208,12 +232,16 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>8. 迁移、策略与知识学习</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>分类维度</th><th>类型</th><th>含义</th></tr>
-          <tr><td>方向</td><td>顺向 / 逆向</td><td>先前影响后续 / 后续影响先前</td></tr>
-          <tr><td>性质</td><td>正 / 负</td><td>促进 / 干扰</td></tr>
-          <tr><td>水平</td><td>横向 / 纵向</td><td>同一水平间 / 不同水平间</td></tr>
-          <tr><td>内容</td><td>具体 / 一般</td><td>要素重组（木→林→森）/ 原理原则的迁移</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="分类维度">方向</td><td data-label="类型">顺向 / 逆向</td><td data-label="含义">先前影响后续 / 后续影响先前</td></tr>
+          <tr><td data-label="分类维度">性质</td><td data-label="类型">正 / 负</td><td data-label="含义">促进 / 干扰</td></tr>
+          <tr><td data-label="分类维度">水平</td><td data-label="类型">横向 / 纵向</td><td data-label="含义">同一水平间 / 不同水平间</td></tr>
+          <tr><td data-label="分类维度">内容</td><td data-label="类型">具体 / 一般</td><td data-label="含义">要素重组（木→林→森）/ 原理原则的迁移</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>学习策略</b>（迈克尔）：<b>认知策略</b>（复述、精加工、组织）＋ <b>元认知策略</b>（计划、监控、调节）＋ <b>资源管理策略</b>（时间、环境、努力管理）。</li>
           <li>列提纲、画思维导图＝<b>组织策略</b>；谐音记忆、编口诀＝<b>精加工策略</b>；划线、反复朗读＝<b>复述策略</b>。</li>
@@ -233,18 +261,26 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>9. 发展阶段理论：三张表背三个人</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>皮亚杰（认知）</th><th>年龄</th><th>标志</th></tr>
-          <tr><td>感知运动</td><td>0–2</td><td>客体永久性</td></tr>
-          <tr><td>前运算</td><td>2–7</td><td><b>泛灵论、自我中心</b>、不可逆</td></tr>
-          <tr><td>具体运算</td><td>7–11</td><td><b>守恒、可逆、分类</b>（需具体事物支持）</td></tr>
-          <tr><td>形式运算</td><td>11 以后</td><td>抽象逻辑、假设演绎</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="皮亚杰（认知）">感知运动</td><td data-label="年龄">0–2</td><td data-label="标志">客体永久性</td></tr>
+          <tr><td data-label="皮亚杰（认知）">前运算</td><td data-label="年龄">2–7</td><td data-label="标志"><b>泛灵论、自我中心</b>、不可逆</td></tr>
+          <tr><td data-label="皮亚杰（认知）">具体运算</td><td data-label="年龄">7–11</td><td data-label="标志"><b>守恒、可逆、分类</b>（需具体事物支持）</td></tr>
+          <tr><td data-label="皮亚杰（认知）">形式运算</td><td data-label="年龄">11 以后</td><td data-label="标志">抽象逻辑、假设演绎</td></tr>
+        
+        </tbody></DataTable>
         <DataTable>
+          <thead>
           <tr><th>科尔伯格（道德）</th><th>水平</th><th>阶段关键词</th></tr>
-          <tr><td>前习俗（0–9）</td><td>1 / 2</td><td>惩罚与服从 / 相对功利</td></tr>
-          <tr><td>习俗（9–15）</td><td>3 / 4</td><td><b>好孩子</b> / 维护权威秩序</td></tr>
-          <tr><td>后习俗（16+）</td><td>5 / 6</td><td><b>社会契约</b> / 普遍原则</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="科尔伯格（道德）">前习俗（0–9）</td><td data-label="水平">1 / 2</td><td data-label="阶段关键词">惩罚与服从 / 相对功利</td></tr>
+          <tr><td data-label="科尔伯格（道德）">习俗（9–15）</td><td data-label="水平">3 / 4</td><td data-label="阶段关键词"><b>好孩子</b> / 维护权威秩序</td></tr>
+          <tr><td data-label="科尔伯格（道德）">后习俗（16+）</td><td data-label="水平">5 / 6</td><td data-label="阶段关键词"><b>社会契约</b> / 普遍原则</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>维果茨基</b>：<b>最近发展区</b>（现有水平与在帮助下可达水平之间的差距）→ 教学应走在发展前面 → <b>支架式教学</b>。</li>
           <li>易混：<b>赞可夫</b>＝发展性教学（五大原则）；<b>洛扎诺夫</b>＝暗示教学法。</li>
@@ -263,15 +299,19 @@ export default function Cd9(): ReactElement {
       <Block>
         <BlockTitle>10. 心理学流派、两种信号系统与似动知觉</BlockTitle>
         <DataTable>
+          <thead>
           <tr><th>流派</th><th>代表人物</th><th>一句定位</th></tr>
-          <tr><td>构造主义</td><td>冯特、铁钦纳</td><td>心理学独立（1879 莱比锡）；研究<b>意识经验</b>的构成元素</td></tr>
-          <tr><td>机能主义</td><td>詹姆斯、杜威</td><td>研究意识的<b>功能与作用</b>（适应环境）</td></tr>
-          <tr><td>行为主义</td><td><b>华生</b>、斯金纳</td><td>只研究<b>可观察的行为</b>，反对研究意识</td></tr>
-          <tr><td><b>格式塔</b>（完形）</td><td>韦特海默、苛勒、考夫卡</td><td>强调<b>整体大于部分之和</b>，研究直接经验与行为的整体性</td></tr>
-          <tr><td>精神分析</td><td>弗洛伊德</td><td><b>潜意识</b>、人格结构（本我/自我/超我）</td></tr>
-          <tr><td>人本主义</td><td>马斯洛、罗杰斯</td><td>强调<b>自我实现</b>与人的价值</td></tr>
-          <tr><td>认知</td><td>奈瑟、皮亚杰</td><td>把人看作<b>信息加工</b>系统</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="流派">构造主义</td><td data-label="代表人物">冯特、铁钦纳</td><td data-label="一句定位">心理学独立（1879 莱比锡）；研究<b>意识经验</b>的构成元素</td></tr>
+          <tr><td data-label="流派">机能主义</td><td data-label="代表人物">詹姆斯、杜威</td><td data-label="一句定位">研究意识的<b>功能与作用</b>（适应环境）</td></tr>
+          <tr><td data-label="流派">行为主义</td><td data-label="代表人物"><b>华生</b>、斯金纳</td><td data-label="一句定位">只研究<b>可观察的行为</b>，反对研究意识</td></tr>
+          <tr><td data-label="流派"><b>格式塔</b>（完形）</td><td data-label="代表人物">韦特海默、苛勒、考夫卡</td><td data-label="一句定位">强调<b>整体大于部分之和</b>，研究直接经验与行为的整体性</td></tr>
+          <tr><td data-label="流派">精神分析</td><td data-label="代表人物">弗洛伊德</td><td data-label="一句定位"><b>潜意识</b>、人格结构（本我/自我/超我）</td></tr>
+          <tr><td data-label="流派">人本主义</td><td data-label="代表人物">马斯洛、罗杰斯</td><td data-label="一句定位">强调<b>自我实现</b>与人的价值</td></tr>
+          <tr><td data-label="流派">认知</td><td data-label="代表人物">奈瑟、皮亚杰</td><td data-label="一句定位">把人看作<b>信息加工</b>系统</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>第一信号系统</b>：以<b>具体刺激</b>为条件（望梅止渴、见风流泪）；<b>第二信号系统</b>：以<b>语言、文字</b>为条件（谈梅生津、听到表扬就高兴）——人类特有。</li>
           <li><b>似动知觉</b>四型：<b>动景运动</b>（电影、动画片＝静止画面连续呈现）、<b>诱发运动</b>（月亮在云中穿行）、<b>自主运动</b>（暗室里的光点似在游动）、<b>运动后效</b>（看完瀑布再看石头觉得石头上飘）。</li>
@@ -317,12 +357,16 @@ export default function Cd9(): ReactElement {
           <li><b>别和这几个混</b>：<b>前摄/倒摄抑制</b>是记忆干扰；<b>生理极限</b>是身体承受上限；<b>疲劳</b>只是高原现象的成因之一。</li>
         </PointList>
         <DataTable>
+          <thead>
           <tr><th>遗忘理论</th><th>一句话</th></tr>
-          <tr><td>衰退说</td><td>记忆痕迹<b>得不到强化而消退</b></td></tr>
-          <tr><td>干扰说</td><td><b>前摄抑制</b>（前面干扰后面）+ <b>倒摄抑制</b>（后面干扰前面）</td></tr>
-          <tr><td><b>同化说</b>（奥苏贝尔）</td><td>高级观念<b>替代</b>了低级观念，是「积极的遗忘」</td></tr>
-          <tr><td>动机说（压抑说）</td><td>情绪或动机压抑导致<b>提取不出来</b>，不是真忘了</td></tr>
-        </DataTable>
+        </thead>
+        <tbody>
+          <tr><td data-label="遗忘理论">衰退说</td><td data-label="一句话">记忆痕迹<b>得不到强化而消退</b></td></tr>
+          <tr><td data-label="遗忘理论">干扰说</td><td data-label="一句话"><b>前摄抑制</b>（前面干扰后面）+ <b>倒摄抑制</b>（后面干扰前面）</td></tr>
+          <tr><td data-label="遗忘理论"><b>同化说</b>（奥苏贝尔）</td><td data-label="一句话">高级观念<b>替代</b>了低级观念，是「积极的遗忘」</td></tr>
+          <tr><td data-label="遗忘理论">动机说（压抑说）</td><td data-label="一句话">情绪或动机压抑导致<b>提取不出来</b>，不是真忘了</td></tr>
+        
+        </tbody></DataTable>
         <PointList>
           <li><b>操作技能四阶段</b>：操作<b>定向</b> → <b>模仿</b> → <b>整合</b> → <b>熟练</b>（自动化）。</li>
           <li><b>心智技能三阶段</b>（冯忠良）：<b>原型定向</b> → <b>原型操作</b> → <b>原型内化</b>。</li>

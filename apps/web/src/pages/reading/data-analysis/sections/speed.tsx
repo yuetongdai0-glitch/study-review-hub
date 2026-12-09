@@ -214,10 +214,12 @@ export default function S2(): ReactElement {
             </SubPoint>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">分子所在的区间</th><th>拆法</th><th>例子</th></tr>
-                <tr><td className="nowrap">分母的 50% 附近</td><td>先拆出 50%</td><td>250÷484 = (242+8)/484 = 50%+2% ≈ 52%</td></tr>
-                <tr><td className="nowrap">分数约等于 1</td><td>先拆出 100%</td><td>450÷484 = (484−34)/484 = 100%−7% = 93%</td></tr>
-                <tr><td className="nowrap">分子很小</td><td>拆 10% / 5% / 1%</td><td>50÷484 = (48+2)/484 = 10%+0.5% ≈ 10.5%</td></tr>
+                <thead><tr><th className="nowrap">分子所在的区间</th><th>拆法</th><th>例子</th></tr></thead>
+                <tbody>
+                <tr><td data-label="分子所在的区间" className="nowrap">分母的 50% 附近</td><td data-label="拆法">先拆出 50%</td><td data-label="例子">250÷484 = (242+8)/484 = 50%+2% ≈ 52%</td></tr>
+                <tr><td data-label="分子所在的区间" className="nowrap">分数约等于 1</td><td data-label="拆法">先拆出 100%</td><td data-label="例子">450÷484 = (484−34)/484 = 100%−7% = 93%</td></tr>
+                <tr><td data-label="分子所在的区间" className="nowrap">分子很小</td><td data-label="拆法">拆 10% / 5% / 1%</td><td data-label="例子">50÷484 = (48+2)/484 = 10%+0.5% ≈ 10.5%</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>
@@ -289,11 +291,13 @@ export default function S2(): ReactElement {
             </Callout>
             <div className="tw">
               <DataTable>
-                <tr><th className="nowrap">遇到什么</th><th>用什么</th><th>说明</th></tr>
-                <tr><td className="nowrap">求 A、X（基期 / 增量）</td><td>415 修正 · 假设分配</td><td>R 靠近某个分数走 415；R 很小或很整走假设分配</td></tr>
-                <tr><td className="nowrap">比重（部分小 ÷ 整体大）</td><td>拆分（50% / 100% 起步）</td><td>分子分母可拆成「一大杯 + 一小勺」</td></tr>
-                <tr><td className="nowrap">比重（要靠范围夹）</td><td>放缩（同进同舍）</td><td>分子往小看、分母往大看（或反之），夹出真值区间</td></tr>
-                <tr><td className="nowrap">平均数、倍数</td><td>直接直除</td><td>分子位数常大于分母，拆不动就直接除</td></tr>
+                <thead><tr><th className="nowrap">遇到什么</th><th>用什么</th><th>说明</th></tr></thead>
+                <tbody>
+                <tr><td data-label="遇到什么" className="nowrap">求 A、X（基期 / 增量）</td><td data-label="用什么">415 修正 · 假设分配</td><td data-label="说明">R 靠近某个分数走 415；R 很小或很整走假设分配</td></tr>
+                <tr><td data-label="遇到什么" className="nowrap">比重（部分小 ÷ 整体大）</td><td data-label="用什么">拆分（50% / 100% 起步）</td><td data-label="说明">分子分母可拆成「一大杯 + 一小勺」</td></tr>
+                <tr><td data-label="遇到什么" className="nowrap">比重（要靠范围夹）</td><td data-label="用什么">放缩（同进同舍）</td><td data-label="说明">分子往小看、分母往大看（或反之），夹出真值区间</td></tr>
+                <tr><td data-label="遇到什么" className="nowrap">平均数、倍数</td><td data-label="用什么">直接直除</td><td data-label="说明">分子位数常大于分母，拆不动就直接除</td></tr>
+                </tbody>
               </DataTable>
             </div>
             <Example>

@@ -18,11 +18,13 @@ export default function S42(): ReactElement {
               <BlockTitle>21. 水到渠成 / 顺理成章 / 听之任之 / 顺其自然</BlockTitle>
               <div className="diff"><b>一句话区别：</b>水到渠成＝<b>条件成熟，结果自然来</b>（褒，重「功到自然成」）；顺理成章＝<b>合乎条理，自然推出</b>（中性，多指文章、逻辑）；听之任之＝<b>放任不管</b>（贬）；顺其自然＝<b>不刻意干预</b>（中性，顺应规律）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>水到渠成</td><td>条件具备，自然成功</td><td>功到自然成、水到渠成</td></tr>
-                <tr><td>顺理成章</td><td>合乎逻辑，自然发展</td><td>顺理成章地成为 / 顺理成章的结论</td></tr>
-                <tr><td>听之任之</td><td>放任不管（贬）</td><td>不能听之任之</td></tr>
-                <tr><td>顺其自然</td><td>顺应规律，不强求</td><td>顺其自然，不必强求</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">水到渠成</td><td data-label="核心侧重">条件具备，自然成功</td><td data-label="典型搭配">功到自然成、水到渠成</td></tr>
+                <tr><td data-label="词语">顺理成章</td><td data-label="核心侧重">合乎逻辑，自然发展</td><td data-label="典型搭配">顺理成章地成为 / 顺理成章的结论</td></tr>
+                <tr><td data-label="词语">听之任之</td><td data-label="核心侧重">放任不管（贬）</td><td data-label="典型搭配">不能听之任之</td></tr>
+                <tr><td data-label="词语">顺其自然</td><td data-label="核心侧重">顺应规律，不强求</td><td data-label="典型搭配">顺其自然，不必强求</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>水到渠成</b>　把基础打牢，能力提升是<em>水到渠成</em>的事。</div>
@@ -44,11 +46,13 @@ export default function S42(): ReactElement {
               <BlockTitle>22. 缘木求鱼 / 竭泽而渔 / 寅吃卯粮 / 杀鸡取卵</BlockTitle>
               <div className="diff"><b>一句话区别：</b>缘木求鱼＝<b>方向方法错，必然徒劳</b>；竭泽而渔＝<b>耗尽资源换眼前</b>（重「把资源用光」）；寅吃卯粮＝<b>提前支用未来的钱粮</b>（重「透支」）；杀鸡取卵＝<b>贪眼前小利，毁掉根本</b>（重「自断生路」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>缘木求鱼</td><td>方向错，白费力气</td><td>无异于缘木求鱼</td></tr>
-                <tr><td>竭泽而渔</td><td>耗尽资源，不顾长远</td><td>竭泽而渔式开发</td></tr>
-                <tr><td>寅吃卯粮</td><td>透支未来收入</td><td>寅吃卯粮，入不敷出</td></tr>
-                <tr><td>杀鸡取卵</td><td>贪小利而毁根本</td><td>杀鸡取卵的做法</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">缘木求鱼</td><td data-label="核心侧重">方向错，白费力气</td><td data-label="典型搭配">无异于缘木求鱼</td></tr>
+                <tr><td data-label="词语">竭泽而渔</td><td data-label="核心侧重">耗尽资源，不顾长远</td><td data-label="典型搭配">竭泽而渔式开发</td></tr>
+                <tr><td data-label="词语">寅吃卯粮</td><td data-label="核心侧重">透支未来收入</td><td data-label="典型搭配">寅吃卯粮，入不敷出</td></tr>
+                <tr><td data-label="词语">杀鸡取卵</td><td data-label="核心侧重">贪小利而毁根本</td><td data-label="典型搭配">杀鸡取卵的做法</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>缘木求鱼</b>　想靠加印钞票解决结构性问题，无异于<em>缘木求鱼</em>。</div>
@@ -70,11 +74,13 @@ export default function S42(): ReactElement {
               <BlockTitle>23. 墨守成规 / 抱残守缺 / 固步自封 / 陈陈相因</BlockTitle>
               <div className="diff"><b>一句话区别：</b>墨守成规＝<b>守老规矩不变通</b>（重「不变通」）；抱残守缺＝<b>守着残缺旧物旧说</b>（重「残缺还当宝」）；固步自封＝<b>自我封闭不求进</b>（重「封闭」）；陈陈相因＝<b>一代代沿袭老一套</b>（重「因袭、无改进」，多指文风、做法）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>墨守成规</td><td>死守旧规，不知变通</td><td>墨守成规，不敢越雷池</td></tr>
-                <tr><td>抱残守缺</td><td>守着残缺的旧东西</td><td>对旧说抱残守缺</td></tr>
-                <tr><td>固步自封</td><td>自我封闭，不求进步</td><td>固步自封，夜郎自大</td></tr>
-                <tr><td>陈陈相因</td><td>沿袭老一套，没有改进</td><td>文风陈陈相因</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">墨守成规</td><td data-label="核心侧重">死守旧规，不知变通</td><td data-label="典型搭配">墨守成规，不敢越雷池</td></tr>
+                <tr><td data-label="词语">抱残守缺</td><td data-label="核心侧重">守着残缺的旧东西</td><td data-label="典型搭配">对旧说抱残守缺</td></tr>
+                <tr><td data-label="词语">固步自封</td><td data-label="核心侧重">自我封闭，不求进步</td><td data-label="典型搭配">固步自封，夜郎自大</td></tr>
+                <tr><td data-label="词语">陈陈相因</td><td data-label="核心侧重">沿袭老一套，没有改进</td><td data-label="典型搭配">文风陈陈相因</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>墨守成规</b>　审批流程一味<em>墨守成规</em>，就会拖慢创新。</div>
@@ -96,10 +102,12 @@ export default function S42(): ReactElement {
               <BlockTitle>24. 融会贯通 / 举一反三 / 触类旁通</BlockTitle>
               <div className="diff"><b>一句话区别：</b>融会贯通＝<b>把各块知识打通</b>（重「融合」，由散到整）；举一反三＝<b>由一件事推知许多</b>（重「推得多」）；触类旁通＝<b>掌握一类规律，推知同类</b>（重「横向类推」）。</div>
               <DataTable>
-                <tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr>
-                <tr><td>融会贯通</td><td>融合各方面，透彻理解</td><td>把……融会贯通</td></tr>
-                <tr><td>举一反三</td><td>由一推多</td><td>举一反三的能力</td></tr>
-                <tr><td>触类旁通</td><td>由此类推知同类</td><td>触类旁通，一通百通</td></tr>
+                <thead><tr><th>词语</th><th>核心侧重</th><th>典型搭配</th></tr></thead>
+                <tbody>
+                <tr><td data-label="词语">融会贯通</td><td data-label="核心侧重">融合各方面，透彻理解</td><td data-label="典型搭配">把……融会贯通</td></tr>
+                <tr><td data-label="词语">举一反三</td><td data-label="核心侧重">由一推多</td><td data-label="典型搭配">举一反三的能力</td></tr>
+                <tr><td data-label="词语">触类旁通</td><td data-label="核心侧重">由此类推知同类</td><td data-label="典型搭配">触类旁通，一通百通</td></tr>
+                </tbody>
               </DataTable>
               <div className="egs">
                 <div><b>融会贯通</b>　把文史哲打通，才能真正<em>融会贯通</em>。</div>
