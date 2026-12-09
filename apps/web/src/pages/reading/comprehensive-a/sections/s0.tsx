@@ -89,7 +89,7 @@ export default function S1(): ReactElement {
         </div>
       </ExerciseCard>
 
-      <h3>0.3 大纲五大能力：命题的底层逻辑（必背）</h3>
+      <h3>0.3 大纲五大能力：命题的底层逻辑</h3>
       <p>考试大纲规定，综应A主要测查五方面能力。所有题目都是从这个能力框架里"长"出来的，先吃透它，等于拿到了整个考试的说明书：</p>
       <div className="tbl-scroll-x">
         <table>
@@ -249,7 +249,7 @@ export default function S1(): ReactElement {
         </div>
       </ExerciseCard>
 
-      <h3>0.4 综应A ≠ 申论（最容易搞混，必须分清）</h3>
+      <h3>0.4 综应A ≠ 申论</h3>
       <div className="cols">
         <Card><h4><span className="dot" style={{ background: 'var(--blue)' }}></span>申论（公务员）</h4><ul><li>话题宏观：政策、治理、文化等大主题</li><li>最后大题是<b>议论文</b>，重论证、讲文采</li><li>身份较虚，重"观点表达"</li><li>答案可适当升华、拔高立意</li></ul></Card>
         <Card><h4><span className="dot" style={{ background: 'var(--gold)' }}></span>综应A（事业单位）</h4><ul><li>话题微观：一个单位的具体事务（图书馆预约、街道市集、大喇叭扰民）</li><li>最后大题是<b>应用文/事务文书</b>，重办事、重格式</li><li>身份是<b>具体岗位工作人员</b>，权限清晰</li><li>答案务实落地，措施要"能执行"，忌空话</li></ul></Card>
@@ -282,7 +282,7 @@ export default function S1(): ReactElement {
         </div>
       </ExerciseCard>
 
-      <h3>0.5 2026年新考情：三大变化（务必先看）</h3>
+      <h3>0.5 2026年新考情：三大变化</h3>
       <p>2026版考试大纲与近年命题已出现明显转向。<b>命题不再是"考你背没背模板"，而是"考你像不像一个真正在岗位上办事的人"</b>——这恰恰是袁东体系"机关视角、去模板化"的价值所在。</p>
       <div className="tbl-scroll-x">
         <table>

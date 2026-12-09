@@ -95,12 +95,12 @@ export default function S11(): ReactElement {
               <BlockTitle>3. 物态变化与热学</BlockTitle>
               <DataTable>
                 <thead><tr><th>变化</th><th>方向</th><th>吸 / 放热</th><th>例子</th></tr></thead><tbody>
-                <tr><td data-label="变化">熔化</td><td data-label="方向">固 → 液</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">冰化成水</td></tr>
-                <tr><td data-label="变化">凝固</td><td data-label="方向">液 → 固</td><td data-label="吸 / 放热">放热</td><td data-label="例子">水结冰</td></tr>
-                <tr><td data-label="变化">汽化</td><td data-label="方向">液 → 气</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">酒精挥发、沸腾</td></tr>
-                <tr><td data-label="变化">液化</td><td data-label="方向">气 → 液</td><td data-label="吸 / 放热">放热</td><td data-label="例子">雨、露、雾、眼镜起雾</td></tr>
-                <tr><td data-label="变化">升华</td><td data-label="方向">固 → 气</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">樟脑丸变小、灯丝变细</td></tr>
-                <tr><td data-label="变化">凝华</td><td data-label="方向">气 → 固</td><td data-label="吸 / 放热">放热</td><td data-label="例子">霜、雪、雾凇</td></tr>
+                <tr><td data-label="变化">熔化</td><td className="nowrap" data-label="方向">固 → 液</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">冰化成水</td></tr>
+                <tr><td data-label="变化">凝固</td><td className="nowrap" data-label="方向">液 → 固</td><td data-label="吸 / 放热">放热</td><td data-label="例子">水结冰</td></tr>
+                <tr><td data-label="变化">汽化</td><td className="nowrap" data-label="方向">液 → 气</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">酒精挥发、沸腾</td></tr>
+                <tr><td data-label="变化">液化</td><td className="nowrap" data-label="方向">气 → 液</td><td data-label="吸 / 放热">放热</td><td data-label="例子">雨、露、雾、眼镜起雾</td></tr>
+                <tr><td data-label="变化">升华</td><td className="nowrap" data-label="方向">固 → 气</td><td data-label="吸 / 放热">吸热</td><td data-label="例子">樟脑丸变小、灯丝变细</td></tr>
+                <tr><td data-label="变化">凝华</td><td className="nowrap" data-label="方向">气 → 固</td><td data-label="吸 / 放热">放热</td><td data-label="例子">霜、雪、雾凇</td></tr>
               </tbody></DataTable>
               <PointList>
                 <li>汽化两形式：<b>蒸发</b>（任何温度、只在表面、平缓）与<b>沸腾</b>（达到沸点、内部与表面同时、剧烈）。</li>

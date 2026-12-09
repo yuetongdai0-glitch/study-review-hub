@@ -14,7 +14,7 @@ export default function S3(): ReactElement {
               认出来了但认偏了，就要靠「<b>误差修正</b>」把偏差补回来。这一节就是这两件事。
             </div>
       
-            <h4>1. 必背分数表（必须条件反射）</h4>
+            <h4>1. 必背分数表</h4>
             <div className="tbl-scroll-x">
               <DataTable className="tbl-matrix">
                 <tr><th className="nowrap">50%</th><th className="nowrap">33.3%</th><th className="nowrap">25%</th><th className="nowrap">20%</th><th className="nowrap">16.7%</th><th className="nowrap">14.3%</th></tr>

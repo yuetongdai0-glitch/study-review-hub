@@ -75,7 +75,7 @@ export default function S3(): ReactElement {
       </Example>
 
       <Block>
-        <BlockTitle>2. 全同关系知识积累（高频直接背）</BlockTitle>
+        <BlockTitle>2. 全同关系知识积累</BlockTitle>
         <DataTable>
           <thead>
             <tr>

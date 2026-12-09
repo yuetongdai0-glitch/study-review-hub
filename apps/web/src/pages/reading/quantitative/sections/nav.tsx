@@ -14,7 +14,7 @@ export default function S1(): ReactElement {
       </Callout>
 
       <Block>
-        <BlockTitle>两大基石（先入脑，后动手）</BlockTitle>
+        <BlockTitle>两大基石</BlockTitle>
         <PointList>
           <li><b>倍数特性</b>（首选武器）—— 整除、余数、比例、增长率，本质都是「约分后的倍数」。</li>
           <li><b>方程法</b>（兜底手段）—— 普通方程求谁设谁；不定方程用奇偶、倍数、尾数锁定。</li>
@@ -22,7 +22,7 @@ export default function S1(): ReactElement {
       </Block>
 
       <Block>
-        <BlockTitle>通用四法（全题型通用）</BlockTitle>
+        <BlockTitle>通用四法</BlockTitle>
         <PointList>
           <li><b>代入排除法</b>—— 把选项当已知条件往回验，是多位数、年龄、不定方程的首选。</li>
           <li><b>赋值法</b>—— 只给比例/倍数、不给具体量时，直接给总量赋一个好算的数。</li>

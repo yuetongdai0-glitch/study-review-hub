@@ -90,7 +90,7 @@ export default function S12(): ReactElement {
             </Example>
       
             <Block>
-              <BlockTitle>3. 酸、碱、盐（俗称必背）</BlockTitle>
+              <BlockTitle>3. 酸、碱、盐（常见俗称）</BlockTitle>
               <DataTable>
                 <thead><tr><th>物质</th><th>化学式</th><th>俗称 / 用途</th></tr></thead><tbody>
                 <tr><td data-label="物质">氢氧化钠</td><td data-label="化学式">NaOH</td><td data-label="俗称 / 用途"><b>火碱、烧碱、苛性钠</b>；干燥中性/碱性气体</td></tr>

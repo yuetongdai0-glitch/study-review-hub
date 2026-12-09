@@ -20,10 +20,10 @@ export default function S4(): ReactElement {
                 <tr><th>符号</th><th>含义</th><th>核心特征与识别</th></tr>
               </thead>
               <tbody>
-                <tr><td data-label="符号"><b>基期 A</b></td><td data-label="含义">作比较的基准时期</td><td data-label="核心特征与识别"><b>与谁相比，谁就是基期</b></td></tr>
-                <tr><td data-label="符号"><b>现期 B</b></td><td data-label="含义">当前所处的时期</td><td data-label="核心特征与识别">相对于基期的较晚时期</td></tr>
-                <tr><td data-label="符号"><b>增长量 X</b></td><td data-label="含义">现期与基期的绝对差</td><td data-label="核心特征与识别">绝对量，<b>带单位</b>（如亿元、万吨）</td></tr>
-                <tr><td data-label="符号"><b>增长率 R</b></td><td data-label="含义">现期与基期的相对差异</td><td data-label="核心特征与识别">相对量，用 <b>%</b> 表示（增速 = 增幅 = 增长速度）</td></tr>
+                <tr><td className="nowrap" data-label="符号"><b>基期 A</b></td><td data-label="含义">作比较的基准时期</td><td data-label="核心特征与识别"><b>与谁相比，谁就是基期</b></td></tr>
+                <tr><td className="nowrap" data-label="符号"><b>现期 B</b></td><td data-label="含义">当前所处的时期</td><td data-label="核心特征与识别">相对于基期的较晚时期</td></tr>
+                <tr><td className="nowrap" data-label="符号"><b>增长量 X</b></td><td data-label="含义">现期与基期的绝对差</td><td data-label="核心特征与识别">绝对量，<b>带单位</b>（如亿元、万吨）</td></tr>
+                <tr><td className="nowrap" data-label="符号"><b>增长率 R</b></td><td data-label="含义">现期与基期的相对差异</td><td data-label="核心特征与识别">相对量，用 <b>%</b> 表示（增速 = 增幅 = 增长速度）</td></tr>
               </tbody>
             </DataTable>
             <figure className="fig">

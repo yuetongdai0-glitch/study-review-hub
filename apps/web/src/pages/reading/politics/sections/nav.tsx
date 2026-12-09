@@ -52,7 +52,7 @@ export default function S1(): ReactElement {
         </PointList>
       </Block>
       <Block>
-        <BlockTitle>4. 背什么、不背什么（重要）</BlockTitle>
+        <BlockTitle>4. 背什么、不背什么</BlockTitle>
         <DataTable>
           <thead>
             <tr className="thead-row"><th>必须精确背</th><th>理解即可</th></tr>

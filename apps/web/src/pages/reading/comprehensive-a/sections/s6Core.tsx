@@ -11,7 +11,7 @@ export default function S6Core(): ReactElement {
     <>
       <div className="goal"><div>🎯 <b>本课目标：</b>背熟格式五要素与"凭—事—断"正文结构，逐个吃透高频文种（含近年新文种），每个文种都能"见题就会搭骨架"。</div></div>
       
-        <h3>6.0 近五年联考真题文种全景（先看清考什么）</h3>
+        <h3>6.0 近五年联考真题文种全景</h3>
         <div className="callout red"><b>先看清"考什么"：</b>公文写作（应用文）是综应A的<b>100% 必考题型</b>，每场 1~2 题、约占全卷 1/3 分值。下表文种都在近六年联考真题里真考过——<b>文种是"轮换出题"的，冷门文种迟早轮到</b>，每个都要会。</div>
         <div className="tbl-scroll-x">
           <table>

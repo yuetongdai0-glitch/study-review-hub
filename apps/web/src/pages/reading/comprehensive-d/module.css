@@ -103,6 +103,7 @@
 .legacy-comprehensive-d .hd-title h1 {font-size:19px}
 }
 @media (max-width:719px) {
+.legacy-comprehensive-d .stat {grid-template-columns:repeat(2,1fr)}
 .legacy-comprehensive-d .kp-c {padding-left:0}
 .legacy-comprehensive-d .table-box {overflow-x:auto;-webkit-overflow-scrolling:touch}
 .legacy-comprehensive-d table {min-width:0;table-layout:auto}

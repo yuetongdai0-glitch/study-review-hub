@@ -21,7 +21,7 @@ export default function S53(): ReactElement {
                 <tr><td data-label="词语">镌刻</td><td data-label="区别">雕刻（多用于碑石），也比喻<b>深深记在心里</b></td><td data-label="例句">那段经历镌刻在他记忆里。</td></tr>
                 <tr><td data-label="词语">铭刻</td><td data-label="区别">刻在器物上，比喻<b>铭记不忘</b>（多用于抽象）</td><td data-label="例句">这份恩情铭刻于心。</td></tr>
                 <tr><td data-label="词语">雕刻</td><td data-label="区别">本义，在竹木玉石上刻出形象</td><td data-label="例句">他在竹筒上雕刻出一幅山水。</td></tr>
-                <tr><td data-label="词语">刻画</td><td data-label="区别">① 雕刻 ② 用文字<b>描摹人物形象</b>（最常考）</td><td data-label="例句">小说把这个人物刻画得入木三分。</td></tr>
+                <tr><td data-label="词语">刻画</td><td data-label="区别">① 雕刻 ② 用文字<b>描摹人物形象</b></td><td data-label="例句">小说把这个人物刻画得入木三分。</td></tr>
                 <tr><td data-label="词语">描绘</td><td data-label="区别">用线条、色彩或文字<b>画出、写出</b>整体图景</td><td data-label="例句">报告描绘了未来五年的蓝图。</td></tr>
                 <tr><td data-label="词语">描摹</td><td data-label="区别">照着样子<b>摹写</b>，多指模仿书画或声音</td><td data-label="例句">他描摹各家碑帖，几可乱真。</td></tr>
                 <tr><td data-label="词语">勾勒</td><td data-label="区别">用线条勾出轮廓，多指<b>简略地勾出大概</b></td><td data-label="例句">三笔两笔就勾勒出远山的轮廓。</td></tr>
@@ -90,7 +90,7 @@ export default function S53(): ReactElement {
                 <tr><td data-label="词语">反映</td><td data-label="区别">把客观情况<b>表现出来</b>；也指向上级转达意见</td><td data-label="例句">这份数据反映了真实的用工需求。</td></tr>
                 <tr><td data-label="词语">印证</td><td data-label="区别">用材料<b>证实</b>某个说法、判断</td><td data-label="例句">考古发现印证了史书的记载。</td></tr>
                 <tr><td data-label="词语">见证</td><td data-label="区别">亲眼看到并能作证；也指<b>历史的见证物</b></td><td data-label="例句">这座老站见证了城市的扩张。</td></tr>
-                <tr><td data-label="词语">折射</td><td data-label="区别">光线偏折，比喻<b>通过某事物照出本质</b>（最常考）</td><td data-label="例句">一份小小的账单，折射出的是作风问题。</td></tr>
+                <tr><td data-label="词语">折射</td><td data-label="区别">光线偏折，比喻<b>通过某事物照出本质</b></td><td data-label="例句">一份小小的账单，折射出的是作风问题。</td></tr>
                 <tr><td data-label="词语">投射</td><td data-label="区别">把情感、意愿<b>转移到对象上</b>；也指光线投到某处</td><td data-label="例句">他把对故乡的思念投射在这幅画里。</td></tr>
                 <tr><td data-label="词语">观照</td><td data-label="区别">以某种眼光<b>审视、映照</b>（多用于文学评论）</td><td data-label="例句">作品观照现实，也观照人心。</td></tr>
                 </tbody>

@@ -26,15 +26,15 @@ export default function Mod1Basics(): ReactElement {
         <h4>一、六种形式（量项 × 联项）</h4>
         <table className="tight">
           <thead>
-            <tr><th className="k1">类型</th><th className="k1">标准形式</th><th>示例</th></tr>
+            <tr><th className="k1 nowrap">类型</th><th className="k1 nowrap">标准形式</th><th>示例</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>全称肯定</b></td><td data-label="标准形式"><b>所有A是B</b></td><td data-label="示例">所有学生都是党员</td></tr>
-            <tr><td><b>全称否定</b></td><td data-label="标准形式"><b>所有A非B</b></td><td data-label="示例">所有学生都不是党员</td></tr>
-            <tr><td><b>特称肯定</b></td><td data-label="标准形式"><b>有些A是B</b></td><td data-label="示例">有些学生是党员</td></tr>
-            <tr><td><b>特称否定</b></td><td data-label="标准形式"><b>有些A非B</b></td><td data-label="示例">有些学生不是党员</td></tr>
-            <tr><td><b>单称肯定</b></td><td data-label="标准形式"><b>某个A是B</b></td><td data-label="示例">张三（这个学生）是党员</td></tr>
-            <tr><td><b>单称否定</b></td><td data-label="标准形式"><b>某个A非B</b></td><td data-label="示例">张三（这个学生）不是党员</td></tr>
+            <tr><td className="nowrap"><b>全称肯定</b></td><td className="nowrap" data-label="标准形式"><b>所有A是B</b></td><td data-label="示例">所有学生都是党员</td></tr>
+            <tr><td className="nowrap"><b>全称否定</b></td><td className="nowrap" data-label="标准形式"><b>所有A非B</b></td><td data-label="示例">所有学生都不是党员</td></tr>
+            <tr><td className="nowrap"><b>特称肯定</b></td><td className="nowrap" data-label="标准形式"><b>有些A是B</b></td><td data-label="示例">有些学生是党员</td></tr>
+            <tr><td className="nowrap"><b>特称否定</b></td><td className="nowrap" data-label="标准形式"><b>有些A非B</b></td><td data-label="示例">有些学生不是党员</td></tr>
+            <tr><td className="nowrap"><b>单称肯定</b></td><td className="nowrap" data-label="标准形式"><b>某个A是B</b></td><td data-label="示例">张三（这个学生）是党员</td></tr>
+            <tr><td className="nowrap"><b>单称否定</b></td><td className="nowrap" data-label="标准形式"><b>某个A非B</b></td><td data-label="示例">张三（这个学生）不是党员</td></tr>
           </tbody>
         </table>
         <p><span className="pill pill-key">等价提示词</span>「凡、都、任何」＝ <b>所有</b>；「至少有一个、有的」＝ <b>有些</b>；具体到某个人/物 ＝ <b>某个</b>。</p>
@@ -57,17 +57,17 @@ export default function Mod1Basics(): ReactElement {
           </div>
         </ExerciseCard>
 
-        <h4>二、矛盾关系与对当方阵（核心）</h4>
+        <h4>二、矛盾关系与对当方阵</h4>
         <p><b>矛盾关系：</b>针对同一对象的两个命题<b>永远一真一假</b>。找矛盾口诀：<b>「所有 ↔ 有些」「是 ↔ 非」同时互换，「某个」不动</b>（或在句首加「并非」）。</p>
         <table className="tight">
           <thead>
-            <tr><th className="k1">关系</th><th>对应双方</th><th>真假性质</th></tr>
+            <tr><th className="k1 nowrap">关系</th><th>对应双方</th><th>真假性质</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>矛盾</b></td><td data-label="对应双方">所有是 ↔ 有些非；所有非 ↔ 有些是；某个是 ↔ 某个非</td><td data-label="真假性质"><b>必有一真一假</b>（最常考）</td></tr>
-            <tr><td><b>上反对</b></td><td data-label="对应双方">所有是 ↔ 所有非</td><td data-label="真假性质"><b>不能同真</b>，可以同假（必有 1 假）</td></tr>
-            <tr><td><b>下反对</b></td><td data-label="对应双方">有些是 ↔ 有些非</td><td data-label="真假性质"><b>不能同假</b>，可以同真（必有 1 真）</td></tr>
-            <tr><td><b>从属</b></td><td data-label="对应双方">所有是 ⇒ 某个是 ⇒ 有些是；所有非 ⇒ 某个非 ⇒ 有些非</td><td data-label="真假性质">前真则后必真；后假则前必假</td></tr>
+            <tr><td className="nowrap"><b>矛盾</b></td><td data-label="对应双方">所有是 ↔ 有些非<br />所有非 ↔ 有些是<br />某个是 ↔ 某个非</td><td data-label="真假性质"><b>必有一真一假</b></td></tr>
+            <tr><td className="nowrap"><b>上反对</b></td><td data-label="对应双方">所有是 ↔ 所有非</td><td data-label="真假性质"><b>不能同真</b>，可以同假（必有 1 假）</td></tr>
+            <tr><td className="nowrap"><b>下反对</b></td><td data-label="对应双方">有些是 ↔ 有些非</td><td data-label="真假性质"><b>不能同假</b>，可以同真（必有 1 真）</td></tr>
+            <tr><td className="nowrap"><b>从属</b></td><td data-label="对应双方">所有是 ⇒ 某个是 ⇒ 有些是<br />所有非 ⇒ 某个非 ⇒ 有些非</td><td data-label="真假性质">前真则后必真<br />后假则前必假</td></tr>
           </tbody>
         </table>
 
@@ -129,13 +129,13 @@ export default function Mod1Basics(): ReactElement {
         </div>
         <table className="tight">
           <thead>
-            <tr><th>选项与原句的关系</th><th style={{ width: '110px' }}>真假判定</th></tr>
+            <tr><th>选项与原句的关系</th><th className="nowrap">真假判定</th></tr>
           </thead>
           <tbody>
-            <tr><td data-label="选项与原句的关系">与原句<b>等价一致</b>，或满足从属推出（所有 ⇒ 某个 ⇒ 有些）</td><td data-label="真假判定"><b>必为真</b>（可断定）</td></tr>
-            <tr><td data-label="选项与原句的关系">与原句<b>矛盾</b>（所有是↔有些非；所有非↔有些是；某个是↔某个非）</td><td data-label="真假判定"><b>必为假</b>（可断定）</td></tr>
-            <tr><td data-label="选项与原句的关系">与原句<b>冲突</b>（「某个是」真 →「所有非」假；「某个非」真 →「所有是」假）</td><td data-label="真假判定"><b>必为假</b>（可断定）</td></tr>
-            <tr><td data-label="选项与原句的关系">仅说「有些非 / 某个非」，或主语与原句<b>范围/主体不重合</b></td><td data-label="真假判定"><b>不确定真假</b></td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>等价一致</b>，或满足从属推出（所有 ⇒ 某个 ⇒ 有些）</td><td className="nowrap" data-label="真假判定"><b>必为真</b></td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>矛盾</b>（所有是↔有些非；所有非↔有些是；某个是↔某个非）</td><td className="nowrap" data-label="真假判定"><b>必为假</b></td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>冲突</b>（「某个是」真 →「所有非」假；「某个非」真 →「所有是」假）</td><td className="nowrap" data-label="真假判定"><b>必为假</b></td></tr>
+            <tr><td data-label="选项与原句的关系">仅说「有些非 / 某个非」，或主语与原句<b>范围/主体不重合</b></td><td className="nowrap" data-label="真假判定"><b>不确定真假</b></td></tr>
           </tbody>
         </table>
         <ExerciseCard>
@@ -301,21 +301,21 @@ export default function Mod1Basics(): ReactElement {
 
       {/* 1.4 假言命题 */}
       <Card>
-        <h3><span className="dot" style={{ background: '#1f6f8b' }}></span>1.4 假言命题（推理地基 · 重中之重）</h3>
+        <h3><span className="dot" style={{ background: '#1f6f8b' }}></span>1.4 假言命题</h3>
         <div className="kp-meta">
           <div><b>核心两步：</b>① 见关联词立刻<b>翻译成箭头</b>；② 严格按<b>三大规则</b>推演，严禁生活脑补。</div>
         </div>
 
-        <h4>第一步 · 翻译（条件反射级记忆）</h4>
+        <h4>第一步 · 翻译</h4>
         <table className="tight">
           <thead>
-            <tr><th>题干关联词</th><th style={{ width: '96px' }}>翻译</th><th style={{ width: '132px' }}>口诀</th></tr>
+            <tr><th>题干关联词</th><th className="nowrap">翻译</th><th>口诀</th></tr>
           </thead>
           <tbody>
-            <tr><td>如果A，那么B；只要A，就B；若A则B；A是B的<b>充分</b>条件</td><td data-label="翻译"><b>A → B</b></td><td data-label="口诀">如果就，前推后</td></tr>
-            <tr><td>只有A，才B；除非A，否则不B；B离不开A；A是B的<b>必要</b>条件</td><td data-label="翻译"><b>B → A</b></td><td data-label="口诀">只有才，后推前</td></tr>
-            <tr><td>除非A，否则B</td><td data-label="翻译"><b>非A → B</b></td><td data-label="口诀">除非否则，否前推后</td></tr>
-            <tr><td>A当且仅当B</td><td data-label="翻译"><b>A ↔ B</b></td><td data-label="口诀">充要互推</td></tr>
+            <tr><td>如果A，那么B<br />只要A，就B<br />若A则B<br />A是B的<b>充分</b>条件</td><td className="nowrap" data-label="翻译"><b>A → B</b></td><td data-label="口诀">如果就，前推后</td></tr>
+            <tr><td>只有A，才B<br />除非A，否则不B<br />B离不开A<br />A是B的<b>必要</b>条件</td><td className="nowrap" data-label="翻译"><b>B → A</b></td><td data-label="口诀">只有才，后推前</td></tr>
+            <tr><td>除非A，否则B</td><td className="nowrap" data-label="翻译"><b>非A → B</b></td><td data-label="口诀">除非否则，否前推后</td></tr>
+            <tr><td>A当且仅当B</td><td className="nowrap" data-label="翻译"><b>A ↔ B</b></td><td data-label="口诀">充要互推</td></tr>
           </tbody>
         </table>
         <div className="jingle">
@@ -324,7 +324,7 @@ export default function Mod1Basics(): ReactElement {
         </div>
 
         <h4>第二步 · 推理三大规则</h4>
-        <div className="formula">① 逆否等价：A → B ≡ 非B → 非A（最核心等价变形）</div>
+        <div className="formula">① 逆否等价：A → B ≡ 非B → 非A</div>
         <div className="formula">② 传递串联：A → B，B → C ⇒ A → C（遇相同概念先看能否先逆否再接链）</div>
         <div className="formula">③ 有效方向：肯前必肯后、否后必否前；<span className="hl">否前、肯后一律推不出</span></div>
 
@@ -363,18 +363,18 @@ export default function Mod1Basics(): ReactElement {
           </div>
         </ExerciseCard>
 
-        <h4>第三步 · 全套矛盾总表（务必熟背，后面直接复用）</h4>
+        <h4>第三步 · 全套矛盾总表</h4>
         <div className="formula">假言矛盾：非(A → B) ＝ A 且 非B　｜　假言转或：A → B ≡ 非A 或 B</div>
         <table className="tight">
           <thead>
-            <tr><th>命题类型</th><th>原命题</th><th>矛盾命题（必一真一假）</th></tr>
+            <tr><th className="nowrap">命题类型</th><th>原命题</th><th>矛盾命题</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>直言命题</b></td><td data-label="原命题">所有A是B / 所有A非B / 某个A是B</td><td data-label="矛盾命题"><b>有些A非B</b> / <b>有些A是B</b> / <b>某个A非B</b></td></tr>
-            <tr><td><b>联言命题</b></td><td data-label="原命题">p 且 q</td><td data-label="矛盾命题"><b>非p 或 非q</b>（德摩根：且变或，各加非）</td></tr>
-            <tr><td><b>相容选言</b></td><td data-label="原命题">p 或 q</td><td data-label="矛盾命题"><b>非p 且 非q</b>（德摩根：或变且，各加非）</td></tr>
-            <tr><td><b>不相容选言</b></td><td data-label="原命题">要么 p，要么 q</td><td data-label="矛盾命题"><b>要么(p且q)，要么(非p且非q)</b></td></tr>
-            <tr><td><b>假言命题</b></td><td data-label="原命题">p → q</td><td data-label="矛盾命题"><b>p 且 非q</b>（前真且后假）</td></tr>
+            <tr><td className="nowrap"><b>直言命题</b></td><td data-label="原命题">所有A是B<br />所有A非B<br />某个A是B</td><td data-label="矛盾命题"><b>有些A非B</b><br /><b>有些A是B</b><br /><b>某个A非B</b></td></tr>
+            <tr><td className="nowrap"><b>联言命题</b></td><td className="nowrap" data-label="原命题">p 且 q</td><td data-label="矛盾命题"><b>非p 或 非q</b>（且变或，各加非）</td></tr>
+            <tr><td className="nowrap"><b>相容选言</b></td><td className="nowrap" data-label="原命题">p 或 q</td><td data-label="矛盾命题"><b>非p 且 非q</b>（或变且，各加非）</td></tr>
+            <tr><td className="nowrap"><b>不相容选言</b></td><td data-label="原命题">要么 p，要么 q</td><td data-label="矛盾命题"><b>要么(p且q)，要么(非p且非q)</b></td></tr>
+            <tr><td className="nowrap"><b>假言命题</b></td><td className="nowrap" data-label="原命题">p → q</td><td data-label="矛盾命题"><b>p 且 非q</b>（前真且后假）</td></tr>
           </tbody>
         </table>
       </Card>

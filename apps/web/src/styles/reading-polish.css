@@ -375,6 +375,10 @@
   word-break: normal;
 }
 
+.container.reading-enhanced .nowrap {
+  white-space: nowrap;
+}
+
 .container.reading-enhanced table tr:last-child td {
   border-bottom: 0;
 }

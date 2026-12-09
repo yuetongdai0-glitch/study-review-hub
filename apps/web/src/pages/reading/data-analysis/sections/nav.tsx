@@ -16,7 +16,7 @@ export default function S1(): ReactElement {
             </div>
       
             <Block>
-              <BlockTitle>六步递进路线（每一步都为下一步铺路）</BlockTitle>
+              <BlockTitle>六步递进路线</BlockTitle>
               <div className="tw">
                 <DataTable>
                   <thead><tr><th className="nowrap">步骤</th><th>学什么</th><th className="nowrap">小节</th></tr></thead>

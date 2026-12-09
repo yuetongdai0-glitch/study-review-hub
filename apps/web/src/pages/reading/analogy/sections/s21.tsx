@@ -44,7 +44,7 @@ export default function S23(): ReactElement {
               </ExampleBody>
             </Example>
             <Block>
-              <BlockTitle>2. 指代、象征知识积累（直接背）</BlockTitle>
+              <BlockTitle>2. 指代、象征知识积累</BlockTitle>
               <DataTable>
                 <thead><tr><th>词</th><th>指代 / 象征</th></tr></thead><tbody>
                 <tr><td data-label="词">领头雁（2024 国考）</td><td data-label="指代 / 象征">领导者</td></tr>

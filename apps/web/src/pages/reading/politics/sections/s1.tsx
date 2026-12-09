@@ -109,7 +109,7 @@ export default function S2(): ReactElement {
         <BlockTitle>3. 科学体系：四个板块各管什么</BlockTitle>
         <DataTable>
           <thead>
-            <tr className="thead-row"><th>板块</th><th>定位（必背）</th></tr>
+            <tr className="thead-row"><th>板块</th><th>定位</th></tr>
           </thead>
           <tbody>
             <tr><td data-label="板块"><b>十个明确</b></td><td data-label="定位">主体内容，构成思想体系的四梁八柱，发挥<b>统摄</b>作用</td></tr>

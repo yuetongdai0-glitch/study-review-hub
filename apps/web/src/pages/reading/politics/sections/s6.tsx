@@ -39,7 +39,7 @@ export default function S7(): ReactElement {
       </Memo>
       
             <Block>
-              <BlockTitle>1. 考古文化遗址（九个必背）</BlockTitle>
+              <BlockTitle>1. 考古文化遗址</BlockTitle>
               <DataTable>
                 <thead><tr><th>遗址</th><th>地点</th><th>关键词</th></tr></thead><tbody>
                 <tr><td data-label="遗址">河姆渡</td><td data-label="地点">浙江余姚</td><td data-label="关键词">人工栽培水稻、<b>干栏式建筑</b>（榫卯）</td></tr>

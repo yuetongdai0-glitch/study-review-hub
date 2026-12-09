@@ -14,7 +14,7 @@ export default function S2(): ReactElement {
       </div>
 
       <Block>
-        <BlockTitle>1. 三条原则（做题前先入脑）</BlockTitle>
+        <BlockTitle>1. 三条原则</BlockTitle>
         <DataTable>
           <thead>
             <tr><th>核心原则</th><th>操作要求</th><th>避坑示例</th></tr>

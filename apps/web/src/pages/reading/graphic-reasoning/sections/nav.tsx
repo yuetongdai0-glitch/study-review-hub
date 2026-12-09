@@ -32,7 +32,7 @@ export default function S1(): ReactElement {
               </DataTable>
             </Block>
             <Block>
-              <BlockTitle>2. 复习路线（按这个顺序学）</BlockTitle>
+              <BlockTitle>2. 复习路线</BlockTitle>
               <PointList>
                 <li><b>第 1 步 · 打底</b>：先学<a href="#s1">位置</a>与<a href="#s2">样式</a>—— 这两类最直观、最容易上手，也是「像」分支的全部。</li>
                 <li><b>第 2 步 · 主力</b>：<a href="#s4">数量（面 / 线 / 点）</a>是图推考得最多的一块，必须刷透；接着补<a href="#s5">笔画、元素、直角</a>。</li>

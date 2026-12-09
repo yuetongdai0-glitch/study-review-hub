@@ -72,7 +72,7 @@ export default function S1(): ReactElement {
       </Block>
 
       <Block>
-        <BlockTitle>3. 做题流程（顺序固定，别乱）</BlockTitle>
+        <BlockTitle>3. 做题流程</BlockTitle>
         <Callout variant="formula">
           <span className="formula">① 先用常考关系解题</span>（直接定关系 ／ 通过造句辅助定关系）<br />
           <span className="formula">② 无关系、或判断不出关系 → 再用造句法</span><br />

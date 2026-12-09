@@ -121,7 +121,7 @@ export default function S13(): ReactElement {
                     </ExampleBody>
                   </Example>
                   <Block>
-                    <BlockTitle>5. 错位排列（直接背）</BlockTitle>
+                    <BlockTitle>5. 错位排列</BlockTitle>
                     <DataTable className="tbl-matrix tbl-scroll-x" numeric>
                       <tr><th>n</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
                       <tr><th>Dₙ</th><td>0</td><td>1</td><td>2</td><td>9</td><td>44</td><td>265</td></tr>

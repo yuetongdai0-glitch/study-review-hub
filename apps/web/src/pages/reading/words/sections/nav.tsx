@@ -21,7 +21,7 @@ export default function S1(): ReactElement {
             </Callout>
       
             <Block>
-              <BlockTitle>1. 三步记词法（每一讲、每一组都照这个顺序走）</BlockTitle>
+              <BlockTitle>1. 三步记词法</BlockTitle>
               <PointList>
                 <li><b>第一步：先记「一句话区别」。</b>只回答一个问题——<b>这几个词的差别到底在哪个字上</b>。
                   例：潜移默化＝<b>变了</b>；耳濡目染＝<b>染上了</b>；耳闻目睹＝<b>知道了</b>。</li>

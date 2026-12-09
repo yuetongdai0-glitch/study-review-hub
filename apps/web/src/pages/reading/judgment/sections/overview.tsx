@@ -26,19 +26,19 @@ export default function S1(): ReactElement {
           </thead>
           <tbody>
             <tr>
-              <td><b>① 切换思维</b></td>
+              <td className="nowrap"><b>① 切换思维</b></td>
               <td>总纲 · 逻辑两大铁律与「有些」</td>
             </tr>
             <tr>
-              <td><b>② 必然性推理</b></td>
+              <td className="nowrap"><b>② 必然性推理</b></td>
               <td>模块一（1.1–1.11）· 四类命题、矛盾、真假话、三段论、朴素逻辑</td>
             </tr>
             <tr>
-              <td><b>③ 可能性推理</b></td>
+              <td className="nowrap"><b>③ 可能性推理</b></td>
               <td>模块二（2.1–2.5）· 削弱加强、因果论证、11 种模型与小题型</td>
             </tr>
             <tr>
-              <td><b>④ 定义判断</b></td>
+              <td className="nowrap"><b>④ 定义判断</b></td>
               <td>模块三（3.1–3.2）· 八大核心要点与单/多定义拆解</td>
             </tr>
           </tbody>
