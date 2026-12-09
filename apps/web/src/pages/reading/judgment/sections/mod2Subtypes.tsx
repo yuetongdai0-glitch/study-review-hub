@@ -109,10 +109,10 @@ export default function Mod2Subtypes(): ReactElement {
             <tr><th style={{ width: '130px' }}>推理类型</th><th>高频骨架（含典型错法）</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>三段论</b></td><td>所有A是B，所有B是C ⇒ 所有A是C；常见错法：<b>有些A是B，所有C是B ⇒ 有些A是C</b>（中项不周延）</td></tr>
-            <tr><td><b>联言 / 选言</b></td><td>P或Q，非Q ⇒ P；P且Q ⇒ P</td></tr>
-            <tr><td><b>假言</b></td><td>有效：<code>P→Q；非Q→非P</code>；常见错法：<code>P→Q；非P→非Q</code>（否前）或 <code>Q→P</code>（肯后）</td></tr>
-            <tr><td><b>二难推理</b></td><td><code>A→B；非A→B；A或非A ⇒ B</code></td></tr>
+            <tr><td data-label="推理类型"><b>三段论</b></td><td data-label="高频骨架（含典型错法）">所有A是B，所有B是C ⇒ 所有A是C；常见错法：<b>有些A是B，所有C是B ⇒ 有些A是C</b>（中项不周延）</td></tr>
+            <tr><td data-label="推理类型"><b>联言 / 选言</b></td><td data-label="高频骨架（含典型错法）">P或Q，非Q ⇒ P；P且Q ⇒ P</td></tr>
+            <tr><td data-label="推理类型"><b>假言</b></td><td data-label="高频骨架（含典型错法）">有效：<code>P→Q；非Q→非P</code>；常见错法：<code>P→Q；非P→非Q</code>（否前）或 <code>Q→P</code>（肯后）</td></tr>
+            <tr><td data-label="推理类型"><b>二难推理</b></td><td data-label="高频骨架（含典型错法）"><code>A→B；非A→B；A或非A ⇒ B</code></td></tr>
           </tbody>
         </table>
 

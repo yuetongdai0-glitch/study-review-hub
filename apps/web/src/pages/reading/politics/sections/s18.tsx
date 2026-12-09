@@ -151,15 +151,15 @@ export default function S19(): ReactElement {
                 <li><b>行政诉讼被告</b>：按下列情形确定。</li>
               </PointList>
               <DataTable>
-                <tr><th>情形</th><th>谁是被告</th></tr>
-                <tr><td>复议后再起诉（复议<b>改变</b>处理结果）</td><td><b>复议机关</b></td></tr>
-                <tr><td>复议<b>维持</b>原行为</td><td><b>原机关和复议机关</b>（共同被告）</td></tr>
-                <tr><td>复议机关<b>不作为</b></td><td>对复议机关不服 → 复议机关；对原行为不服 → 原机关</td></tr>
-                <tr><td>行政机关<b>委托</b>的组织作出行为</td><td><b>委托的行政机关</b></td></tr>
-                <tr><td>法律、法规、规章<b>授权</b>的组织作出行为</td><td><b>该组织</b></td></tr>
-                <tr><td>经上级机关<b>批准</b>而作出行为</td><td>对外发生法律效力的文书上<b>署名的机关</b></td></tr>
-                <tr><td><b>两个以上</b>机关作出同一行为</td><td><b>共同被告</b></td></tr>
-              </DataTable>
+                <thead><tr><th>情形</th><th>谁是被告</th></tr></thead><tbody>
+                <tr><td data-label="情形">复议后再起诉（复议<b>改变</b>处理结果）</td><td data-label="谁是被告"><b>复议机关</b></td></tr>
+                <tr><td data-label="情形">复议<b>维持</b>原行为</td><td data-label="谁是被告"><b>原机关和复议机关</b>（共同被告）</td></tr>
+                <tr><td data-label="情形">复议机关<b>不作为</b></td><td data-label="谁是被告">对复议机关不服 → 复议机关；对原行为不服 → 原机关</td></tr>
+                <tr><td data-label="情形">行政机关<b>委托</b>的组织作出行为</td><td data-label="谁是被告"><b>委托的行政机关</b></td></tr>
+                <tr><td data-label="情形">法律、法规、规章<b>授权</b>的组织作出行为</td><td data-label="谁是被告"><b>该组织</b></td></tr>
+                <tr><td data-label="情形">经上级机关<b>批准</b>而作出行为</td><td data-label="谁是被告">对外发生法律效力的文书上<b>署名的机关</b></td></tr>
+                <tr><td data-label="情形"><b>两个以上</b>机关作出同一行为</td><td data-label="谁是被告"><b>共同被告</b></td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>行政复议</b>，是指行政机关根据上级行政机关对下级行政机关的监督权，在当事人的申请和参加下，按照行政复议程序对行政行为进行合法性和适当性审查，并作出裁决解决行政侵权争议的活动。</li>
               </PointList>

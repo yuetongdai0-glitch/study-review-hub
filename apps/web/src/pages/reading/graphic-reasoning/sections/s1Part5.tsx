@@ -135,10 +135,10 @@ export default function S1Part5(): ReactElement {
       
       
       </Block>
-            <Block>
-        <BlockTitle>补充1. 奇偶比较（"跳着看"）：5 图题型的奇数位 / 偶数位分组</BlockTitle>
-        <p>夸夸刷把它叫"出题者<span style={{ color: '#ef4444' }}>新趋势——跳着看</span>"（（二）P64）。当题干给出 <b>5 幅图</b>、整体从左到右死看找不到规律（或某两幅明显"打架"）时，就把 <b>第 1、3、5 幅（奇数位）</b> 和 <b>第 2、4、6 幅（偶数位）</b> 拆成两组，各自成规律。第 6 幅只与第 2、4 幅比，<b>不与第 5 幅比</b>。</p>
-        <Callout variant="key">口诀：<b>五幅图、看不动 → 隔位看（奇偶位分组）</b>。奇数位对奇数位、偶数位对偶数位，规律往往一个是"翻转"、一个是"平移"，一组"变"、一组"不变"。</Callout>
+      <Block>
+        <BlockTitle>8. 进阶：奇偶比较（"跳着看"）</BlockTitle>
+        <p>当题干给出 <b>5 幅图</b>、按顺序逐幅看找不到统一规律（或相邻两幅明显"打架"）时，把 <b>第 1、3、5 幅（奇数位）</b> 与 <b>第 2、4、6 幅（偶数位）</b> 拆成两组各自看规律。问号处（第 6 幅）只与第 2、4 幅比，<b>不与第 5 幅比</b>。</p>
+        <Callout variant="key">口诀：<b>五幅图、顺着看不通 → 隔位看（奇偶分组）</b>。两组规律往往一变一不变，或一组翻转、一组平移。</Callout>
         <Example>
           <ExampleHeader>📝 例题1 · 跳着看（25国考）</ExampleHeader>
           <ExampleBody>
@@ -190,11 +190,10 @@ export default function S1Part5(): ReactElement {
           </ExampleBody>
         </Example>
       </Block>
-            <Block>
-        <BlockTitle>补充2. 位置规律"新模型"：蜗牛 / 贪食蛇 + 黑球个数递增（黑球→线条加密）</BlockTitle>
-        <p>夸夸刷（一）P14、（三）P63 专门拿出一页讲<b>出题者"位置规律新模型"</b>：在一个 16/25 宫格（宫格、蜂窝都行）里放<b>黑球</b>，黑球<b>个数逐幅 +1</b>，并且新长出来的黑球<b>接着前一帧的球往下"爬"</b>。因为爬行轨迹像蜗牛壳、像贪吃蛇，所以叫"蜗牛""贪食蛇"。</p>
-        <p>它的"加密"方式（（三）P63）：<b>黑球→线条</b>。把一串黑球换成一串折线，个数递增就变成"线段/拐点个数递增"。所以看到"宫格里一串拐来拐去的线"或"一串越来越长的黑球"，先数<b>长度/个数</b>，再看<b>往哪个方向长</b>。</p>
-        <Callout variant="key">口诀：<b>球/线在长个儿 → 数个数 + 看方向（蜗牛=螺旋拐、贪食蛇=沿边走）</b>；升级考法：黑球换成线条。相邻比较出来"头动、尾也动"时，就数：<b>头走几格、尾走几格</b>。</Callout>
+      <Block>
+        <BlockTitle>9. 进阶：位置新模型（蜗牛 / 贪食蛇 · 个数递增）</BlockTitle>
+        <p>常规平移元素个数不变；而近年高频的"新模型"表现为<b>图形外形一致、但黑块/小球/折线个数逐幅 +1</b>，且新增元素接着前一帧继续"爬"（沿螺旋拐像蜗牛，沿边走像贪食蛇）。它的加密变体是把<b>黑球换成折线</b>，变成线段或拐点个数递增。</p>
+        <Callout variant="key">口诀：<b>图长得像、数量在涨 → 先数个数，再看方向</b>。若头尾都在动，直接数<b>头走几格、尾走几格</b>。</Callout>
         <Example>
           <ExampleHeader>📝 例题2 · 宫格黑块沿外框"头走 2 尾走 1"（25联考-94%）</ExampleHeader>
           <ExampleBody>
@@ -269,168 +268,98 @@ export default function S1Part5(): ReactElement {
             <ExampleAnswer><b>解析：</b>黑块个数 1、2、3、4、5 递增，且每帧<b>头往前 2 格、尾往前 1 格</b>（沿外框顺时针）。故第 6 幅应是 6 块，占"下中、左下、左中、左上、上中、右上"，只留"正中央、右中、右下"为白。与 A 一致。<br /><span className="correct">答案：A</span></ExampleAnswer>
           </ExampleBody>
         </Example>
-      </Block>
-            <Block>
-        <BlockTitle>补充5. 平移的两种走法：循环走 / 反弹走</BlockTitle>
-        <p>夸夸刷（三）P40（21黑龙江-64%）单列了平移的"<b>走法</b>"：黑块（或黑球）沿一条线/一圈往前走，走到头怎么办？</p>
-        <p><b>循环走</b>：走到最后一个位置后，<b>从头（第 1 个位置）接着来</b>，像环一样绕回来。<br /><b>反弹走</b>：走到最后一个位置后，<b>掉头往回走</b>，像弹球。</p>
-        <Callout variant="key">口诀：<b>到头了 → 看"接第 1 个"还是"往回弹"</b>。循环走＝首尾相接（步数对格子数取余）；反弹走＝走到头后方向取反。</Callout>
         <Example>
-          <ExampleHeader>📝 例题5 · 循环走 / 反弹走（21黑龙江-64%）</ExampleHeader>
+          <ExampleHeader>📝 例题2 · 4×4 黑块个数递增（四 · 位置规律新模型）</ExampleHeader>
           <ExampleBody>
-            <ExampleQuestion>从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。（题干为九宫格，每格是一个 4×4 宫格、内有若干黑块，黑块逐格前进；)</ExampleQuestion>
-            <figure className="fig"><svg viewBox="0 0 370 129.5" role="img" aria-label="循环走与反弹走两种走法示意">
-      <g transform="translate(0,4.5)">
-              <defs>
-                <marker id="ar-g" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#10b981" /></marker>
-                <marker id="ar-b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#2563eb" /></marker>
-              </defs>
-              <text x={24} y={50} fontSize={13} fill="#6b7280">循环走</text>
-              <g stroke="#1f2937" strokeWidth={1.2} fill="#ffffff">
-                <circle cx={120} cy={45} r={8} /><circle cx={164} cy={45} r={8} /><circle cx={208} cy={45} r={8} /><circle cx={252} cy={45} r={8} /><circle cx={296} cy={45} r={8} /><circle cx={340} cy={45} r={8} />
-              </g>
-              <circle cx={120} cy={45} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={164} cy={45} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={208} cy={45} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={340} cy={45} r={8} fill="#ef4444" stroke="#1f2937" />
-              <path d="M340 28 C 340 14, 120 14, 120 28" fill="none" stroke="#10b981" strokeWidth={1.6} strokeDasharray="4 3" markerEnd="url(#ar-g)" />
-              <text x={24} y={100} fontSize={13} fill="#6b7280">反弹走</text>
-              <g stroke="#1f2937" strokeWidth={1.2} fill="#ffffff">
-                <circle cx={120} cy={95} r={8} /><circle cx={164} cy={95} r={8} /><circle cx={208} cy={95} r={8} /><circle cx={252} cy={95} r={8} /><circle cx={296} cy={95} r={8} /><circle cx={340} cy={95} r={8} />
-              </g>
-              <circle cx={120} cy={95} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={164} cy={95} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={208} cy={95} r={8} fill="#f59e0b" stroke="#1f2937" /><circle cx={252} cy={95} r={8} fill="#2563eb" stroke="#1f2937" />
-              <path d="M252 80 C 252 64, 208 64, 208 80" fill="none" stroke="#2563eb" strokeWidth={1.6} strokeDasharray="4 3" markerEnd="url(#ar-b)" />
-            </g>
-      </svg><figcaption>图：循环走 / 反弹走 板书示意图（夸夸刷（三）P40）</figcaption></figure>
-            <ExampleAnswer><b>解析：</b>该题九宫格内黑块按行（列）逐格前进，走到边界后<b>折返</b>（反弹走）继续，据此前推第 3 行第 3 格。<br /><span className="correct">答案：D</span><br /><span style={{ color: '#6b7280' }}>（本题九宫格内每格黑块较密，未配精确描图，仅给出走法示意图。）</span></ExampleAnswer>
-          </ExampleBody>
-        </Example>
-      </Block>
-            <Block>
-        <BlockTitle>补充6. 非常规平移：16 宫格"拆分 2 部分"（升级为拆 4 部分）</BlockTitle>
-        <p>夸夸刷在位置规律的思维导图里，把<b>非常规平移</b>单列一条：<b>"16 宫格拆分 2 部分"</b>（（一）P15/P138、（三）P76）。当整张 16 宫格一起看看不出规律时，就把它<b>分成两块（内圈 + 外圈，或上 + 下、左 + 右）</b>，两块各自平移。</p>
-        <p>（三）P75-76 的"出题者怎么出"把这招又<b>升级成拆 4 部分</b>，并给了配套口诀：<b>解密①找特殊 ②就近原则</b>——先找那块"长得最特别/最大区域"的黑块当锚点，再让其余块按"离谁近就跟谁走"归组。</p>
-        <Callout variant="key">口诀：<b>整体不动 → 拆 2 部分（内/外、上/下、左/右）；还不动 → 拆 4 部分</b>。归类靠"就近原则"，定点靠"找特殊（大区域）"。</Callout>
-        <Example>
-          <ExampleHeader>📝 例题6 · 16 宫格拆分（22重庆事业-72%）</ExampleHeader>
-          <ExampleBody>
-            <ExampleQuestion>从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定规律性。（题干为 5 幅 16 宫格黑块图；）</ExampleQuestion>
-            <figure className="fig"><svg viewBox="0 0 357 184" role="img" aria-label="十六宫格内外圈拆分示意">
-              <g stroke="#1f2937" strokeWidth={1.2}>
-                <rect x={40} y={30} width={30} height={30} fill="#dbeafe" /><rect x={74} y={30} width={30} height={30} fill="#dbeafe" /><rect x={108} y={30} width={30} height={30} fill="#fde68a" /><rect x={142} y={30} width={30} height={30} fill="#fde68a" />
-                <rect x={40} y={64} width={30} height={30} fill="#dbeafe" /><rect x={74} y={64} width={30} height={30} fill="#dbeafe" /><rect x={108} y={64} width={30} height={30} fill="#fde68a" /><rect x={142} y={64} width={30} height={30} fill="#fde68a" />
-                <rect x={40} y={98} width={30} height={30} fill="#fde68a" /><rect x={74} y={98} width={30} height={30} fill="#fde68a" /><rect x={108} y={98} width={30} height={30} fill="#fde68a" /><rect x={142} y={98} width={30} height={30} fill="#fde68a" />
-                <rect x={40} y={132} width={30} height={30} fill="#fde68a" /><rect x={74} y={132} width={30} height={30} fill="#fde68a" /><rect x={108} y={132} width={30} height={30} fill="#fde68a" /><rect x={142} y={132} width={30} height={30} fill="#fde68a" />
-              </g>
-              <g stroke="#6b7280" strokeWidth={1} strokeDasharray="3 3" fill="none">
-                <rect x={73} y={63} width={32} height={32} />
-              </g>
-              <g fontSize={12.5} fill="#1f2937">
-                <text x={196} y={50} fill="#1f2937">内圈 4 格：单独成规律</text>
-                <text x={196} y={78} fill="#1f2937">外圈 12 格：单独成规律</text>
-                <text x={196} y={108} fill="#7c3aed">升级：拆成 4 部分</text>
-                <text x={196} y={134} fill="#7c3aed">解密①找特殊 ②就近原则</text>
-              </g>
-            </svg><figcaption>图：16 宫格"拆分 2 部分"示意（蓝＝内圈，橙＝外圈）</figcaption></figure>
-            <ExampleAnswer><b>解析：</b>整张 16 宫格一起看没有统一规律 → 按"内圈 4 格 / 外圈 12 格"拆成两部分，两部分各自满足平移规律；代入选出答案。<br /><span className="correct">答案：B</span><br /><span style={{ color: '#6b7280' }}>（该题题干为多幅 16 宫格黑块图，密而小，未逐格描图；此处给出拆分法示意。）</span></ExampleAnswer>
-          </ExampleBody>
-        </Example>
-      </Block>
-            <Block>
-        <BlockTitle>补充7. 16 宫格"两个黑球"的三重身份：位置 / 相邻比较 / 图形关系</BlockTitle>
-        <p>同一个"16 宫格里两个黑球"的画面，可以考出三种完全不同的规律，夸夸刷（二）P72-73 用一页三行做了<b>混淆辨析</b>：</p>
-        <p>· <b>位置</b>：两球"绑在一起"整体移动（相邻/相距固定），逐幅追它走到哪；<br />· <b>相邻比较</b>：单看每一幅都不像，须<b>前后两幅叠起来比</b>，看谁动、谁不动；<br />· <b>图形关系</b>：不管走到哪，<b>两球之间的距离/相对方位不变</b>（这就是"关系"而非"位置"）。</p>
-        <Callout variant="key">口诀：<b>两球一格 → 先数"个数一样"（排除数量）；再问"一起动还是各自动"</b>。一起动＝位置；只有叠前后两幅才看得懂＝相邻比较；怎么看距离都不变＝图形关系。</Callout>
-        <Example>
-          <ExampleHeader>📝 例题7 · 16 宫格两黑球（25深圳-78%）</ExampleHeader>
-          <ExampleBody>
-            <ExampleQuestion>从四个选项中选择一个替代问号，使之呈现一定规律性，最合适的是。（题干为 5 幅 4×4 宫格，每幅 2 个黑点；）</ExampleQuestion>
-            <figure className="fig"><svg viewBox="0 0 416 284" role="img" aria-label="三行十六宫格示意位置相邻比较图形关系">
+            <ExampleQuestion>从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。</ExampleQuestion>
+            <figure className="fig">
+              <svg viewBox="0 0 411.1 130" role="img" aria-label="题干四个四乘四网格黑块递增加问号">
+                <g stroke="#1f2937" strokeWidth={1.4} fill="#fff">
+                  <rect x={30} y={24} width={72} height={72} /><rect x={112} y={24} width={72} height={72} /><rect x={194} y={24} width={72} height={72} /><rect x={276} y={24} width={72} height={72} />
+                </g>
+                <g stroke="#6b7280" strokeWidth={1}>
+                  <line x1={48} y1={24} x2={48} y2={96} /><line x1={66} y1={24} x2={66} y2={96} /><line x1={84} y1={24} x2={84} y2={96} /><line x1={30} y1={42} x2={102} y2={42} /><line x1={30} y1={60} x2={102} y2={60} /><line x1={30} y1={78} x2={102} y2={78} />
+                  <line x1={130} y1={24} x2={130} y2={96} /><line x1={148} y1={24} x2={148} y2={96} /><line x1={166} y1={24} x2={166} y2={96} /><line x1={112} y1={42} x2={184} y2={42} /><line x1={112} y1={60} x2={184} y2={60} /><line x1={112} y1={78} x2={184} y2={78} />
+                  <line x1={212} y1={24} x2={212} y2={96} /><line x1={230} y1={24} x2={230} y2={96} /><line x1={248} y1={24} x2={248} y2={96} /><line x1={194} y1={42} x2={266} y2={42} /><line x1={194} y1={60} x2={266} y2={60} /><line x1={194} y1={78} x2={266} y2={78} />
+                  <line x1={294} y1={24} x2={294} y2={96} /><line x1={312} y1={24} x2={312} y2={96} /><line x1={330} y1={24} x2={330} y2={96} /><line x1={276} y1={42} x2={348} y2={42} /><line x1={276} y1={60} x2={348} y2={60} /><line x1={276} y1={78} x2={348} y2={78} />
+                </g>
+                <g fill="#9ca3af">
+                  <rect x={30} y={78} width={18} height={18} /><rect x={48} y={78} width={18} height={18} />
+                  <rect x={112} y={78} width={18} height={18} /><rect x={130} y={78} width={18} height={18} /><rect x={148} y={78} width={18} height={18} />
+                  <rect x={194} y={78} width={18} height={18} /><rect x={212} y={78} width={18} height={18} /><rect x={230} y={78} width={18} height={18} /><rect x={194} y={60} width={18} height={18} />
+                  <rect x={276} y={78} width={18} height={18} /><rect x={294} y={78} width={18} height={18} /><rect x={312} y={78} width={18} height={18} /><rect x={276} y={60} width={18} height={18} /><rect x={276} y={42} width={18} height={18} />
+                </g>
+                <text x={382} y={70} fontSize={26} fontWeight="bold" textAnchor="middle" fill="#2563eb">?</text>
+                <g fontSize={11.5} textAnchor="middle" fill="#6b7280">
+                  <text fill="#6b7280" x={66} y={106}>2</text><text fill="#6b7280" x={148} y={106}>3</text><text fill="#6b7280" x={230} y={106}>4</text><text fill="#6b7280" x={312} y={106}>5</text>
+                </g>
+              </svg>
+              <figcaption>图：题干——灰块个数 2、3、4、5 依次递增</figcaption>
+            </figure>
+            <figure className="fig">
+              <svg viewBox="0 0 446 133" role="img" aria-label="四个选项的四乘四网格">
       <g transform="translate(0,2)">
-              <g stroke="#1f2937" fill="#ffffff" strokeWidth={1.1}>
-                <rect x={110} y={20} width={64} height={64} /><rect x={190} y={20} width={64} height={64} /><rect x={270} y={20} width={64} height={64} />
-                <rect x={110} y={108} width={64} height={64} /><rect x={190} y={108} width={64} height={64} /><rect x={270} y={108} width={64} height={64} />
-                <rect x={110} y={196} width={64} height={64} /><rect x={190} y={196} width={64} height={64} /><rect x={270} y={196} width={64} height={64} />
+                <g stroke="#1f2937" strokeWidth={1.4} fill="#fff">
+                  <rect x={34} y={20} width={72} height={72} /><rect x={140} y={20} width={72} height={72} /><rect x={246} y={20} width={72} height={72} /><rect x={352} y={20} width={72} height={72} />
+                </g>
+                <g stroke="#6b7280" strokeWidth={1}>
+                  <line x1={52} y1={20} x2={52} y2={92} /><line x1={70} y1={20} x2={70} y2={92} /><line x1={88} y1={20} x2={88} y2={92} /><line x1={34} y1={38} x2={106} y2={38} /><line x1={34} y1={56} x2={106} y2={56} /><line x1={34} y1={74} x2={106} y2={74} />
+                  <line x1={158} y1={20} x2={158} y2={92} /><line x1={176} y1={20} x2={176} y2={92} /><line x1={194} y1={20} x2={194} y2={92} /><line x1={140} y1={38} x2={212} y2={38} /><line x1={140} y1={56} x2={212} y2={56} /><line x1={140} y1={74} x2={212} y2={74} />
+                  <line x1={264} y1={20} x2={264} y2={92} /><line x1={282} y1={20} x2={282} y2={92} /><line x1={300} y1={20} x2={300} y2={92} /><line x1={246} y1={38} x2={318} y2={38} /><line x1={246} y1={56} x2={318} y2={56} /><line x1={246} y1={74} x2={318} y2={74} />
+                  <line x1={370} y1={20} x2={370} y2={92} /><line x1={388} y1={20} x2={388} y2={92} /><line x1={406} y1={20} x2={406} y2={92} /><line x1={352} y1={38} x2={424} y2={38} /><line x1={352} y1={56} x2={424} y2={56} /><line x1={352} y1={74} x2={424} y2={74} />
+                </g>
+                <g fill="#9ca3af">
+                  <rect x={52} y={74} width={18} height={18} /><rect x={70} y={74} width={18} height={18} /><rect x={88} y={74} width={18} height={18} /><rect x={52} y={56} width={18} height={18} /><rect x={70} y={56} width={18} height={18} />
+                  <rect x={158} y={74} width={18} height={18} /><rect x={176} y={74} width={18} height={18} /><rect x={194} y={74} width={18} height={18} /><rect x={158} y={56} width={18} height={18} />
+                  <rect x={264} y={74} width={18} height={18} /><rect x={282} y={74} width={18} height={18} /><rect x={300} y={74} width={18} height={18} /><rect x={264} y={20} width={18} height={18} /><rect x={264} y={38} width={18} height={18} /><rect x={264} y={56} width={18} height={18} />
+                  <rect x={370} y={74} width={18} height={18} /><rect x={388} y={74} width={18} height={18} /><rect x={406} y={74} width={18} height={18} /><rect x={370} y={20} width={18} height={18} /><rect x={370} y={38} width={18} height={18} /><rect x={370} y={56} width={18} height={18} /><rect x={388} y={56} width={18} height={18} />
+                </g>
+                <g fontSize={13} textAnchor="middle" fill="#2563eb">
+                  <text fill="#2563eb" x={70} y={106}>A</text><text fill="#2563eb" x={176} y={106}>B</text><text fill="#2563eb" x={282} y={106}>C</text><text fill="#2563eb" x={388} y={106}>D</text>
+                </g>
               </g>
-              <g stroke="#6b7280" fill="none" strokeWidth={0.9}>
-                <line x1={126} y1={20} x2={126} y2={84} /><line x1={142} y1={20} x2={142} y2={84} /><line x1={158} y1={20} x2={158} y2={84} />
-                <line x1={110} y1={36} x2={174} y2={36} /><line x1={110} y1={52} x2={174} y2={52} /><line x1={110} y1={68} x2={174} y2={68} />
-                <line x1={206} y1={20} x2={206} y2={84} /><line x1={222} y1={20} x2={222} y2={84} /><line x1={238} y1={20} x2={238} y2={84} />
-                <line x1={190} y1={36} x2={254} y2={36} /><line x1={190} y1={52} x2={254} y2={52} /><line x1={190} y1={68} x2={254} y2={68} />
-                <line x1={286} y1={20} x2={286} y2={84} /><line x1={302} y1={20} x2={302} y2={84} /><line x1={318} y1={20} x2={318} y2={84} />
-                <line x1={270} y1={36} x2={334} y2={36} /><line x1={270} y1={52} x2={334} y2={52} /><line x1={270} y1={68} x2={334} y2={68} />
-                <line x1={126} y1={108} x2={126} y2={172} /><line x1={142} y1={108} x2={142} y2={172} /><line x1={158} y1={108} x2={158} y2={172} />
-                <line x1={110} y1={124} x2={174} y2={124} /><line x1={110} y1={140} x2={174} y2={140} /><line x1={110} y1={156} x2={174} y2={156} />
-                <line x1={206} y1={108} x2={206} y2={172} /><line x1={222} y1={108} x2={222} y2={172} /><line x1={238} y1={108} x2={238} y2={172} />
-                <line x1={190} y1={124} x2={254} y2={124} /><line x1={190} y1={140} x2={254} y2={140} /><line x1={190} y1={156} x2={254} y2={156} />
-                <line x1={286} y1={108} x2={286} y2={172} /><line x1={302} y1={108} x2={302} y2={172} /><line x1={318} y1={108} x2={318} y2={172} />
-                <line x1={270} y1={124} x2={334} y2={124} /><line x1={270} y1={140} x2={334} y2={140} /><line x1={270} y1={156} x2={334} y2={156} />
-                <line x1={126} y1={196} x2={126} y2={260} /><line x1={142} y1={196} x2={142} y2={260} /><line x1={158} y1={196} x2={158} y2={260} />
-                <line x1={110} y1={212} x2={174} y2={212} /><line x1={110} y1={228} x2={174} y2={228} /><line x1={110} y1={244} x2={174} y2={244} />
-                <line x1={206} y1={196} x2={206} y2={260} /><line x1={222} y1={196} x2={222} y2={260} /><line x1={238} y1={196} x2={238} y2={260} />
-                <line x1={190} y1={212} x2={254} y2={212} /><line x1={190} y1={228} x2={254} y2={228} /><line x1={190} y1={244} x2={254} y2={244} />
-                <line x1={286} y1={196} x2={286} y2={260} /><line x1={302} y1={196} x2={302} y2={260} /><line x1={318} y1={196} x2={318} y2={260} />
-                <line x1={270} y1={212} x2={334} y2={212} /><line x1={270} y1={228} x2={334} y2={228} /><line x1={270} y1={244} x2={334} y2={244} />
-              </g>
-              <g fill="#1f2937">
-                <circle cx={134} cy={44} r={4} /><circle cx={134} cy={60} r={4} />
-                <circle cx={214} cy={44} r={4} /><circle cx={214} cy={60} r={4} />
-                <circle cx={294} cy={44} r={4} /><circle cx={294} cy={60} r={4} />
-                <circle cx={150} cy={140} r={4} /><circle cx={134} cy={156} r={4} />
-                <circle cx={214} cy={148} r={4} /><circle cx={198} cy={164} r={4} />
-                <circle cx={310} cy={132} r={4} /><circle cx={294} cy={148} r={4} />
-                <circle cx={126} cy={204} r={4} /><circle cx={158} cy={204} r={4} />
-                <circle cx={206} cy={220} r={4} /><circle cx={238} cy={220} r={4} />
-                <circle cx={286} cy={236} r={4} /><circle cx={318} cy={236} r={4} />
-              </g>
-              <g fontSize={12.5} fill="#6b7280">
-                <text x={344} y={56} fill="#6b7280">位置</text>
-                <text x={344} y={144} fill="#6b7280">相邻比较</text>
-                <text x={344} y={232} fill="#6b7280">图形关系</text>
-              </g>
-            </g>
-      </svg><figcaption>图：16 宫格两黑球的三种考法（板书示意，夸夸刷（二）P73）</figcaption></figure>
-            <ExampleAnswer><b>解析：</b>5 幅都是 4×4 宫格内 2 个黑点：单看每幅找不到走向，把相邻两幅叠起来比可见黑点"换位"，属"相邻比较"；按变化幅度外推即得第 6 幅。<br /><span className="correct">答案：A</span><br /><span style={{ color: '#6b7280' }}>（题干黑点极小，未逐点描图；此处给出三种考法的辨析示意图。）</span></ExampleAnswer>
+      </svg>
+              <figcaption>选项 A / B / C / D（个数 5 / 4 / 6 / 7）</figcaption>
+            </figure>
+            <ExampleAnswer><b>解析：</b>仍是"个数递增"，灰块 2、3、4、5，问号处应为 6 个；四个选项中 C 为 6 个。<br /><span className="correct">答案：C</span></ExampleAnswer>
           </ExampleBody>
         </Example>
       </Block>
-            <Block>
-        <BlockTitle>补充11. 旋转 vs 翻转：时针法"三个同一" + 箭头法"方向一致"</BlockTitle>
-        <p>遇到"图形能不能由题干转过来"（旋转/翻转分两类、纸片拼合、展开图）时，夸夸刷（二）P60-62、（一）P135-136、（三）P122-123 统一给了一件工具：</p>
-        <p>· <b>箭头法</b>：找<b>指向性强的图案，或唯一的一条边/一个点</b>当参照物画箭头；<b>方向可以任意取，但题干和选项的作图必须一致</b>。<br />· <b>时针法"三个同一"</b>：<b>同一起点、同一路径、同一终点</b>——顺着这条路数过去，题干与选项的时针方向相同＝只经过<b>旋转</b>；方向相反＝经过了<b>翻转（镜像）</b>。</p>
-        <Callout variant="key">口诀：<b>旋转不改时针方向，翻转必改时针方向</b>。判断口诀："三点定一个起点、一条路径、一个终点，三个同一；方向反了＝翻过面。"</Callout>
-        <Example>
-          <ExampleHeader>📝 例题11 · 旋转 / 翻转分两类（24联考-54%）</ExampleHeader>
-          <ExampleBody>
-            <ExampleQuestion>从所给四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：</ExampleQuestion>
-            <figure className="fig"><svg viewBox="0 0 341.4 177" role="img" aria-label="同一图形旋转与翻转的时针方向对比">
-              <defs>
-                <marker id="ar2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#10b981" /></marker>
-              </defs>
-              <g stroke="#1f2937" fill="#ffffff" strokeWidth={1.2}>
-                <rect x={60} y={30} width={60} height={60} />
-                <rect x={250} y={30} width={60} height={60} />
-              </g>
-              <g stroke="#1f2937" fill="none" strokeWidth={1.2}>
-                <polyline points="72,80 108,42 108,80" />
-              </g>
-              <g stroke="#1f2937" fill="none" strokeWidth={1.2}>
-                <polyline points="262,80 298,42 298,80" />
-              </g>
-              <circle cx={60} cy={30} r={4} fill="#ef4444" />
-              <circle cx={120} cy={90} r={4.5} fill="none" stroke="#2563eb" strokeWidth={1.6} />
-              <path d="M70 40 C 86 34, 104 52, 112 74" fill="none" stroke="#10b981" strokeWidth={1.5} strokeDasharray="4 3" markerEnd="url(#ar2)" />
-              <circle cx={310} cy={30} r={4} fill="#ef4444" />
-              <circle cx={250} cy={90} r={4.5} fill="none" stroke="#2563eb" strokeWidth={1.6} />
-              <path d="M300 40 C 284 34, 266 52, 258 74" fill="none" stroke="#10b981" strokeWidth={1.5} strokeDasharray="4 3" markerEnd="url(#ar2)" />
-              <g fontSize={12} fill="#6b7280" textAnchor="middle">
-                <text x={90} y={108} fill="#6b7280">图①</text><text x={280} y={108} fill="#6b7280">图②</text>
-              </g>
-              <g fontSize={12.5} fill="#1f2937" textAnchor="middle">
-                <text x={230} y={132} fill="#1f2937">红点起点、蓝圈终点、虚线路径</text>
-                <text x={230} y={152} fill="#10b981">①②时针方向相反 → 经过了翻转</text>
-              </g>
-            </svg><figcaption>图：时针法"三个同一"示意（起点 / 路径 / 终点）</figcaption></figure>
-            <ExampleAnswer><b>解析：</b>题干 5 幅都是"一个图案 + 一个小圆标记"，逐幅看不出位置平移；改用箭头法/时针法：以指向性强的线条作起点、路径、终点，<b>时针方向不变＝旋转，方向相反＝翻转</b>。据此 5 幅分成"旋转 / 翻转"两组，问号处应与所在组一致。<br /><span className="correct">答案：C</span></ExampleAnswer>
-          </ExampleBody>
-        </Example>
+      <Block>
+        <BlockTitle>10. 进阶：平移的三种走法（循环走 · 反弹走 · 下一列）</BlockTitle>
+        <p>元素沿行、列或外框走到边界后，只有三种处理方式：</p>
+        <p>① <b>循环走</b>：走到末尾后从起点穿回继续（首尾相接，步数对格子数取余）；<br />② <b>反弹走</b>：走到边界后原路折返，方向取反；<br />③ <b>下一列 / 下一行</b>：走到当前行（列）尽头后，跳到下一行（列）开头继续。</p>
+        <Callout variant="key">口诀：<b>到边了 → 看它是"绕回来、弹回来，还是跳下一行"</b>。题干规律在首尾断开时，优先验这三种走法。</Callout>
+        <figure className="fig">
+          <svg viewBox="0 0 464.5 188.7" role="img" aria-label="循环走反弹走下一列三种走法示意">
+      <g transform="translate(0,7.7)">
+            <g fill="#fff" stroke="#6b7280" strokeWidth={1.2}>
+              <circle cx={60} cy={45} r={7} /><circle cx={94} cy={45} r={7} /><circle cx={128} cy={45} r={7} /><circle cx={162} cy={45} r={7} /><circle cx={196} cy={45} r={7} /><circle cx={230} cy={45} r={7} /><circle cx={264} cy={45} r={7} /><circle cx={298} cy={45} r={7} />
+              <circle cx={60} cy={98} r={7} /><circle cx={94} cy={98} r={7} /><circle cx={128} cy={98} r={7} /><circle cx={162} cy={98} r={7} /><circle cx={196} cy={98} r={7} /><circle cx={230} cy={98} r={7} /><circle cx={264} cy={98} r={7} /><circle cx={298} cy={98} r={7} />
+              <circle cx={60} cy={151} r={7} /><circle cx={94} cy={151} r={7} /><circle cx={128} cy={151} r={7} /><circle cx={162} cy={151} r={7} /><circle cx={196} cy={151} r={7} /><circle cx={230} cy={151} r={7} /><circle cx={264} cy={151} r={7} /><circle cx={298} cy={151} r={7} />
+            </g>
+            <circle cx={128} cy={45} r={7} fill="#2563eb" stroke="#2563eb" />
+            <circle cx={264} cy={98} r={7} fill="#f59e0b" stroke="#f59e0b" />
+            <circle cx={264} cy={151} r={7} fill="#10b981" stroke="#10b981" />
+            <circle cx={60} cy={151} r={7} fill="#10b981" stroke="#10b981" />
+            <path d="M60 26 L298 26" stroke="#2563eb" strokeWidth={1.4} fill="none" />
+            <polygon points="298,26 290,22 290,30" fill="#2563eb" />
+            <path d="M298 15 C 320 10 320 34 298 30" stroke="#2563eb" strokeWidth={1.4} fill="none" />
+            <path d="M60 80 L298 80" stroke="#f59e0b" strokeWidth={1.4} fill="none" />
+            <polygon points="298,80 290,76 290,84" fill="#f59e0b" />
+            <polygon points="60,80 68,76 68,84" fill="#f59e0b" />
+            <path d="M60 132 L298 132" stroke="#10b981" strokeWidth={1.4} fill="none" />
+            <polygon points="298,132 290,128 290,136" fill="#10b981" />
+            <path d="M298 132 C 320 134 320 148 300 150" stroke="#10b981" strokeWidth={1.4} fill="none" />
+            <g fontSize={12.5} fill="#1f2937">
+              <text x={330} y={50} fill="#2563eb">循环走：绕回起点</text>
+              <text x={330} y={103} fill="#f59e0b">反弹走：原路折返</text>
+              <text x={330} y={156} fill="#10b981">下一列：跳到下一行</text>
+            </g>
+          </g>
+      </svg>
+          <figcaption>图：平移三种走法示意（蓝点循环、橙点反弹、绿点跳下一行）</figcaption>
+        </figure>
       </Block>
     </>
   )

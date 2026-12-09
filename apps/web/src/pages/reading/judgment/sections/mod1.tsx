@@ -191,9 +191,9 @@ export default function S3(): ReactElement {
             <tr><th>题干形态</th><th>优先起点</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>二选一条件</b>（A / 非A）</td><td>天然覆盖全部情况，直接设其中一支为真</td></tr>
-            <tr><td><b>连锁假言</b>（A → B → C）</td><td>从<b>链条的头或尾</b>假设（能一路触发肯前或否后）</td></tr>
-            <tr><td><b>非连锁假言</b></td><td>优先选<b>出现次数最多的元素</b>，或假言的头 / 尾</td></tr>
+            <tr><td data-label="题干形态"><b>二选一条件</b>（A / 非A）</td><td data-label="优先起点">天然覆盖全部情况，直接设其中一支为真</td></tr>
+            <tr><td data-label="题干形态"><b>连锁假言</b>（A → B → C）</td><td data-label="优先起点">从<b>链条的头或尾</b>假设（能一路触发肯前或否后）</td></tr>
+            <tr><td data-label="题干形态"><b>非连锁假言</b></td><td data-label="优先起点">优先选<b>出现次数最多的元素</b>，或假言的头 / 尾</td></tr>
           </tbody>
         </table>
 
@@ -248,12 +248,12 @@ export default function S3(): ReactElement {
         <p>假设法的核心是：<b>把二选一中的一支当已知推到底，看怎么收口。</b>考场只会出现以下四类结果：</p>
         <div className="tbl-scroll">
           <table className="tight">
-            <tr><th style={{ width: 104 }}>情况</th><th>假设推下去会看到</th><th>怎么收口</th></tr>
-            <tr><td><b>① 撞题干</b></td><td>推出一条与题干某条件<b>直接相反</b>的结论</td><td>假设假，取另一支</td></tr>
-            <tr><td><b>② 自相矛盾</b></td><td>推出<b>两句话互相打架</b>（如既「丙去」又「丙不去」）</td><td>假设假，取另一支</td></tr>
-            <tr><td><b>③ 两头都通</b></td><td>假设 A 能推出 B，假设非 A <b>也能</b>推出 B</td><td><b>B 恒真</b>，直接选（二难）</td></tr>
-            <tr><td><b>④ 数量不够</b></td><td>表面不冲突，但人数 / 名额<b>多一个或少一个</b></td><td>用数量限定反推，假设不成立</td></tr>
-          </table>
+            <thead><tr><th style={{ width: 104 }}>情况</th><th>假设推下去会看到</th><th>怎么收口</th></tr></thead><tbody>
+            <tr><td data-label="情况"><b>① 撞题干</b></td><td data-label="假设推下去会看到">推出一条与题干某条件<b>直接相反</b>的结论</td><td data-label="怎么收口">假设假，取另一支</td></tr>
+            <tr><td data-label="情况"><b>② 自相矛盾</b></td><td data-label="假设推下去会看到">推出<b>两句话互相打架</b>（如既「丙去」又「丙不去」）</td><td data-label="怎么收口">假设假，取另一支</td></tr>
+            <tr><td data-label="情况"><b>③ 两头都通</b></td><td data-label="假设推下去会看到">假设 A 能推出 B，假设非 A <b>也能</b>推出 B</td><td data-label="怎么收口"><b>B 恒真</b>，直接选（二难）</td></tr>
+            <tr><td data-label="情况"><b>④ 数量不够</b></td><td data-label="假设推下去会看到">表面不冲突，但人数 / 名额<b>多一个或少一个</b></td><td data-label="怎么收口">用数量限定反推，假设不成立</td></tr>
+          </tbody></table>
         </div>
         <p><b>对号入座：</b>① 见上方河南 2024 题；③ 见上方北京 2023 题；下方例 1、例 3 演示 ②，例 2 演示 ④。</p>
 
@@ -370,8 +370,8 @@ export default function S3(): ReactElement {
             <tr><th>公式</th><th>实战用法</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>打包推演：</b>A → B；C → D ⇒ <b>A 或 C → B 或 D</b></td><td>已知条件推不出单个事实、只推出「A 或 C」时，把两条箭头打包带走得出「B 或 D」</td></tr>
-            <tr><td><b>易错翻译：</b>「A、B 不能都有」＝ <b>至多选 1 个</b> ＝ <b>非A 或 非B</b></td><td>「不能都有」≠「都不能有」，必须翻成「或」，绝不能翻成「非A 且 非B」</td></tr>
+            <tr><td data-label="公式"><b>打包推演：</b>A → B；C → D ⇒ <b>A 或 C → B 或 D</b></td><td data-label="实战用法">已知条件推不出单个事实、只推出「A 或 C」时，把两条箭头打包带走得出「B 或 D」</td></tr>
+            <tr><td data-label="公式"><b>易错翻译：</b>「A、B 不能都有」＝ <b>至多选 1 个</b> ＝ <b>非A 或 非B</b></td><td data-label="实战用法">「不能都有」≠「都不能有」，必须翻成「或」，绝不能翻成「非A 且 非B」</td></tr>
           </tbody>
         </table>
         <ExerciseCard>

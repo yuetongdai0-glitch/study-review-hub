@@ -12,14 +12,14 @@ export default function S25(): ReactElement {
       <Block>
               <BlockTitle>1. 六种关系（前三种考得最多）</BlockTitle>
               <DataTable>
-                <tr><th>关系</th><th>示例</th></tr>
-                <tr><td><b>① 因果</b></td><td>莫愁前路无知己：天下谁人不识君</td></tr>
-                <tr><td><b>② 目的</b></td><td>欲穷千里目：更上一层楼</td></tr>
-                <tr><td><b>③ 并列</b></td><td>吾生也有涯：而知也无涯</td></tr>
-                <tr><td>④ 描述对象一致</td><td>蝉噪林逾静（夏）：石榴开遍透帘明（夏）</td></tr>
-                <tr><td>⑤ 以物喻人</td><td>良禽择木而栖：贤臣择主而事</td></tr>
-                <tr><td>⑥ 修辞手法</td><td>比喻：大漠沙如雪　拟人：感时花溅泪　夸张：白发三千丈</td></tr>
-              </DataTable>
+                <thead><tr><th>关系</th><th>示例</th></tr></thead><tbody>
+                <tr><td data-label="关系"><b>① 因果</b></td><td data-label="示例">莫愁前路无知己：天下谁人不识君</td></tr>
+                <tr><td data-label="关系"><b>② 目的</b></td><td data-label="示例">欲穷千里目：更上一层楼</td></tr>
+                <tr><td data-label="关系"><b>③ 并列</b></td><td data-label="示例">吾生也有涯：而知也无涯</td></tr>
+                <tr><td data-label="关系">④ 描述对象一致</td><td data-label="示例">蝉噪林逾静（夏）：石榴开遍透帘明（夏）</td></tr>
+                <tr><td data-label="关系">⑤ 以物喻人</td><td data-label="示例">良禽择木而栖：贤臣择主而事</td></tr>
+                <tr><td data-label="关系">⑥ 修辞手法</td><td data-label="示例">比喻：大漠沙如雪　拟人：感时花溅泪　夸张：白发三千丈</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip">这类诗多借助自然界的某种现象，<b>来说明人的处事道理</b>——先读懂两句之间的逻辑，再去找结构一致的选项。</Callout>
             </Block>
             <Example>

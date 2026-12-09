@@ -27,10 +27,10 @@ export default function Mod1Syllogism(): ReactElement {
             <tr><th style={{ width: '130px' }}>命题</th><th>画法</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>所有 A 是 B</b></td><td>画 A 圈，<b>整个塞进 B 圈内</b></td></tr>
-            <tr><td><b>所有 A 非 B</b></td><td>A、B 两圈<b>完全分离</b></td></tr>
-            <tr><td><b>有些 A 是 B</b></td><td>A、B 两圈相交，在<b>重叠处打黑点</b></td></tr>
-            <tr><td><b>有些 A 非 B</b></td><td>在 <b>A 圈内、B 圈外</b>打黑点</td></tr>
+            <tr><td data-label="命题"><b>所有 A 是 B</b></td><td data-label="画法">画 A 圈，<b>整个塞进 B 圈内</b></td></tr>
+            <tr><td data-label="命题"><b>所有 A 非 B</b></td><td data-label="画法">A、B 两圈<b>完全分离</b></td></tr>
+            <tr><td data-label="命题"><b>有些 A 是 B</b></td><td data-label="画法">A、B 两圈相交，在<b>重叠处打黑点</b></td></tr>
+            <tr><td data-label="命题"><b>有些 A 非 B</b></td><td data-label="画法">在 <b>A 圈内、B 圈外</b>打黑点</td></tr>
           </tbody>
         </table>
 
@@ -283,10 +283,10 @@ export default function Mod1Syllogism(): ReactElement {
             <tr><th>原句</th><th>等价标准句式</th></tr>
           </thead>
           <tbody>
-            <tr><td>有些 A 是 B　／　所有 A 非 B</td><td><b>有些 B 是 A</b>　／　<b>所有 B 非 A</b>（主谓直接互换）</td></tr>
-            <tr><td>所有 A 是 B</td><td><b>所有非 B 是非 A</b>（逆否等价）</td></tr>
-            <tr><td>没有 A 是 B　／　没有 A 不是 B</td><td><b>所有 A 非 B</b>　／　<b>所有 A 是 B</b></td></tr>
-            <tr><td>A 不都是 B　／　并非 + 原句</td><td><b>有些 A 非 B</b>　／　去「并非」，量项联项同时取反</td></tr>
+            <tr><td data-label="原句">有些 A 是 B　／　所有 A 非 B</td><td data-label="等价标准句式"><b>有些 B 是 A</b>　／　<b>所有 B 非 A</b>（主谓直接互换）</td></tr>
+            <tr><td data-label="原句">所有 A 是 B</td><td data-label="等价标准句式"><b>所有非 B 是非 A</b>（逆否等价）</td></tr>
+            <tr><td data-label="原句">没有 A 是 B　／　没有 A 不是 B</td><td data-label="等价标准句式"><b>所有 A 非 B</b>　／　<b>所有 A 是 B</b></td></tr>
+            <tr><td data-label="原句">A 不都是 B　／　并非 + 原句</td><td data-label="等价标准句式"><b>有些 A 非 B</b>　／　去「并非」，量项联项同时取反</td></tr>
           </tbody>
         </table>
 

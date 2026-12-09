@@ -132,10 +132,10 @@ export default function Mod1Basics(): ReactElement {
             <tr><th>选项与原句的关系</th><th style={{ width: '110px' }}>真假判定</th></tr>
           </thead>
           <tbody>
-            <tr><td>与原句<b>等价一致</b>，或满足从属推出（所有 ⇒ 某个 ⇒ 有些）</td><td><b>必为真</b>（可断定）</td></tr>
-            <tr><td>与原句<b>矛盾</b>（所有是↔有些非；所有非↔有些是；某个是↔某个非）</td><td><b>必为假</b>（可断定）</td></tr>
-            <tr><td>与原句<b>冲突</b>（「某个是」真 →「所有非」假；「某个非」真 →「所有是」假）</td><td><b>必为假</b>（可断定）</td></tr>
-            <tr><td>仅说「有些非 / 某个非」，或主语与原句<b>范围/主体不重合</b></td><td><b>不确定真假</b></td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>等价一致</b>，或满足从属推出（所有 ⇒ 某个 ⇒ 有些）</td><td data-label="真假判定"><b>必为真</b>（可断定）</td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>矛盾</b>（所有是↔有些非；所有非↔有些是；某个是↔某个非）</td><td data-label="真假判定"><b>必为假</b>（可断定）</td></tr>
+            <tr><td data-label="选项与原句的关系">与原句<b>冲突</b>（「某个是」真 →「所有非」假；「某个非」真 →「所有是」假）</td><td data-label="真假判定"><b>必为假</b>（可断定）</td></tr>
+            <tr><td data-label="选项与原句的关系">仅说「有些非 / 某个非」，或主语与原句<b>范围/主体不重合</b></td><td data-label="真假判定"><b>不确定真假</b></td></tr>
           </tbody>
         </table>
         <ExerciseCard>
@@ -177,10 +177,10 @@ export default function Mod1Basics(): ReactElement {
             <table className="tight tbl-matrix">
               <thead><tr><th>p</th><th>q</th><th>p 且 q</th></tr></thead>
               <tbody>
-                <tr><td>✓</td><td>✓</td><td><b>✓（仅此为真）</b></td></tr>
-                <tr><td>✓</td><td>✗</td><td>✗</td></tr>
-                <tr><td>✗</td><td>✓</td><td>✗</td></tr>
-                <tr><td>✗</td><td>✗</td><td>✗</td></tr>
+                <tr><td data-label="p">✓</td><td data-label="q">✓</td><td data-label="p 且 q"><b>✓（仅此为真）</b></td></tr>
+                <tr><td data-label="p">✓</td><td data-label="q">✗</td><td data-label="p 且 q">✗</td></tr>
+                <tr><td data-label="p">✗</td><td data-label="q">✓</td><td data-label="p 且 q">✗</td></tr>
+                <tr><td data-label="p">✗</td><td data-label="q">✗</td><td data-label="p 且 q">✗</td></tr>
               </tbody>
             </table>
           </div>
@@ -220,10 +220,10 @@ export default function Mod1Basics(): ReactElement {
             <table className="tight tbl-matrix">
               <thead><tr><th>p</th><th>q</th><th>p 或 q</th></tr></thead>
               <tbody>
-                <tr><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><td>✓</td><td>✗</td><td>✓</td></tr>
-                <tr><td>✗</td><td>✓</td><td>✓</td></tr>
-                <tr><td>✗</td><td>✗</td><td><b>✗（仅此为假）</b></td></tr>
+                <tr><td data-label="p">✓</td><td data-label="q">✓</td><td data-label="p 或 q">✓</td></tr>
+                <tr><td data-label="p">✓</td><td data-label="q">✗</td><td data-label="p 或 q">✓</td></tr>
+                <tr><td data-label="p">✗</td><td data-label="q">✓</td><td data-label="p 或 q">✓</td></tr>
+                <tr><td data-label="p">✗</td><td data-label="q">✗</td><td data-label="p 或 q"><b>✗（仅此为假）</b></td></tr>
               </tbody>
             </table>
           </div>
@@ -247,8 +247,8 @@ export default function Mod1Basics(): ReactElement {
             <tr><th>下反对组合（必有 1 真）</th><th>为什么不能同假</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>A 或 X</b>　↔　<b>非 A</b></td><td>若「A 或 X」假，则 A 假且 X 假，此时「非 A」必真</td></tr>
-            <tr><td><b>A 或 X</b>　↔　<b>非 A 或 X</b></td><td>两句全假要求 A 既假又真，自相矛盾</td></tr>
+            <tr><td data-label="下反对组合（必有 1 真）"><b>A 或 X</b>　↔　<b>非 A</b></td><td data-label="为什么不能同假">若「A 或 X」假，则 A 假且 X 假，此时「非 A」必真</td></tr>
+            <tr><td data-label="下反对组合（必有 1 真）"><b>A 或 X</b>　↔　<b>非 A 或 X</b></td><td data-label="为什么不能同假">两句全假要求 A 既假又真，自相矛盾</td></tr>
           </tbody>
         </table>
 

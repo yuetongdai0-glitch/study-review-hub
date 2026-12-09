@@ -71,11 +71,11 @@ export default function S20(): ReactElement {
                     <figcaption>把钟面当成「环形跑道」：分针每分走 6°，时针每分走 0.5°，<b>分针追时针的速度差恒为 5.5°/分钟</b>。求重合 / 垂直 / 成直线，都是「追及角度 ÷ 5.5」。</figcaption>
                   </figure>
                     <DataTable>
-                      <tr><th>问法</th><th>追及角度</th><th>公式</th></tr>
-                      <tr><td>两针<b>重合</b></td><td>追 360° 的整数倍</td><td>t = 追及角度 ÷ 5.5</td></tr>
-                      <tr><td>两针<b>垂直</b>（成 90°）</td><td>追 90° 或 270°</td><td>t = (90 + 360k) ÷ 5.5</td></tr>
-                      <tr><td>两针<b>成直线</b>（成 180°）</td><td>追 180° 或 540°</td><td>t = (180 + 360k) ÷ 5.5</td></tr>
-                    </DataTable>
+                      <thead><tr><th>问法</th><th>追及角度</th><th>公式</th></tr></thead><tbody>
+                      <tr><td data-label="问法">两针<b>重合</b></td><td data-label="追及角度">追 360° 的整数倍</td><td data-label="公式">t = 追及角度 ÷ 5.5</td></tr>
+                      <tr><td data-label="问法">两针<b>垂直</b>（成 90°）</td><td data-label="追及角度">追 90° 或 270°</td><td data-label="公式">t = (90 + 360k) ÷ 5.5</td></tr>
+                      <tr><td data-label="问法">两针<b>成直线</b>（成 180°）</td><td data-label="追及角度">追 180° 或 540°</td><td data-label="公式">t = (180 + 360k) ÷ 5.5</td></tr>
+                    </tbody></DataTable>
                     <Callout variant="key">
                       <b>必背结论：</b>每 12 小时，时针与分针<b>重合 11 次</b>、<b>成直线 11 次</b>、<b>垂直 22 次</b>；<br />
                       一昼夜（24 小时）→ 重合 <b>22 次</b>、成直线 22 次、垂直 44 次。

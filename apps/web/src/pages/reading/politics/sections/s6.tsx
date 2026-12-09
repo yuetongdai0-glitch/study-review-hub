@@ -41,17 +41,17 @@ export default function S7(): ReactElement {
             <Block>
               <BlockTitle>1. 考古文化遗址（九个必背）</BlockTitle>
               <DataTable>
-                <tr><th>遗址</th><th>地点</th><th>关键词</th></tr>
-                <tr><td>河姆渡</td><td>浙江余姚</td><td>人工栽培水稻、<b>干栏式建筑</b>（榫卯）</td></tr>
-                <tr><td>仰韶</td><td>河南仰韶村</td><td><b>彩陶文化</b>、半坡遗址、最早种植<b>粟</b>、人面鱼纹彩陶盆</td></tr>
-                <tr><td>红山</td><td>内蒙古中南部</td><td><b>玉猪龙</b></td></tr>
-                <tr><td>良渚</td><td>浙江杭州</td><td>实证中华五千年文明史，<b>玉器</b>为最大特色</td></tr>
-                <tr><td>大汶口</td><td>山东泰安</td><td>中晚期出现<b>夫妻合葬</b>，进入父系氏族，贫富分化</td></tr>
-                <tr><td>龙山</td><td>山东济南</td><td><b>黑陶文化</b>、轮制陶器</td></tr>
-                <tr><td>二里头</td><td>河南偃师</td><td>夏朝中晚期都城、<b>「最早的中国」</b>、最早宫城与青铜礼器群</td></tr>
-                <tr><td>殷墟</td><td>河南安阳</td><td>商代后期都城、<b>甲骨文</b>、<b>后母戊鼎</b>（现存最大最重青铜器）</td></tr>
-                <tr><td>三星堆</td><td>四川广汉</td><td><b>长江文明之源</b>、青铜立人像/神树/纵目面具</td></tr>
-              </DataTable>
+                <thead><tr><th>遗址</th><th>地点</th><th>关键词</th></tr></thead><tbody>
+                <tr><td data-label="遗址">河姆渡</td><td data-label="地点">浙江余姚</td><td data-label="关键词">人工栽培水稻、<b>干栏式建筑</b>（榫卯）</td></tr>
+                <tr><td data-label="遗址">仰韶</td><td data-label="地点">河南仰韶村</td><td data-label="关键词"><b>彩陶文化</b>、半坡遗址、最早种植<b>粟</b>、人面鱼纹彩陶盆</td></tr>
+                <tr><td data-label="遗址">红山</td><td data-label="地点">内蒙古中南部</td><td data-label="关键词"><b>玉猪龙</b></td></tr>
+                <tr><td data-label="遗址">良渚</td><td data-label="地点">浙江杭州</td><td data-label="关键词">实证中华五千年文明史，<b>玉器</b>为最大特色</td></tr>
+                <tr><td data-label="遗址">大汶口</td><td data-label="地点">山东泰安</td><td data-label="关键词">中晚期出现<b>夫妻合葬</b>，进入父系氏族，贫富分化</td></tr>
+                <tr><td data-label="遗址">龙山</td><td data-label="地点">山东济南</td><td data-label="关键词"><b>黑陶文化</b>、轮制陶器</td></tr>
+                <tr><td data-label="遗址">二里头</td><td data-label="地点">河南偃师</td><td data-label="关键词">夏朝中晚期都城、<b>「最早的中国」</b>、最早宫城与青铜礼器群</td></tr>
+                <tr><td data-label="遗址">殷墟</td><td data-label="地点">河南安阳</td><td data-label="关键词">商代后期都城、<b>甲骨文</b>、<b>后母戊鼎</b>（现存最大最重青铜器）</td></tr>
+                <tr><td data-label="遗址">三星堆</td><td data-label="地点">四川广汉</td><td data-label="关键词"><b>长江文明之源</b>、青铜立人像/神树/纵目面具</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip"><b>两个「最早」别混：</b>最早种<b>粟</b>＝仰韶（半坡）；最早种<b>水稻</b>＝河姆渡。彩陶＝仰韶，黑陶＝龙山。</Callout>
               <PointList>
                 <li><b>河姆渡文化</b>：位于浙江省余姚市，发现了大量人工栽培水稻的遗迹，创造了以榫卯结构为特点的“干栏式建筑”。</li>
@@ -130,19 +130,19 @@ export default function S7(): ReactElement {
             <Block>
               <BlockTitle>4. 赋税制度与重大改革</BlockTitle>
               <DataTable>
-                <tr><th>制度 / 改革</th><th>朝代 · 人物</th><th>核心</th></tr>
-                <tr><td>初税亩</td><td>春秋 · 鲁国</td><td>按土地数量征税，<b>中国征收土地税的开端</b></td></tr>
-                <tr><td>租庸调制</td><td>隋唐前期</td><td>租＝田租、调＝人头税、<b>庸＝纳绢代役</b></td></tr>
-                <tr><td>两税法</td><td>唐后期</td><td>按资产纳户税、按田亩纳地税，夏秋两季征；<b>从「以人丁为主」转向「以财产土地为核心」</b></td></tr>
-                <tr><td>一条鞭法</td><td>明 · 张居正</td><td>田赋徭役杂征合并征银，<b>实物税转向货币税</b></td></tr>
-                <tr><td>摊丁入亩</td><td>清 · 雍正</td><td>丁银摊入田亩，<b>废除延续数千年的人头税</b></td></tr>
-                <tr><td>管仲改革</td><td>春秋 · 齐桓公</td><td>「叁其国而伍其鄙」「<b>相地而衰征</b>」；齐国强盛，齐桓公成为<b>春秋首霸</b></td></tr>
-                <tr><td>商鞅变法</td><td>战国 · 秦孝公</td><td>废井田开阡陌、奖励耕织军功、<b>分户令</b>、县制</td></tr>
-                <tr><td>李悝变法</td><td>战国 · 魏文侯</td><td><b>《法经》</b>——中国第一部系统成文法典；第一次系统地主阶级改革</td></tr>
-                <tr><td>孝文帝改革</td><td>北魏</td><td>均田令、迁都洛阳、汉化；<b>最成功的少数民族汉化改革</b></td></tr>
-                <tr><td>王安石变法</td><td>北宋 · 神宗</td><td>富国：青苗、募役、农田水利、方田均税；强兵：保甲、保马、将兵</td></tr>
-          <tr><td>张居正改革</td><td>明 · 神宗万历</td><td>政治上推行<b>考成法</b>；经济上推行<b>一条鞭法</b>（改革的核心内容）</td></tr>
-              </DataTable>
+                <thead><tr><th>制度 / 改革</th><th>朝代 · 人物</th><th>核心</th></tr></thead><tbody>
+                <tr><td data-label="制度 / 改革">初税亩</td><td data-label="朝代 · 人物">春秋 · 鲁国</td><td data-label="核心">按土地数量征税，<b>中国征收土地税的开端</b></td></tr>
+                <tr><td data-label="制度 / 改革">租庸调制</td><td data-label="朝代 · 人物">隋唐前期</td><td data-label="核心">租＝田租、调＝人头税、<b>庸＝纳绢代役</b></td></tr>
+                <tr><td data-label="制度 / 改革">两税法</td><td data-label="朝代 · 人物">唐后期</td><td data-label="核心">按资产纳户税、按田亩纳地税，夏秋两季征；<b>从「以人丁为主」转向「以财产土地为核心」</b></td></tr>
+                <tr><td data-label="制度 / 改革">一条鞭法</td><td data-label="朝代 · 人物">明 · 张居正</td><td data-label="核心">田赋徭役杂征合并征银，<b>实物税转向货币税</b></td></tr>
+                <tr><td data-label="制度 / 改革">摊丁入亩</td><td data-label="朝代 · 人物">清 · 雍正</td><td data-label="核心">丁银摊入田亩，<b>废除延续数千年的人头税</b></td></tr>
+                <tr><td data-label="制度 / 改革">管仲改革</td><td data-label="朝代 · 人物">春秋 · 齐桓公</td><td data-label="核心">「叁其国而伍其鄙」「<b>相地而衰征</b>」；齐国强盛，齐桓公成为<b>春秋首霸</b></td></tr>
+                <tr><td data-label="制度 / 改革">商鞅变法</td><td data-label="朝代 · 人物">战国 · 秦孝公</td><td data-label="核心">废井田开阡陌、奖励耕织军功、<b>分户令</b>、县制</td></tr>
+                <tr><td data-label="制度 / 改革">李悝变法</td><td data-label="朝代 · 人物">战国 · 魏文侯</td><td data-label="核心"><b>《法经》</b>——中国第一部系统成文法典；第一次系统地主阶级改革</td></tr>
+                <tr><td data-label="制度 / 改革">孝文帝改革</td><td data-label="朝代 · 人物">北魏</td><td data-label="核心">均田令、迁都洛阳、汉化；<b>最成功的少数民族汉化改革</b></td></tr>
+                <tr><td data-label="制度 / 改革">王安石变法</td><td data-label="朝代 · 人物">北宋 · 神宗</td><td data-label="核心">富国：青苗、募役、农田水利、方田均税；强兵：保甲、保马、将兵</td></tr>
+          <tr><td data-label="制度 / 改革">张居正改革</td><td data-label="朝代 · 人物">明 · 神宗万历</td><td data-label="核心">政治上推行<b>考成法</b>；经济上推行<b>一条鞭法</b>（改革的核心内容）</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>初税亩</b>：春秋时期，鲁国率先实行，按照拥有土地数量的多少征收赋税。这是中国征收土地税的开端。</li>
                 <li><b>租庸调制</b>：始于隋，唐朝前期趋于完善。租是田租；调是人头税；庸是纳绢代役。</li>

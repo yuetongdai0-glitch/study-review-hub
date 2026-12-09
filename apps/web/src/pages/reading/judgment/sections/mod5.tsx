@@ -74,10 +74,10 @@ export default function S5(): ReactElement {
             <tr><th style={{ width: '130px' }}>题干结构</th><th>最佳读法与避坑</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>2 个定义</b></td><td><b>两个都要看</b>，重点对比两者的<b>核心差异</b>（选项常「张冠李戴」），再回归所问定义</td></tr>
-            <tr><td><b>≥ 3 个定义</b></td><td><b>问谁看谁</b>；仅凭目标定义定不出答案时，再扫一眼其他定义辅助排除</td></tr>
-            <tr><td><b>总—分结构</b></td><td>问总定义看总定义；问分定义却挑不出唯一答案时，<b>回头用总定义卡条件</b></td></tr>
-            <tr><td><b>有限分类 / 重点解释</b></td><td>给出明确分类的，选项与类别一一对应；重点解释关键词的，直接拿关键词排除</td></tr>
+            <tr><td data-label="题干结构"><b>2 个定义</b></td><td data-label="最佳读法与避坑"><b>两个都要看</b>，重点对比两者的<b>核心差异</b>（选项常「张冠李戴」），再回归所问定义</td></tr>
+            <tr><td data-label="题干结构"><b>≥ 3 个定义</b></td><td data-label="最佳读法与避坑"><b>问谁看谁</b>；仅凭目标定义定不出答案时，再扫一眼其他定义辅助排除</td></tr>
+            <tr><td data-label="题干结构"><b>总—分结构</b></td><td data-label="最佳读法与避坑">问总定义看总定义；问分定义却挑不出唯一答案时，<b>回头用总定义卡条件</b></td></tr>
+            <tr><td data-label="题干结构"><b>有限分类 / 重点解释</b></td><td data-label="最佳读法与避坑">给出明确分类的，选项与类别一一对应；重点解释关键词的，直接拿关键词排除</td></tr>
           </tbody>
         </table>
 
@@ -105,13 +105,13 @@ export default function S5(): ReactElement {
             <tr><th style={{ width: '124px' }}>题干信号</th><th>重点盯什么</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>列举信息</b></td><td>顿号、分号列出的具体条目，本身就是直接判断标准</td></tr>
-            <tr><td><b>否定词</b></td><td>「不、未、非」往往是命题人最爱的设错点</td></tr>
-            <tr><td><b>核心提示词</b></td><td>「核心、关键、重点」之后紧跟的内容</td></tr>
-            <tr><td><b>同义转述 / 别名</b></td><td>「即、也就是说」及别名后面的解释句</td></tr>
-            <tr><td><b>长难句</b></td><td>先抽<b>主谓宾主干</b>，定语修饰放后面看</td></tr>
-            <tr><td><b>逻辑关系词</b></td><td>并列同时（不仅…还、结合）、比较、先后顺序</td></tr>
-            <tr><td><b>数量限定 &amp; 异同</b></td><td>「一种/两种/他种/再次」与「相同/不同」，对不上直接排</td></tr>
+            <tr><td data-label="题干信号"><b>列举信息</b></td><td data-label="重点盯什么">顿号、分号列出的具体条目，本身就是直接判断标准</td></tr>
+            <tr><td data-label="题干信号"><b>否定词</b></td><td data-label="重点盯什么">「不、未、非」往往是命题人最爱的设错点</td></tr>
+            <tr><td data-label="题干信号"><b>核心提示词</b></td><td data-label="重点盯什么">「核心、关键、重点」之后紧跟的内容</td></tr>
+            <tr><td data-label="题干信号"><b>同义转述 / 别名</b></td><td data-label="重点盯什么">「即、也就是说」及别名后面的解释句</td></tr>
+            <tr><td data-label="题干信号"><b>长难句</b></td><td data-label="重点盯什么">先抽<b>主谓宾主干</b>，定语修饰放后面看</td></tr>
+            <tr><td data-label="题干信号"><b>逻辑关系词</b></td><td data-label="重点盯什么">并列同时（不仅…还、结合）、比较、先后顺序</td></tr>
+            <tr><td data-label="题干信号"><b>数量限定 &amp; 异同</b></td><td data-label="重点盯什么">「一种/两种/他种/再次」与「相同/不同」，对不上直接排</td></tr>
           </tbody>
         </table>
 

@@ -10,8 +10,8 @@ export default function S5Part5(): ReactElement {
   return (
     <>
             <Block>
-        <BlockTitle>补充12. 数量关系的复合新宠 · "元素 + 线"、"元素 + 面"</BlockTitle>
-        <p>"元素"单独考已经不算难，难点在于近两年它开始和<b>线、面</b>做复合。老师明确点出难题方向是"<b>相减 → 相加</b>"——以前考"外框边数 − 元素个数"，现在反过来考<b>相加 / 换算</b>。</p>
+        <BlockTitle>13. 拓展：数量复合考法（元素 + 线 / 元素 + 面）</BlockTitle>
+        <p>"元素"单独考已经不算难，难点在于近两年它开始和<b>线、面</b>做复合。近年难题方向是从"<b>相减 → 相加</b>"——以前考"外框边数 − 元素个数"，现在反过来考<b>相加 / 换算</b>。</p>
         <Callout variant="key"><b>元素 + 线 的解题顺序</b><br />① 先数<b>元素个数</b>（有几个小图形）；<br />② 再数<b>外框线条数</b>（或直线数 / 曲线数）；<br />③ 把两者<b>相加或相减</b>，看能否分成两组或形成等差。<br />真题里最常见的是"<b>外框边数 − 元素个数</b>"为定值。</Callout>
         <p>真题锚点：<b>25 山东</b>（元素 + 线）、<b>25 四川</b>（元素 + 线）、<b>24 山东</b>（元素 + 线）、<b>25 山东</b>（元素 + 面）。</p>
         <Example>
@@ -44,7 +44,7 @@ export default function S5Part5(): ReactElement {
               <path d="M400,60 a6,6 0 1,0 0,12" fill="none" stroke="#2563eb" strokeWidth={1.4} />
               <path d="M412,60 a6,6 0 1,1 0,12" fill="none" stroke="#2563eb" strokeWidth={1.4} />
               <text x={407} y={104} fontSize={12} fill="#6b7280" textAnchor="middle">⑥</text>
-              <text x={230} y={118} fontSize={11} fill="#ef4444" textAnchor="middle">⑥ 的外框按勘误补上（见补充1）</text>
+              <text x={230} y={118} fontSize={11} fill="#ef4444" textAnchor="middle">⑥ 的外框按勘误补上（见第10节勘误）</text>
             </svg><figcaption>图：题干六个图形（每个都由"外框 + 内部小元素"组成）</figcaption></figure>
             <figure className="fig"><svg viewBox="0 0 388 120" role="img" aria-label="例题四个选项">
               <rect x={86} y={22} width={130} height={34} rx={8} fill="none" stroke="#6b7280" strokeWidth={1.3} />

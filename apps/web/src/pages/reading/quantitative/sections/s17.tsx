@@ -15,15 +15,15 @@ export default function S19(): ReactElement {
                   <Block>
                     <BlockTitle>1. 解题优先法则（先看特征，再定方法）</BlockTitle>
                     <DataTable>
-                      <tr><th>数列特征</th><th>优先考虑</th></tr>
-                      <tr><td>无明显特征、变化幅度<b>小</b></td><td><b>多级数列</b> → 相邻两项做差、做和</td></tr>
-                      <tr><td>无明显特征、变化幅度<b>大</b>（倍数级）</td><td><b>多级数列</b> → 做商、做积</td></tr>
-                      <tr><td>项数 ≥ 7 项，或有<b>两个括号</b></td><td><b>多重数列</b> → 隔项看、分组看</td></tr>
-                      <tr><td>有明显<b>幂次数</b>或紧邻幂次数</td><td><b>幂次数列 / 幂次修正</b></td></tr>
-                      <tr><td>相邻数有<b>倍数关系</b></td><td>做商，或<b>递推倍数列</b></td></tr>
-                      <tr><td>含<b>分数</b></td><td><b>分数数列</b>（分子分母各成规律 / 反约分）</td></tr>
-                      <tr><td>各项位数多（3~4 位）、结构类似</td><td><b>机械分组</b>（各位数字拆开找规律）</td></tr>
-                    </DataTable>
+                      <thead><tr><th>数列特征</th><th>优先考虑</th></tr></thead><tbody>
+                      <tr><td data-label="数列特征">无明显特征、变化幅度<b>小</b></td><td data-label="优先考虑"><b>多级数列</b> → 相邻两项做差、做和</td></tr>
+                      <tr><td data-label="数列特征">无明显特征、变化幅度<b>大</b>（倍数级）</td><td data-label="优先考虑"><b>多级数列</b> → 做商、做积</td></tr>
+                      <tr><td data-label="数列特征">项数 ≥ 7 项，或有<b>两个括号</b></td><td data-label="优先考虑"><b>多重数列</b> → 隔项看、分组看</td></tr>
+                      <tr><td data-label="数列特征">有明显<b>幂次数</b>或紧邻幂次数</td><td data-label="优先考虑"><b>幂次数列 / 幂次修正</b></td></tr>
+                      <tr><td data-label="数列特征">相邻数有<b>倍数关系</b></td><td data-label="优先考虑">做商，或<b>递推倍数列</b></td></tr>
+                      <tr><td data-label="数列特征">含<b>分数</b></td><td data-label="优先考虑"><b>分数数列</b>（分子分母各成规律 / 反约分）</td></tr>
+                      <tr><td data-label="数列特征">各项位数多（3~4 位）、结构类似</td><td data-label="优先考虑"><b>机械分组</b>（各位数字拆开找规律）</td></tr>
+                    </tbody></DataTable>
                     <Callout variant="tip">前两步都试不出来，再考虑<b>递推数列</b>。方向：数列<b>递增</b> → 想加法、乘法、幂次；数列<b>递减</b> → 想减法、除法。</Callout>
                   </Block>
                   <Example>
@@ -145,12 +145,12 @@ export default function S19(): ReactElement {
                   <Block>
                     <BlockTitle>7. 必背数字表（不背就做不快）</BlockTitle>
                     <DataTable>
-                      <tr><th>类型</th><th>内容</th></tr>
-                      <tr><td>平方数 1~20</td><td>1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400</td></tr>
-                      <tr><td>立方数 1~10</td><td>1, 8, 27, 64, 125, 216, 343, 512, 729, 1000</td></tr>
-                      <tr><td>2 的幂</td><td>2, 4, 8, 16, 32, 64, 128, 256, 512, 1024</td></tr>
-                      <tr><td>质数（20 以内）</td><td>2, 3, 5, 7, 11, 13, 17, 19</td></tr>
-                    </DataTable>
+                      <thead><tr><th>类型</th><th>内容</th></tr></thead><tbody>
+                      <tr><td data-label="类型">平方数 1~20</td><td data-label="内容">1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, 289, 324, 361, 400</td></tr>
+                      <tr><td data-label="类型">立方数 1~10</td><td data-label="内容">1, 8, 27, 64, 125, 216, 343, 512, 729, 1000</td></tr>
+                      <tr><td data-label="类型">2 的幂</td><td data-label="内容">2, 4, 8, 16, 32, 64, 128, 256, 512, 1024</td></tr>
+                      <tr><td data-label="类型">质数（20 以内）</td><td data-label="内容">2, 3, 5, 7, 11, 13, 17, 19</td></tr>
+                    </tbody></DataTable>
                   </Block>
                   <Example>
               <ExampleHeader>📝 例题7 · 必背数字表</ExampleHeader>

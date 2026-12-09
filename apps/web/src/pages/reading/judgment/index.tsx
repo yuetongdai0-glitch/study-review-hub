@@ -129,6 +129,7 @@ export default function Page(): ReactNode {
         sections={sections}
         scopeClass="legacy-judgment"
         beforeSections={modeToolbar}
+        enhanced
       />
     </div>
   )

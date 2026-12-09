@@ -53,19 +53,19 @@ export default function S10(): ReactElement {
             <Block>
               <BlockTitle>1. 诸子百家</BlockTitle>
               <DataTable>
-                <tr><th>流派</th><th>人物</th><th>主张 / 作品</th></tr>
-                <tr><td>儒家</td><td>孔子（至圣）</td><td>《论语》；<b>仁、礼</b>，为政以德，有教无类、因材施教</td></tr>
-                <tr><td></td><td>孟子（亚圣）</td><td>仁政、<b>民贵君轻</b>、性善论</td></tr>
-                <tr><td></td><td>荀子（后圣）</td><td>礼法并用、天行有常、<b>君舟民水</b>、性恶论</td></tr>
-                <tr><td>道家</td><td>老子</td><td>《道德经》；道是万物本源、<b>无为而治</b></td></tr>
-                <tr><td></td><td>庄子</td><td>《庄子》；逍遥、<b>内圣外王</b></td></tr>
-                <tr><td>墨家</td><td>墨子</td><td><b>兼爱、非攻、尚贤、节用</b></td></tr>
-                <tr><td>法家</td><td>韩非</td><td>以法治国、中央集权专制（荀子学生）</td></tr>
-                <tr><td></td><td>商鞅</td><td>重农抑商、严刑峻法、军功授爵</td></tr>
-                <tr><td>兵家</td><td>孙武（兵圣）</td><td>《孙子兵法》——<b>世界上最早的军事著作</b></td></tr>
-                <tr><td>名家</td><td>公孙龙</td><td>白马非马</td></tr>
-                <tr><td>汉代儒学</td><td>董仲舒</td><td>罢黜百家独尊儒术、三纲五常</td></tr>
-              </DataTable>
+                <thead><tr><th>流派</th><th>人物</th><th>主张 / 作品</th></tr></thead><tbody>
+                <tr><td data-label="流派">儒家</td><td data-label="人物">孔子（至圣）</td><td data-label="主张 / 作品">《论语》；<b>仁、礼</b>，为政以德，有教无类、因材施教</td></tr>
+                <tr><td data-label="流派"></td><td data-label="人物">孟子（亚圣）</td><td data-label="主张 / 作品">仁政、<b>民贵君轻</b>、性善论</td></tr>
+                <tr><td data-label="流派"></td><td data-label="人物">荀子（后圣）</td><td data-label="主张 / 作品">礼法并用、天行有常、<b>君舟民水</b>、性恶论</td></tr>
+                <tr><td data-label="流派">道家</td><td data-label="人物">老子</td><td data-label="主张 / 作品">《道德经》；道是万物本源、<b>无为而治</b></td></tr>
+                <tr><td data-label="流派"></td><td data-label="人物">庄子</td><td data-label="主张 / 作品">《庄子》；逍遥、<b>内圣外王</b></td></tr>
+                <tr><td data-label="流派">墨家</td><td data-label="人物">墨子</td><td data-label="主张 / 作品"><b>兼爱、非攻、尚贤、节用</b></td></tr>
+                <tr><td data-label="流派">法家</td><td data-label="人物">韩非</td><td data-label="主张 / 作品">以法治国、中央集权专制（荀子学生）</td></tr>
+                <tr><td data-label="流派"></td><td data-label="人物">商鞅</td><td data-label="主张 / 作品">重农抑商、严刑峻法、军功授爵</td></tr>
+                <tr><td data-label="流派">兵家</td><td data-label="人物">孙武（兵圣）</td><td data-label="主张 / 作品">《孙子兵法》——<b>世界上最早的军事著作</b></td></tr>
+                <tr><td data-label="流派">名家</td><td data-label="人物">公孙龙</td><td data-label="主张 / 作品">白马非马</td></tr>
+                <tr><td data-label="流派">汉代儒学</td><td data-label="人物">董仲舒</td><td data-label="主张 / 作品">罢黜百家独尊儒术、三纲五常</td></tr>
+              </tbody></DataTable>
               <Callout variant="warn">「内圣外王」出自<b>庄子</b>，不是老子；「知己知彼」出自<b>孙武</b>的《孙子兵法》，不是孙膑（孙膑著《孙膑兵法》）。</Callout>
             </Block>
             <Example>
@@ -106,17 +106,17 @@ export default function S10(): ReactElement {
             <Block>
               <BlockTitle>3. 古代医学</BlockTitle>
               <DataTable>
-                <tr><th>人物 / 著作</th><th>朝代</th><th>关键词</th></tr>
-                <tr><td>扁鹊</td><td>战国</td><td>望闻问切四诊法；《难经》；<b>医祖、脉学之宗</b></td></tr>
-                <tr><td>华佗</td><td>东汉末</td><td>麻沸散、五禽戏；<b>外科鼻祖</b></td></tr>
-                <tr><td>张仲景</td><td>东汉末</td><td>《伤寒杂病论》，确立<b>辨证论治</b>；<b>医圣</b></td></tr>
-                <tr><td>孙思邈</td><td>唐</td><td>《千金方》，首倡妇儿科分立；<b>药王</b></td></tr>
-                <tr><td>宋慈</td><td>南宋</td><td>《洗冤集录》，<b>世界法医学鼻祖</b></td></tr>
-                <tr><td>《黄帝内经》</td><td>战国</td><td>最早医学典籍；「不治已病治未病」</td></tr>
-                <tr><td>《神农本草经》</td><td>东汉</td><td>第一部完整药物学著作</td></tr>
-                <tr><td>《唐本草》</td><td>唐高宗</td><td><b>世界上最早的由国家颁行的药典</b></td></tr>
-                <tr><td>《本草纲目》</td><td>明 · 李时珍</td><td>总结 16 世纪以前医药学；「东方医药巨典」</td></tr>
-              </DataTable>
+                <thead><tr><th>人物 / 著作</th><th>朝代</th><th>关键词</th></tr></thead><tbody>
+                <tr><td data-label="人物 / 著作">扁鹊</td><td data-label="朝代">战国</td><td data-label="关键词">望闻问切四诊法；《难经》；<b>医祖、脉学之宗</b></td></tr>
+                <tr><td data-label="人物 / 著作">华佗</td><td data-label="朝代">东汉末</td><td data-label="关键词">麻沸散、五禽戏；<b>外科鼻祖</b></td></tr>
+                <tr><td data-label="人物 / 著作">张仲景</td><td data-label="朝代">东汉末</td><td data-label="关键词">《伤寒杂病论》，确立<b>辨证论治</b>；<b>医圣</b></td></tr>
+                <tr><td data-label="人物 / 著作">孙思邈</td><td data-label="朝代">唐</td><td data-label="关键词">《千金方》，首倡妇儿科分立；<b>药王</b></td></tr>
+                <tr><td data-label="人物 / 著作">宋慈</td><td data-label="朝代">南宋</td><td data-label="关键词">《洗冤集录》，<b>世界法医学鼻祖</b></td></tr>
+                <tr><td data-label="人物 / 著作">《黄帝内经》</td><td data-label="朝代">战国</td><td data-label="关键词">最早医学典籍；「不治已病治未病」</td></tr>
+                <tr><td data-label="人物 / 著作">《神农本草经》</td><td data-label="朝代">东汉</td><td data-label="关键词">第一部完整药物学著作</td></tr>
+                <tr><td data-label="人物 / 著作">《唐本草》</td><td data-label="朝代">唐高宗</td><td data-label="关键词"><b>世界上最早的由国家颁行的药典</b></td></tr>
+                <tr><td data-label="人物 / 著作">《本草纲目》</td><td data-label="朝代">明 · 李时珍</td><td data-label="关键词">总结 16 世纪以前医药学；「东方医药巨典」</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip">传统医学四大经典：《黄帝内经》《难经》《神农本草经》《伤寒杂病论》。</Callout>
               <PointList>
                 <li><b>中国古代著名医药学家扁鹊</b>：战国时期，发明了望、闻、问、切四诊法，著有《难经》，被称为“脉学之宗”“医祖”。<b>华佗</b>：东汉末年，发明麻沸散，创编了五禽戏（模仿虎、鹿、熊、猿、鸟），被誉为“外科鼻祖”“外科圣手”。</li>
@@ -139,29 +139,29 @@ export default function S10(): ReactElement {
             <Block>
               <BlockTitle>4. 古代称谓（年龄 + 别称）</BlockTitle>
               <DataTable>
-                <tr><th>年龄称谓</th><th>岁数</th><th>年龄称谓</th><th>岁数</th></tr>
-                <tr><td>垂髫</td><td>三四岁至八九岁</td><td>不惑</td><td>四十</td></tr>
-                <tr><td>总角</td><td>八九岁至十三四岁</td><td>知天命</td><td>五十</td></tr>
-                <tr><td>豆蔻年华</td><td>女子十三四岁</td><td>耳顺 / 花甲</td><td>六十</td></tr>
-                <tr><td>束发</td><td>十五岁左右（男）</td><td>古稀</td><td>七十</td></tr>
-                <tr><td>及笄</td><td>女子十五</td><td>耄耋</td><td>八九十</td></tr>
-                <tr><td>弱冠</td><td>男子二十</td><td>而立</td><td>三十</td></tr>
-              </DataTable>
+                <thead><tr><th>年龄称谓</th><th>岁数</th><th>年龄称谓</th><th>岁数</th></tr></thead><tbody>
+                <tr><td data-label="年龄称谓">垂髫</td><td data-label="岁数">三四岁至八九岁</td><td data-label="年龄称谓">不惑</td><td data-label="岁数">四十</td></tr>
+                <tr><td data-label="年龄称谓">总角</td><td data-label="岁数">八九岁至十三四岁</td><td data-label="年龄称谓">知天命</td><td data-label="岁数">五十</td></tr>
+                <tr><td data-label="年龄称谓">豆蔻年华</td><td data-label="岁数">女子十三四岁</td><td data-label="年龄称谓">耳顺 / 花甲</td><td data-label="岁数">六十</td></tr>
+                <tr><td data-label="年龄称谓">束发</td><td data-label="岁数">十五岁左右（男）</td><td data-label="年龄称谓">古稀</td><td data-label="岁数">七十</td></tr>
+                <tr><td data-label="年龄称谓">及笄</td><td data-label="岁数">女子十五</td><td data-label="年龄称谓">耄耋</td><td data-label="岁数">八九十</td></tr>
+                <tr><td data-label="年龄称谓">弱冠</td><td data-label="岁数">男子二十</td><td data-label="年龄称谓">而立</td><td data-label="岁数">三十</td></tr>
+              </tbody></DataTable>
               <DataTable>
-                <tr><th>指代</th><th>别称</th></tr>
-                <tr><td><b>月亮</b></td><td>银钩、玉钩、玉弓、玉轮、银盘、蟾宫、桂宫、广寒、婵娟、望舒</td></tr>
-                <tr><td><b>银河</b></td><td>天河、天汉、星汉、星河、银浦、云汉</td></tr>
-                <tr><td><b>百姓</b></td><td>黎民、黔首、布衣、庶民、苍生、生民、黎庶、白丁</td></tr>
-                <tr><td><b>酒</b></td><td>杜康、香蚁、浮蚁、绿蚁、忘忧物、般若汤、浊贤</td></tr>
-                <tr><td><b>朝廷 / 故乡</b></td><td>庙堂 / <b>桑梓</b></td></tr>
-                <tr><td><b>绘画 / 音乐</b></td><td>丹青 / 丝竹</td></tr>
-                <tr><td><b>女性 / 男性</b></td><td>巾帼 / 须眉</td></tr>
-                <tr><td><b>生女 / 生男</b></td><td>弄瓦之喜 / 弄璋之喜</td></tr>
-                <tr><td><b>博学的人 / 平民</b></td><td>鸿儒 / 白丁</td></tr>
-                <tr><td><b>俘虏 / 行医</b></td><td>南冠 / 悬壶</td></tr>
-                <tr><td><b>出嫁 / 送别</b></td><td>于归 / 折柳</td></tr>
-                <tr><td><b>老师 / 学生</b></td><td>先生、夫子、师傅 / 桃李、受业、高足</td></tr>
-              </DataTable>
+                <thead><tr><th>指代</th><th>别称</th></tr></thead><tbody>
+                <tr><td data-label="指代"><b>月亮</b></td><td data-label="别称">银钩、玉钩、玉弓、玉轮、银盘、蟾宫、桂宫、广寒、婵娟、望舒</td></tr>
+                <tr><td data-label="指代"><b>银河</b></td><td data-label="别称">天河、天汉、星汉、星河、银浦、云汉</td></tr>
+                <tr><td data-label="指代"><b>百姓</b></td><td data-label="别称">黎民、黔首、布衣、庶民、苍生、生民、黎庶、白丁</td></tr>
+                <tr><td data-label="指代"><b>酒</b></td><td data-label="别称">杜康、香蚁、浮蚁、绿蚁、忘忧物、般若汤、浊贤</td></tr>
+                <tr><td data-label="指代"><b>朝廷 / 故乡</b></td><td data-label="别称">庙堂 / <b>桑梓</b></td></tr>
+                <tr><td data-label="指代"><b>绘画 / 音乐</b></td><td data-label="别称">丹青 / 丝竹</td></tr>
+                <tr><td data-label="指代"><b>女性 / 男性</b></td><td data-label="别称">巾帼 / 须眉</td></tr>
+                <tr><td data-label="指代"><b>生女 / 生男</b></td><td data-label="别称">弄瓦之喜 / 弄璋之喜</td></tr>
+                <tr><td data-label="指代"><b>博学的人 / 平民</b></td><td data-label="别称">鸿儒 / 白丁</td></tr>
+                <tr><td data-label="指代"><b>俘虏 / 行医</b></td><td data-label="别称">南冠 / 悬壶</td></tr>
+                <tr><td data-label="指代"><b>出嫁 / 送别</b></td><td data-label="别称">于归 / 折柳</td></tr>
+                <tr><td data-label="指代"><b>老师 / 学生</b></td><td data-label="别称">先生、夫子、师傅 / 桃李、受业、高足</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip"><b>兄弟排行</b>：伯（孟）、仲、叔、季。</Callout>
             </Block>
             <Example>

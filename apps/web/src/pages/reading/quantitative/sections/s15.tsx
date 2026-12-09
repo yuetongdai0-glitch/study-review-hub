@@ -40,12 +40,12 @@ export default function S17(): ReactElement {
                     <figcaption>先算「段数」= 总长 ÷ 间隔，再按情形加减：<b>两端都植 +1，只植一端不加不减，两端都不植 −1，环形不加不减</b>。</figcaption>
                   </figure>
                     <DataTable>
-                      <tr><th>类型</th><th>公式</th></tr>
-                      <tr><td>两端植树</td><td>棵数 = 总长÷间隔 + 1</td></tr>
-                      <tr><td>一端植树（单端）</td><td>棵数 = 总长÷间隔</td></tr>
-                      <tr><td>两端不植（楼间）</td><td>棵数 = 总长÷间隔 - 1</td></tr>
-                      <tr><td>环形植树</td><td>棵数 = 总长÷间隔</td></tr>
-                    </DataTable>
+                      <thead><tr><th>类型</th><th>公式</th></tr></thead><tbody>
+                      <tr><td data-label="类型">两端植树</td><td data-label="公式">棵数 = 总长÷间隔 + 1</td></tr>
+                      <tr><td data-label="类型">一端植树（单端）</td><td data-label="公式">棵数 = 总长÷间隔</td></tr>
+                      <tr><td data-label="类型">两端不植（楼间）</td><td data-label="公式">棵数 = 总长÷间隔 - 1</td></tr>
+                      <tr><td data-label="类型">环形植树</td><td data-label="公式">棵数 = 总长÷间隔</td></tr>
+                    </tbody></DataTable>
                     <Callout variant="tip">默认两端植树（结果+1）。注意是否×2（两侧）</Callout>
                   </Block>
                   <Example>

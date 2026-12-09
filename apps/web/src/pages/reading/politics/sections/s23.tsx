@@ -100,12 +100,12 @@ export default function S24(): ReactElement {
             <Block>
               <BlockTitle>4. 行政许可「四分」与复议管辖口诀</BlockTitle>
               <DataTable>
-                <tr><th>情形</th><th>含义</th></tr>
-                <tr><td><b>撤销</b></td><td><b>证有问题</b>——取得许可的过程中存在违法（滥用职权、欺骗贿赂等）</td></tr>
-                <tr><td><b>吊销</b></td><td><b>证没问题、行为有问题</b>——实施许可过程中严重违法</td></tr>
-                <tr><td><b>撤回</b></td><td><b>客观情况变化</b>——许可所依据的法律、法规、规章修改或废止，或客观情况发生重大变化</td></tr>
-                <tr><td><b>注销</b></td><td><b>无法继续其效力</b>——许可有效期届满未延续、主体终止等</td></tr>
-              </DataTable>
+                <thead><tr><th>情形</th><th>含义</th></tr></thead><tbody>
+                <tr><td data-label="情形"><b>撤销</b></td><td data-label="含义"><b>证有问题</b>——取得许可的过程中存在违法（滥用职权、欺骗贿赂等）</td></tr>
+                <tr><td data-label="情形"><b>吊销</b></td><td data-label="含义"><b>证没问题、行为有问题</b>——实施许可过程中严重违法</td></tr>
+                <tr><td data-label="情形"><b>撤回</b></td><td data-label="含义"><b>客观情况变化</b>——许可所依据的法律、法规、规章修改或废止，或客观情况发生重大变化</td></tr>
+                <tr><td data-label="情形"><b>注销</b></td><td data-label="含义"><b>无法继续其效力</b>——许可有效期届满未延续、主体终止等</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li>行政强制措施种类：<b>限制公民人身自由、查封场所设施财物、扣押财物、冻结存款汇款</b>（都是<b>暂时性</b>控制）。</li>
                 <li>复议管辖口诀：<b>「复议找上级，省部找自己」</b>——对县级以上政府部门不服找本级政府或上一级主管部门；对省部级机关不服找本机关（原机关复议）。</li>
@@ -124,12 +124,12 @@ export default function S24(): ReactElement {
             <Block>
               <BlockTitle>5. 刑法：财产犯罪四分与职务犯罪辨析</BlockTitle>
               <DataTable>
-                <tr><th>罪名</th><th>行为结构</th></tr>
-                <tr><td><b>盗窃</b></td><td>他人<b>占有</b> → <b>平和手段</b> → 转移为自己占有</td></tr>
-                <tr><td><b>诈骗</b></td><td>虚构/隐瞒 → 对方<b>产生认识错误</b> → 基于错误<b>处分财产</b> → 行为人取得</td></tr>
-                <tr><td><b>侵占</b></td><td>他人所有、<b>自己合法占有</b> → 变自己所有（拒不退还）</td></tr>
-                <tr><td><b>抢夺</b></td><td>他人占有 → <b>趁人不备、公然夺取</b>（对物暴力，不对人）</td></tr>
-              </DataTable>
+                <thead><tr><th>罪名</th><th>行为结构</th></tr></thead><tbody>
+                <tr><td data-label="罪名"><b>盗窃</b></td><td data-label="行为结构">他人<b>占有</b> → <b>平和手段</b> → 转移为自己占有</td></tr>
+                <tr><td data-label="罪名"><b>诈骗</b></td><td data-label="行为结构">虚构/隐瞒 → 对方<b>产生认识错误</b> → 基于错误<b>处分财产</b> → 行为人取得</td></tr>
+                <tr><td data-label="罪名"><b>侵占</b></td><td data-label="行为结构">他人所有、<b>自己合法占有</b> → 变自己所有（拒不退还）</td></tr>
+                <tr><td data-label="罪名"><b>抢夺</b></td><td data-label="行为结构">他人占有 → <b>趁人不备、公然夺取</b>（对物暴力，不对人）</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>信用卡诈骗</b>：使用伪造的、作废的信用卡，或<b>冒用他人信用卡</b>，或恶意透支。</li>
                 <li><b>挪用公款罪</b>（国家工作人员 + 利用职务便利 + 挪公款归个人使用）vs <b>职务侵占罪</b>（普通公司企业人员 + 利用职务便利 + 占本单位财物）。主体身份是分水岭。</li>

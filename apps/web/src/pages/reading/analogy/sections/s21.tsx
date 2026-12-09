@@ -46,34 +46,34 @@ export default function S23(): ReactElement {
             <Block>
               <BlockTitle>2. 指代、象征知识积累（直接背）</BlockTitle>
               <DataTable>
-                <tr><th>词</th><th>指代 / 象征</th></tr>
-                <tr><td>领头雁（2024 国考）</td><td>领导者</td></tr>
-                <tr><td>拓荒牛（2024 国考）</td><td>先驱</td></tr>
-                <tr><td>草根（2023 辽宁）</td><td>平民百姓</td></tr>
-                <tr><td>鸿毛（2023 辽宁）</td><td>轻微的事物</td></tr>
-                <tr><td>旌旗（2023 吉林）</td><td>军队</td></tr>
-                <tr><td>牡丹（2022 江苏）</td><td>高洁</td></tr>
-                <tr><td>红色（2022 江苏）</td><td>喜庆</td></tr>
-                <tr><td>梅花（2021 云南）</td><td>高洁</td></tr>
-                <tr><td>优雅（2021 云南）</td><td>天鹅</td></tr>
-                <tr><td>红颜 / 娥眉（2019 四川）</td><td>女性</td></tr>
-                <tr><td>铁窗（2019 联考）</td><td>监狱</td></tr>
-                <tr><td>桃李（2018 吉林、2021 浙江）</td><td>学生</td></tr>
-                <tr><td>南冠（2018 联考）</td><td>囚犯</td></tr>
-                <tr><td>桑梓（2018 联考）</td><td>家乡</td></tr>
-                <tr><td>青衿（2018 联考）</td><td>读书人</td></tr>
-                <tr><td>浮屠（2018 联考）</td><td>佛塔</td></tr>
-                <tr><td>丝竹（2018 吉林）</td><td>音乐</td></tr>
-                <tr><td>花甲 / 耄耋 / 黄发（2018 辽宁）</td><td>老人</td></tr>
-                <tr><td>手足（2017 山东）</td><td>兄弟</td></tr>
-                <tr><td>鸿雁 / 笺札（2017 联考）</td><td>书信</td></tr>
-                <tr><td>干戈 / 烽烟（2015 甘肃）</td><td>战争</td></tr>
-                <tr><td>汗青（2015 甘肃）</td><td>史册</td></tr>
-                <tr><td>白丁 / 布衣（2014 四川）</td><td>百姓</td></tr>
-                <tr><td>总角 / 垂髫（2014 山西）</td><td>小孩</td></tr>
-                <tr><td>巾帼 / 娥眉（2019 联考）</td><td>女子</td></tr>
-                <tr><td>须眉（2019 联考）</td><td>男子</td></tr>
-              </DataTable>
+                <thead><tr><th>词</th><th>指代 / 象征</th></tr></thead><tbody>
+                <tr><td data-label="词">领头雁（2024 国考）</td><td data-label="指代 / 象征">领导者</td></tr>
+                <tr><td data-label="词">拓荒牛（2024 国考）</td><td data-label="指代 / 象征">先驱</td></tr>
+                <tr><td data-label="词">草根（2023 辽宁）</td><td data-label="指代 / 象征">平民百姓</td></tr>
+                <tr><td data-label="词">鸿毛（2023 辽宁）</td><td data-label="指代 / 象征">轻微的事物</td></tr>
+                <tr><td data-label="词">旌旗（2023 吉林）</td><td data-label="指代 / 象征">军队</td></tr>
+                <tr><td data-label="词">牡丹（2022 江苏）</td><td data-label="指代 / 象征">高洁</td></tr>
+                <tr><td data-label="词">红色（2022 江苏）</td><td data-label="指代 / 象征">喜庆</td></tr>
+                <tr><td data-label="词">梅花（2021 云南）</td><td data-label="指代 / 象征">高洁</td></tr>
+                <tr><td data-label="词">优雅（2021 云南）</td><td data-label="指代 / 象征">天鹅</td></tr>
+                <tr><td data-label="词">红颜 / 娥眉（2019 四川）</td><td data-label="指代 / 象征">女性</td></tr>
+                <tr><td data-label="词">铁窗（2019 联考）</td><td data-label="指代 / 象征">监狱</td></tr>
+                <tr><td data-label="词">桃李（2018 吉林、2021 浙江）</td><td data-label="指代 / 象征">学生</td></tr>
+                <tr><td data-label="词">南冠（2018 联考）</td><td data-label="指代 / 象征">囚犯</td></tr>
+                <tr><td data-label="词">桑梓（2018 联考）</td><td data-label="指代 / 象征">家乡</td></tr>
+                <tr><td data-label="词">青衿（2018 联考）</td><td data-label="指代 / 象征">读书人</td></tr>
+                <tr><td data-label="词">浮屠（2018 联考）</td><td data-label="指代 / 象征">佛塔</td></tr>
+                <tr><td data-label="词">丝竹（2018 吉林）</td><td data-label="指代 / 象征">音乐</td></tr>
+                <tr><td data-label="词">花甲 / 耄耋 / 黄发（2018 辽宁）</td><td data-label="指代 / 象征">老人</td></tr>
+                <tr><td data-label="词">手足（2017 山东）</td><td data-label="指代 / 象征">兄弟</td></tr>
+                <tr><td data-label="词">鸿雁 / 笺札（2017 联考）</td><td data-label="指代 / 象征">书信</td></tr>
+                <tr><td data-label="词">干戈 / 烽烟（2015 甘肃）</td><td data-label="指代 / 象征">战争</td></tr>
+                <tr><td data-label="词">汗青（2015 甘肃）</td><td data-label="指代 / 象征">史册</td></tr>
+                <tr><td data-label="词">白丁 / 布衣（2014 四川）</td><td data-label="指代 / 象征">百姓</td></tr>
+                <tr><td data-label="词">总角 / 垂髫（2014 山西）</td><td data-label="指代 / 象征">小孩</td></tr>
+                <tr><td data-label="词">巾帼 / 娥眉（2019 联考）</td><td data-label="指代 / 象征">女子</td></tr>
+                <tr><td data-label="词">须眉（2019 联考）</td><td data-label="指代 / 象征">男子</td></tr>
+              </tbody></DataTable>
               <Callout variant="key">
                 <b>规律：</b>动物 → 人（领头雁 / 拓荒牛）、植物 → 人（桃李 / 草根）、服饰器官 → 人（巾帼 / 须眉 / 蛾眉 / 布衣）、
                 器物 → 抽象（干戈 → 战争、丝竹 → 音乐）、自然物 → 品格（牡丹 / 梅花 → 高洁）。

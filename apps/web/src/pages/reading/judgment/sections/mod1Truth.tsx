@@ -153,9 +153,9 @@ export default function Mod1Truth(): ReactElement {
             <tr><th style={{ width: '160px' }}>套路类型</th><th>核心破题口</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>半对半错（限定每物有人猜对）</b></td><td><b>只出现一次的信息一定为真</b>（否则该对象没人猜对）</td></tr>
-            <tr><td><b>半对半错（未限定）</b></td><td><b>找关联：</b>某人一句话里的两个元素，分别关联另一人的两句；推不动时假设「只出现一次的信息」或「第一人后半句」为真</td></tr>
-            <tr><td><b>同一对象（全对/全错/半对）</b></td><td>先定位<b>提到次数最多的信息</b>定为真，再代入验证</td></tr>
+            <tr><td data-label="套路类型"><b>半对半错（限定每物有人猜对）</b></td><td data-label="核心破题口"><b>只出现一次的信息一定为真</b>（否则该对象没人猜对）</td></tr>
+            <tr><td data-label="套路类型"><b>半对半错（未限定）</b></td><td data-label="核心破题口"><b>找关联：</b>某人一句话里的两个元素，分别关联另一人的两句；推不动时假设「只出现一次的信息」或「第一人后半句」为真</td></tr>
+            <tr><td data-label="套路类型"><b>同一对象（全对/全错/半对）</b></td><td data-label="核心破题口">先定位<b>提到次数最多的信息</b>定为真，再代入验证</td></tr>
           </tbody>
         </table>
         <ExerciseCard>

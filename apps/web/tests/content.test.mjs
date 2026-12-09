@@ -1944,7 +1944,7 @@ test('假设法补充：四种情况、三道例题与讲义口径一致', async
 
   // 6. 宽表要包 tbl-scroll，手机端才不会把整个卡片撑出横向滚动
   assert.ok(
-    /<div className="tbl-scroll">\s*<table className="tight">\s*<tr><th style=\{\{ width: 104 \}\}>情况<\/th>/.test(src),
+    /<div className="tbl-scroll">\s*<table className="tight">\s*(?:<thead>\s*)?<tr><th style=\{\{ width: 104 \}\}>情况<\/th>/.test(src),
     '四种情况表要外包 .tbl-scroll：三列表格直接放在卡片里，窄屏会把卡片撑破'
   )
 })

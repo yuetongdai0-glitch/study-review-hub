@@ -96,13 +96,13 @@ export default function S18(): ReactElement {
             <Block>
               <BlockTitle>3. 犯罪排除事由：正当防卫与紧急避险</BlockTitle>
               <DataTable>
-                <tr><th></th><th>正当防卫</th><th>紧急避险</th></tr>
-                <tr><td>起因</td><td>不法侵害现实存在</td><td>现实危险</td></tr>
-                <tr><td>时间</td><td>已开始、未结束</td><td>已发生、未结束</td></tr>
-                <tr><td>对象</td><td><b>不法侵害者本人</b></td><td><b>无辜第三人</b>的合法权益</td></tr>
-                <tr><td>限度</td><td>未明显超过必要限度造成重大损害</td><td>未超过必要限度造成不应有损害</td></tr>
-                <tr><td>过当后果</td><td>应减轻或免除处罚（无「防卫过当罪」）</td><td>应减轻或免除处罚</td></tr>
-              </DataTable>
+                <thead><tr><th></th><th>正当防卫</th><th>紧急避险</th></tr></thead><tbody>
+                <tr><td data-label="对比项">起因</td><td data-label="正当防卫">不法侵害现实存在</td><td data-label="紧急避险">现实危险</td></tr>
+                <tr><td data-label="对比项">时间</td><td data-label="正当防卫">已开始、未结束</td><td data-label="紧急避险">已发生、未结束</td></tr>
+                <tr><td data-label="对比项">对象</td><td data-label="正当防卫"><b>不法侵害者本人</b></td><td data-label="紧急避险"><b>无辜第三人</b>的合法权益</td></tr>
+                <tr><td data-label="对比项">限度</td><td data-label="正当防卫">未明显超过必要限度造成重大损害</td><td data-label="紧急避险">未超过必要限度造成不应有损害</td></tr>
+                <tr><td data-label="对比项">过当后果</td><td data-label="正当防卫">应减轻或免除处罚（无「防卫过当罪」）</td><td data-label="紧急避险">应减轻或免除处罚</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>特殊防卫</b>：对正在进行的行凶、杀人、抢劫、强奸、绑架等严重危及人身安全的暴力犯罪，造成侵害人伤亡的<b>不属于防卫过当</b>。</li>
                 <li><b>防卫时机</b>：侵害人已失去侵害能力（如已昏迷）后再加害，属<b>事后防卫</b>，可能构成故意犯罪。</li>
@@ -146,13 +146,13 @@ export default function S18(): ReactElement {
             <Block>
               <BlockTitle>5. 刑罚（数字密集）</BlockTitle>
               <DataTable>
-                <tr><th>主刑</th><th>期限</th><th>要点</th></tr>
-                <tr><td>管制</td><td><b>3 个月–2 年</b>（数罪并罚不超 3 年）</td><td>不关押、社区矫正、<b>同工同酬</b>；羁押 1 日折抵 2 日</td></tr>
-                <tr><td>拘役</td><td><b>1–6 个月</b>（并罚不超 1 年）</td><td>公安机关就近执行；每月可回家 1–2 天；羁押 1 日折抵 1 日</td></tr>
-                <tr><td>有期徒刑</td><td><b>6 个月–15 年</b>；并罚总和＜35 年最高 20 年，≥35 年最高 25 年</td><td>羁押 1 日折抵 1 日</td></tr>
-                <tr><td>无期徒刑</td><td>终身</td><td>羁押<b>不折抵</b>；必须附加剥夺政治权利终身</td></tr>
-                <tr><td>死刑</td><td>—</td><td>不满 18 周岁、审判时怀孕妇女不适用；审判时已满 75 周岁原则上不适用（特别残忍致人死亡除外）；死缓 2 年</td></tr>
-              </DataTable>
+                <thead><tr><th>主刑</th><th>期限</th><th>要点</th></tr></thead><tbody>
+                <tr><td data-label="主刑">管制</td><td data-label="期限"><b>3 个月–2 年</b>（数罪并罚不超 3 年）</td><td data-label="要点">不关押、社区矫正、<b>同工同酬</b>；羁押 1 日折抵 2 日</td></tr>
+                <tr><td data-label="主刑">拘役</td><td data-label="期限"><b>1–6 个月</b>（并罚不超 1 年）</td><td data-label="要点">公安机关就近执行；每月可回家 1–2 天；羁押 1 日折抵 1 日</td></tr>
+                <tr><td data-label="主刑">有期徒刑</td><td data-label="期限"><b>6 个月–15 年</b>；并罚总和＜35 年最高 20 年，≥35 年最高 25 年</td><td data-label="要点">羁押 1 日折抵 1 日</td></tr>
+                <tr><td data-label="主刑">无期徒刑</td><td data-label="期限">终身</td><td data-label="要点">羁押<b>不折抵</b>；必须附加剥夺政治权利终身</td></tr>
+                <tr><td data-label="主刑">死刑</td><td data-label="期限">—</td><td data-label="要点">不满 18 周岁、审判时怀孕妇女不适用；审判时已满 75 周岁原则上不适用（特别残忍致人死亡除外）；死缓 2 年</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>羁押折抵规则</b>：<b>管制</b>羁押 1 日折抵刑期 <b>2 日</b>；<b>拘役、有期徒刑</b>羁押 1 日折抵 <b>1 日</b>——只有管制是 1 抵 2。</li>
                 <li>附加刑四种：<b>罚金、剥夺政治权利、没收财产、驱逐出境</b>（可独立适用）。</li>

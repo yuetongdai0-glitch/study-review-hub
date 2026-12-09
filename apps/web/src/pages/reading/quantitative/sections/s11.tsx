@@ -122,7 +122,7 @@ export default function S13(): ReactElement {
                   </Example>
                   <Block>
                     <BlockTitle>5. 错位排列（直接背）</BlockTitle>
-                    <DataTable>
+                    <DataTable className="tbl-matrix tbl-scroll-x" numeric>
                       <tr><th>n</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
                       <tr><th>Dₙ</th><td>0</td><td>1</td><td>2</td><td>9</td><td>44</td><td>265</td></tr>
                     </DataTable>
@@ -231,11 +231,11 @@ export default function S13(): ReactElement {
                   <Block>
                     <BlockTitle>11. 同素分堆（插板法的三种变形）</BlockTitle>
                     <DataTable>
-                      <tr><th>分配要求</th><th>公式</th></tr>
-                      <tr><td>n 个相同元素分给 m 组，<b>每组至少 1 个</b></td><td>C(n−1, m−1)</td></tr>
-                      <tr><td>n 个相同元素分给 m 组，<b>每组至少 0 个（允许空组）</b></td><td>C(n+m−1, m−1)</td></tr>
-                      <tr><td>n 个相同元素分给 m 组，<b>每组至少 k 个</b></td><td>先给每组预分 k−1 个，余下的用"至少 1 个"公式</td></tr>
-                    </DataTable>
+                      <thead><tr><th>分配要求</th><th>公式</th></tr></thead><tbody>
+                      <tr><td data-label="分配要求">n 个相同元素分给 m 组，<b>每组至少 1 个</b></td><td data-label="公式">C(n−1, m−1)</td></tr>
+                      <tr><td data-label="分配要求">n 个相同元素分给 m 组，<b>每组至少 0 个（允许空组）</b></td><td data-label="公式">C(n+m−1, m−1)</td></tr>
+                      <tr><td data-label="分配要求">n 个相同元素分给 m 组，<b>每组至少 k 个</b></td><td data-label="公式">先给每组预分 k−1 个，余下的用"至少 1 个"公式</td></tr>
+                    </tbody></DataTable>
                     <Callout variant="tip">判断三件事：<b>元素是否相同、组是否相同、是否允许空组</b>。组不同 → 用插板；组相同 → 还要除以组数的全排列（那就是"平均分组"）。</Callout>
                   </Block>
                               <Example>

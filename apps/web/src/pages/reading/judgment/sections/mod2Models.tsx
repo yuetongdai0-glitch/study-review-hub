@@ -170,8 +170,8 @@ export default function Mod2Models(): ReactElement {
               <tr><th>子类</th><th>破题动作</th></tr>
             </thead>
             <tbody>
-              <tr><td><b>绝对数 / 倍数 → 推比例结论</b></td><td><b>补基数（分母）</b>——只给分子没有说服力，补上分母立刻见真章</td></tr>
-              <tr><td><b>局部比例 → 推「X、Y 相关」</b></td><td><b>补总体占比：</b>总体占比 <b>≥</b> 题干局部占比 ⇒ 不相关（<b>削弱</b>）；总体占比 <b>＜</b> 题干占比 ⇒ 相关（<b>加强</b>）</td></tr>
+              <tr><td data-label="子类"><b>绝对数 / 倍数 → 推比例结论</b></td><td data-label="破题动作"><b>补基数（分母）</b>——只给分子没有说服力，补上分母立刻见真章</td></tr>
+              <tr><td data-label="子类"><b>局部比例 → 推「X、Y 相关」</b></td><td data-label="破题动作"><b>补总体占比：</b>总体占比 <b>≥</b> 题干局部占比 ⇒ 不相关（<b>削弱</b>）；总体占比 <b>＜</b> 题干占比 ⇒ 相关（<b>加强</b>）</td></tr>
             </tbody>
           </table>
           <ExerciseCard>

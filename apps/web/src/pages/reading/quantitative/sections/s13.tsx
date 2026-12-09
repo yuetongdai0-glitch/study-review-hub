@@ -71,11 +71,11 @@ export default function S15(): ReactElement {
                   <Block>
                     <BlockTitle>必背：年龄和年龄的平方</BlockTitle>
                     <DataTable>
-                      <tr><th>出生年份</th><th>年龄</th><th>年龄²</th></tr>
-                      <tr><td>1892</td><td>44</td><td>1936</td></tr>
-                      <tr><td>1980</td><td>45</td><td>2025</td></tr>
-                      <tr><td>2070</td><td>46</td><td>2116</td></tr>
-                    </DataTable>
+                      <thead><tr><th>出生年份</th><th>年龄</th><th>年龄²</th></tr></thead><tbody>
+                      <tr><td data-label="出生年份">1892</td><td data-label="年龄">44</td><td data-label="年龄²">1936</td></tr>
+                      <tr><td data-label="出生年份">1980</td><td data-label="年龄">45</td><td data-label="年龄²">2025</td></tr>
+                      <tr><td data-label="出生年份">2070</td><td data-label="年龄">46</td><td data-label="年龄²">2116</td></tr>
+                    </tbody></DataTable>
                   </Block>
                   <Example>
               <ExampleHeader>📝 例题4 · 必背：年龄和年龄的平方</ExampleHeader>

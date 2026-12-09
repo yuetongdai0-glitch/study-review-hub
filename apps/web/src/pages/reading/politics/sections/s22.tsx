@@ -34,16 +34,16 @@ export default function S23(): ReactElement {
             <Block>
               <BlockTitle>2. 21 天计划（可直接照做）</BlockTitle>
               <DataTable>
-                <tr><th>阶段</th><th>天数</th><th>任务</th></tr>
-                <tr><td>搭框架</td><td>D1–D3</td><td>本页 一～三（政治理论）+ 二十、数字速记，每天 1 个模块，只记加粗结论</td></tr>
-                <tr><td>攻法律</td><td>D4–D7</td><td>十六～十九（民法/刑法/行政法/宪法），每天 1 节 + 当天例题全做</td></tr>
-                <tr><td>补文史</td><td>D8–D11</td><td>六～九（古代史/近现代史/文学/文化），用表格横向对比记</td></tr>
-                <tr><td>补科技</td><td>D12–D14</td><td>十～十三（物理/化学/生物医学/生活高新），只记「一句话原理」</td></tr>
-                <tr><td>补经济地理</td><td>D15–D16</td><td>十四～十五，重点 GDP、通胀、汇率、秦岭淮河、中国之最</td></tr>
-                <tr><td>排坑</td><td>D17–D19</td><td>只看二十一（四张表），错一题回填一处；配合《排坑手册》原书</td></tr>
-                <tr><td>套卷</td><td>D20</td><td>限时 12 分钟做 20 题常识，统计错题类型（知识型 / 排除型 / 粗心型）</td></tr>
-                <tr><td>考前</td><td>D21</td><td>只看二十（数字）+ 二十一（排坑），不做新题</td></tr>
-              </DataTable>
+                <thead><tr><th>阶段</th><th>天数</th><th>任务</th></tr></thead><tbody>
+                <tr><td data-label="阶段">搭框架</td><td data-label="天数">D1–D3</td><td data-label="任务">本页 一～三（政治理论）+ 二十、数字速记，每天 1 个模块，只记加粗结论</td></tr>
+                <tr><td data-label="阶段">攻法律</td><td data-label="天数">D4–D7</td><td data-label="任务">十六～十九（民法/刑法/行政法/宪法），每天 1 节 + 当天例题全做</td></tr>
+                <tr><td data-label="阶段">补文史</td><td data-label="天数">D8–D11</td><td data-label="任务">六～九（古代史/近现代史/文学/文化），用表格横向对比记</td></tr>
+                <tr><td data-label="阶段">补科技</td><td data-label="天数">D12–D14</td><td data-label="任务">十～十三（物理/化学/生物医学/生活高新），只记「一句话原理」</td></tr>
+                <tr><td data-label="阶段">补经济地理</td><td data-label="天数">D15–D16</td><td data-label="任务">十四～十五，重点 GDP、通胀、汇率、秦岭淮河、中国之最</td></tr>
+                <tr><td data-label="阶段">排坑</td><td data-label="天数">D17–D19</td><td data-label="任务">只看二十一（四张表），错一题回填一处；配合《排坑手册》原书</td></tr>
+                <tr><td data-label="阶段">套卷</td><td data-label="天数">D20</td><td data-label="任务">限时 12 分钟做 20 题常识，统计错题类型（知识型 / 排除型 / 粗心型）</td></tr>
+                <tr><td data-label="阶段">考前</td><td data-label="天数">D21</td><td data-label="任务">只看二十（数字）+ 二十一（排坑），不做新题</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip"><b>每天 40 分钟的结构：</b>15 分钟看本页 → 15 分钟做例题 → 10 分钟口述复述（合上页面，把这一节的 5 个关键词说出来）。口述比默读有效得多。</Callout>
             </Block>
     

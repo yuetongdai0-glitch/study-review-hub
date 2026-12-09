@@ -141,10 +141,10 @@ export default function S15(): ReactElement {
             <Block>
               <BlockTitle>6. 财政政策、货币政策与收入分配</BlockTitle>
               <DataTable>
-                <tr><th>形势 · 政策</th><th>财政手段</th><th>货币手段</th></tr>
-                <tr><td><b>通胀</b><br />紧缩</td><td>增税、减发国债、减少支出</td><td>提高存款准备金率、提高再贴现率、提高利率、<b>卖出</b>有价证券</td></tr>
-                <tr><td><b>通缩</b><br />扩张</td><td>减税、增发国债、增加支出</td><td>降低存款准备金率、降低再贴现率、降低利率、<b>买入</b>有价证券</td></tr>
-              </DataTable>
+                <thead><tr><th>形势 · 政策</th><th>财政手段</th><th>货币手段</th></tr></thead><tbody>
+                <tr><td data-label="形势 · 政策"><b>通胀</b><br />紧缩</td><td data-label="财政手段">增税、减发国债、减少支出</td><td data-label="货币手段">提高存款准备金率、提高再贴现率、提高利率、<b>卖出</b>有价证券</td></tr>
+                <tr><td data-label="形势 · 政策"><b>通缩</b><br />扩张</td><td data-label="财政手段">减税、增发国债、增加支出</td><td data-label="货币手段">降低存款准备金率、降低再贴现率、降低利率、<b>买入</b>有价证券</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>财政政策工具</b>：税收、国债、政府购买、转移支付；<b>货币政策工具</b>：<b>存款准备金率、再贴现率、公开市场业务、基准利率</b>。</li>
                 <li>收入分配：<b>初次分配</b>（市场，工资/最低工资/企业缴税）→ <b>再分配</b>（政府，个税/社保/转移支付/公务员工资）→ <b>第三次分配</b>（自愿，慈善公益）。</li>
@@ -195,17 +195,17 @@ export default function S15(): ReactElement {
             <Block>
               <BlockTitle>8. 经济名词与经济效应</BlockTitle>
               <DataTable>
-                <tr><th>名词</th><th>含义 / 警戒线</th></tr>
-                <tr><td>恩格尔系数</td><td>食品支出 ÷ 消费总支出；<b>越大越穷</b>（衡量富裕程度）</td></tr>
-                <tr><td>基尼系数</td><td>衡量<b>收入分配差距</b>，0–1，<b>0.4 为警戒线</b></td></tr>
-                <tr><td>赤字率</td><td>财政赤字 ÷ GDP，<b>3% 为警戒线</b></td></tr>
-                <tr><td>M1 / M2</td><td>M1 是「随时能花的钱」（现实购买力）；M2 是「所有的钱」（潜在购买力）</td></tr>
-                <tr><td>黑天鹅</td><td>罕见、难预测、影响颠覆</td></tr>
-                <tr><td>灰犀牛</td><td>明显、高概率、被忽视的大危机</td></tr>
-                <tr><td>流动性陷阱</td><td>利率近零，货币政策失效</td></tr>
-                <tr><td>拉弗曲线</td><td>税率过高反而使税收减少</td></tr>
-                <tr><td>公共物品</td><td><b>非竞争性 + 非排他性</b></td></tr>
-              </DataTable>
+                <thead><tr><th>名词</th><th>含义 / 警戒线</th></tr></thead><tbody>
+                <tr><td data-label="名词">恩格尔系数</td><td data-label="含义 / 警戒线">食品支出 ÷ 消费总支出；<b>越大越穷</b>（衡量富裕程度）</td></tr>
+                <tr><td data-label="名词">基尼系数</td><td data-label="含义 / 警戒线">衡量<b>收入分配差距</b>，0–1，<b>0.4 为警戒线</b></td></tr>
+                <tr><td data-label="名词">赤字率</td><td data-label="含义 / 警戒线">财政赤字 ÷ GDP，<b>3% 为警戒线</b></td></tr>
+                <tr><td data-label="名词">M1 / M2</td><td data-label="含义 / 警戒线">M1 是「随时能花的钱」（现实购买力）；M2 是「所有的钱」（潜在购买力）</td></tr>
+                <tr><td data-label="名词">黑天鹅</td><td data-label="含义 / 警戒线">罕见、难预测、影响颠覆</td></tr>
+                <tr><td data-label="名词">灰犀牛</td><td data-label="含义 / 警戒线">明显、高概率、被忽视的大危机</td></tr>
+                <tr><td data-label="名词">流动性陷阱</td><td data-label="含义 / 警戒线">利率近零，货币政策失效</td></tr>
+                <tr><td data-label="名词">拉弗曲线</td><td data-label="含义 / 警戒线">税率过高反而使税收减少</td></tr>
+                <tr><td data-label="名词">公共物品</td><td data-label="含义 / 警戒线"><b>非竞争性 + 非排他性</b></td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li><b>挤出效应</b>：政府支出增加→利率上升→私人投资减少。</li>
                 <li><b>口红效应</b>：经济萧条时廉价「放松消费」反而热卖。</li>

@@ -28,16 +28,16 @@ export default function Mod1Plain(): ReactElement {
             <tr><th>题干特征</th><th style={{ width: '132px' }}>首选方法</th></tr>
           </thead>
           <tbody>
-            <tr><td>常规 · 两类元素一一对应（人 ↔ 乐器/职业）</td><td><b>列表打叉法</b></td></tr>
-            <tr><td>常规 · 三类元素两层对应（人 ↔ 籍贯 ↔ 专业）</td><td><b>连线法</b></td></tr>
-            <tr><td>常规 · 东南西北、围坐、排队、赛道</td><td><b>画图/数轴法</b></td></tr>
-            <tr><td>常规 · 信息少或推不动</td><td><b>假设/穷举法</b></td></tr>
-            <tr><td>套路 · 每行每列（或区域）不重不漏</td><td><b>① 数独题型</b></td></tr>
-            <tr><td>套路 · 同一批人按两维分成「3+2」或「4+3」</td><td><b>② 3+2 题型</b></td></tr>
-            <tr><td>套路 · 4 人按特征分成「3+2+1」或「4+3+2」</td><td><b>③ 4(3+2+1) 题型</b></td></tr>
-            <tr><td>套路 · 问「最多 / 最少可能是多少人」</td><td><b>④ 最多最少题型</b></td></tr>
-            <tr><td>套路 · A&gt;B、C&gt;D（各自为非此即彼两类）</td><td><b>⑤ 多多少少题型</b></td></tr>
-            <tr><td>套路 · 给若干分类人数之和，求某一部分</td><td><b>⑥ 数量差值题型</b></td></tr>
+            <tr><td data-label="题干特征">常规 · 两类元素一一对应（人 ↔ 乐器/职业）</td><td data-label="首选方法"><b>列表打叉法</b></td></tr>
+            <tr><td data-label="题干特征">常规 · 三类元素两层对应（人 ↔ 籍贯 ↔ 专业）</td><td data-label="首选方法"><b>连线法</b></td></tr>
+            <tr><td data-label="题干特征">常规 · 东南西北、围坐、排队、赛道</td><td data-label="首选方法"><b>画图/数轴法</b></td></tr>
+            <tr><td data-label="题干特征">常规 · 信息少或推不动</td><td data-label="首选方法"><b>假设/穷举法</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 每行每列（或区域）不重不漏</td><td data-label="首选方法"><b>① 数独题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 同一批人按两维分成「3+2」或「4+3」</td><td data-label="首选方法"><b>② 3+2 题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 4 人按特征分成「3+2+1」或「4+3+2」</td><td data-label="首选方法"><b>③ 4(3+2+1) 题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 问「最多 / 最少可能是多少人」</td><td data-label="首选方法"><b>④ 最多最少题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · A&gt;B、C&gt;D（各自为非此即彼两类）</td><td data-label="首选方法"><b>⑤ 多多少少题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 给若干分类人数之和，求某一部分</td><td data-label="首选方法"><b>⑥ 数量差值题型</b></td></tr>
           </tbody>
         </table>
 
@@ -45,13 +45,13 @@ export default function Mod1Plain(): ReactElement {
 
         <h5>1. 列表打叉法（两类元素匹配）</h5>
         <p>一类作行、一类作列，否定打 ×，结合每行/每列的数量限制补全。</p>
-        <table className="tight tbl-matrix">
+        <table className="tight tbl-matrix tbl-matrix tbl-scroll-x">
           <thead><tr><th>人 ＼ 乐器</th><th>钢琴</th><th>小提琴</th><th>二胡</th><th>古筝</th></tr></thead>
           <tbody>
-            <tr><td><b>甲</b></td><td>×</td><td></td><td></td><td></td></tr>
-            <tr><td><b>乙</b></td><td></td><td></td><td></td><td></td></tr>
-            <tr><td><b>丙</b></td><td>×</td><td>×</td><td></td><td></td></tr>
-            <tr><td><b>丁</b></td><td></td><td></td><td></td><td>×</td></tr>
+            <tr><td data-label="人 ＼ 乐器"><b>甲</b></td><td data-label="钢琴">×</td><td data-label="小提琴"></td><td data-label="二胡"></td><td data-label="古筝"></td></tr>
+            <tr><td data-label="人 ＼ 乐器"><b>乙</b></td><td data-label="钢琴"></td><td data-label="小提琴"></td><td data-label="二胡"></td><td data-label="古筝"></td></tr>
+            <tr><td data-label="人 ＼ 乐器"><b>丙</b></td><td data-label="钢琴">×</td><td data-label="小提琴">×</td><td data-label="二胡"></td><td data-label="古筝"></td></tr>
+            <tr><td data-label="人 ＼ 乐器"><b>丁</b></td><td data-label="钢琴"></td><td data-label="小提琴"></td><td data-label="二胡"></td><td data-label="古筝">×</td></tr>
           </tbody>
         </table>
         <ExerciseCard>
@@ -300,9 +300,9 @@ export default function Mod1Plain(): ReactElement {
             <tr><th style={{ width: '110px' }}>套路</th><th>核心公式与避坑</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>最多最少</b></td><td><b>最多＝两维人数相加</b>（完全不重合）；<b>最少＝取两维较大值</b>（尽量重合）。<b>先剔除包含关系</b>（如吉林人 ⊂ 北方人，不重复计数）</td></tr>
-            <tr><td><b>多多少少</b></td><td>A&gt;B 且 C&gt;D（各自互补）⇒ 必得 <b>「双多交集」AC &gt; 「双少交集」BD</b>（其余组合均推不出）</td></tr>
-            <tr><td><b>数量差值</b></td><td>挑出<b>互不重叠</b>的几组加和，与总数作差，立刻锁定剩余单一分组</td></tr>
+            <tr><td data-label="套路"><b>最多最少</b></td><td data-label="核心公式与避坑"><b>最多＝两维人数相加</b>（完全不重合）；<b>最少＝取两维较大值</b>（尽量重合）。<b>先剔除包含关系</b>（如吉林人 ⊂ 北方人，不重复计数）</td></tr>
+            <tr><td data-label="套路"><b>多多少少</b></td><td data-label="核心公式与避坑">A&gt;B 且 C&gt;D（各自互补）⇒ 必得 <b>「双多交集」AC &gt; 「双少交集」BD</b>（其余组合均推不出）</td></tr>
+            <tr><td data-label="套路"><b>数量差值</b></td><td data-label="核心公式与避坑">挑出<b>互不重叠</b>的几组加和，与总数作差，立刻锁定剩余单一分组</td></tr>
           </tbody>
         </table>
         <ExerciseCard>
@@ -342,9 +342,9 @@ export default function Mod1Plain(): ReactElement {
             <tr><th style={{ width: '140px' }}>小题问法</th><th>处理方式</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>可能为真</b></td><td><b>优先代入：</b>找到一个满足全部条件的选项即选（不必唯一）</td></tr>
-            <tr><td><b>不可能为真</b></td><td><b>优先代入：</b>代入后与已知条件冲突即选</td></tr>
-            <tr><td><b>一定为真 / 推出</b></td><td><b>优先正推：</b>有补充条件先从补充条件切入；代入只挑能串联已知条件的选项</td></tr>
+            <tr><td data-label="小题问法"><b>可能为真</b></td><td data-label="处理方式"><b>优先代入：</b>找到一个满足全部条件的选项即选（不必唯一）</td></tr>
+            <tr><td data-label="小题问法"><b>不可能为真</b></td><td data-label="处理方式"><b>优先代入：</b>代入后与已知条件冲突即选</td></tr>
+            <tr><td data-label="小题问法"><b>一定为真 / 推出</b></td><td data-label="处理方式"><b>优先正推：</b>有补充条件先从补充条件切入；代入只挑能串联已知条件的选项</td></tr>
           </tbody>
         </table>
 

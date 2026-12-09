@@ -91,15 +91,15 @@ export default function S12(): ReactElement {
             <Block>
               <BlockTitle>3. 酸、碱、盐（俗称必背）</BlockTitle>
               <DataTable>
-                <tr><th>物质</th><th>化学式</th><th>俗称 / 用途</th></tr>
-                <tr><td>氢氧化钠</td><td>NaOH</td><td><b>火碱、烧碱、苛性钠</b>；干燥中性/碱性气体</td></tr>
-                <tr><td>氢氧化钙</td><td>Ca(OH)₂</td><td><b>熟石灰、消石灰</b>；澄清石灰水检验 CO₂；改良酸性土壤、波尔多液</td></tr>
-                <tr><td>碳酸钠</td><td>Na₂CO₃</td><td><b>苏打、纯碱</b>（是盐不是碱）</td></tr>
-                <tr><td>碳酸氢钠</td><td>NaHCO₃</td><td><b>小苏打</b>；膨松剂、治胃酸过多</td></tr>
-                <tr><td>氯化钠</td><td>NaCl</td><td>食盐主要成分</td></tr>
-                <tr><td>亚硝酸钠</td><td>NaNO₂</td><td>腌制食品，过量有毒，可生成致癌的亚硝胺</td></tr>
-                <tr><td>碳酸镁</td><td>MgCO₃</td><td>耐火保温材料、干燥剂；运动员防滑粉</td></tr>
-              </DataTable>
+                <thead><tr><th>物质</th><th>化学式</th><th>俗称 / 用途</th></tr></thead><tbody>
+                <tr><td data-label="物质">氢氧化钠</td><td data-label="化学式">NaOH</td><td data-label="俗称 / 用途"><b>火碱、烧碱、苛性钠</b>；干燥中性/碱性气体</td></tr>
+                <tr><td data-label="物质">氢氧化钙</td><td data-label="化学式">Ca(OH)₂</td><td data-label="俗称 / 用途"><b>熟石灰、消石灰</b>；澄清石灰水检验 CO₂；改良酸性土壤、波尔多液</td></tr>
+                <tr><td data-label="物质">碳酸钠</td><td data-label="化学式">Na₂CO₃</td><td data-label="俗称 / 用途"><b>苏打、纯碱</b>（是盐不是碱）</td></tr>
+                <tr><td data-label="物质">碳酸氢钠</td><td data-label="化学式">NaHCO₃</td><td data-label="俗称 / 用途"><b>小苏打</b>；膨松剂、治胃酸过多</td></tr>
+                <tr><td data-label="物质">氯化钠</td><td data-label="化学式">NaCl</td><td data-label="俗称 / 用途">食盐主要成分</td></tr>
+                <tr><td data-label="物质">亚硝酸钠</td><td data-label="化学式">NaNO₂</td><td data-label="俗称 / 用途">腌制食品，过量有毒，可生成致癌的亚硝胺</td></tr>
+                <tr><td data-label="物质">碳酸镁</td><td data-label="化学式">MgCO₃</td><td data-label="俗称 / 用途">耐火保温材料、干燥剂；运动员防滑粉</td></tr>
+              </tbody></DataTable>
               <PointList>
                 <li>pH＜7 酸性（越小越酸）；pH＞7 碱性；pH＝7 中性。</li>
                 <li><b>酸的通性</b>：使石蕊变红、与碱/碱性氧化物反应、与活泼金属反应放出氢气。</li>

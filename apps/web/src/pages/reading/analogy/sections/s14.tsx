@@ -14,13 +14,13 @@ export default function S16(): ReactElement {
               <Callout variant="key"><b>判断标准：</b>题干中出现<b>职业</b>（医生、警察、厨师、农民…）。</Callout>
               <div className="table-wrap">
               <DataTable>
-                <tr><th>维度</th><th>示例</th></tr>
-                <tr><td><b>① 职业内容</b></td><td>医生：手术　厨师：炒菜</td></tr>
-                <tr><td><b>② 职业对象</b></td><td>医生：病人　厨师：菜肴</td></tr>
-                <tr><td><b>③ 职业场所</b></td><td>医生：医院　厨师：厨房</td></tr>
-                <tr><td><b>④ 职业工具</b></td><td>医生：手术刀　厨师：炒锅</td></tr>
-                <tr><td><b>⑤ 职业服装</b></td><td>医生：手术服　厨师：厨师服</td></tr>
-              </DataTable>
+                <thead><tr><th>维度</th><th>示例</th></tr></thead><tbody>
+                <tr><td data-label="维度"><b>① 职业内容</b></td><td data-label="示例">医生：手术　厨师：炒菜</td></tr>
+                <tr><td data-label="维度"><b>② 职业对象</b></td><td data-label="示例">医生：病人　厨师：菜肴</td></tr>
+                <tr><td data-label="维度"><b>③ 职业场所</b></td><td data-label="示例">医生：医院　厨师：厨房</td></tr>
+                <tr><td data-label="维度"><b>④ 职业工具</b></td><td data-label="示例">医生：手术刀　厨师：炒锅</td></tr>
+                <tr><td data-label="维度"><b>⑤ 职业服装</b></td><td data-label="示例">医生：手术服　厨师：厨师服</td></tr>
+              </tbody></DataTable>
               </div>
             </Block>
             <Example>

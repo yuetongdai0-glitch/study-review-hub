@@ -92,11 +92,10 @@ export default function S3Part3(): ReactElement {
         </ExampleBody>
       </Example>
       </Block>
-            <Block>
-        <BlockTitle>补充12. 生活化特征（弱特征）——先看"开闭 / 面 / 部分 / 笔画"</BlockTitle>
-        <p>夸夸刷（五）第 17—18 页、夸夸刷（七）第 36 页的"生活化思路"，是页面完全没提的思维拓展。题干画的是信封、杯子、气球、人脸这类<b>生活化图案</b>时：</p>
-        <p>① 生活化是<b>弱特征</b>——若同时出现"曲线特征"等其他特征，<b>先让位给强特征</b>；<br />② 生活化图案优先依次考虑：<b>开闭性 → 面数量 → 部分数 → 笔画数</b>。</p>
-        <Callout variant="key">口诀：<b>看到生活化图案，先看开闭，再数面、数部分、数笔画</b>。<br />生活化只是"外衣"，不能据此排除其他规律；同类图案（都是日常物体）时，规律多半落在开闭/面/部分/笔画上。</Callout>
+      <Block>
+        <BlockTitle>9. 拓展：生活化图形定位法（弱特征四问）</BlockTitle>
+        <p>题干出现信封、杯子、动物、字母、货币符号等<b>生活化图案</b>时，不要把它当成实物发散联想，直接当作"线和面"处理。生活化属于<b>弱特征</b>（若同时存在强曲线/对称特征，先让位给强特征），常规按固定顺序排查：</p>
+        <Callout variant="key">口诀：<b>生活化四问 = 开闭性 → 面数量 → 部分数 → 笔画数</b>（再看对称、曲直）。<br />常见真题规律：22 广东符号考封闭面 1/0 交替，24 联考日用品考开闭性，25 联考考数量类。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 464 146" role="img" aria-label="生活化特征四种思路示意">
       <g transform="translate(4,0)">
@@ -117,12 +116,47 @@ export default function S3Part3(): ReactElement {
       </svg>
           <figcaption>图：生活化图案的四条优先思路</figcaption>
         </figure>
+        <Example>
+          <ExampleHeader>📝 例题3 · 符号类生活化图形（22 广东，78%）</ExampleHeader>
+          <ExampleBody>
+            <ExampleQuestion>下列选项中最符合所给图形规律的是。（题干依次为：ʁ、ψ、ö、ħ、？）</ExampleQuestion>
+            <figure className="fig"><svg viewBox="0 0 426.0 122" role="img" aria-label="例题题干五个符号">
+              <text x={86} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ʁ</text>
+              <text x={158} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ψ</text>
+              <text x={230} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ö</text>
+              <text x={302} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ħ</text>
+              <rect x={344} y={30} width={60} height={46} fill="none" stroke="#6b7280" strokeWidth={1.2} />
+              <text x={374} y={62} fontSize={26} fill="#6b7280" textAnchor="middle">?</text>
+              <text x={86} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">1 个封闭区</text>
+              <text x={158} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">0 个</text>
+              <text x={230} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">1 个</text>
+              <text x={302} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">0 个</text>
+              <text x={374} y={98} fontSize={11.5} fill="#ef4444" textAnchor="middle">应 1 个</text>
+            </svg><figcaption>图：题干图形（符号，封闭区域数 1、0、1、0、？）</figcaption></figure>
+            <figure className="fig"><svg viewBox="0 0 464 120" role="img" aria-label="例题四个选项">
+      <g transform="translate(2,0)">
+              <rect x={20} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
+              <text x={65} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">#</text>
+              <rect x={130} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
+              <text x={175} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">€</text>
+              <rect x={240} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
+              <text x={285} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">ℏ</text>
+              <rect x={350} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
+              <text x={395} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">Ā</text>
+              <text x={65} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">A</text>
+              <text x={175} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">B</text>
+              <text x={285} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">C</text>
+              <text x={395} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">D</text>
+            </g>
+      </svg><figcaption>选项 A / B / C / D</figcaption></figure>
+            <ExampleAnswer><b>解析：</b>字母/符号属于典型的"生活化图形"，按固定顺序先看<b>开闭性 → 封闭区域数</b>。题干的封闭区域依次是 <b>1、0、1、0</b> 交替，问号处应为 <b>1 个封闭区域</b>。<br />A（#）、B（€）、C（ℏ）都没有封闭区域；<b>D（Ā）中间的 A 自带 1 个封闭区域</b>。<br /><span className="correct">答案：D</span></ExampleAnswer>
+          </ExampleBody>
+        </Example>
       </Block>
-            <Block>
-        <BlockTitle>补充3. 轴对称的"反向"新问法 · 添一条线后成为轴对称（22联考事业）</BlockTitle>
-        <p>轴对称考"识别 / 细化 / 多轴关系"大家都熟，但刷题里出现了一种<b>反向问法</b>：图形本身<b>不是</b>轴对称的，题目要求你"<b>在图上选两个点、连一条直线</b>"，连完之后才变成轴对称。设问一变成"有几个能成功"，就同时考了<b>轴对称 + 补全</b>。</p>
-        <p>解法只有一句话：<b>先找"缺口"，再想缺的那条对称轴</b>。哪一侧的形状"缺了一块"，补线后对称轴必落在"完整那一侧的形状"的中轴线位置上。</p>
-        <Callout variant="key">口诀：<b>补线成轴对称 = 找那个"不整齐"的地方 → 作它的镜像 → 看镜像线与原图能否连成一条直线</b>。<br />注意：这条"补线"本身就是<b>对称轴</b>，所以它一定要能同时平分两侧轮廓。</Callout>
+      <Block>
+        <BlockTitle>10. 拓展：轴对称反向问法（补线成轴对称）</BlockTitle>
+        <p>部分新题给出非对称图形，要求<b>任选两点连一条直线</b>使其变为轴对称，并问"有几个能成功"。</p>
+        <Callout variant="key">口诀：<b>先找"缺口"，再定中轴</b>——补上的直线要么本身就是对称轴（平分两侧轮廓），要么补齐缺口使整体关于完整一侧的中轴线对称。</Callout>
         <Example>
           <ExampleHeader>📝 例题1 · 添一条线后能成轴对称的有几个（22 联考事业 · 原题选项漏印数字，见补充1勘误一）</ExampleHeader>
           <ExampleBody>
@@ -163,54 +197,10 @@ export default function S3Part3(): ReactElement {
           </ExampleBody>
         </Example>
       </Block>
-            <Block>
-        <BlockTitle>补充5. 生活化图形定位法（"生活化思维"专章）</BlockTitle>
-        <p>超大杯专门用一节做"生活化思路-小结"。起因是近几年大量出现<b>生活化图形</b>：字母、符号、货币符号、日用品、动物……考生一看就懵。老师给的定位顺序是固定的：</p>
-        <Callout variant="key"><b>看到生活化图形（字母 / 符号 / 日用品 / 动物），按这个顺序想：</b><br />① 开闭性（全封闭 / 全开放 / 半封闭）→ ② 面数量（封闭区域数）→ ③ 部分数 → ④ 笔画数 → ⑤ 属性（对称、曲直）。<br />口诀：<b>生活化 = 开闭 + 面 + 部分 + 笔画</b>。</Callout>
-        <p>真题对应关系：<b>22 广东</b>（ʁ ψ ö ħ 类符号）→ 封闭区域数 1、0、1、0 交替；<b>23 深圳</b>（符号与图形混搭）→ 同样走"生活化四问"；<b>24 联考</b>（衣服 / 同心圆 / 圆柱 / 张嘴 / 小鸟）→ 开闭性；<b>25 联考</b>（房子、书、杯子、鱼、碗、圆柱）→ 数量类。</p>
-        <Example>
-          <ExampleHeader>📝 例题3 · 符号类生活化图形（22 广东，78%）</ExampleHeader>
-          <ExampleBody>
-            <ExampleQuestion>下列选项中最符合所给图形规律的是。（题干依次为：ʁ、ψ、ö、ħ、？）</ExampleQuestion>
-            <figure className="fig"><svg viewBox="0 0 426.0 122" role="img" aria-label="例题题干五个符号">
-              <text x={86} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ʁ</text>
-              <text x={158} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ψ</text>
-              <text x={230} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ö</text>
-              <text x={302} y={62} fontSize={30} fill="#1f2937" textAnchor="middle">ħ</text>
-              <rect x={344} y={30} width={60} height={46} fill="none" stroke="#6b7280" strokeWidth={1.2} />
-              <text x={374} y={62} fontSize={26} fill="#6b7280" textAnchor="middle">?</text>
-              <text x={86} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">1 个封闭区</text>
-              <text x={158} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">0 个</text>
-              <text x={230} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">1 个</text>
-              <text x={302} y={98} fontSize={11.5} fill="#6b7280" textAnchor="middle">0 个</text>
-              <text x={374} y={98} fontSize={11.5} fill="#ef4444" textAnchor="middle">应 1 个</text>
-            </svg><figcaption>图：题干图形（符号，封闭区域数 1、0、1、0、？）</figcaption></figure>
-            <figure className="fig"><svg viewBox="0 0 464 120" role="img" aria-label="例题四个选项">
-      <g transform="translate(2,0)">
-              <rect x={20} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
-              <text x={65} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">#</text>
-              <rect x={130} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
-              <text x={175} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">€</text>
-              <rect x={240} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
-              <text x={285} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">ℏ</text>
-              <rect x={350} y={22} width={90} height={50} fill="none" stroke="#6b7280" strokeWidth={1.2} />
-              <text x={395} y={58} fontSize={28} fill="#1f2937" textAnchor="middle">Ā</text>
-              <text x={65} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">A</text>
-              <text x={175} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">B</text>
-              <text x={285} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">C</text>
-              <text x={395} y={95} fontSize={12.5} fill="#6b7280" textAnchor="middle">D</text>
-            </g>
-      </svg><figcaption>选项 A / B / C / D</figcaption></figure>
-            <ExampleAnswer><b>解析：</b>字母/符号属于典型的"生活化图形"，按固定顺序先看<b>开闭性 → 封闭区域数</b>。题干的封闭区域依次是 <b>1、0、1、0</b> 交替，问号处应为 <b>1 个封闭区域</b>。<br />A（#）、B（€）、C（ℏ）都没有封闭区域；<b>D（Ā）中间的 A 自带 1 个封闭区域</b>。<br /><span className="correct">答案：D</span></ExampleAnswer>
-          </ExampleBody>
-        </Example>
-        <p>提醒：生活化图形<b>不要一上来就想"这是个什么物体"</b>，越是把它当"实物"越容易发散；直接把它当成"一堆线和面"，按上面四问顺序数就行。</p>
-      </Block>
-            <Block>
-        <BlockTitle>补充10. "都有曲线"三分法（圆 vs 非圆，两套完全不同的数法）</BlockTitle>
-        <p>"曲直交点"这个细化考点大家都知道，但看到"曲线"就埋头数曲直交点，常常会撞墙。老师给了一个前置判断——<b>先分"圆"还是"非圆"</b>，两条路数法完全不同：</p>
-        <Callout variant="key"><b>图形里都有曲线时，先分两支：</b><br />① <b>圆（弧）类</b>：找<b>切点</b> → 抓到"<b>框点</b>"（圆与多边形的接触点）→ 顺着看<b>框内的面 / 框内的线</b>。<br />② <b>非圆类</b>（曲线不是完整圆，如心形、水滴、弧）：数<b>曲直交点</b> → 再与直线做<b>运算</b>（曲线数 vs 直线数，看差值 / 和值 / 排序）。<br />③ <b>【特殊】圆与圆相交</b>：此时没有曲直交点，改看 <b>一笔画 + 交点个数</b>。</Callout>
-        <p>真题锚点：<b>25 沈阳事业</b>——每个图形里曲线数为 2 条 / 4 条交替；<b>25 联考</b>——每个图形都是"曲线 2 条、直线 7 条"。这两道题的共同点都是：先用三分法确定"数曲线"，而不是去数曲直交点。</p>
+      <Block>
+        <BlockTitle>11. 拓展："都有曲线"三分法（圆 vs 非圆）</BlockTitle>
+        <p>看到每幅图都有曲线时，不要盲目直接数曲直交点，先按<b>圆 / 非圆</b>分流：</p>
+        <Callout variant="key">① <b>圆（弧）类</b>：先看<b>切点</b> → 再看<b>框点</b>（圆与多边形接触点）→ 顺看<b>框内面 / 框内线</b>；<br />② <b>非圆类</b>（心形、水滴、弧线）：数<b>曲直交点</b>，或与直线数做<b>运算</b>（差/和/交替）；<br />③ <b>圆与圆相交</b>：无曲直交点，改看<b>一笔画 + 交点个数</b>。</Callout>
         <figure className="fig"><svg viewBox="0 0 464 197.1" role="img" aria-label="都有曲线三分法决策树">
       <g transform="translate(2,7.1)">
           <text x={230} y={28} fontSize={13} fill="#1f2937" textAnchor="middle">看到"曲线"，先分圆 / 非圆</text>
@@ -231,13 +221,9 @@ export default function S3Part3(): ReactElement {
         </g>
       </svg><figcaption>图：「都有曲线」三分法决策树</figcaption></figure>
       </Block>
-            <Block>
-        <BlockTitle>补充11. 图形间关系的升级版 · "复杂图案 + 共同图案"（近五年高频）</BlockTitle>
-        <p>图形间关系不只是"相离 / 包含 / 相交"三选一。超大杯把它拆成了两层：</p>
-        <p><b>第一层 · 简单</b>（2~4 个图案）：<b>相离 / 包含</b>；再看<b>相交</b>——点时看切点/交点、曲直性；线时看数量、长/短、整体/局部、曲线/直线、线的位置；面时看形状、属性、面积。</p>
-        <p><b>第二层 · 复杂</b>：命题者作图有个特点——<b>走极端</b>，要么特别简单，要么特别复杂。考查方式是：<b>"复杂图案 + 共同图案" → 看两者之间的位置关系</b>。这里的"关系"被进一步量化成四种：</p>
-        <Callout variant="key"><b>共同图案相对复杂图案的四种位置（按"露出多少"排）</b><br />① <b>局部出头</b>——共同图案大部分在里，只露出一小角；<br />② <b>全部里面</b>——完全被包住，不出头；<br />③ <b>= 1/2 相交面</b>——恰好一半在外；<br />④ <b>&gt; 1/2 相交面</b>——一半以上在外。<br />口诀：<b>出头 → 全里 → 恰好一半 → 超过一半</b>，按露出比例递进。</Callout>
-        <p>真题锚点：21 联考事业、22 联考事业、23 联考事业、24 联考事业、25 国考题干都是"复杂 + 共同"，其中 23 联考事业是"复杂 + 简单"。</p>
+      <Block>
+        <BlockTitle>12. 拓展：复杂图案 + 共同图案（露出比例与相切/相交）</BlockTitle>
+        <p>当题干由"一个复杂主图 + 一个共同小图案（如圆、三角）"组成时，除上节列出的<b>露出比例四分类（局部出头 / 全部里面 / =1/2 相交面 / &gt;1/2 相交面）</b>外，还高频考查共同图案与复杂线条的<b>相切 vs 相交</b>关系。</p>
         <Example>
           <ExampleHeader>📝 例题7 · 六个图形分为两类（22 联考事业，28%）</ExampleHeader>
           <ExampleBody>

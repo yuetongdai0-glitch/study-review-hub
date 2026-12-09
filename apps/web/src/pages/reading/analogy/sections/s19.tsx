@@ -12,12 +12,12 @@ export default function S21(): ReactElement {
       <Block>
               <BlockTitle>1. 四种结构（判断依据：词性搭配）</BlockTitle>
               <DataTable>
-                <tr><th>结构</th><th>构成</th><th>示例</th></tr>
-                <tr><td><b>主谓</b></td><td>主语 + 谓语（常见：名 + 动；不常见：名 + 形）</td><td>粮食：爱惜　秩序：维持　大雁：飞翔　阳光：明媚</td></tr>
-                <tr><td><b>动宾</b></td><td>动词 + 宾语（常见：动 + 名）</td><td>耕种：土地　阅读：小说</td></tr>
-                <tr><td><b>偏正</b></td><td>修饰词 + 中心语，能用「的 / 地」造句</td><td>清新：空气　平静：讲述　肥沃：土地</td></tr>
-                <tr><td><b>并列</b></td><td>结构一致（词语、成语、俗语、诗句内部或之间）</td><td>守株：待兔　锦衣：玉食　鸟兽虫鱼：江河湖海</td></tr>
-              </DataTable>
+                <thead><tr><th>结构</th><th>构成</th><th>示例</th></tr></thead><tbody>
+                <tr><td data-label="结构"><b>主谓</b></td><td data-label="构成">主语 + 谓语（常见：名 + 动；不常见：名 + 形）</td><td data-label="示例">粮食：爱惜　秩序：维持　大雁：飞翔　阳光：明媚</td></tr>
+                <tr><td data-label="结构"><b>动宾</b></td><td data-label="构成">动词 + 宾语（常见：动 + 名）</td><td data-label="示例">耕种：土地　阅读：小说</td></tr>
+                <tr><td data-label="结构"><b>偏正</b></td><td data-label="构成">修饰词 + 中心语，能用「的 / 地」造句</td><td data-label="示例">清新：空气　平静：讲述　肥沃：土地</td></tr>
+                <tr><td data-label="结构"><b>并列</b></td><td data-label="构成">结构一致（词语、成语、俗语、诗句内部或之间）</td><td data-label="示例">守株：待兔　锦衣：玉食　鸟兽虫鱼：江河湖海</td></tr>
+              </tbody></DataTable>
               <Callout variant="tip">主谓、动宾、偏正都可以<b>造个句子</b>来验证结构：能加「的 / 地」的是偏正，能加「是」的是主谓。</Callout>
             </Block>
             <Example>

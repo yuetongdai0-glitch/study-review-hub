@@ -94,11 +94,11 @@ export default function S5Triangle(): ReactElement {
               <tr><th>θ</th><th>sin θ</th><th>cos θ</th><th>tan θ</th></tr>
             </thead>
             <tbody>
-              <tr><td>30°</td><td>0.5</td><td>0.87</td><td>0.58</td></tr>
-              <tr><td>45°</td><td>0.71</td><td>0.71</td><td><b>1</b></td></tr>
-              <tr><td>60°</td><td>0.87</td><td>0.5</td><td>1.73</td></tr>
-              <tr><td>37°</td><td><b>0.6</b></td><td><b>0.8</b></td><td><b>0.75</b></td></tr>
-              <tr><td>53°</td><td><b>0.8</b></td><td><b>0.6</b></td><td>1.33</td></tr>
+              <tr><td data-label="θ">30°</td><td data-label="sin θ">0.5</td><td data-label="cos θ">0.87</td><td data-label="tan θ">0.58</td></tr>
+              <tr><td data-label="θ">45°</td><td data-label="sin θ">0.71</td><td data-label="cos θ">0.71</td><td data-label="tan θ"><b>1</b></td></tr>
+              <tr><td data-label="θ">60°</td><td data-label="sin θ">0.87</td><td data-label="cos θ">0.5</td><td data-label="tan θ">1.73</td></tr>
+              <tr><td data-label="θ">37°</td><td data-label="sin θ"><b>0.6</b></td><td data-label="cos θ"><b>0.8</b></td><td data-label="tan θ"><b>0.75</b></td></tr>
+              <tr><td data-label="θ">53°</td><td data-label="sin θ"><b>0.8</b></td><td data-label="cos θ"><b>0.6</b></td><td data-label="tan θ">1.33</td></tr>
             </tbody>
           </DataTable>
         </div>

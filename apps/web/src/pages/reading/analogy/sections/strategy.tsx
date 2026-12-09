@@ -22,11 +22,11 @@ export default function S27(): ReactElement {
             <Block>
               <BlockTitle>2. 纵向对比怎么比（横向无解时）</BlockTitle>
               <DataTable>
-                <tr><th>对比维度</th><th>说明</th></tr>
-                <tr><td><b>同一范畴</b></td><td>抽象 / 具体；同一领域；内 / 外；积极 / 消极</td></tr>
-                <tr><td><b>人工 / 自然</b></td><td>花：牡丹：玫瑰（都是自然物）</td></tr>
-                <tr><td><b>词性、结构</b></td><td>道路：桥梁：市政设施（都是名词 + 名词 + 名词性总称）</td></tr>
-              </DataTable>
+                <thead><tr><th>对比维度</th><th>说明</th></tr></thead><tbody>
+                <tr><td data-label="对比维度"><b>同一范畴</b></td><td data-label="说明">抽象 / 具体；同一领域；内 / 外；积极 / 消极</td></tr>
+                <tr><td data-label="对比维度"><b>人工 / 自然</b></td><td data-label="说明">花：牡丹：玫瑰（都是自然物）</td></tr>
+                <tr><td data-label="对比维度"><b>词性、结构</b></td><td data-label="说明">道路：桥梁：市政设施（都是名词 + 名词 + 名词性总称）</td></tr>
+              </tbody></DataTable>
               <Callout variant="formula">
                 <span className="formula">示例</span>　峰：山峰：碳达峰 → 要先在 B「潮：海潮：移民潮」与 D「羊：山羊：领头羊」之间纵向对比，<br />
                 看「单字在本词中的含义是否发生同方向的引申」，再选同一范畴的那一个。

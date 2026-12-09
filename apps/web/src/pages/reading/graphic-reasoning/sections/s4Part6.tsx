@@ -8,12 +8,10 @@ import { Block, BlockTitle, Callout } from '@/components/content'
  */
 export default function S4Part6(): ReactElement {
   return (
-    <>
-            <Block>
-        <BlockTitle>补充7. 两套图形题（对比式）——分别数"曲线/直线"个数</BlockTitle>
-        <p>夸夸刷（六）第 104 页、夸夸刷（五）第 9 页都出现同一种问法："<b>每道题包含两套图形……使第二套图形也表现出自己的特征</b>"。它不是普通的九宫格，而是<b>对比式</b>：第一套找规律，第二套沿用同一规律（但数值不同）。</p>
-        <p>常考的规律就是<b>分别数曲线条数与直线条数</b>（六 · 23 北京：第一套 曲 2,3,2 / 直 4,4,2；第二套 曲 5,3 / 直 6,3）。也可能是数黑/白块个数。</p>
-        <Callout variant="key">口诀：<b>两套图形，各算各的数，规律一样数不同</b>。<br />先在第一套里找"曲线数、直线数"的变化关系，再把同一关系套到第二套的"?"上。</Callout>
+    <>      <Block>
+        <BlockTitle>11. 拓展：两套对比式图形（曲直分算）</BlockTitle>
+        <p>遇到"每道题包含两套图形"的对比式题型，第一套找规律，第二套沿用同一规律（数值可不同）。高频考法是<b>分别数曲线数与直线数</b>，再比较两组内部的数量关系。</p>
+        <Callout variant="key">口诀：<b>两套图形，各算各的数，规律一样数不同</b>。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 464 170.1" role="img" aria-label="两套图形对比示意">
       <g transform="translate(0,13.1)">
@@ -46,39 +44,10 @@ export default function S4Part6(): ReactElement {
           <figcaption>图：两套图形对比式——第一套（左三格）找曲线/直线规律，第二套（右）沿用</figcaption>
         </figure>
       </Block>
-            <Block>
-        <BlockTitle>补充10. 蜂窝类（吃馅饼）：无小球看线条，有小球看穿过个数</BlockTitle>
-        <p>夸夸刷（七）第 95—97 页、夸夸刷（四）第 76 页的"蜂窝类"是页面上只提了名字、没有展开的模型。它的底层逻辑与 25 宫格一样（内外、常规），但分成两支：</p>
-        <p>① <b>无小球</b>：数"首尾线"的方向、平行 / 垂直关系、两条线之间的线条数；或数直角、平行线数量。<br />② <b>有小球</b>：内部相同 → 内外分开看；<b>按小球分成 2 堆 / 3 堆</b>，看每堆个数，或数"<b>线条穿过了几个小球</b>"。</p>
-        <Callout variant="key">口诀：<b>无小球数线（首尾线、平行、直角），有小球数堆（每堆个数、穿过个数）</b>。<br />识别信号：图案是蜂窝状大区域；"如何识别平移"就是看"大图案（多）/个数（少）"。</Callout>
-        <figure className="fig">
-          <svg viewBox="0 0 458.5 196" role="img" aria-label="蜂窝类示意">
-      <g transform="translate(0,2)"><g transform="translate(0,16)">
-            <g stroke="#6b7280" strokeWidth={1.2} fill="#fff">
-              <polygon points="150,80 172,99 172,137 150,156 128,137 128,99" />
-              <polygon points="194,99 216,80 238,99 238,137 216,156 194,137" />
-              <polygon points="194,99 216,80 238,99 238,61 216,42 194,61" />
-              <polygon points="106,99 128,80 150,99 150,61 128,42 106,61" />
-              <polygon points="150,42 172,61 172,23 150,4 128,23 128,61" />
-            </g>
-            <g fill="#1f2937">
-              <polygon points="194,99 216,80 238,99 238,61 216,42 194,61" />
-              <polygon points="150,42 172,61 172,23 150,4 128,23 128,61" />
-            </g>
-            <line x1={106} y1={60} x2={238} y2={140} stroke="#ef4444" strokeWidth={1.8} />
-            <text x={300} y={60} fontSize={12.5} fill="#7c3aed">有小球：数穿过的球</text>
-            <text x={300} y={82} fontSize={12.5} fill="#7c3aed">（分 2 堆 / 3 堆看个数）</text>
-            <text x={300} y={120} fontSize={12.5} fill="#2563eb">无小球：数首尾线</text>
-            <text x={300} y={142} fontSize={12.5} fill="#2563eb">（平行 / 垂直 / 直角）</text>
-          </g></g>
-      </svg>
-          <figcaption>图：蜂窝类示意（黑格为小球，红线为穿过线条）</figcaption>
-        </figure>
-      </Block>
-            <Block>
-        <BlockTitle>补充11. 空间题的"小心思"——立体考查平面：面为主、点其次</BlockTitle>
-        <p>夸夸刷（七）第 125 页点出一个新趋势：题目画的是立体图形（小方块堆、立体拼合），但真正考的却是<b>平面的数量规律</b>——2023 上海、2020 四川考"全部-面数量"，2021 联考考"点数量"。</p>
-        <Callout variant="key">考查方向：<b>面为主，点其次</b>。<br />看到一堆小方块/立体堆积图，若三视图、拼合都不通，就整体数<b>面</b>（有时数点），别被"立体"吓住。</Callout>
+      <Block>
+        <BlockTitle>12. 拓展：立体外表考平面数量（面为主、点其次）</BlockTitle>
+        <p>题干画成小方块堆积或立体拼合图形，但三视图、拼合都走不通时，往往考的是<b>平面数量规律</b>（如 23 上海、20 四川考总面数，21 联考考点数量）。</p>
+        <Callout variant="key">口诀：<b>立体不通转平面，数面为主、数点其次</b>。</Callout>
         <figure className="fig">
           <svg viewBox="0 0 444.5 157" role="img" aria-label="立体图形考查数量示意">
             <g stroke="#1f2937" strokeWidth={1.4} fill="#e5e7eb">
@@ -101,11 +70,10 @@ export default function S4Part6(): ReactElement {
           <figcaption>图：立体图形但考平面数量（面为主、点其次）</figcaption>
         </figure>
       </Block>
-            <Block>
-        <BlockTitle>补充13. 最大面 / 最小面的三大新趋势</BlockTitle>
-        <p>"最大面 / 最小面"在老题库里只考"形状是三角形还是四边形"，现在已经细到三个新方向。超大杯把它叫"<b>最大面 - 新趋势</b>"，并且标注为<b>高频</b>：</p>
-        <Callout variant="key"><b>最大 / 最小面的三大新趋势</b><br />① <b>在"关联下一个图形"</b>：最小面的<b>形状</b>恰好是<b>下一幅图的外框</b>（24 联考事业）。<br />② <b>在"属性"上做文章</b>：最大面的<b>曲直性</b>（25 深圳事业）、最大面的<b>对称性 / 对称轴方向</b>（25 国考）。<br />③ <b>在与外框的关系上做文章</b>：最大/最小面与外框是"<b>自己</b>"（同形状）还是"<b>邻居</b>"（相邻同形状）。<br />另有一条面积类：<b>最大面占原图的一半</b>。</Callout>
-        <p>更完整的"大小面 + 形状 / 属性 / 面积"六问清单：① 形状（三角形、四边形）；② 形状与外框关系（自己）；③ 形状与外框关系（邻居）；④ 属性—最大/小面的对称性；⑤ 属性—最大/小面的曲直性；⑥ 面积—占原图的一半。</p>
+      <Block>
+        <BlockTitle>13. 拓展：最大面 / 最小面的三大新趋势</BlockTitle>
+        <p>最大面 / 最小面已从单纯看"三角形/四边形"细化为三个高频方向：</p>
+        <Callout variant="key">① <b>关联下一幅图</b>：最小面的形状恰好是下一幅图的外框（24 联考事业）；<br />② <b>属性细化</b>：最大面的曲直性（25 深圳事业）、对称性或对称轴方向（25 国考）；<br />③ <b>与外框关系</b>：最大/最小面与自身外框或相邻外框同形状，或最大面占原图面积 1/2。</Callout>
         <figure className="fig"><svg viewBox="0 0 464 156" role="img" aria-label="最大面三大新趋势示意">
       <g transform="translate(2,0)">
           <rect x={20} y={34} width={130} height={86} rx={6} fill="none" stroke="#2563eb" strokeWidth={1.4} />
