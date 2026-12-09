@@ -14,6 +14,7 @@ import Cd12 from './sections/cd12'
 import Cd13 from './sections/cd13'
 import Cd14 from './sections/cd14'
 import Cd15 from './sections/cd15'
+import Cd16 from './sections/cd16'
 import ReadingPage from '@/components/features/ReadingPage'
 import { findModuleByPath } from '@/router/routeRegistry'
 import type { SectionContent } from '@/types/content'
@@ -27,7 +28,7 @@ const meta = findModuleByPath('/comprehensive-d')
  *
  * @remarks 一至七节严格按《2026 明哥综应理论背诵册》七部分顺序；
  * 八至十一节是配套的教育常识（教育学 / 教育心理学 / 教育法规 / 策略选择）；
- * 十二至十五节按用户指定顺序归纳综应 D 类四大主观题型（辨析 → 案例分析 → 教育方案设计 → 应用文）。
+ * 十二至十六节按用户指定顺序归纳综应 D 类四大主观题型（辨析 → 案例分析上/下 → 教育方案设计 → 应用文）。
  */
 const sections: SectionContent[] = [
   {
@@ -116,24 +117,31 @@ const sections: SectionContent[] = [
   },
   {
     id: 'cd13',
-    title: '十三、主观题 · 案例分析题',
+    title: '十三、案例分析（上）评价 & 概括',
     icon: '🔍',
-    tag: '评价 · 措施 · 概括',
+    tag: '评价 · 原因 · 问题 · 做法 · 启发',
     content: <Cd13 />,
   },
   {
     id: 'cd14',
-    title: '十四、主观题 · 教育方案设计',
-    icon: '📋',
-    tag: '班会 · 实践 · 家长会',
+    title: '十四、案例分析（下）措施七大场景',
+    icon: '🛠️',
+    tag: '个别 · 班级 · 家庭 · 教学 · 人际 · 学业 · 成长',
     content: <Cd14 />,
   },
   {
     id: 'cd15',
-    title: '十五、主观题 · 应用文写作',
-    icon: '✉️',
-    tag: '发言稿 · 回信 · 公开信 · 评语',
+    title: '十五、主观题 · 教育方案设计',
+    icon: '📋',
+    tag: '班会 · 实践 · 家长会 · 跨学科 · 家访 · 辩论',
     content: <Cd15 />,
+  },
+  {
+    id: 'cd16',
+    title: '十六、主观题 · 应用文写作',
+    icon: '✉️',
+    tag: '发言稿 · 回信 · 开场白 · 寄语 · 公开信 · 倡议 · 评语',
+    content: <Cd16 />,
   },
 ]
 
