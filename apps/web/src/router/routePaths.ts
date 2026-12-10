@@ -29,6 +29,7 @@ export const R_TOOL = {
   examGrid: '/tools/exam-grid',
   choiceQuiz: '/tools/choice-quiz',
   scratchpad: '/tools/scratchpad',
+  cdChallenge: '/tools/cd-challenge',
 } as const
 
 /** 未匹配路径。 */

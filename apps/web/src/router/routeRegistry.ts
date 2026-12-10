@@ -92,10 +92,10 @@ export const moduleMetas: ModuleMeta[] = [
     name: 'comprehensive-d',
     path: R.comprehensiveD,
     title: '综应 D 类',
-    description: '明哥综应理论背诵册（七部分）+ 教育常识（教育学·教心·法规·策略选择），辨析与案例话术齐全',
+    description: '综应理论背诵册（七部分）+ 教育常识（教育学·教心·法规·策略选择），辨析与案例话术齐全',
     group: 'essay',
     accent: 'violet',
-    source: '明哥背诵册',
+    source: '综应 D',
     order: 9,
   },
   {
@@ -174,6 +174,18 @@ export const toolMetas: ModuleMeta[] = [
     order: 14,
     tool: true,
   },
+  {
+    name: 'cd-challenge',
+    path: R_TOOL.cdChallenge,
+    title: '综应D 闯关',
+    description:
+      '辨析 50 题 · 案例分析 100 题 · 教育方案 50 题：长材料双栏涂画批注 + 方格纸按题缓存 + 默认隐藏讲解思路与参考答案',
+    group: 'tools',
+    accent: 'violet',
+    source: '闯关',
+    order: 15,
+    tool: true,
+  },
 ]
 
 /** 全部模块（阅读 + 工具），供首页与侧栏统一取用。 */
@@ -240,6 +252,10 @@ export const appRoutes: AppRoute[] = [
   {
     ...toolMetas[2],
     component: lazy(() => import('@/pages/tools/scratchpad')),
+  },
+  {
+    ...toolMetas[3],
+    component: lazy(() => import('@/pages/tools/cd-challenge')),
   },
 ]
 
