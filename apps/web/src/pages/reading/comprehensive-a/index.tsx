@@ -16,7 +16,7 @@ import './module.css'
 /** 该模块的元信息，缺失说明路由表与目录不同步。 */
 const meta = findModuleByPath('/comprehensive-a')
 
-/** 章节内容表：按「导学 → 底层方法 → 五大题型 → 素材库 → 考场实战」排布，侧栏锚点由 ReadingPage 自动生成。 */
+/** 章节内容表：按“导学 → 底层方法 → 五大题型 → 素材库 → 考场实战”排布，侧栏锚点由 ReadingPage 自动生成。 */
 const sections: SectionContent[] = [
   {
     id: 's0',

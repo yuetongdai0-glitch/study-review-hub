@@ -22,32 +22,32 @@ export default function CentralPatterns(): ReactElement {
           <tr>
             <td><span className="badge badge-red">祈使 / 建议</span></td>
             <td data-label="高频标志词">应该（应）、需要（要）、必须、可以、不妨</td>
-            <td data-label="典型句式示例">「不妨用故事化语言讲述文物……」「应加强监管」</td>
+            <td data-label="典型句式示例">“不妨用故事化语言讲述文物……”“应加强监管”</td>
           </tr>
           <tr>
             <td><span className="badge badge-red">禁止型</span></td>
             <td data-label="高频标志词">不能、禁止、不宜、切忌、要避免、如果…就不…</td>
-            <td data-label="典型句式示例">「不宜盲目引入，更不能变成营销场地」</td>
+            <td data-label="典型句式示例">“不宜盲目引入，更不能变成营销场地”</td>
           </tr>
           <tr>
             <td><span className="badge badge-red">逻辑关联词</span></td>
-            <td data-label="高频标志词">只有…才…（「只有」后为重点）、必须…否则…（「必须」后为重点）</td>
-            <td data-label="典型句式示例">「只有精简考核指标，基层才能减负」</td>
+            <td data-label="高频标志词">只有…才…（“只有”后为重点）、必须…否则…（“必须”后为重点）</td>
+            <td data-label="典型句式示例">“只有精简考核指标，基层才能减负”</td>
           </tr>
           <tr>
             <td><span className="badge badge-red">必要条件</span></td>
             <td data-label="高频标志词">基础、关键、前提、离不开、必不可少、不可或缺</td>
-            <td data-label="典型句式示例">「关键在于让农民获益，离不开政策扶持」</td>
+            <td data-label="典型句式示例">“关键在于让农民获益，离不开政策扶持”</td>
           </tr>
           <tr>
             <td><span className="badge badge-red">语义表对策</span></td>
             <td data-label="高频标志词">时代命题、必然趋势、必经之路、负有…义务、有助于</td>
-            <td data-label="典型句式示例">「构建安全体系已成为高质量发展的必然趋势」</td>
+            <td data-label="典型句式示例">“构建安全体系已成为高质量发展的必然趋势”</td>
           </tr>
         </tbody>
       </table>
       <div className="tip">
-        <strong>注意：</strong>出现对策标志词只是「可能为对策」，仍须结合文段结构确认它是不是全文最终落脚点（避免被中间的局部对策误导）。
+        <strong>注意：</strong>出现对策标志词只是“可能为对策”，仍须结合文段结构确认它是不是全文最终落脚点（避免被中间的局部对策误导）。
       </div>
 
       <Example>
@@ -68,11 +68,11 @@ export default function CentralPatterns(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">「不妨」为建议型对策标志词，其后「故事化语言 + 互动装置」共同指向改善展陈、拉近距离。</div>
+              <div className="st-v">“不妨”为建议型对策标志词，其后“故事化语言 + 互动装置”共同指向改善展陈、拉近距离。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 偏离为「研究故事」；C 属首句问题现状；D「现代化标志」无中生有且只抓一个手段。</div>
+              <div className="st-v">B 偏离为“研究故事”；C 属首句问题现状；D“现代化标志”无中生有且只抓一个手段。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -100,11 +100,11 @@ export default function CentralPatterns(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">前文「固然……但……」引出扰乱教学秩序的问题，末句「不宜……更不能……」为禁止型对策重心。</div>
+              <div className="st-v">前文“固然……但……”引出扰乱教学秩序的问题，末句“不宜……更不能……”为禁止型对策重心。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 出自转折前让步部分；C 扩大到「城市治理普遍难题」；D「免费开放」与文意相反。</div>
+              <div className="st-v">B 出自转折前让步部分；C 扩大到“城市治理普遍难题”；D“免费开放”与文意相反。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -132,15 +132,15 @@ export default function CentralPatterns(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">「只有……才……」句式中，「只有」之后是必要条件，即核心对策所在：「精简考核指标、厘清权责边界」。</div>
+              <div className="st-v">“只有……才……”句式中，“只有”之后是必要条件，即核心对策所在：“精简考核指标、厘清权责边界”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 只对应中间反面论证一隅；C 与「负担不减反增」相反；D「业务能力」无中生有。</div>
+              <div className="st-v">B 只对应中间反面论证一隅；C 与“负担不减反增”相反；D“业务能力”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 精准提取「只有」后的关键做法。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 精准提取“只有”后的关键做法。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -164,11 +164,11 @@ export default function CentralPatterns(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">「关键在于……」「离不开……」均为必要条件型对策词，重点落在「让当地农民从中获益」及「产业支撑和政策扶持」。</div>
+              <div className="st-v">“关键在于……”“离不开……”均为必要条件型对策词，重点落在“让当地农民从中获益”及“产业支撑和政策扶持”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 属首句铺垫；B 属转折问题；D「普查登记」无中生有。</div>
+              <div className="st-v">A 属首句铺垫；B 属转折问题；D“普查登记”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -196,11 +196,11 @@ export default function CentralPatterns(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">虽无「应该/必须」等字眼，但尾句「成为……必然趋势」通过语义明确给出了解决前文安全短板的对策。</div>
+              <div className="st-v">虽无“应该/必须”等字眼，但尾句“成为……必然趋势”通过语义明确给出了解决前文安全短板的对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 偏离重心；C「最大威胁」绝对化；D「控制建设规模」无中生有。</div>
+              <div className="st-v">B 偏离重心；C“最大威胁”绝对化；D“控制建设规模”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>

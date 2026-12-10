@@ -139,7 +139,7 @@ export default function S5Special(): ReactElement {
         <Callout variant="key">
           <b>两类拼摆模型：</b><br />
           · <b>覆盖型：</b>半径 R 的圆能完全盖住的最大正方形边长 = <b>R√2</b>（半对角线为 R）。<br />
-          · <b>裁剪型（留间隔）：</b>单排 n 片占 n × 边长 + (n − 1) × 间隔 ≤ 板长；<b>务必验证「横竖混排」</b>。
+          · <b>裁剪型（留间隔）：</b>单排 n 片占 n × 边长 + (n − 1) × 间隔 ≤ 板长；<b>务必验证“横竖混排”</b>。
         </Callout>
       </Block>
       <Example>

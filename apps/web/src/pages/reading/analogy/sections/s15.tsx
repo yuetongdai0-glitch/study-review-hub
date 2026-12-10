@@ -24,7 +24,7 @@ export default function S17(): ReactElement {
                 <ExampleAnswer>
                   <b>解析：</b>药片装进药盒、药盒再放进药箱 → <b>由小到大的收纳容器层层嵌套</b>，且都是随身 / 家用收纳器具。<br />
                   B 文具放进文具盒、文具盒再放进书包 → 结构完全一致；<br />
-                  A 保鲜盒与冰箱都是冷藏类器具，但「冰箱」是家电而非收纳器具；<br />
+                  A 保鲜盒与冰箱都是冷藏类器具，但“冰箱”是家电而非收纳器具；<br />
                   C 挂衣架不是容器（衣服只是挂着）；D 三者不是层层收纳关系。<br />
                   <span className="correct">答案：B</span>
                 </ExampleAnswer>
@@ -75,7 +75,7 @@ export default function S17(): ReactElement {
                 <ExampleAnswer>
                   <b>解析：</b>质证只能在法庭上进行 → 位置<b>唯一</b>。<br />
                   C 监考只能在考场进行 → 位置唯一，一致；<br />
-                  A 缴费现在还能在网上办理（位置不唯一）；B 语序颠倒（应是「拘役：监狱」）；<br />
+                  A 缴费现在还能在网上办理（位置不唯一）；B 语序颠倒（应是“拘役：监狱”）；<br />
                   D 采访可以在任何现场进行（不唯一）。<br />
                   <span className="correct">答案：C</span>
                 </ExampleAnswer>

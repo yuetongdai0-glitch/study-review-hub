@@ -228,7 +228,7 @@ export default function S3Part3(): ReactElement {
           <text x={230} y={148} fontSize={11} fill="#ef4444" textAnchor="middle">【特殊】圆与圆相交</text>
           <text x={230} y={166} fontSize={11} fill="#ef4444" textAnchor="middle">→ 一笔画 + 交点个数</text>
         </g>
-      </svg><figcaption>图：「都有曲线」三分法决策树</figcaption></figure>
+      </svg><figcaption>图：“都有曲线”三分法决策树</figcaption></figure>
       </Block>
       <Block>
         <BlockTitle>12. 拓展：复杂图案 + 共同图案（露出比例与相切/相交）</BlockTitle>

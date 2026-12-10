@@ -28,8 +28,8 @@ export default function S27(): ReactElement {
                 <tr><td data-label="对比维度"><b>词性、结构</b></td><td data-label="说明">道路：桥梁：市政设施（都是名词 + 名词 + 名词性总称）</td></tr>
               </tbody></DataTable>
               <Callout variant="formula">
-                <span className="formula">示例</span>　峰：山峰：碳达峰 → 要先在 B「潮：海潮：移民潮」与 D「羊：山羊：领头羊」之间纵向对比，<br />
-                看「单字在本词中的含义是否发生同方向的引申」，再选同一范畴的那一个。
+                <span className="formula">示例</span>　峰：山峰：碳达峰 → 要先在 B“潮：海潮：移民潮”与 D“羊：山羊：领头羊”之间纵向对比，<br />
+                看“单字在本词中的含义是否发生同方向的引申”，再选同一范畴的那一个。
               </Callout>
             </Block>
             <Example>
@@ -38,9 +38,9 @@ export default function S27(): ReactElement {
                 <ExampleQuestion>峰：山峰：碳达峰</ExampleQuestion>
                 <ExampleOptions><span>A. 界：世界：思想界</span><span>B. 潮：海潮：移民潮</span><span>C. 子：儿子：菜篮子</span><span>D. 羊：山羊：领头羊</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>横向看：「山峰」的「峰」是本义（山的尖顶），「碳达峰」的「峰」是<b>引申义</b>（峰值）——由自然实体引申为抽象数值。<br />
-                  纵向对比：B「海潮」的「潮」是本义（潮汐），「移民潮」的「潮」引申为抽象的「趋势」→ 引申机制完全一致；<br />
-                  D「领头羊」的「羊」仍是本义（只是整体成为比喻）；A 的「界」两处含义相近；C「菜篮子」的「子」是无实义后缀。<br />
+                  <b>解析：</b>横向看：“山峰”的“峰”是本义（山的尖顶），“碳达峰”的“峰”是<b>引申义</b>（峰值）——由自然实体引申为抽象数值。<br />
+                  纵向对比：B“海潮”的“潮”是本义（潮汐），“移民潮”的“潮”引申为抽象的“趋势”→ 引申机制完全一致；<br />
+                  D“领头羊”的“羊”仍是本义（只是整体成为比喻）；A 的“界”两处含义相近；C“菜篮子”的“子”是无实义后缀。<br />
                   <span className="correct">答案：B</span>
                 </ExampleAnswer>
               </ExampleBody>
@@ -49,10 +49,10 @@ export default function S27(): ReactElement {
               <BlockTitle>3. 考前检查清单</BlockTitle>
               <PointList>
                 <li><b>常识积累先过一遍</b>：全同（地名别称 / 庙号本名）、矛盾全异、指代象征、成语拆分清单。</li>
-                <li><b>条件关系有优先级</b>：见到「则 / 就 / 必 / 不…不 / 才」先往条件上想；没有提示词就别硬找隐含条件。</li>
+                <li><b>条件关系有优先级</b>：见到“则 / 就 / 必 / 不…不 / 才”先往条件上想；没有提示词就别硬找隐含条件。</li>
                 <li><b>先看顺序</b>：顺承题、并列题先验顺序，能筛掉大半干扰项。</li>
-                <li><b>种属先于组成</b>：先问「A 是 B 的一种」，再问「A 是 B 的一部分」。</li>
-                <li><b>特征 vs 功能</b>：能加「用」字的是功能，不能加的是特征。</li>
+                <li><b>种属先于组成</b>：先问“A 是 B 的一种”，再问“A 是 B 的一部分”。</li>
+                <li><b>特征 vs 功能</b>：能加“用”字的是功能，不能加的是特征。</li>
                 <li><b>造句不加字</b>：能不加就不加，加就要两边加一样的字。</li>
               </PointList>
             </Block>

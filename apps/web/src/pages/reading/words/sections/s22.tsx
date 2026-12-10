@@ -10,7 +10,7 @@ export default function S23(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              先分清适用对象：<b>汗牛充栋</b>只指书／<b>浩如烟海</b>多指文献典籍／<b>卷帙浩繁</b>指书籍篇幅／<b>琳琅满目</b>多指商品展品／<b>鳞次栉比</b>指房屋排列／<b>星罗棋布</b>指分布广散。<br />比较里最容易错的是「<b>同</b>」与「<b>近</b>」：如出一辙（几乎一样，贬）／大同小异（大体相同）／千篇一律（公式化，贬）／不约而同（没商量却一致，多指行动）／不谋而合（没商量却相同，多指想法）／殊途同归（方法不同结果相同）／异曲同工（做法不同效果相同）。
+              先分清适用对象：<b>汗牛充栋</b>只指书／<b>浩如烟海</b>多指文献典籍／<b>卷帙浩繁</b>指书籍篇幅／<b>琳琅满目</b>多指商品展品／<b>鳞次栉比</b>指房屋排列／<b>星罗棋布</b>指分布广散。<br />比较里最容易错的是“<b>同</b>”与“<b>近</b>”：如出一辙（几乎一样，贬）／大同小异（大体相同）／千篇一律（公式化，贬）／不约而同（没商量却一致，多指行动）／不谋而合（没商量却相同，多指想法）／殊途同归（方法不同结果相同）／异曲同工（做法不同效果相同）。
             </Callout>
       
             <Block>
@@ -207,31 +207,31 @@ export default function S23(): ReactElement {
               <div className="wg-h"><b>汗牛充栋</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">只指书籍</span></div>
               <div className="wg-d">书多得牛马出汗、堆到屋顶，<b>只能形容书多</b>。</div>
               <div className="wg-e">乾嘉学者的著述汗牛充栋，光目录就有十几卷。</div>
-              <div className="wg-cmp">同组区别：重「书多」；「浩如烟海」多指文献典籍且强调「读不完」，「琳琅满目」指商品（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“书多”；“浩如烟海”多指文献典籍且强调“读不完”，“琳琅满目”指商品（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>浩如烟海</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">文献典籍</span></div>
               <div className="wg-d">像烟雾和海洋那样浩繁，多指文献、典籍、史料，<b>强调难以穷尽</b>。</div>
               <div className="wg-e">中医古籍浩如烟海，一个人一辈子也读不完。</div>
-              <div className="wg-cmp">同组区别：重「读不完」；「汗牛充栋」只讲「搬运累」，「卷帙浩繁」指篇幅多（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“读不完”；“汗牛充栋”只讲“搬运累”，“卷帙浩繁”指篇幅多（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>琳琅满目</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">商品展品</span></div>
               <div className="wg-d">满眼都是美好的东西，<b>多指商品、陈列品</b>，强调多而好。</div>
               <div className="wg-e">展柜里的文创产品琳琅满目，几乎每样都想带走。</div>
-              <div className="wg-cmp">同组区别：重「多而好」；「汗牛充栋」只能指书，「鳞次栉比」指建筑密排（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“多而好”；“汗牛充栋”只能指书，“鳞次栉比”指建筑密排（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>大相径庭</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">说法做法</span></div>
               <div className="wg-d">彼此差别很大、很不一致，多指说法、做法、结果。</div>
               <div className="wg-e">同一份材料，两位学者的解读大相径庭，一个看到衰退，一个看到转型。</div>
-              <div className="wg-cmp">同组区别：重「不一致」；「相去甚远」重「有刻度的差距」，「截然相反」重「正相反」（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“不一致”；“相去甚远”重“有刻度的差距”，“截然相反”重“正相反”（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>相去甚远</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">数量水平</span></div>
               <div className="wg-d">距离、差距很大，多指数量、水平、程度，可量化比较。</div>
               <div className="wg-e">项目实际投入不到预算的三成，与最初的设想相去甚远。</div>
-              <div className="wg-cmp">同组区别：重「有刻度」；「大相径庭」重「不一致」，「天壤之别」程度更重（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“有刻度”；“大相径庭”重“不一致”，“天壤之别”程度更重（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>吉光片羽</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">残而珍贵</span></div>
@@ -248,9 +248,9 @@ export default function S23(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题（本讲词群：异曲同工 / 千篇一律）</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>两地的非遗工坊，一个走「师傅带徒」，一个走「学校开课」，路径完全不同，却____，都保住了核心工序；反倒是那些照着模板复制的「非遗小镇」，看着热闹，实则____，游客去一次就不再来。</ExampleQuestion>
+                <ExampleQuestion>两地的非遗工坊，一个走“师傅带徒”，一个走“学校开课”，路径完全不同，却____，都保住了核心工序；反倒是那些照着模板复制的“非遗小镇”，看着热闹，实则____，游客去一次就不再来。</ExampleQuestion>
                 <ExampleOptions><span>A. 异曲同工　千篇一律</span><span>B. 殊途同归　如出一辙</span><span>C. 不谋而合　大同小异</span><span>D. 如出一辙　千篇一律</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空「<b>路径完全不同，却都保住了核心工序</b>」——做法不同、<b>效果同样好</b> → 「<b>异曲同工</b>」；「殊途同归」只说「结果相同」，不含「效果好」；「不谋而合」指没商量却想法一致，主语应是人或主张，不能是「两地工坊的做法」。第二空「<b>照着模板复制</b>」「去一次不再来」是明显的贬义 → 「<b>千篇一律</b>」（公式化、没变化）；「大同小异」只讲差别小，不含贬义；「如出一辙」指几乎一样，多用于言论、做法，不修饰「小镇」。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空“<b>路径完全不同，却都保住了核心工序</b>”——做法不同、<b>效果同样好</b> → “<b>异曲同工</b>”；“殊途同归”只说“结果相同”，不含“效果好”；“不谋而合”指没商量却想法一致，主语应是人或主张，不能是“两地工坊的做法”。第二空“<b>照着模板复制</b>”“去一次不再来”是明显的贬义 → “<b>千篇一律</b>”（公式化、没变化）；“大同小异”只讲差别小，不含贬义；“如出一辙”指几乎一样，多用于言论、做法，不修饰“小镇”。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

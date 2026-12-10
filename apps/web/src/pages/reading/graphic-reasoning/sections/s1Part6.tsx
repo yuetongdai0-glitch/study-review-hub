@@ -164,7 +164,7 @@ export default function S1Part6(): ReactElement {
           </thead>
           <tbody>
             <tr><td data-label="工具"><b>箭头法</b></td><td data-label="画法要点">选指向性强的图案或唯一边画箭头，题干与选项画法一致</td><td data-label="结论判定">看箭头朝向与左右侧特征是否对调</td></tr>
-            <tr><td data-label="工具"><b>时针法</b></td><td data-label="画法要点">坚持「三个同一」：同一起点、同一路径、同一终点</td><td data-label="结论判定">时针方向<b>相同 = 旋转</b>；<b>相反 = 翻转</b></td></tr>
+            <tr><td data-label="工具"><b>时针法</b></td><td data-label="画法要点">坚持“三个同一”：同一起点、同一路径、同一终点</td><td data-label="结论判定">时针方向<b>相同 = 旋转</b>；<b>相反 = 翻转</b></td></tr>
           </tbody>
         </DataTable>
         <Callout variant="key">口诀：<b>旋转不改时针方向，翻转必改时针方向</b>。</Callout>

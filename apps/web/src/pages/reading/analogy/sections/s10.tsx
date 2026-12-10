@@ -20,13 +20,13 @@ export default function S12(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        判断金句：「<b>A 是 B 的一部分</b>」。核心易错点是与「种属（A 是 B 的一种）」混淆，做题顺序须<b>先判种属、再判组成</b>。
+        判断金句：“<b>A 是 B 的一部分</b>”。核心易错点是与“种属（A 是 B 的一种）”混淆，做题顺序须<b>先判种属、再判组成</b>。
       </div>
 
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>整体与局部的关系，能造句「<b>A 是 B 的一部分</b>」。
+          <b>判断标准：</b>整体与局部的关系，能造句“<b>A 是 B 的一部分</b>”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　桌子：桌面　衣服：衣领　钢琴：琴键
@@ -88,11 +88,11 @@ export default function S12(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">刻度盘和挂钩是并列部件，均是「弹簧秤」的组成部分。</div>
+                <div className="st-v">刻度盘和挂钩是并列部件，均是“弹簧秤”的组成部分。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>D</b> 项电动机和风叶都是「吹风机」的核心组成部分，逻辑与常识完全成立。</div>
+                <div className="st-v"><b>D</b> 项电动机和风叶都是“吹风机”的核心组成部分，逻辑与常识完全成立。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -126,7 +126,7 @@ export default function S12(): ReactElement {
           <span className="formula">组成</span>　A 是 B 的一部分
         </Callout>
         <Callout variant="warn">
-          <b>做题顺序：先判断是不是种属关系，再判断是不是组成关系。</b>三项式最爱把「种属」与「组成」混搭出题，务必逐对核实方向。
+          <b>做题顺序：先判断是不是种属关系，再判断是不是组成关系。</b>三项式最爱把“种属”与“组成”混搭出题，务必逐对核实方向。
         </Callout>
       </Block>
 
@@ -185,16 +185,16 @@ export default function S12(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「文字」是「诗词」的组成要素（1→2 为<b>组成</b>），「绝句」是「诗词」的一种具体体裁（3→2 为<b>种属</b>）。</div>
+                <div className="st-v">“文字”是“诗词”的组成要素（1→2 为<b>组成</b>），“绝句”是“诗词”的一种具体体裁（3→2 为<b>种属</b>）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项「音符」是「乐谱」的组成部分（1→2 组成），「五线谱」是「乐谱」的一种具体记谱形式（3→2 种属），关系与词序完全一致。</div>
+                <div className="st-v"><b>B</b> 项“音符”是“乐谱”的组成部分（1→2 组成），“五线谱”是“乐谱”的一种具体记谱形式（3→2 种属），关系与词序完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项「笔画」组成「隶书 / 汉字」，但「隶书」是「汉字」的一种（2→3 种属，第 2、3 词位置颠倒）；<b>C</b> 项税收是财政收入来源之一，非组成部分；<b>D</b> 项树木组成森林，但森林与生态不是种属关系。
+                  <b>A</b> 项“笔画”组成“隶书 / 汉字”，但“隶书”是“汉字”的一种（2→3 种属，第 2、3 词位置颠倒）；<b>C</b> 项税收是财政收入来源之一，非组成部分；<b>D</b> 项树木组成森林，但森林与生态不是种属关系。
                 </div>
               </div>
               <div className="ex-step">

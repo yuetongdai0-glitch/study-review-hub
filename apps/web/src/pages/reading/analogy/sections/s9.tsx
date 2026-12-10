@@ -26,7 +26,7 @@ export default function S11(): ReactElement {
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>事物及其<b>功能用途</b>，能造句「<b>用 X 来（干）……</b>」。
+          <b>判断标准：</b>事物及其<b>功能用途</b>，能造句“<b>用 X 来（干）……</b>”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　碘伏：消毒　灯：照明　台灯：装饰　棉签：碘伏：消毒
@@ -50,11 +50,11 @@ export default function S11(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「用消毒水来消毒」→ 物品与<b>正向功能</b>，且功能词直接体现在名称中。</div>
+                <div className="st-v">“用消毒水来消毒”→ 物品与<b>正向功能</b>，且功能词直接体现在名称中。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>D</b> 项「用减脂餐来减脂」，同样是物品与核心功能，且构词方式一致。</div>
+                <div className="st-v"><b>D</b> 项“用减脂餐来减脂”，同样是物品与核心功能，且构词方式一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -97,11 +97,11 @@ export default function S11(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">台灯的主要功能是照明，「装饰」是其衍生出来的<b>次要功能</b>。</div>
+                <div className="st-v">台灯的主要功能是照明，“装饰”是其衍生出来的<b>次要功能</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项食醋的主要功能是调味，「除垢」是日常衍生出的次要功能，完全匹配。</div>
+                <div className="st-v"><b>C</b> 项食醋的主要功能是调味，“除垢”是日常衍生出的次要功能，完全匹配。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -136,11 +136,11 @@ export default function S11(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">白醋的主要功能是调味，「消毒」属于衍生出来的<b>次要功能</b>。</div>
+                <div className="st-v">白醋的主要功能是调味，“消毒”属于衍生出来的<b>次要功能</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项汽油的主要功能是作燃料，「去渍」（溶解油污）属于衍生次要功能，完全一致。</div>
+                <div className="st-v"><b>B</b> 项汽油的主要功能是作燃料，“去渍”（溶解油污）属于衍生次要功能，完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -192,7 +192,7 @@ export default function S11(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项书籍传播/带来知识、<b>B</b> 项蜡烛带来光明，均是「正向带来」而非消除；<b>D</b> 项风扇只是加速空气流动促散热，本身不直接产生低温。
+                  <b>A</b> 项书籍传播/带来知识、<b>B</b> 项蜡烛带来光明，均是“正向带来”而非消除；<b>D</b> 项风扇只是加速空气流动促散热，本身不直接产生低温。
                 </div>
               </div>
               <div className="ex-step">
@@ -230,16 +230,16 @@ export default function S11(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">炭火与烤架配合使用（炭火架在烤架上，前者消耗、后者承载），共同用于「烧烤」。</div>
+                <div className="st-v">炭火与烤架配合使用（炭火架在烤架上，前者消耗、后者承载），共同用于“烧烤”。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项酒精配合棉签（酒精蘸在棉签上）共同用于「消毒」，功能与耗材配套关系完全一致。</div>
+                <div className="st-v"><b>C</b> 项酒精配合棉签（酒精蘸在棉签上）共同用于“消毒”，功能与耗材配套关系完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项扳手与电钻是各自独立使用的修理工具（无需彼此配合）；<b>B</b> 项皮鞋是被鞋柜收纳的对象；<b>D</b> 项子弹装入手枪完成「击发」（击发是工作动作本身，且多为手枪击发子弹，非「用两者完成某外部用途」）。
+                  <b>A</b> 项扳手与电钻是各自独立使用的修理工具（无需彼此配合）；<b>B</b> 项皮鞋是被鞋柜收纳的对象；<b>D</b> 项子弹装入手枪完成“击发”（击发是工作动作本身，且多为手枪击发子弹，非“用两者完成某外部用途”）。
                 </div>
               </div>
               <div className="ex-step">
@@ -408,7 +408,7 @@ export default function S11(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项甲烷与二氧化碳并列，均为温室气体；<b>B</b> 项量子信息属未来产业，但「研究监管」是治理动作而非其功能；<b>C</b> 项人格与自我意识非典型种属+功能组合。
+                  <b>A</b> 项甲烷与二氧化碳并列，均为温室气体；<b>B</b> 项量子信息属未来产业，但“研究监管”是治理动作而非其功能；<b>C</b> 项人格与自我意识非典型种属+功能组合。
                 </div>
               </div>
               <div className="ex-step">

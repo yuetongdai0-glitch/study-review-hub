@@ -10,7 +10,7 @@ export default function S12(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              三个「该不该我做」：<b>当仁不让</b>（该做就做，不推辞）／<b>义不容辞</b>（道义上不能推）／<b>责无旁贷</b>（责任上不能推）。两个「做过头」：过犹不及（做过了跟没做一样）／矫枉过正（纠正过了头）。五个「怎么带人」：身体力行（自己做）／以身作则（做榜样）／上行下效（上面怎么做下面跟着学，多含贬义）／事必躬亲（什么都自己干）／事无巨细（大小事都管）。
+              三个“该不该我做”：<b>当仁不让</b>（该做就做，不推辞）／<b>义不容辞</b>（道义上不能推）／<b>责无旁贷</b>（责任上不能推）。两个“做过头”：过犹不及（做过了跟没做一样）／矫枉过正（纠正过了头）。五个“怎么带人”：身体力行（自己做）／以身作则（做榜样）／上行下效（上面怎么做下面跟着学，多含贬义）／事必躬亲（什么都自己干）／事无巨细（大小事都管）。
             </Callout>
       
             <Block>
@@ -22,7 +22,7 @@ export default function S12(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>厚积薄发</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">积累</span></div>
-              <div className="wg-d">大量积累、慢慢释放，强调「先攒后出」</div>
+              <div className="wg-d">大量积累、慢慢释放，强调“先攒后出”</div>
               <div className="wg-e">他厚积薄发，四十岁才拿出第一部专著。</div>
             </div>
             <div className="wg">
@@ -65,7 +65,7 @@ export default function S12(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>身体力行</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">亲自实践</span></div>
-              <div className="wg-d">亲身体验、努力实行，强调「自己先做」</div>
+              <div className="wg-d">亲身体验、努力实行，强调“自己先做”</div>
               <div className="wg-e">他提倡节俭，也一直身体力行。</div>
             </div>
             <div className="wg">
@@ -83,7 +83,7 @@ export default function S12(): ReactElement {
               <BlockTitle>词群 3（本讲共 31 词）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>以身作则</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">榜样</span></div>
-              <div className="wg-d">用自己的行动做出榜样，强调「做给别人看」</div>
+              <div className="wg-d">用自己的行动做出榜样，强调“做给别人看”</div>
               <div className="wg-e">要求别人不迟到，自己先以身作则。</div>
             </div>
             <div className="wg">
@@ -93,7 +93,7 @@ export default function S12(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>事必躬亲</b><span className="wg-t t-bian">中偏贬</span><span className="wg-t t-obj">亲自</span></div>
-              <div className="wg-d">什么事都亲自去做，<b>含「不必如此」的意味</b></div>
+              <div className="wg-d">什么事都亲自去做，<b>含“不必如此”的意味</b></div>
               <div className="wg-e">他事必躬亲，反而累坏了自己，也压住了下属。</div>
             </div>
             <div className="wg">
@@ -196,7 +196,7 @@ export default function S12(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>守好这片林子的防火线，是每一位护林员____的事；一旦发生火情，冲在最前面也是____的。</ExampleQuestion>
                 <ExampleOptions><span>A. 当仁不让　责无旁贷</span><span>B. 责无旁贷　当仁不让</span><span>C. 责无旁贷　义不容辞</span><span>D. 义不容辞　责无旁贷</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空对应「<b>每一位护林员</b>」的岗位职责，用「责无旁贷」（责任上不能推）；第二空对应「<b>冲在最前面</b>」这一道义上的选择，用「义不容辞」（道义上不容推辞）。<br />「当仁不让」指遇到该做的事主动承担、不推让，强调「主动抢先」，与「职责所在」「道义所在」的客观约束不同——<b>三者的差别只在约束来源：岗位→责无旁贷，道义→义不容辞，主动→当仁不让。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空对应“<b>每一位护林员</b>”的岗位职责，用“责无旁贷”（责任上不能推）；第二空对应“<b>冲在最前面</b>”这一道义上的选择，用“义不容辞”（道义上不容推辞）。<br />“当仁不让”指遇到该做的事主动承担、不推让，强调“主动抢先”，与“职责所在”“道义所在”的客观约束不同——<b>三者的差别只在约束来源：岗位→责无旁贷，道义→义不容辞，主动→当仁不让。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

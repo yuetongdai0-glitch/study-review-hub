@@ -27,7 +27,7 @@ export default function S1(): ReactElement {
           <tbody>
             <tr>
               <td className="nowrap"><b>① 切换思维</b></td>
-              <td>总纲 · 逻辑两大铁律与「有些」</td>
+              <td>总纲 · 逻辑两大铁律与“有些”</td>
             </tr>
             <tr>
               <td className="nowrap"><b>② 必然性推理</b></td>
@@ -44,7 +44,7 @@ export default function S1(): ReactElement {
           </tbody>
         </table>
         <div className="kp-meta">
-          <div><b>学习方法：</b>先背通每节开头的「识别特征 + 规则公式」，再切换上方<b>自测模式</b>独立做例题，最后逐条核对分步解析。</div>
+          <div><b>学习方法：</b>先背通每节开头的“识别特征 + 规则公式”，再切换上方<b>自测模式</b>独立做例题，最后逐条核对分步解析。</div>
         </div>
       </Card>
     </>

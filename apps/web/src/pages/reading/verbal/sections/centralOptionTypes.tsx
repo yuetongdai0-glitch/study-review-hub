@@ -17,8 +17,8 @@ export default function CentralOptionTypes(): ReactElement {
         <tbody>
           <tr><td><span className="badge badge-green">历程类</span></td><td data-label="文段特征">文段有清晰的时间轴</td><td data-label="选项特点">常见词语：发展历程、演变、变迁等</td></tr>
           <tr><td><span className="badge badge-green">区别比较联系类</span></td><td data-label="文段特征">双主语，地位相当、篇幅相当</td><td data-label="选项特点">选项同时涵盖两者并体现比较或联系</td></tr>
-          <tr><td><span className="badge badge-green">原因类</span></td><td data-label="文段特征">果因 / 因果结构，原文在解释「为什么」</td><td data-label="选项特点">可根据「……的原因」逆推文段验证</td></tr>
-          <tr><td><span className="badge badge-green">具体类</span></td><td data-label="文段特征">可拆出「12345」小点或「1→1.1/1.2/1.3」展开</td><td data-label="选项特点">选项具体、有层次感</td></tr>
+          <tr><td><span className="badge badge-green">原因类</span></td><td data-label="文段特征">果因 / 因果结构，原文在解释“为什么”</td><td data-label="选项特点">可根据“……的原因”逆推文段验证</td></tr>
+          <tr><td><span className="badge badge-green">具体类</span></td><td data-label="文段特征">可拆出“12345”小点或“1→1.1/1.2/1.3”展开</td><td data-label="选项特点">选项具体、有层次感</td></tr>
         </tbody>
       </table>
 
@@ -34,7 +34,7 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">先给结果「老字号重新焕发生机」，再用「这并非偶然」引出文化认同、电商直播两条并列原因，属果因结构。</div></div>
+            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">先给结果“老字号重新焕发生机”，再用“这并非偶然”引出文化认同、电商直播两条并列原因，属果因结构。</div></div>
             <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B、C、D 各自只触及单条原因或偏离核心主体，均片面。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 精准概括果因结构核心。<span className="ans-pill">选 A</span></div></div>
           </div>
@@ -54,7 +54,7 @@ export default function CentralOptionTypes(): ReactElement {
         <ExampleAnswer>
           <div className="ex-steps">
             <div className="ex-step"><span className="st-k">排错</span><div className="st-v">文段有明确时间轴（80 年代 → 90 年代 → 今天），属历程类。B、C 仅取单个阶段；D 仅取推动因素之一（片面）。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 命中「发展演变」历程特征。<span className="ans-pill">选 A</span></div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 命中“发展演变”历程特征。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
@@ -71,14 +71,14 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">双主语「水墨画」与「油画」篇幅均衡、并列对照。B 单向拉踩且原文未比高低；C、D 无中生有。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">双主语“水墨画”与“油画”篇幅均衡、并列对照。B 单向拉踩且原文未比高低；C、D 无中生有。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 兼顾双主语并点明技法与审美差异。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
 
       <Example>
-        <div className="example-tag">例 13 · 四大类｜具体类（「12345」流程拆解）</div>
+        <div className="example-tag">例 13 · 四大类｜具体类（“12345”流程拆解）</div>
         <ExampleQuestion>
           <p>一条公交线路的优化，要经过多个步骤：先由大数据分析客流走向，确定调整的必要性；再组织现场踏勘，核查站点周边的道路条件；随后形成方案并向社会公示，收集沿线居民意见；最后经过专家论证与主管部门审批，才正式实施。</p>
           <p className="q-stem">这段文字主要介绍的是：</p>
@@ -89,7 +89,7 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">全文按「先…再…随后…最后…」拆出四步流程，B、C、D 各自只占其中一个环节（片面）。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">全文按“先…再…随后…最后…”拆出四步流程，B、C、D 各自只占其中一个环节（片面）。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 完整统摄公交线路优化全流程。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
@@ -114,8 +114,8 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B 各偏一面；D「前景广阔」无中生有。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">C 用「既替代又创造」完整包圆核心阐释。<span className="ans-pill">选 C</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B 各偏一面；D“前景广阔”无中生有。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">C 用“既替代又创造”完整包圆核心阐释。<span className="ans-pill">选 C</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
@@ -132,7 +132,7 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">比较</span><div className="st-v">A「科技手段」过于宽泛；B 精准点出「数字化与 AI」及「提质增效（效率和精度提升）」，具体优于宽泛。C 偷换为「数字化保护」；D「已被淘汰」绝对化。</div></div>
+            <div className="ex-step"><span className="st-k">比较</span><div className="st-v">A“科技手段”过于宽泛；B 精准点出“数字化与 AI”及“提质增效（效率和精度提升）”，具体优于宽泛。C 偷换为“数字化保护”；D“已被淘汰”绝对化。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">选更具体贴切的 B。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
@@ -150,7 +150,7 @@ export default function CentralOptionTypes(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">反推</span><div className="st-v">B 仅对应首句设问铺垫；D 仅复述「不能只靠情怀」，均缺核心落点。反推 A：先解释乡愁载体，再落脚「保护乡土风貌」，与原文严丝合缝。C「正在消失」无中生有。</div></div>
+            <div className="ex-step"><span className="st-k">反推</span><div className="st-v">B 仅对应首句设问铺垫；D 仅复述“不能只靠情怀”，均缺核心落点。反推 A：先解释乡愁载体，再落脚“保护乡土风貌”，与原文严丝合缝。C“正在消失”无中生有。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">反推验证锁定 A。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>

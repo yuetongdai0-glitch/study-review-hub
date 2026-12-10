@@ -125,7 +125,7 @@ export default function S5Triangle(): ReactElement {
       <Example>
         <ExampleHeader>📝 例题14 · 仰角（两次 tan 共用水平距离 · 2023 联考）</ExampleHeader>
         <ExampleBody>
-          <ExampleQuestion>「厦门鼓浪屿郑成功雕像」——测量点 A 与覆鼎岩底部 D 在同一水平线上。已知覆鼎岩高 CD = 24 米，在 A 处测得石像顶部 B 的仰角为 45°、石像底部 C 的仰角为 31°（参考数据：sin31° ≈ 0.52，cos31° ≈ 0.86，tan31° ≈ 0.60）。问石像 BC 的高度约为多少米？</ExampleQuestion>
+          <ExampleQuestion>“厦门鼓浪屿郑成功雕像”——测量点 A 与覆鼎岩底部 D 在同一水平线上。已知覆鼎岩高 CD = 24 米，在 A 处测得石像顶部 B 的仰角为 45°、石像底部 C 的仰角为 31°（参考数据：sin31° ≈ 0.52，cos31° ≈ 0.86，tan31° ≈ 0.60）。问石像 BC 的高度约为多少米？</ExampleQuestion>
           <ul className="ex-opts">
             <li><b>A.</b> 20 米</li>
             <li><b>B.</b> 18 米</li>
@@ -234,8 +234,8 @@ export default function S5Triangle(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">定距</span><div className="st-v">人高与灯高不变时，影长与「人到灯正下方的水平距离 d」成正比。影长从 3.2 减半为 1.6 → d − 1 = d ÷ 2 → 初始距离 <b>d = 2</b> 米。</div></div>
-              <div className="ex-step"><span className="st-k">相似</span><div className="st-v">由「人高 ∶ 灯高 = 影长 ∶ (影长 + 距离)」得：1.6 ∶ H = 3.2 ∶ (3.2 + 2) = 3.2 ∶ 5.2 → H = 1.6 × 5.2 ÷ 3.2 = <b>2.6</b> 米。</div></div>
+              <div className="ex-step"><span className="st-k">定距</span><div className="st-v">人高与灯高不变时，影长与“人到灯正下方的水平距离 d”成正比。影长从 3.2 减半为 1.6 → d − 1 = d ÷ 2 → 初始距离 <b>d = 2</b> 米。</div></div>
+              <div className="ex-step"><span className="st-k">相似</span><div className="st-v">由“人高 ∶ 灯高 = 影长 ∶ (影长 + 距离)”得：1.6 ∶ H = 3.2 ∶ (3.2 + 2) = 3.2 ∶ 5.2 → H = 1.6 × 5.2 ÷ 3.2 = <b>2.6</b> 米。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">这盏灯高约 2.6 米。<span className="ans-pill">选 A</span></div></div>
             </div>
           </ExampleAnswer>
@@ -244,7 +244,7 @@ export default function S5Triangle(): ReactElement {
 
       <Block>
         <BlockTitle>9. 同底 / 同高三角形面积比 &amp; 四边形对角线四块</BlockTitle>
-        <Callout variant="key"><b>「拉窗帘」原理：</b>同底等高 → 面积相等；同底 → 面积比 = 高之比；同高 → 面积比 = 底之比。</Callout>
+        <Callout variant="key"><b>“拉窗帘”原理：</b>同底等高 → 面积相等；同底 → 面积比 = 高之比；同高 → 面积比 = 底之比。</Callout>
         <div className="fig-row">
           <figure className="fig">
             <svg viewBox="0 0 340 160" role="img" aria-label="等底三角形面积比等于高之比">

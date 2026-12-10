@@ -280,7 +280,7 @@ export default function S7Part2(): ReactElement {
       <text x={265} y={182} fontSize={13} fill="#1f2937" textAnchor="middle" fontWeight="normal">C</text>
       <text x={375} y={182} fontSize={13} fill="#1f2937" textAnchor="middle" fontWeight="normal">D</text></g>
       </svg><figcaption>图：选项 A / B / C / D</figcaption></figure>
-          <ExampleAnswer><b>解析：</b>九宫格按<b>列</b>看：每一列 = 同一个立体的「立体图 + 主/左视图 + 俯视图」。<br />· 第一列：圆柱 → 主视图＝矩形（√）、俯视图＝圆（√）；<br />· 第二列：长方体立放 → 主视图＝正方形（√）、俯视图＝正方形（√）；<br />· 第三列：<b>四棱台</b>（上下底面都是正方形、四个侧面是等腰梯形）→ 主视图＝梯形（√），俯视图要看<b>从上往下所有能看见的棱</b>：外轮廓是大正方形，里面还能看见<b>顶面小正方形</b>的四条边，以及四条<b>斜棱</b>在水平面上的投影（四个角上的短斜线）。<br />所以俯视图＝大正方形＋内接小正方形＋四角斜线，只有 B 符合。<br /><span className="correct">答案：B</span></ExampleAnswer>
+          <ExampleAnswer><b>解析：</b>九宫格按<b>列</b>看：每一列 = 同一个立体的“立体图 + 主/左视图 + 俯视图”。<br />· 第一列：圆柱 → 主视图＝矩形（√）、俯视图＝圆（√）；<br />· 第二列：长方体立放 → 主视图＝正方形（√）、俯视图＝正方形（√）；<br />· 第三列：<b>四棱台</b>（上下底面都是正方形、四个侧面是等腰梯形）→ 主视图＝梯形（√），俯视图要看<b>从上往下所有能看见的棱</b>：外轮廓是大正方形，里面还能看见<b>顶面小正方形</b>的四条边，以及四条<b>斜棱</b>在水平面上的投影（四个角上的短斜线）。<br />所以俯视图＝大正方形＋内接小正方形＋四角斜线，只有 B 符合。<br /><span className="correct">答案：B</span></ExampleAnswer>
         </ExampleBody>
       </Example>
       </Block>

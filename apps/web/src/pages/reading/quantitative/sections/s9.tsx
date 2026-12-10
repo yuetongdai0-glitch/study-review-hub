@@ -82,7 +82,7 @@ export default function S11(): ReactElement {
                       <ExampleQuestion>一辆车每天都比前一天多开 15 千米，第三天开的距离正好是第一天的 2 倍。则前三天一共开了多少千米？</ExampleQuestion>
                       <ExampleOptions>A.225　B.190　C.135　D.130</ExampleOptions>
                       <ExampleAnswer>
-                    <b>解析：</b>每天多开固定的 15 千米 → 三天的里程构成<b>公差 d = 15 的等差数列</b>。设第一天 x 千米：第二天 x + 15，第三天 x + 30。<br />「第三天 = 第一天的 2 倍」→ x + 30 = 2x → <b>x = 30</b>。<br />三天依次是 30、45、60（等差数列）→ 合计 <b>30 + 45 + 60 = 135</b> 千米。<br /><span style={{ color: '#6b7280' }}>也可用中项：三天和 = 3 × 中间项 = 3 × 45 = 135，更快。</span>
+                    <b>解析：</b>每天多开固定的 15 千米 → 三天的里程构成<b>公差 d = 15 的等差数列</b>。设第一天 x 千米：第二天 x + 15，第三天 x + 30。<br />“第三天 = 第一天的 2 倍”→ x + 30 = 2x → <b>x = 30</b>。<br />三天依次是 30、45、60（等差数列）→ 合计 <b>30 + 45 + 60 = 135</b> 千米。<br /><span style={{ color: '#6b7280' }}>也可用中项：三天和 = 3 × 中间项 = 3 × 45 = 135，更快。</span>
                     <span className="correct">答案：C</span>
                   </ExampleAnswer>
                     </ExampleBody>
@@ -124,13 +124,13 @@ export default function S11(): ReactElement {
                   <Block>
                     <BlockTitle>5. 补充考点 13：等差数列中的倍数特性（页码类）</BlockTitle>
                     <Callout variant="tip">
-                      <b>一个认知：</b>等差数列「多数考公式，少数考倍数」。<br />
+                      <b>一个认知：</b>等差数列“多数考公式，少数考倍数”。<br />
                       页码、连续整数这类题，靠的是 <b>1 到 n 求和 S = n(n+1)/2</b> 加上<b>整除特性</b>，而不是硬列方程。
                     </Callout>
                     <Callout variant="formula">
                       <span className="formula">① 先估 n：S ≈ n²/2 → n ≈ √(2S)，再算相邻两个 n 的完整和</span><br />
                       <span className="formula">② 多加/漏加：实际和 − 完整和 = ±（那一页的页码）</span><br />
-                      <span className="formula">③ 连续 4 页之和 = 4 × 这 4 页的平均数，配合「能被某数整除」定位置</span>
+                      <span className="formula">③ 连续 4 页之和 = 4 × 这 4 页的平均数，配合“能被某数整除”定位置</span>
                     </Callout>
                   </Block>
                   <Example>

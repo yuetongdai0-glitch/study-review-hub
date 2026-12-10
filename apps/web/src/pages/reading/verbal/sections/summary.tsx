@@ -9,7 +9,7 @@ export default function S10(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>使用方式：</b>考前 5 分钟快速通览全表，把「文段结构抓手」「选项排错尺子」与「逻辑填空四维」一次性调出。
+        <b>使用方式：</b>考前 5 分钟快速通览全表，把“文段结构抓手”“选项排错尺子”与“逻辑填空四维”一次性调出。
       </p>
 
       <div className="framework-box" data-label="中心理解 · 33555">
@@ -25,7 +25,7 @@ export default function S10(): ReactElement {
             <tr>
               <td><b>3</b></td>
               <td data-label="内容">三类文段</td>
-              <td data-label="速记要点">说理选对策/观点、科普选中性客观、新闻突出一个「新」</td>
+              <td data-label="速记要点">说理选对策/观点、科普选中性客观、新闻突出一个“新”</td>
             </tr>
             <tr>
               <td><b>3</b></td>
@@ -64,7 +64,7 @@ export default function S10(): ReactElement {
             <tr>
               <td><b>2</b></td>
               <td data-label="内容">两出处（不选）</td>
-              <td data-label="速记要点">重点前/否定层（转折前、「不是…而是…」的「不是」）、例子/论证/背景</td>
+              <td data-label="速记要点">重点前/否定层（转折前、“不是…而是…”的“不是”）、例子/论证/背景</td>
             </tr>
             <tr>
               <td><b>6</b></td>
@@ -74,12 +74,12 @@ export default function S10(): ReactElement {
             <tr>
               <td><b>4</b></td>
               <td data-label="内容">四大类（选对）</td>
-              <td data-label="速记要点">历程看时间轴、区别看双主语、原因看果因、具体看「12345」层次</td>
+              <td data-label="速记要点">历程看时间轴、区别看双主语、原因看果因、具体看“12345”层次</td>
             </tr>
             <tr>
               <td><b>1</b></td>
               <td data-label="内容">一正确</td>
-              <td data-label="速记要点">并列结构优先选「A 且 B」概括全面项</td>
+              <td data-label="速记要点">并列结构优先选“A 且 B”概括全面项</td>
             </tr>
             <tr>
               <td><b>1</b></td>
@@ -127,7 +127,7 @@ export default function S10(): ReactElement {
       <div className="framework-box" data-label="考场终极纪律">
         <ul className="check">
           <li><b>词语积累是根本，技巧只是提速工具。</b></li>
-          <li><b>重在理解逻辑对应，不靠「读着顺口」盲选。</b></li>
+          <li><b>重在理解逻辑对应，不靠“读着顺口”盲选。</b></li>
           <li><b>优先看正确选项为何贴合语境，少钻干扰项死胡同。</b></li>
           <li><b>遇到生词务必查词典释义与地道例句，不能只看简短解析。</b></li>
           <li><b>保持客观理性、对比择优，不带主观脑补解题！</b></li>

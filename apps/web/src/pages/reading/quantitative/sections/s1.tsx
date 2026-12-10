@@ -109,7 +109,7 @@ export default function S3(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">转换</span><div className="st-v">多退少补：8 人一桌多 7 人（少 1 人满），7 人一组多 6 人（少 1 人满）→ <b>N + 1</b> 同时是 8 和 7 的倍数。</div></div>
               <div className="ex-step"><span className="st-k">锁定</span><div className="st-v">N + 1 是 56 的倍数 → N = 56k − 1，不足 200 的有 55、111、167。</div></div>
-              <div className="ex-step"><span className="st-k">筛余</span><div className="st-v">再看「除以 5 余 2」：111 ÷ 5 余 1（✗），<b>167 ÷ 5 余 2</b>（✓）。</div></div>
+              <div className="ex-step"><span className="st-k">筛余</span><div className="st-v">再看“除以 5 余 2”：111 ÷ 5 余 1（✗），<b>167 ÷ 5 余 2</b>（✓）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">实际参赛人数为 167 人。<span className="ans-pill">选 B</span></div></div>
             </div>
           </ExampleAnswer>
@@ -127,7 +127,7 @@ export default function S3(): ReactElement {
         </Callout>
         <SubPoint><b>考法一 男∶女 = 3∶7</b> → 男是 3 的倍数、女是 7 的倍数、全班（和）是 10 的倍数、差是 4 的倍数。</SubPoint>
         <SubPoint><b>考法二 (男 − 2)∶女 = 3∶7</b> → 先<b>把常数挪走</b>：(男 − 2) 是 3 的倍数、女是 7 的倍数，再看选项。</SubPoint>
-        <SubPoint><b>考法三 A 与非 A（甲∶其他 = 3∶7）</b> → 甲是 3 的倍数，<b>总数是 3 + 7 = 10 的倍数</b>（「其他」= 除甲以外的全部）。</SubPoint>
+        <SubPoint><b>考法三 A 与非 A（甲∶其他 = 3∶7）</b> → 甲是 3 的倍数，<b>总数是 3 + 7 = 10 的倍数</b>（“其他”= 除甲以外的全部）。</SubPoint>
         <Callout variant="tip">题干特征：分数、比例、百分数、倍数；对象特征：不可分割整体（人、车辆、整件物品等整数）。</Callout>
       </Block>
       <Example>
@@ -179,7 +179,7 @@ export default function S3(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">公式</span><div className="st-v">三个除数都余 1 → 属<b>「余同加余」</b>：周期 lcm(5, 6, 7) = 210，通式 210n + 1。</div></div>
+              <div className="ex-step"><span className="st-k">公式</span><div className="st-v">三个除数都余 1 → 属<b>“余同加余”</b>：周期 lcm(5, 6, 7) = 210，通式 210n + 1。</div></div>
               <div className="ex-step"><span className="st-k">取值</span><div className="st-v">取 n = 1 得 211，即为最小三位数（验算：211÷5/6/7 均余 1 ✓）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">这个数是 211。<span className="ans-pill">选 B</span></div></div>
             </div>
@@ -198,7 +198,7 @@ export default function S3(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">定型</span><div className="st-v">除数 − 余数：5−4=1、4−3=1、3−2=1 → 差均为 1，属<b>「差同减差」</b>。</div></div>
+              <div className="ex-step"><span className="st-k">定型</span><div className="st-v">除数 − 余数：5−4=1、4−3=1、3−2=1 → 差均为 1，属<b>“差同减差”</b>。</div></div>
               <div className="ex-step"><span className="st-k">通式</span><div className="st-v">lcm(5, 4, 3) = 60 → N = 60k − 1；因在 100 多个，取 k = 2 得 N = <b>119</b>。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">119 ÷ 12 = 9 余 <b>11</b>。<span className="ans-pill">选 D</span></div></div>
             </div>
@@ -209,7 +209,7 @@ export default function S3(): ReactElement {
       <Block>
         <BlockTitle>5. 倍数特性之增长率型</BlockTitle>
         <PointList>
-          <li>用资料分析基期/现期转化思维，把「增长 r%」写成分数比。</li>
+          <li>用资料分析基期/现期转化思维，把“增长 r%”写成分数比。</li>
           <li>分析关系：现期 = 基期 × (1 + R) = 基期 × m/n，结合选项做猜。</li>
         </PointList>
       </Block>
@@ -237,7 +237,7 @@ export default function S3(): ReactElement {
         <BlockTitle>6. A = B × C 型</BlockTitle>
         <Callout variant="tip">看到 A = B × C 结构且 B、C 存在比例关系时，直接用倍数特性筛选项。</Callout>
         <SubPoint><b>只给单个量 → 赋值：</b>赋的值取各量的<b>公倍数</b>最好算。</SubPoint>
-        <SubPoint><b>公倍数求法（短除法）：</b>把各数并排写，用共同质因数逐次除至两两互质，再把「左侧除数 × 最下面一行」全乘起来（如 18 与 30 同除 2 得 9、15，再同除 3 得 3、5 → lcm = 2×3×3×5 = 90）。</SubPoint>
+        <SubPoint><b>公倍数求法（短除法）：</b>把各数并排写，用共同质因数逐次除至两两互质，再把“左侧除数 × 最下面一行”全乘起来（如 18 与 30 同除 2 得 9、15，再同除 3 得 3、5 → lcm = 2×3×3×5 = 90）。</SubPoint>
       </Block>
       <Example>
         <ExampleHeader>📝 例题9 · A = B × C 型（效率比 · 2025 北京）</ExampleHeader>
@@ -268,7 +268,7 @@ export default function S3(): ReactElement {
         <SubPoint>能凑成 1764 的五组数字及其数字和：</SubPoint>
         <SubPoint>· 3×3×4×7×7 → 和 <b>24</b>　· 2×3×6×7×7 → 和 <b>25</b></SubPoint>
         <SubPoint>· 2×2×7×7×9 → 和 <b>27</b>　· 1×6×6×7×7 → 和 <b>27</b>　· 1×4×7×7×9 → 和 <b>28</b></SubPoint>
-        <Callout variant="tip">看到「五数连乘 = 1764」「5 箭环数之积 = 1764」，直接记住数字和只可能是 <b>24 / 25 / 27 / 28</b>。</Callout>
+        <Callout variant="tip">看到“五数连乘 = 1764”“5 箭环数之积 = 1764”，直接记住数字和只可能是 <b>24 / 25 / 27 / 28</b>。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题10 · 神奇的 1764（2014 河北）</ExampleHeader>

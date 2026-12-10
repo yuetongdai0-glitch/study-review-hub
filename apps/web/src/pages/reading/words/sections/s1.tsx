@@ -10,7 +10,7 @@ export default function S2(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这组的分水岭是「<b>长</b>」还是「<b>传</b>」。「源远流长」说<b>历史悠久</b>，「一脉相承 / 薪火相传」说<b>往下传</b>，「后继无人 / 难以为继」说<b>传不下去</b>。再往下走一层：「推陈出新 / 革故鼎新 / 除旧布新」都是<b>破旧立新</b>，区别只在<b>对象</b>——文化用推陈，制度用革故，风气用激浊扬清。
+              这组的分水岭是“<b>长</b>”还是“<b>传</b>”。“源远流长”说<b>历史悠久</b>，“一脉相承 / 薪火相传”说<b>往下传</b>，“后继无人 / 难以为继”说<b>传不下去</b>。再往下走一层：“推陈出新 / 革故鼎新 / 除旧布新”都是<b>破旧立新</b>，区别只在<b>对象</b>——文化用推陈，制度用革故，风气用激浊扬清。
             </Callout>
       
             <Block>
@@ -42,7 +42,7 @@ export default function S2(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>一脉相承</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">思想传统</span></div>
-              <div className="wg-d">由同一血统、派系递相承接，重在「不断线」</div>
+              <div className="wg-d">由同一血统、派系递相承接，重在“不断线”</div>
               <div className="wg-e">从《诗经》到现代诗，现实主义的传统一脉相承。</div>
             </div>
             </Block>
@@ -55,7 +55,7 @@ export default function S2(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>薪火相传</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">技艺学问</span></div>
-              <div className="wg-d">前代把火种交给后代，重在「传的动作」</div>
+              <div className="wg-d">前代把火种交给后代，重在“传的动作”</div>
               <div className="wg-e">这门手艺靠师徒薪火相传，已延续六代。</div>
             </div>
             <div className="wg">
@@ -75,7 +75,7 @@ export default function S2(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>后继无人</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">事业技艺</span></div>
-              <div className="wg-d">没有后来人接续，强调「缺人」</div>
+              <div className="wg-d">没有后来人接续，强调“缺人”</div>
               <div className="wg-e">老匠人年事已高，这门手艺面临后继无人的困境。</div>
             </div>
             </Block>
@@ -83,7 +83,7 @@ export default function S2(): ReactElement {
               <BlockTitle>词群 3（本讲共 31 词）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>难以为继</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">模式局面</span></div>
-              <div className="wg-d">难以继续下去，强调「撑不住」</div>
+              <div className="wg-d">难以继续下去，强调“撑不住”</div>
               <div className="wg-e">靠补贴维持的运营模式已难以为继。</div>
             </div>
             <div className="wg">
@@ -141,7 +141,7 @@ export default function S2(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>与时俱进</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">理念制度</span></div>
-              <div className="wg-d">随着时代一起前进，强调「跟上时代」</div>
+              <div className="wg-d">随着时代一起前进，强调“跟上时代”</div>
               <div className="wg-e">教材必须与时俱进，及时吸收新的研究成果。</div>
             </div>
             </Block>
@@ -164,31 +164,31 @@ export default function S2(): ReactElement {
               <div className="wg-h"><b>标新立异</b><span className="wg-t t-bian">中偏贬</span><span className="wg-t t-obj">主张设计</span></div>
               <div className="wg-d">提出新奇的主张，表示与众不同。看语境：讲创新时中性，为博眼球时带贬。</div>
               <div className="wg-e">为了流量而刻意标新立异，往往很快被观众看穿。</div>
-              <div className="wg-cmp">同组区别：重「提新主张」；与「独树一帜」（风格独立）、「别出心裁」（构思巧）分工不同（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“提新主张”；与“独树一帜”（风格独立）、“别出心裁”（构思巧）分工不同（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>别出心裁</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">构思设计</span></div>
               <div className="wg-d">另有一种独特的构思，重在<b>心思巧</b>，多指具体的做法、设计、布局。</div>
               <div className="wg-e">这场展览的布展方式别出心裁，观众要打着手电看。</div>
-              <div className="wg-cmp">同组区别：重「巧」；「独树一帜」重「独立成家」，「标新立异」重「提主张」（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“巧”；“独树一帜”重“独立成家”，“标新立异”重“提主张”（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>独树一帜</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">风格流派</span></div>
-              <div className="wg-d">单独树起一面旗帜，比喻<b>自成一家、风格独特</b>，重在「旗帜鲜明地独立」。</div>
+              <div className="wg-d">单独树起一面旗帜，比喻<b>自成一家、风格独特</b>，重在“旗帜鲜明地独立”。</div>
               <div className="wg-e">他的山水画独树一帜，苍茫中见温润。</div>
-              <div className="wg-cmp">同组区别：重「风格独立」；「自成一家」重「成了体系」，「别出心裁」重「构思巧」（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“风格独立”；“自成一家”重“成了体系”，“别出心裁”重“构思巧”（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>不拘一格</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">选人用人</span></div>
               <div className="wg-d">不局限于一种规格、方式，多指打破常规<b>选拔人才</b>。</div>
               <div className="wg-e">选拔人才要不拘一格，不能只盯着学历和出身。</div>
-              <div className="wg-cmp">同组区别：只用于「规格、方式不限」；不能像「别出心裁」那样形容构思（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：只用于“规格、方式不限”；不能像“别出心裁”那样形容构思（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>自成一家</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">学问技艺</span></div>
-              <div className="wg-d">在学问、技艺上有独到之处，<b>能自成体系</b>，重在「成了体系」。</div>
+              <div className="wg-d">在学问、技艺上有独到之处，<b>能自成体系</b>，重在“成了体系”。</div>
               <div className="wg-e">他浸淫篆刻四十年，刀法已自成一家。</div>
-              <div className="wg-cmp">同组区别：重「成体系」；「独树一帜」重「旗帜独立」，「不落窠臼」只要求「不俗套」（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-cmp">同组区别：重“成体系”；“独树一帜”重“旗帜独立”，“不落窠臼”只要求“不俗套”（<a href="#b3">见辨析三</a>）</div>
             </div>
             </Block>
       
@@ -201,7 +201,7 @@ export default function S2(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>老字号要活下来，靠的不是把招牌供起来，而是在工艺上不断____，让老味道跟上新口味；而要让这类手艺真正值钱，还得在产权制度上____，把老师傅的手艺变成可入股、可分红的资产。</ExampleQuestion>
                 <ExampleOptions><span>A. 推陈出新　革故鼎新</span><span>B. 革故鼎新　推陈出新</span><span>C. 吐故纳新　除旧布新</span><span>D. 与时俱进　激浊扬清</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空的对象是「<b>工艺、老味道</b>」，属于文化技艺层面 → 用「<b>推陈出新</b>」（去糟粕、出新意）；第二空的对象是「<b>产权制度</b>」，属于制度层面 → 用「<b>革故鼎新</b>」（破除旧制、建立新制）。「吐故纳新」多指组织、队伍的新陈代谢，不用于工艺改良；「除旧布新」只讲新旧更替，不强调「扬弃糟粕」；「激浊扬清」的对象是风气、舆论，与产权制度不搭。<b>区分要点：文化用推陈，制度用革故。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空的对象是“<b>工艺、老味道</b>”，属于文化技艺层面 → 用“<b>推陈出新</b>”（去糟粕、出新意）；第二空的对象是“<b>产权制度</b>”，属于制度层面 → 用“<b>革故鼎新</b>”（破除旧制、建立新制）。“吐故纳新”多指组织、队伍的新陈代谢，不用于工艺改良；“除旧布新”只讲新旧更替，不强调“扬弃糟粕”；“激浊扬清”的对象是风气、舆论，与产权制度不搭。<b>区分要点：文化用推陈，制度用革故。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

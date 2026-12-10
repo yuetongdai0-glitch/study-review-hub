@@ -14,8 +14,8 @@ export default function CentralCases(): ReactElement {
       <Card>
         <div className="card-title">如何抓准对策？</div>
         <ul>
-          <li>抓准对策句的<b>关键做法</b>（必要条件）：「只有努力才能考上」→ 对策是「努力」</li>
-          <li>「必须…否则…」→ 「必须」后是对策重点</li>
+          <li>抓准对策句的<b>关键做法</b>（必要条件）：“只有努力才能考上”→ 对策是“努力”</li>
+          <li>“必须…否则…”→ “必须”后是对策重点</li>
           <li>借助<b>问题和论证</b>确定对策：文段提出问题，对策往往是针对该问题的解决方案</li>
         </ul>
       </Card>
@@ -31,20 +31,20 @@ export default function CentralCases(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">抓手</span><div className="st-v">「从根本上说，只有……才能……」中「只有」后是核心必要条件：建立稳定的职业发展通道。</div></div>
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 为前文并列铺垫；C 无中生有；D「普遍不愿意」与原文态度相反。</div></div>
+            <div className="ex-step"><span className="st-k">抓手</span><div className="st-v">“从根本上说，只有……才能……”中“只有”后是核心必要条件：建立稳定的职业发展通道。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 为前文并列铺垫；C 无中生有；D“普遍不愿意”与原文态度相反。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 精准命中根本对策。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
 
       <Card>
-        <div className="card-title">如何选择「对策」与「问题」？</div>
+        <div className="card-title">如何选择“对策”与“问题”？</div>
         <ul className="check">
           <li>原文<b>有对策</b> → 选针对性对策</li>
           <li>原文<b>只有问题</b> → 概括问题 或 延伸对策（对策要贴合问题）</li>
         </ul>
-        <div className="danger"><b>注意：</b>「有问题有对策时优先选对策」的说法是<b>错误的</b>！同时出现两个，必然有一个存在致命问题。</div>
+        <div className="danger"><b>注意：</b>“有问题有对策时优先选对策”的说法是<b>错误的</b>！同时出现两个，必然有一个存在致命问题。</div>
       </Card>
       <Example>
         <div className="example-tag">疑难点例 2 · 有对策优先选对策</div>
@@ -81,8 +81,8 @@ export default function CentralCases(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">态度</span><div className="st-v">「打着旗号」「似是而非」「不能坐视不管」体现鲜明批判与治理诉求。</div></div>
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 仅客观描述现象；B 扩大为「老年人」泛指；D 偏离平台与监管主体。</div></div>
+            <div className="ex-step"><span className="st-k">态度</span><div className="st-v">“打着旗号”“似是而非”“不能坐视不管”体现鲜明批判与治理诉求。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 仅客观描述现象；B 扩大为“老年人”泛指；D 偏离平台与监管主体。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">C 准确体现作者呼吁治理的态度。<span className="ans-pill">选 C</span></div></div>
           </div>
         </ExampleAnswer>
@@ -102,7 +102,7 @@ export default function CentralCases(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">「然而」引出「叫好不叫座」问题，末句给出「与现代设计结合、适应市场」的破局路径，属标准后对策结构。</div></div>
+            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">“然而”引出“叫好不叫座”问题，末句给出“与现代设计结合、适应市场”的破局路径，属标准后对策结构。</div></div>
             <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 停留在问题；B 位于转折前；D 偷换概念（提升的是实用价值与市场认可度，非文化内涵）。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">C 兼具问题与对策落点。<span className="ans-pill">选 C</span></div></div>
           </div>
@@ -121,8 +121,8 @@ export default function CentralCases(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">「生产端 / 销售端 / 治理端」为大并列结构，A、C、D 各偏一端（片面），且 C「全面数字化」绝对化。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 用「生产与生活」全面统摄三端。<span className="ans-pill">选 B</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">“生产端 / 销售端 / 治理端”为大并列结构，A、C、D 各偏一端（片面），且 C“全面数字化”绝对化。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 用“生产与生活”全面统摄三端。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>

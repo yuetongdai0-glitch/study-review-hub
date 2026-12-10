@@ -11,7 +11,7 @@ export default function S16(): ReactElement {
     <>
       <h4>1. 五问定位法（总结课原表）</h4>
             <SubPoint>
-              每个小问先定位「它在哪一行（考什么量）」「在哪一列（问什么变化）」，公式自然就出来了。
+              每个小问先定位“它在哪一行（考什么量）”“在哪一列（问什么变化）”，公式自然就出来了。
             </SubPoint>
             <div className="tw">
               <DataTable>
@@ -35,8 +35,8 @@ export default function S16(): ReactElement {
                 </ExampleQuestion>
                 <ExampleAnswer>
                   <b>解</b><br />
-                  <span className="step-label">①</span>定位「<b>量</b>行 × <b>过去</b>列」→ 基期 A = 2400 ÷ 1.12 ≈ <b>2143</b> 亿元。<br />
-                  <span className="step-label">②</span>单价 = 出口额 ÷ 出口量 → 定位「<b>其他比值</b>行 × <b>相对变化</b>列」→ 比值增长率<br />
+                  <span className="step-label">①</span>定位“<b>量</b>行 × <b>过去</b>列”→ 基期 A = 2400 ÷ 1.12 ≈ <b>2143</b> 亿元。<br />
+                  <span className="step-label">②</span>单价 = 出口额 ÷ 出口量 → 定位“<b>其他比值</b>行 × <b>相对变化</b>列”→ 比值增长率<br />
                   　 R = (12% − 5%) ÷ (1 + 5%) = 7% ÷ 1.05 ≈ <b>6.7%</b>。<br />
                   <span className="step-label">③</span>同一行 × <b>绝对变化</b>列 → 比值差<br />
                   　 现期单价 = 2400 ÷ 3000 = 0.8 亿元/万吨 = 8000 元/吨；<br />
@@ -71,7 +71,7 @@ export default function S16(): ReactElement {
                 <tr><td data-label="知识点" className="nowrap">增量贡献率</td><td data-label="公式">部分增量 ÷ 整体增量</td><td data-label="适用场景" className="nowrap">贡献率</td></tr>
                 <tr><td data-label="知识点" className="nowrap">年均增长率</td><td data-label="公式">r = (B÷A)^(1/n) − 1，n = 年份差</td><td data-label="适用场景" className="nowrap">年均增速</td></tr>
                 <tr><td data-label="知识点" className="nowrap">年均增长率上限</td><td data-label="公式">B÷A ≥ 1 + n·r → r ≤ (B÷A − 1) ÷ n</td><td data-label="适用场景" className="nowrap">选项极近时排除</td></tr>
-                <tr><td data-label="知识点" className="nowrap">年均增长量</td><td data-label="公式">(末期 − 初期) ÷ n；「十三五」基期往前推一年</td><td data-label="适用场景" className="nowrap">年均增量</td></tr>
+                <tr><td data-label="知识点" className="nowrap">年均增长量</td><td data-label="公式">(末期 − 初期) ÷ n；“十三五”基期往前推一年</td><td data-label="适用场景" className="nowrap">年均增量</td></tr>
                 <tr><td data-label="知识点" className="nowrap">化除为乘</td><td data-label="公式">B ÷ (1+R) ≈ B × (1 − R)</td><td data-label="适用场景" className="nowrap">R &lt; 5%</td></tr>
                 <tr><td data-label="知识点" className="nowrap">415 份数法</td><td data-label="公式">R = 1/n → A:X:B = n : 1 : (n+1)</td><td data-label="适用场景" className="nowrap">R 靠近分数</td></tr>
                 <tr><td data-label="知识点" className="nowrap">除 n+1</td><td data-label="公式">X = B ÷ (n+1)，A = B − X</td><td data-label="适用场景" className="nowrap">一步出增量</td></tr>
@@ -93,8 +93,8 @@ export default function S16(): ReactElement {
                 </ExampleQuestion>
                 <ExampleAnswer>
                   <b>解</b><br />
-                  ① 查表「基期量」：A = 12000 ÷ 1.08 ≈ <b>11111</b> 亿元；<br />
-                  ② 售价 = 金额 ÷ 面积 → 查表「比值增长率」：R = (8% − (−2%)) ÷ (1 + (−2%)) = 10% ÷ 0.98 ≈ <b>10.2%</b>。<br />
+                  ① 查表“基期量”：A = 12000 ÷ 1.08 ≈ <b>11111</b> 亿元；<br />
+                  ② 售价 = 金额 ÷ 面积 → 查表“比值增长率”：R = (8% − (−2%)) ÷ (1 + (−2%)) = 10% ÷ 0.98 ≈ <b>10.2%</b>。<br />
                   <span className="correct">答案：① 约 11111 亿元　② 约 10.2%</span>
                   <div className="ex-note">注意面积是<b>下降</b> 2%，代入时 R₂ = −2%，符号错了结果会跑偏很多。</div>
                 </ExampleAnswer>

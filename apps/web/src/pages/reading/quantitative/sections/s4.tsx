@@ -91,7 +91,7 @@ export default function S6(): ReactElement {
       <Block>
         <BlockTitle>3. 效率比例型</BlockTitle>
         <Callout variant="key">
-          <b>① 直接给效率比：</b>按比例赋值效率（如甲∶乙 = 3∶4 赋 3、4；「甲是乙的 2.5 倍」「甲比乙高 25%」先化成整数比）。
+          <b>① 直接给效率比：</b>按比例赋值效率（如甲∶乙 = 3∶4 赋 3、4；“甲是乙的 2.5 倍”“甲比乙高 25%”先化成整数比）。
         </Callout>
         <SubPoint><b>② 间接给（由工作量推效率比）：</b>如 4甲 = 3乙 → 甲∶乙 = <b>3∶4</b>；若给两种方案的总量关系，令两方案总量相等解效率比。</SubPoint>
         <SubPoint><b>③ 给具体人数或机器数：</b>直接赋每人（每台）效率为 <b>1</b>，总量 = 人数 × 天数。</SubPoint>
@@ -129,8 +129,8 @@ export default function S6(): ReactElement {
         </PointList>
         <Callout variant="key">
           <b>四种变形识别：</b><br />
-          · <b>牛羊混吃：</b>先把「羊」按吃草量比例换算成「牛」；<br />
-          · <b>给单头效率：</b>将 N 换成「N × 单头效率」；<br />
+          · <b>牛羊混吃：</b>先把“羊”按吃草量比例换算成“牛”；<br />
+          · <b>给单头效率：</b>将 N 换成“N × 单头效率”；<br />
           · <b>漏气/排水：</b>消耗与自然流失同向，括号内改为 <b>N + x</b>；<br />
           · <b>分阶段变化：</b>不同阶段牛数不同，分阶段各列一次。
         </Callout>
@@ -147,7 +147,7 @@ export default function S6(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">换算</span><div className="st-v">1 牛 = 2 羊 → 「10 牛 + 10 羊」= <b>15 头牛</b>，所求「30 只羊」= <b>15 头牛</b>。</div></div>
+              <div className="ex-step"><span className="st-k">换算</span><div className="st-v">1 牛 = 2 羊 → “10 牛 + 10 羊”= <b>15 头牛</b>，所求“30 只羊”= <b>15 头牛</b>。</div></div>
               <div className="ex-step"><span className="st-k">列式</span><div className="st-v">① y = (20 − x)×20 → y + 20x = 400；② y = (15 − x)×30 → y + 30x = 450。</div></div>
               <div className="ex-step"><span className="st-k">求解</span><div className="st-v">② − ① 得 10x = 50 → x = 5，y = 300。30 只羊（15 头牛）用时 = 300 ÷ (15 − 5) = <b>30</b> 天。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">30 天可以吃光。<span className="ans-pill">选 C</span></div></div>
@@ -159,7 +159,7 @@ export default function S6(): ReactElement {
       <Block>
         <BlockTitle>5. 统筹工程 &amp; 工程图形</BlockTitle>
         <PointList>
-          <li><b>统筹工程：</b>先算「单人/单位时间产出」，把每项任务派给效率或成本相对最优的一方。</li>
+          <li><b>统筹工程：</b>先算“单人/单位时间产出”，把每项任务派给效率或成本相对最优的一方。</li>
           <li><b>工程图形：</b>看懂横纵轴的时间与效率关系，结合节点数值直接用<b>排除法</b>选出图形。</li>
         </PointList>
       </Block>
@@ -178,7 +178,7 @@ export default function S6(): ReactElement {
               <div className="ex-step"><span className="st-k">单效</span><div className="st-v">单人效率 = 200 ÷ (5 × 10) = <b>4</b>（家/人·天）。</div></div>
               <div className="ex-step"><span className="st-k">余量</span><div className="st-v">前 5 天完成 5 × 5 × 4 = 100 家，原剩 100 家 + 新增 300 家 = <b>400 家</b>。</div></div>
               <div className="ex-step"><span className="st-k">人数</span><div className="st-v">剩余仅 10 − 5 = 5 天 → 需 400 ÷ (4 × 5) = 20 人 → 需增加 20 − 5 = <b>15</b> 人。</div></div>
-              <div className="ex-step"><span className="st-k st-warn">避坑</span><div className="st-v">注意问的是「需要增加的人数」（15 人），不是总人数（20 人）。</div></div>
+              <div className="ex-step"><span className="st-k st-warn">避坑</span><div className="st-v">注意问的是“需要增加的人数”（15 人），不是总人数（20 人）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">需增加 15 人。<span className="ans-pill">选 B</span></div></div>
             </div>
           </ExampleAnswer>
@@ -188,13 +188,13 @@ export default function S6(): ReactElement {
       <Block>
         <BlockTitle>6. 周期循环工程（确定周期型）</BlockTitle>
         <Callout variant="key">
-          特征：按「甲→乙→丙→甲…」固定轮换。<b>四步走：</b>① 算各队效率 → ② 算 1 个完整周期的总量 → ③ 整除看需几个完整周期 → ④ 剩余量按顺序逐队算。
+          特征：按“甲→乙→丙→甲…”固定轮换。<b>四步走：</b>① 算各队效率 → ② 算 1 个完整周期的总量 → ③ 整除看需几个完整周期 → ④ 剩余量按顺序逐队算。
         </Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题7 · 周期循环工程（2021 四川下）</ExampleHeader>
         <ExampleBody>
-          <ExampleQuestion>某项工程，甲、乙、丙三个工程队如单独施工，分别需要 12 小时、10 小时和 8 小时完成。现按「甲—乙—丙—甲……」的顺序让三个工程队轮班，每队施工 1 小时后换班，问该工程完成时，甲工程队的施工时间共计（　　）。</ExampleQuestion>
+          <ExampleQuestion>某项工程，甲、乙、丙三个工程队如单独施工，分别需要 12 小时、10 小时和 8 小时完成。现按“甲—乙—丙—甲……”的顺序让三个工程队轮班，每队施工 1 小时后换班，问该工程完成时，甲工程队的施工时间共计（　　）。</ExampleQuestion>
           <ul className="ex-opts">
             <li><b>A.</b> 2 小时 54 分</li>
             <li><b>B.</b> 3 小时</li>
@@ -265,9 +265,9 @@ export default function S6(): ReactElement {
 
       <Block>
         <BlockTitle>9. 补充考点 6：同时开始同时结束</BlockTitle>
-        <Callout variant="key"><b>特征：</b>N 个人完成 (N − 1) 项工作，其中一人「打游击」轮流帮工，所有工程<b>同时开始、同时结束</b>。</Callout>
+        <Callout variant="key"><b>特征：</b>N 个人完成 (N − 1) 项工作，其中一人“打游击”轮流帮工，所有工程<b>同时开始、同时结束</b>。</Callout>
         <Callout variant="formula"><span className="formula">总时长 = 总工作量 ÷ 所有人效率和</span></Callout>
-        <SubPoint><b>两步法：</b>① 整体求总时长或单项工作量；② 单看目标工程，用「单项量 = 固定人 × 总时长 + 机动人 × 帮工天数」反求天数。</SubPoint>
+        <SubPoint><b>两步法：</b>① 整体求总时长或单项工作量；② 单看目标工程，用“单项量 = 固定人 × 总时长 + 机动人 × 帮工天数”反求天数。</SubPoint>
       </Block>
       <Example>
         <ExampleHeader>📝 例题10 · 同时开始同时结束（2018 江西）</ExampleHeader>

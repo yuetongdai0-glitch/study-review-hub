@@ -10,20 +10,20 @@ import { FrameChain, Memo, Mnemonic } from '../mem'
 export default function S15(): ReactElement {
   return (
     <>
-      <Callout variant="key">经济常识只有两类题：<b>概念归属</b>（这个现象叫哪个效应）和<b>政策方向</b>（通胀该加息还是降息）。把「通胀—紧缩、通缩—扩张」这一条主线抓住，一半题直接出答案。</Callout>
-      <Memo title="经济：一条主线 + 六个名词" sub="经济常识只有两类题：这个现象叫什么（概念归属）、通胀该加息还是降息（政策方向）。抓住「通胀—紧缩、通缩—扩张」一条主线。">
+      <Callout variant="key">经济常识只有两类题：<b>概念归属</b>（这个现象叫哪个效应）和<b>政策方向</b>（通胀该加息还是降息）。把“通胀—紧缩、通缩—扩张”这一条主线抓住，一半题直接出答案。</Callout>
+      <Memo title="经济：一条主线 + 六个名词" sub="经济常识只有两类题：这个现象叫什么（概念归属）、通胀该加息还是降息（政策方向）。抓住“通胀—紧缩、通缩—扩张”一条主线。">
         <FrameChain
           nodes={['通胀', '紧缩政策', '加息·减支·多税', '降温', '通缩', '扩张政策', '降息·增支·减税']}
-          caption="方向题就靠这条链：通胀用「紧」的手（加息、减少支出、增加税收），通缩用「松」的手，方向反了就是错项。"
+          caption="方向题就靠这条链：通胀用“紧”的手（加息、减少支出、增加税收），通缩用“松”的手，方向反了就是错项。"
         />
         <Mnemonic
           title="货币政策四大工具"
           hot
           verse={<>存款准备金率、再贴现率、公开市场业务、基准利率。</>}
-          note={<>财政政策四大工具＝税收、国债、政府购买、转移支付。<b>「调整存款准备金率」是货币政策，不是财政政策</b>——这是最高频的错项设计。</>}
+          note={<>财政政策四大工具＝税收、国债、政府购买、转移支付。<b>“调整存款准备金率”是货币政策，不是财政政策</b>——这是最高频的错项设计。</>}
         />
         <Mnemonic
-          title="GDP 三个「不算」"
+          title="GDP 三个“不算”"
           verse={<>二手房买卖<em>不算</em>，政府转移支付<em>不算</em>，中间产品<em>不算</em>。</>}
           note={<>GDP 只算<b>当期、最终产品</b>的市场价值，且是<b>流量不是存量</b>；GDP 是<b>地域</b>概念，GNP 是<b>国民</b>概念。三驾马车＝投资 + 消费（内需）+ 出口（外需）。</>}
         />
@@ -49,14 +49,14 @@ export default function S15(): ReactElement {
                 <tr><td data-label="市场类型"><b>寡头垄断</b></td><td data-label="厂商与产品"><b>几家</b>厂商 · 有/无差别</td><td data-label="定价权与进出"><b>相当程度</b>定价权 · 进出<b>较困难</b></td><td data-label="典型代表">钢铁、汽车、石油、航空</td></tr>
                 <tr><td data-label="市场类型"><b>完全垄断</b></td><td data-label="厂商与产品"><b>唯一一家</b> · 产品唯一</td><td data-label="定价权与进出"><b>很大程度</b>定价权 · 进出<b>很困难</b></td><td data-label="典型代表">公共事业（居民供水）</td></tr>
               </tbody></DataTable>
-              <Callout variant="tip"><b>一句话判型：</b>看「有几家」＋「产品有没有差别」。无数且同质＝完全竞争；几家＝寡头；一家＝完全垄断；大量但有差别＝垄断竞争。</Callout>
+              <Callout variant="tip"><b>一句话判型：</b>看“有几家”＋“产品有没有差别”。无数且同质＝完全竞争；几家＝寡头；一家＝完全垄断；大量但有差别＝垄断竞争。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题76 · 市场结构（冲刺班）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列关于市场结构的判断，正确的是：</ExampleQuestion>
                 <ExampleOptions>A.小麦种植市场——完全竞争，农户可自主定价且产品差异显著<br />B.城市连锁咖啡市场——垄断竞争，企业数量较多、产品有口味与装修差异、新品牌易进入<br />C.某国民用航空市场——寡头垄断，仅 1 家航空公司运营<br />D.某城市居民供水——完全垄断，多家企业竞争、政府价格管制</ExampleOptions>
-                <ExampleAnswer><b>解析：</b>A 错，农产品<b>同质</b>、单个农户<b>无法定价</b>；C 错，仅 1 家是<b>完全垄断</b>；D 错，「多家竞争」与完全垄断矛盾。<br /><span className="correct">答案：B</span></ExampleAnswer>
+                <ExampleAnswer><b>解析：</b>A 错，农产品<b>同质</b>、单个农户<b>无法定价</b>；C 错，仅 1 家是<b>完全垄断</b>；D 错，“多家竞争”与完全垄断矛盾。<br /><span className="correct">答案：B</span></ExampleAnswer>
               </ExampleBody>
             </Example>
       
@@ -85,7 +85,7 @@ export default function S15(): ReactElement {
                 <li><b>需求影响因素</b>：自身价格（<b>反比</b>）、收入（正比）、<b>替代品价格（正比）</b>、<b>互补品价格（反比）</b>、偏好（正比）、预期（正比）。</li>
                 <li><b>替代品</b>：洗衣粉与洗衣液、猪肉与鸭肉；<b>互补品</b>：羽毛球与球拍、汽车与汽油。</li>
                 <li><b>机会成本</b>：为做某事而放弃的其他选择中的<b>最大收益</b>。</li>
-                <li><b>沉没成本</b>：已付出且不可收回（「来都来了」）。</li>
+                <li><b>沉没成本</b>：已付出且不可收回（“来都来了”）。</li>
                 <li><b>显性成本</b>＝实际货币支出；<b>隐性成本</b>＝自有要素的价格。</li>
                 <li><b>边际成本</b>＝每多生产一单位所增加的成本；平均成本＝总成本 ÷ 产量。</li>
                 <li><b>需求的含义需求</b>是指在其他条件不变的情况下，消费者在一定时期内在各种可能的价格水平愿意而且能够购买的该商品的数量。</li>
@@ -128,14 +128,14 @@ export default function S15(): ReactElement {
                 <li><b>菲利普斯曲线</b>：通胀率与失业率<b>反向</b>变动，只在短期有效、长期无效。</li>
                 <li>按国际惯例，当CPI增幅连续超过3%时，就意味着发生了通货膨胀；当CPI增幅低于1%且持续一段时间，预示着通货紧缩的风险。</li>
               </PointList>
-              <Callout variant="tip"><b>一句话记影响：</b>「钱毛了」→ 拿固定工资的亏、欠钱的赚、存钱的亏、借钱的赚。</Callout>
+              <Callout variant="tip"><b>一句话记影响：</b>“钱毛了”→ 拿固定工资的亏、欠钱的赚、存钱的亏、借钱的赚。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题80 · 通货膨胀（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列关于通货膨胀的说法，错误的是：</ExampleQuestion>
                 <ExampleOptions>A.实质是社会总供给小于社会总需求<br />B.原因是流通中的纸币量多于所需货币量<br />C.会直接引起物价下跌，失业率上升<br />D.对策是实行紧缩性货币政策，控制信贷规模</ExampleOptions>
-                <ExampleAnswer><b>解析：</b>C 错。通胀引起物价<b>上涨</b>；「物价下跌、失业率上升」是通缩的特征。<br /><span className="correct">答案：C</span></ExampleAnswer>
+                <ExampleAnswer><b>解析：</b>C 错。通胀引起物价<b>上涨</b>；“物价下跌、失业率上升”是通缩的特征。<br /><span className="correct">答案：C</span></ExampleAnswer>
               </ExampleBody>
             </Example>
       
@@ -200,7 +200,7 @@ export default function S15(): ReactElement {
                 <tr><td data-label="名词">恩格尔系数</td><td data-label="含义 / 警戒线">食品支出 ÷ 消费总支出；<b>越大越穷</b>（衡量富裕程度）</td></tr>
                 <tr><td data-label="名词">基尼系数</td><td data-label="含义 / 警戒线">衡量<b>收入分配差距</b>，0–1，<b>0.4 为警戒线</b></td></tr>
                 <tr><td data-label="名词">赤字率</td><td data-label="含义 / 警戒线">财政赤字 ÷ GDP，<b>3% 为警戒线</b></td></tr>
-                <tr><td data-label="名词">M1 / M2</td><td data-label="含义 / 警戒线">M1 是「随时能花的钱」（现实购买力）；M2 是「所有的钱」（潜在购买力）</td></tr>
+                <tr><td data-label="名词">M1 / M2</td><td data-label="含义 / 警戒线">M1 是“随时能花的钱”（现实购买力）；M2 是“所有的钱”（潜在购买力）</td></tr>
                 <tr><td data-label="名词">黑天鹅</td><td data-label="含义 / 警戒线">罕见、难预测、影响颠覆</td></tr>
                 <tr><td data-label="名词">灰犀牛</td><td data-label="含义 / 警戒线">明显、高概率、被忽视的大危机</td></tr>
                 <tr><td data-label="名词">流动性陷阱</td><td data-label="含义 / 警戒线">利率近零，货币政策失效</td></tr>
@@ -210,7 +210,7 @@ export default function S15(): ReactElement {
               <DataTable>
                 <thead><tr><th>经济效应</th><th>核心含义</th></tr></thead><tbody>
                 <tr><td data-label="经济效应"><b>挤出效应</b></td><td data-label="核心含义">政府支出增加 → 利率上升 → 私人投资减少</td></tr>
-                <tr><td data-label="经济效应"><b>口红效应</b></td><td data-label="核心含义">经济萧条时廉价「放松消费」反而热卖</td></tr>
+                <tr><td data-label="经济效应"><b>口红效应</b></td><td data-label="核心含义">经济萧条时廉价“放松消费”反而热卖</td></tr>
                 <tr><td data-label="经济效应"><b>棘轮效应</b></td><td data-label="核心含义">消费习惯易上难下（由俭入奢易，由奢入俭难）</td></tr>
                 <tr><td data-label="经济效应"><b>马太效应</b></td><td data-label="核心含义">强者愈强、弱者愈弱</td></tr>
                 <tr><td data-label="经济效应"><b>凡勃伦效应</b></td><td data-label="核心含义">越贵越买（炫耀性消费）</td></tr>

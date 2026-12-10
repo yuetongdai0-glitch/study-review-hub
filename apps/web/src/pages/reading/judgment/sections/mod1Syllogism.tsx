@@ -13,14 +13,14 @@ export default function Mod1Syllogism(): ReactElement {
       <Card>
         <h3><span className="dot" style={{ background: '#1f6f8b' }}></span>1.8 三段论</h3>
         <div className="kp-meta">
-          <div><b>识别：</b>题干出现多句含<b>「所有」「有些」</b>且概念反复衔接的句子。标准形：所有A是B，所有B是C ⇒ 所有A是C（B 为中项）。</div>
-          <div><b>分型而治：</b>问「可以推出 / 一定为假」→ <b>结论型（画图法）</b>；问「必须补充的前提」→ <b>前提型（四条排除法）</b>。</div>
+          <div><b>识别：</b>题干出现多句含<b>“所有”“有些”</b>且概念反复衔接的句子。标准形：所有A是B，所有B是C ⇒ 所有A是C（B 为中项）。</div>
+          <div><b>分型而治：</b>问“可以推出 / 一定为假”→ <b>结论型（画图法）</b>；问“必须补充的前提”→ <b>前提型（四条排除法）</b>。</div>
         </div>
 
         <h4>一、结论型 · 画图法</h4>
         <div className="jingle">
           <div className="jt">✏️ 画图口诀</div>
-          <b>先画所有，再画有些；所有画圈，有些画点；圆环可空，点可放大。</b>（注：「圆环可空」＝所有不承诺存在；「点可放大」＝有些A是B ⇔ 有些B是A）
+          <b>先画所有，再画有些；所有画圈，有些画点；圆环可空，点可放大。</b>（注：“圆环可空”＝所有不承诺存在；“点可放大”＝有些A是B ⇔ 有些B是A）
         </div>
         <table className="tight">
           <thead>
@@ -60,7 +60,7 @@ export default function Mod1Syllogism(): ReactElement {
             <text x={132} y={577} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#065f46">A</text>
             <text x={212} y={577} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#334155">B</text>
           </svg>
-          <figcaption>图：三段论画图法四基本图形 —— 先画「所有」（圈），再画「有些」（点）</figcaption>
+          <figcaption>图：三段论画图法四基本图形 —— 先画“所有”（圈），再画“有些”（点）</figcaption>
         </figure>
 
         <h4>二、结论型精选例题（看图读答案）</h4>
@@ -95,12 +95,12 @@ export default function Mod1Syllogism(): ReactElement {
               <text x={330} y={312} textAnchor="middle" fontSize={11.8} fill="#334155">短跑全在铅球圈内，长跑全在跳远圈内，而铅球与跳远分离</text>
               <text x={330} y={331} textAnchor="middle" fontSize={11.8} fontWeight={700} fill="#b91c1c">⇒ 短跑者一定都没报名长跑 ⇒ 选 D</text>
             </svg>
-            <figcaption>图：例 1 —— 逆否「非跳高→非长跑」得「长跑 ⊂ 跳高」，两坨圈分离</figcaption>
+            <figcaption>图：例 1 —— 逆否“非跳高→非长跑”得“长跑 ⊂ 跳高”，两坨圈分离</figcaption>
           </figure>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">画图</span><div className="st-v">「没报跳高也没报长跑」逆否为 <code>长跑 → 跳高</code>。画出两坨不交的圈：<b>短跑 ⊂ 铅球</b>，<b>长跑 ⊂ 跳高 ⊂ 跳远</b>，<b>铅球 ⊥ 跳远</b>。</div></div>
-              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B 涉及的环状区域「圆环可空」，推不出「有的」；C 把包含方向说反了。</div></div>
+              <div className="ex-step"><span className="st-k">画图</span><div className="st-v">“没报跳高也没报长跑”逆否为 <code>长跑 → 跳高</code>。画出两坨不交的圈：<b>短跑 ⊂ 铅球</b>，<b>长跑 ⊂ 跳高 ⊂ 跳远</b>，<b>铅球 ⊥ 跳远</b>。</div></div>
+              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B 涉及的环状区域“圆环可空”，推不出“有的”；C 把包含方向说反了。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">短跑圈与长跑圈完全隔开，D 必然成立。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
@@ -118,7 +118,7 @@ export default function Mod1Syllogism(): ReactElement {
           <figure className="fig">
             <svg viewBox="0 0 660 360" role="img" aria-label="例 2 画图法：志愿献血圈与免费补课圈相交并打点；补课圈与结对子圈分离；资助圈套在结对子圈里">
               <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">先画所有（圈），再画有些（点）</text>
-              <text x={330} y={48} textAnchor="middle" fontSize={11.5} fill="#475569">「资助 ⊆ 结对子」＋「补课 ⊥ 结对子」＋「有些志愿献血者在补课」</text>
+              <text x={330} y={48} textAnchor="middle" fontSize={11.5} fill="#475569">“资助 ⊆ 结对子”＋“补课 ⊥ 结对子”＋“有些志愿献血者在补课”</text>
               <circle cx={130} cy={182} r={78} fill="#dbeafe" fillOpacity={0.85} stroke="#2563eb" strokeWidth={1.8} />
               <circle cx={232} cy={182} r={78} fill="#d1fae5" fillOpacity={0.8} stroke="#10b981" strokeWidth={1.8} />
               <circle cx={500} cy={182} r={92} fill="#f1f5f9" stroke="#64748b" strokeWidth={1.8} />
@@ -134,22 +134,22 @@ export default function Mod1Syllogism(): ReactElement {
               <line x1={336} y1={214} x2={390} y2={214} stroke="#cbd5e1" strokeWidth={1.4} strokeDasharray="4 4" />
               <text x={363} y={187} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#b91c1c">不相交</text>
               <rect x={36} y={290} width={588} height={54} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={311} textAnchor="middle" fontSize={11.8} fill="#334155">黑点落在「志愿献血 ∩ 补课」里，必然不在结对子圈与资助圈内</text>
+              <text x={330} y={311} textAnchor="middle" fontSize={11.8} fill="#334155">黑点落在“志愿献血 ∩ 补课”里，必然不在结对子圈与资助圈内</text>
               <text x={330} y={331} textAnchor="middle" fontSize={11.8} fontWeight={700} fill="#b91c1c">⇒ 有些志愿献血的教师没有资助贫困生 ⇒ 选 A</text>
             </svg>
             <figcaption>图：例 2 —— 黑点只能顺着它所在的集合往外读</figcaption>
           </figure>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">看点</span><div className="st-v">黑点代表「有些志愿献血者」，它位于补课圈内 → 不在结对子圈 → 必不在资助圈 → <b>有些志愿献血者没资助贫困生</b>。</div></div>
-              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B、C 以「资助」为主语，但资助圈里没有黑点，推不出；D 与黑点位置矛盾。</div></div>
+              <div className="ex-step"><span className="st-k">看点</span><div className="st-v">黑点代表“有些志愿献血者”，它位于补课圈内 → 不在结对子圈 → 必不在资助圈 → <b>有些志愿献血者没资助贫困生</b>。</div></div>
+              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B、C 以“资助”为主语，但资助圈里没有黑点，推不出；D 与黑点位置矛盾。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">仅 A 必然成立。<span className="ans-pill">选 A</span></div></div>
             </div>
           </div>
         </ExerciseCard>
 
         <ExerciseCard>
-          <ExerciseTitle>例 3 · 问「不能推出」</ExerciseTitle>
+          <ExerciseTitle>例 3 · 问“不能推出”</ExerciseTitle>
           <div className="q">所有电竞毕业生都支持办电竞赛事，所有支持办赛事的都喜欢打游戏。有的电竞毕业生在电视台工作，电视台有 50 岁以上员工。所有 50 岁以上的人都不喜欢打游戏。<b>不能</b>推出的是：</div>
           <ul className="ex-opts ex-opts-1">
             <li><b>A.</b> 没有一个 50 岁以上的人支持办电竞赛事</li>
@@ -159,7 +159,7 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <figure className="fig">
             <svg viewBox="0 0 660 340" role="img" aria-label="例 3 画图法：电竞圈套在支持赛事圈里，支持赛事圈套在打游戏圈里；50 岁以上圈与打游戏圈分离；电视台圈与电竞圈相交打点">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">三圈套成链，「50 岁以上」完全在链外</text>
+              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">三圈套成链，“50 岁以上”完全在链外</text>
               <circle cx={180} cy={180} r={88} fill="#dbeafe" fillOpacity={0.9} stroke="#2563eb" strokeWidth={1.8} />
               <circle cx={180} cy={180} r={64} fill="#c7ddfd" stroke="#1d4ed8" strokeWidth={1.6} />
               <circle cx={180} cy={180} r={42} fill="#93c5fd" stroke="#1e40af" strokeWidth={1.6} />
@@ -173,7 +173,7 @@ export default function Mod1Syllogism(): ReactElement {
               <text x={288} y={116} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#334155">电视台</text>
               <text x={322} y={213} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#334155">50 岁以上</text>
               <rect x={40} y={288} width={580} height={44} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={315} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">「电竞」在「打游戏」内，「50 岁以上」在「打游戏」外 ⇒ 两者零交集 ⇒ C 必假</text>
+              <text x={330} y={315} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">“电竞”在“打游戏”内，“50 岁以上”在“打游戏”外 ⇒ 两者零交集 ⇒ C 必假</text>
             </svg>
             <figcaption>图：例 3 —— 电竞 ⊂ 支持赛事 ⊂ 打游戏，50 岁以上 ⊥ 打游戏</figcaption>
           </figure>
@@ -187,7 +187,7 @@ export default function Mod1Syllogism(): ReactElement {
         </ExerciseCard>
 
         <ExerciseCard>
-          <ExerciseTitle>例 4 · 问「一定为假」</ExerciseTitle>
+          <ExerciseTitle>例 4 · 问“一定为假”</ExerciseTitle>
           <div className="q">所有法学学生都有法律资格证，所有法律资格证者都有教师资格证；有些法学生是公务员，有些逻辑学学生是公务员；所有逻辑学学生都未获教师资格证。一定为假的是：</div>
           <ul className="ex-opts ex-opts-1">
             <li><b>A.</b> 有人获教资但非逻辑学专业</li>
@@ -227,7 +227,7 @@ export default function Mod1Syllogism(): ReactElement {
         </ExerciseCard>
 
         <ExerciseCard>
-          <ExerciseTitle>例 5 · 只能推出「可能」</ExerciseTitle>
+          <ExerciseTitle>例 5 · 只能推出“可能”</ExerciseTitle>
           <div className="q">某兴趣小组成员都是艺术特长生，有的艺术特长生体育很好，小明体育很好。可以推出：</div>
           <ul className="ex-opts">
             <li><b>A.</b> 小明是艺术特长生</li>
@@ -237,7 +237,7 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <figure className="fig">
             <svg viewBox="0 0 660 296" role="img" aria-label="例 5 画图法：兴趣小组圈套在艺术特长生圈里，体育好圈只与艺术特长生圈部分相交，小明这个点只落在体育好圈里">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">「有的」仅占交叠处，兴趣小组可完全避开「体育好」</text>
+              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">“有的”仅占交叠处，兴趣小组可完全避开“体育好”</text>
               <circle cx={250} cy={136} r={92} fill="#dbeafe" fillOpacity={0.9} stroke="#2563eb" strokeWidth={1.8} />
               <circle cx={210} cy={126} r={40} fill="#93c5fd" stroke="#1e40af" strokeWidth={1.6} />
               <circle cx={393} cy={136} r={80} fill="#d1fae5" fillOpacity={0.7} stroke="#10b981" strokeWidth={1.8} />
@@ -248,14 +248,14 @@ export default function Mod1Syllogism(): ReactElement {
               <text x={393} y={199} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#047857">体育好</text>
               <text x={433} y={94} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#b91c1c" stroke="#ffffff" strokeWidth={3} paintOrder="stroke">小明</text>
               <rect x={40} y={236} width={580} height={44} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={263} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">兴趣小组可与「体育好」零交集 ⇒ 只能推出「可能都不好」⇒ D</text>
+              <text x={330} y={263} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">兴趣小组可与“体育好”零交集 ⇒ 只能推出“可能都不好”⇒ D</text>
             </svg>
             <figcaption>图：例 5 —— 兴趣小组完全可落在未交叠区域；小明可在交叠内也可在交叠外</figcaption>
           </figure>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">看图</span><div className="st-v">兴趣小组在艺术圈内，与「体育好」可以零交叠 → <b>可能体育都不好</b>（D 成立）。</div></div>
-              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">小明只需在体育圈内，进不进艺术圈均可（A、B 均不确定）；C 把「有的」偷换为「都」。</div></div>
+              <div className="ex-step"><span className="st-k">看图</span><div className="st-v">兴趣小组在艺术圈内，与“体育好”可以零交叠 → <b>可能体育都不好</b>（D 成立）。</div></div>
+              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">小明只需在体育圈内，进不进艺术圈均可（A、B 均不确定）；C 把“有的”偷换为“都”。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">只有可能性的 D 必然成立。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
@@ -268,14 +268,14 @@ export default function Mod1Syllogism(): ReactElement {
           </thead>
           <tbody>
             <tr><td><b>① 三概念各现两次</b></td><td data-label="实操方法">前提+结论里 A、B、C 应各现两次；只现一次的两个概念就是待补项</td></tr>
-            <tr><td><b>② 量项匹配</b></td><td data-label="实操方法">所有+所有=所有；有些+所有=有些（结论是「所有」→前提不能有「有些」；两个「有些」推不出结论）</td></tr>
+            <tr><td><b>② 量项匹配</b></td><td data-label="实操方法">所有+所有=所有；有些+所有=有些（结论是“所有”→前提不能有“有些”；两个“有些”推不出结论）</td></tr>
             <tr><td><b>③ 否定奇偶一致</b></td><td data-label="实操方法">前提否定词为奇数 → 结论否定；偶数 → 结论肯定</td></tr>
-            <tr><td><b>④ 中项配「所有」</b></td><td data-label="实操方法">前提须构成 <code>____是B + 所有B____</code> 结构（B 为结论里消失的中项）</td></tr>
+            <tr><td><b>④ 中项配“所有”</b></td><td data-label="实操方法">前提须构成 <code>____是B + 所有B____</code> 结构（B 为结论里消失的中项）</td></tr>
           </tbody>
         </table>
         <p><span className="pill pill-key">四种有效组合</span>所有A是B + 所有B是(非)C ⇒ 所有A是(非)C；有些A是B + 所有B是(非)C ⇒ 有些A是(非)C。</p>
-        <p><span className="pill pill-key">两种考法</span><b>1 个前提：</b>直接套四原则补一句「所有」；<b>2 个前提：</b>先看能否构成 <code>____是X + 所有X____</code> —— <b>能接先合并</b>退回 1 前提，<b>接不上则必有一条废前提</b>（与结论无关者直接扔掉）。</p>
-        <p><span className="pill pill-key">拆分结论法</span>把结论在「是/非」前拆开，补成 <code>是X + 所有X____</code>，对照已有前提即可秒锁待补项。</p>
+        <p><span className="pill pill-key">两种考法</span><b>1 个前提：</b>直接套四原则补一句“所有”；<b>2 个前提：</b>先看能否构成 <code>____是X + 所有X____</code> —— <b>能接先合并</b>退回 1 前提，<b>接不上则必有一条废前提</b>（与结论无关者直接扔掉）。</p>
+        <p><span className="pill pill-key">拆分结论法</span>把结论在“是/非”前拆开，补成 <code>是X + 所有X____</code>，对照已有前提即可秒锁待补项。</p>
 
         <h4>四、高频句式等价转换（全模块通用）</h4>
         <table className="tight">
@@ -286,7 +286,7 @@ export default function Mod1Syllogism(): ReactElement {
             <tr><td data-label="原句">有些 A 是 B　／　所有 A 非 B</td><td data-label="等价标准句式"><b>有些 B 是 A</b>　／　<b>所有 B 非 A</b>（主谓直接互换）</td></tr>
             <tr><td data-label="原句">所有 A 是 B</td><td data-label="等价标准句式"><b>所有非 B 是非 A</b>（逆否等价）</td></tr>
             <tr><td data-label="原句">没有 A 是 B　／　没有 A 不是 B</td><td data-label="等价标准句式"><b>所有 A 非 B</b>　／　<b>所有 A 是 B</b></td></tr>
-            <tr><td data-label="原句">A 不都是 B　／　并非 + 原句</td><td data-label="等价标准句式"><b>有些 A 非 B</b>　／　去「并非」，量项联项同时取反</td></tr>
+            <tr><td data-label="原句">A 不都是 B　／　并非 + 原句</td><td data-label="等价标准句式"><b>有些 A 非 B</b>　／　去“并非”，量项联项同时取反</td></tr>
           </tbody>
         </table>
 
@@ -302,15 +302,15 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">前提：<code>有些 A 是 B</code>；结论（「不都是」＝有些非）：<code>有些 A 非 C</code>。</div></div>
-              <div className="ex-step"><span className="st-k">套原则</span><div className="st-v">缺概念 B、C；结论「有些」已有「有些」→ 补「所有」；结论 1 否定 → 补 1 否定；中项 B 配「所有」→ <b>所有 B 非 C</b>。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">即「所有涉及个人信息安全的都不可以外包」。<span className="ans-pill">选 B</span></div></div>
+              <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">前提：<code>有些 A 是 B</code>；结论（“不都是”＝有些非）：<code>有些 A 非 C</code>。</div></div>
+              <div className="ex-step"><span className="st-k">套原则</span><div className="st-v">缺概念 B、C；结论“有些”已有“有些”→ 补“所有”；结论 1 否定 → 补 1 否定；中项 B 配“所有”→ <b>所有 B 非 C</b>。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">即“所有涉及个人信息安全的都不可以外包”。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
         </ExerciseCard>
 
         <ExerciseCard>
-          <ExerciseTitle>例 7 · 1 个前提（需互换「有些」）</ExerciseTitle>
+          <ExerciseTitle>例 7 · 1 个前提（需互换“有些”）</ExerciseTitle>
           <div className="q">有些德国啤酒是纯生的，因此，有些纯生啤酒口感好。需要的前提是：</div>
           <ul className="ex-opts">
             <li><b>A.</b> 不是所有纯生口感都好</li>
@@ -320,9 +320,9 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">转换</span><div className="st-v">前提「有些德国(A)是纯生(B)」等价互换为 <code>有些 B 是 A</code>；结论为 <code>有些 B 是 C(口感好)</code>。</div></div>
-              <div className="ex-step"><span className="st-k">补桥</span><div className="st-v">中项为 A，须补 <b>所有 A 是 C</b>（所有德国啤酒口感都好）。B 方向反，C 两个「有些」接不上。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">补「所有德国啤酒口感都好」。<span className="ans-pill">选 D</span></div></div>
+              <div className="ex-step"><span className="st-k">转换</span><div className="st-v">前提“有些德国(A)是纯生(B)”等价互换为 <code>有些 B 是 A</code>；结论为 <code>有些 B 是 C(口感好)</code>。</div></div>
+              <div className="ex-step"><span className="st-k">补桥</span><div className="st-v">中项为 A，须补 <b>所有 A 是 C</b>（所有德国啤酒口感都好）。B 方向反，C 两个“有些”接不上。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">补“所有德国啤酒口感都好”。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -338,8 +338,8 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">先合并</span><div className="st-v">「有些医生是教授」+「所有教授获博士」满足 <code>是X+所有X</code> → 合并为 <b>有些医生获博士</b>。</div></div>
-              <div className="ex-step"><span className="st-k">再补桥</span><div className="st-v">由「有些医生获博士」推「有些医生是党员」，须补 <b>所有获博士的都是党员</b>（A 方向反，C、D 缺「所有」）。</div></div>
+              <div className="ex-step"><span className="st-k">先合并</span><div className="st-v">“有些医生是教授”+“所有教授获博士”满足 <code>是X+所有X</code> → 合并为 <b>有些医生获博士</b>。</div></div>
+              <div className="ex-step"><span className="st-k">再补桥</span><div className="st-v">由“有些医生获博士”推“有些医生是党员”，须补 <b>所有获博士的都是党员</b>（A 方向反，C、D 缺“所有”）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">补充 B 即可串通。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
@@ -356,8 +356,8 @@ export default function Mod1Syllogism(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">判废句</span><div className="st-v">「所有教师有本科学历」与结论中「党员」无关且无法将「志愿者」接上「党员」，属于废前提，直接扔掉。</div></div>
-              <div className="ex-step"><span className="st-k">补桥</span><div className="st-v">留下「有些教师是志愿者」推「有些志愿者是党员」→ 补 <b>所有志愿者都是党员</b>（D 只能推出「有些教师是党员」，与结论偷换主语）。</div></div>
+              <div className="ex-step"><span className="st-k">判废句</span><div className="st-v">“所有教师有本科学历”与结论中“党员”无关且无法将“志愿者”接上“党员”，属于废前提，直接扔掉。</div></div>
+              <div className="ex-step"><span className="st-k">补桥</span><div className="st-v">留下“有些教师是志愿者”推“有些志愿者是党员”→ 补 <b>所有志愿者都是党员</b>（D 只能推出“有些教师是党员”，与结论偷换主语）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">正确前提为 B。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
@@ -365,7 +365,7 @@ export default function Mod1Syllogism(): ReactElement {
 
         <div className="jingle">
           <div className="jt">✏️ 三段论一句话总结</div>
-          <b>问结论就画圈（先所有后有些，圈可空、点可放大）；问前提就排除（概念各两次、所有配所有、否定看奇偶、中项配「所有」）。</b>
+          <b>问结论就画圈（先所有后有些，圈可空、点可放大）；问前提就排除（概念各两次、所有配所有、否定看奇偶、中项配“所有”）。</b>
         </div>
       </Card>
     </>

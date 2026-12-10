@@ -22,8 +22,8 @@ export default function CentralOptions(): ReactElement {
 
       <h4>① 两出处（出处有误 → 不选）</h4>
       <div className="danger">
-        <p><b>出处一：</b>转折 /「因此」之前 → 非重点部分提炼的选项</p>
-        <p><b>出处二：</b>「不是…而是…」的「不是」部分 → 被指代或被否定的部分</p>
+        <p><b>出处一：</b>转折 /“因此”之前 → 非重点部分提炼的选项</p>
+        <p><b>出处二：</b>“不是…而是…”的“不是”部分 → 被指代或被否定的部分</p>
         <p><b>出处三：</b>例子、分析论证、背景铺垫中提炼的选项</p>
       </div>
 
@@ -39,14 +39,14 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 出自「然而」之前，属被转折否定的背景（出处一有误）；C「速度放缓」、D「接近饱和」均无中生有。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 出自“然而”之前，属被转折否定的背景（出处一有误）；C“速度放缓”、D“接近饱和”均无中生有。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 精准对应转折后核心课题：从流量转向质量。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
 
       <Example>
-        <div className="example-tag">例 2 · 两出处｜「不是…而是…」的「不是」部分不选</div>
+        <div className="example-tag">例 2 · 两出处｜“不是…而是…”的“不是”部分不选</div>
         <ExampleQuestion>
           <p>城市更新不是把老城区推倒重来，而是要在原有肌理上做“微创手术”。它既包括对危旧房屋的加固修缮，也包括对街巷尺度、业态结构的调整。只有尊重既有生活的连续性，更新才不会变成另一种破坏。</p>
           <p className="q-stem">这段文字意在强调：</p>
@@ -57,8 +57,8 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">D 出自「不是把老城区推倒重来」这一被否定部分（出处二有误），且「成本更高」无中生有；B、C 仅抓「而是」后的局部细节，片面。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 紧扣「而是」之后的核心主张。<span className="ans-pill">选 A</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">D 出自“不是把老城区推倒重来”这一被否定部分（出处二有误），且“成本更高”无中生有；B、C 仅抓“而是”后的局部细节，片面。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 紧扣“而是”之后的核心主张。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
@@ -75,8 +75,8 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B 出自「以故宫为例」举例层，C 为例子延伸论证，D 为背景现象，三者均属出处三非重点；末句「不是…而是…」才是重心。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 精准对应「而是」后的核心原因。<span className="ans-pill">选 A</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B 出自“以故宫为例”举例层，C 为例子延伸论证，D 为背景现象，三者均属出处三非重点；末句“不是…而是…”才是重心。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 精准对应“而是”后的核心原因。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
@@ -89,8 +89,8 @@ export default function CentralOptions(): ReactElement {
         <tbody>
           <tr><td><span className="badge badge-red">片面</span></td><td data-label="错误特征">并列结构只说一方面，概括不全面</td><td data-label="识别要点">对策类选项可适度宽容，非对策类必须全面</td></tr>
           <tr><td><span className="badge badge-red">杂糅</span></td><td data-label="错误特征">从原文各句拼凑词语，非出自同一逻辑层次</td><td data-label="识别要点">核查选项信息是否同属一层论证</td></tr>
-          <tr><td><span className="badge badge-red">下定义</span></td><td data-label="错误特征">中性客观介绍，体现不出文段问题</td><td data-label="识别要点">说理类文段不选；「A 是 B」句式正确率极低</td></tr>
-          <tr><td><span className="badge badge-red">绝对化</span></td><td data-label="错误特征">「最 / 首要 / 彻底 / 越来越」等无原文支撑</td><td data-label="识别要点">最高级、比较级、必要条件须原文明确给出</td></tr>
+          <tr><td><span className="badge badge-red">下定义</span></td><td data-label="错误特征">中性客观介绍，体现不出文段问题</td><td data-label="识别要点">说理类文段不选；“A 是 B”句式正确率极低</td></tr>
+          <tr><td><span className="badge badge-red">绝对化</span></td><td data-label="错误特征">“最 / 首要 / 彻底 / 越来越”等无原文支撑</td><td data-label="识别要点">最高级、比较级、必要条件须原文明确给出</td></tr>
           <tr><td><span className="badge badge-red">无中生有</span></td><td data-label="错误特征">选项关键信息原文未提及</td><td data-label="识别要点">重点盯防程度较重的形容词或成语</td></tr>
           <tr><td><span className="badge badge-red">本身有误</span></td><td data-label="错误特征">违背常识、逻辑错误或背离主流价值</td><td data-label="识别要点">无需回文比对，读完直接排除</td></tr>
         </tbody>
@@ -108,7 +108,7 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">「一方面…另一方面…」为并列结构。A「最重要」既绝对化又片面；C 仅抓第一方面（片面）；D「杜绝一切」绝对化且曲解「避免千城一面」。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">“一方面…另一方面…”为并列结构。A“最重要”既绝对化又片面；C 仅抓第一方面（片面）；D“杜绝一切”绝对化且曲解“避免千城一面”。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 全面涵盖设施改善与文脉保留两层。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
@@ -126,14 +126,14 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 把首句具体做法与第三句细节硬拼成一句，属典型跨层杂糅；C 仅为原因之一且「繁琐」无中生有；D 表述宽泛偏离「覆盖更多场景」。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 对全段「成绩 + 不足/期待」做了同层提炼。<span className="ans-pill">选 B</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A 把首句具体做法与第三句细节硬拼成一句，属典型跨层杂糅；C 仅为原因之一且“繁琐”无中生有；D 表述宽泛偏离“覆盖更多场景”。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">B 对全段“成绩 + 不足/期待”做了同层提炼。<span className="ans-pill">选 B</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
 
       <Example>
-        <div className="example-tag">例 6 · 六有误｜下定义（「A 是 B」中性句式）</div>
+        <div className="example-tag">例 6 · 六有误｜下定义（“A 是 B”中性句式）</div>
         <ExampleQuestion>
           <p>近年来，“陪伴经济”悄然兴起。从陪诊、陪跑，到陪聊、陪学，越来越多人愿意为“有人陪着”这件事付费。这背后既有独居人口增加、社交需求上升的原因，也反映出社会支持网络正在发生结构性变化。</p>
           <p className="q-stem">这段文字意在说明：</p>
@@ -144,7 +144,7 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B 为「……是一种……模式」下定义项，体现不出「这背后……」揭示的深层变化；C 仅抓单因且「直接」绝对化；D 停留在表面现象。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B 为“……是一种……模式”下定义项，体现不出“这背后……”揭示的深层变化；C 仅抓单因且“直接”绝对化；D 停留在表面现象。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 精准对应文段深层分析落点。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
@@ -162,7 +162,7 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">「成绩 + 不过 + 隐患」重点在转折后。C「外来耐旱植物」原文只字未提（无中生有）；B 停留在转折前成绩；D 与「稳定性仍然脆弱」相反。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">“成绩 + 不过 + 隐患”重点在转折后。C“外来耐旱植物”原文只字未提（无中生有）；B 停留在转折前成绩；D 与“稳定性仍然脆弱”相反。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 针对转折后管护隐患给出合理对策。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
@@ -180,8 +180,8 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B「最受市民欢迎」属无依据最高级（绝对化）；C、D 无中生有。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 紧扣「不过」转折后的体验短板。<span className="ans-pill">选 A</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B“最受市民欢迎”属无依据最高级（绝对化）；C、D 无中生有。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 紧扣“不过”转折后的体验短板。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>
@@ -198,8 +198,8 @@ export default function CentralOptions(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">D「全面开发旅游经济价值」背离不可再生文物保护原则；C 违背常理；B 停留在前文困境背景。</div></div>
-            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 准确概括遗址公园「保护 + 展示」双赢模式。<span className="ans-pill">选 A</span></div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">D“全面开发旅游经济价值”背离不可再生文物保护原则；C 违背常理；B 停留在前文困境背景。</div></div>
+            <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 准确概括遗址公园“保护 + 展示”双赢模式。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>
       </Example>

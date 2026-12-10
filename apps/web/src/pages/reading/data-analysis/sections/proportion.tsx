@@ -11,13 +11,13 @@ export default function S10(): ReactElement {
     <>
       <div className="section-lead">
               比重 = 部分 ÷ 整体。它有 <b>10 个小考法</b>：现期 / 基期 / 隔级比重、部分比重和差、饼状图、
-              比重趋势（定性）、比重趋势多一步 / 逆运用、比重差（定量），最后还有一张和「比值差、比值增长率」的区分表。
+              比重趋势（定性）、比重趋势多一步 / 逆运用、比重差（定量），最后还有一张和“比值差、比值增长率”的区分表。
             </div>
       
             <h4>1. 现期比重</h4>
             <Callout variant="formula">
               <div className="formula">比重 = 部分 ÷ 整体 × 100%　　整体 = 部分 ÷ 比重　　部分 = 整体 × 比重</div>
-              <b>「均前每后作分母」</b>：「均」字前面的量做分子，「每」字后面的量做分母，记成「后除前」。
+              <b>“均前每后作分母”</b>：“均”字前面的量做分子，“每”字后面的量做分母，记成“后除前”。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 1 · 现期比重｜2017 浙江事业单位</div>
@@ -25,7 +25,7 @@ export default function S10(): ReactElement {
                 <ExampleQuestion>2016 年 H 市实现货物进出口总额 4485.97 亿元，其中出口总额 3313.80 亿元。问 2016 年 H 市货物出口总额占进出口总额的比重约为：</ExampleQuestion>
                 <ExampleOptions><span>A. 74%</span><span>B. 76%</span><span>C. 78%</span><span>D. 80%</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 分子分母同时拆分（「王者荣耀」法）：<br />
+                  <b>解</b> 分子分母同时拆分（“王者荣耀”法）：<br />
                   3313 / 4485 = (3300 + 13) / (4400 + 85)。<br />
                   3300 / 4400 = 75%；"一小勺" 13/85 ≈ 15.3% &lt; 75% → 真值要<b>小于</b> 75%。<br />
                   <span className="correct">答案：A. 74%</span>（精确 73.87%）
@@ -36,7 +36,7 @@ export default function S10(): ReactElement {
             <h4>2. 基期比重（去年的比重）</h4>
             <Callout variant="formula">
               <div className="formula">基期比重 = 现期比重 × (1 + R整体) ÷ (1 + R部分)</div>
-              <b>记忆口诀（花生原话）：</b>「基期比重 = 现期比重 × 1 + 增长率<b>反过来</b>」——
+              <b>记忆口诀（花生原话）：</b>“基期比重 = 现期比重 × 1 + 增长率<b>反过来</b>”——
               分母的增速放分子，分子的增速放分母。
             </Callout>
             <Example>
@@ -48,7 +48,7 @@ export default function S10(): ReactElement {
                   基期比重 = 60% × (1 + 5%) ÷ (1 + 8%) = 60% × 1.05 ÷ 1.08 ≈ <b>58.3%</b>。<br />
                   合理性验证：分子涨得比分母快（8% &gt; 5%）→ 去年占比应该<b>更低</b> ✓<br />
                   <span className="correct">答案：约 58.3%</span>
-                  <div className="ex-note">「以坑治坑」：选项里通常会给出 60% 让你直接选，记住「分子涨得快 → 基期比重比现期小」就能排掉。</div>
+                  <div className="ex-note">“以坑治坑”：选项里通常会给出 60% 让你直接选，记住“分子涨得快 → 基期比重比现期小”就能排掉。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -70,7 +70,7 @@ export default function S10(): ReactElement {
                   ① 小占大 = (小÷中) × (中÷大) = 25% × 40% = <b>10%</b>；<br />
                   ② 反着除：小占中 = (小÷大) ÷ (中÷大) = 10% ÷ 40% = <b>25%</b>。<br />
                   <span className="correct">答案：① 10%　② 25%</span>
-                  <div className="ex-note">第十讲原话提醒：隔级比重最容易错的不是算，而是<b>分母认错</b>——先看清问的是「占谁的比重」。</div>
+                  <div className="ex-note">第十讲原话提醒：隔级比重最容易错的不是算，而是<b>分母认错</b>——先看清问的是“占谁的比重”。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -146,7 +146,7 @@ export default function S10(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>7. 比重趋势「多一步」（先自己算增速）</h4>
+            <h4>7. 比重趋势“多一步”（先自己算增速）</h4>
             <SubPoint>
               题目<b>不直接给增速</b>，只给现期和基期 → 先用 R = (B − A) ÷ A 把两个增速算出来，再比大小。
               这一步通常只用前三位心算。
@@ -170,7 +170,7 @@ export default function S10(): ReactElement {
             <h4>8. 比重趋势逆运用（已知比重变化，反推增速关系）</h4>
             <SubPoint>
               比重上升 = 分子涨得快 = <b>部分的增速 &gt; 整体的增速</b>；比重下降反之。
-              所以只要知道「比重往哪变」，就能定出「部分增速比整体增速大还是小」，不必算出来。
+              所以只要知道“比重往哪变”，就能定出“部分增速比整体增速大还是小”，不必算出来。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 8 · 比重趋势逆运用</div>
@@ -206,7 +206,7 @@ export default function S10(): ReactElement {
                 </ExampleQuestion>
                 <ExampleOptions><span>A. 上升 1.2</span><span>B. 上升 1.5</span><span>C. 上升 1.8</span><span>D. 上升 2.0</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> <span className="step-label">秒杀</span>增速差 = 15% − 10% = 5 个百分点 → |比重差| &lt; 5，四个选项都满足，只能排除「≥5」的错项。<br />
+                  <b>解</b> <span className="step-label">秒杀</span>增速差 = 15% − 10% = 5 个百分点 → |比重差| &lt; 5，四个选项都满足，只能排除“≥5”的错项。<br />
                   <span className="step-label">计算</span>现期整体 = 1800 ÷ 36% = 5000 亿元；基期部分 = 1800 ÷ 1.15 ≈ 1565.2。<br />
                   比重差 = (1565.2 ÷ 5000) × (15% − 10%) = 0.313 × 5% ≈ <b>1.57</b> 个百分点。<br />
                   <span className="correct">答案：B. 上升 1.5 个百分点</span>
@@ -221,7 +221,7 @@ export default function S10(): ReactElement {
                 <tbody>
                 <tr><td data-label="对比项">分子分母单位</td><td data-label="比重差">相同</td><td data-label="比值差">一般不同</td><td data-label="比值增长率">一般不同</td></tr>
                 <tr><td data-label="对比项">选项单位</td><td data-label="比重差">百分点</td><td data-label="比值差">实际量（元 / 人、元 / 吨）</td><td data-label="比值增长率">%</td></tr>
-                <tr><td data-label="对比项">问法特征</td><td data-label="比重差">「…比重，与上年相比」</td><td data-label="比值差">「人均收入比上年增加多少元」</td><td data-label="比值增长率">「平均…的增长率」</td></tr>
+                <tr><td data-label="对比项">问法特征</td><td data-label="比重差">“…比重，与上年相比”</td><td data-label="比值差">“人均收入比上年增加多少元”</td><td data-label="比值增长率">“平均…的增长率”</td></tr>
                 <tr><td data-label="对比项">公式</td><td data-label="比重差">(A基÷B现) × (R₂−R₁)</td><td data-label="比值差">(A基÷B现) × (R₁−R₂)</td><td data-label="比值增长率">(R₁−R₂) ÷ (1+R₂)</td></tr>
                 <tr><td data-label="对比项">能否秒杀</td><td data-label="比重差"><b>✅ |比重差| &lt; |增速差|</b></td><td data-label="比值差">❌ 需代入算</td><td data-label="比值增长率">❌ 需代入算</td></tr>
                 </tbody>
@@ -229,7 +229,7 @@ export default function S10(): ReactElement {
             </div>
             <Callout variant="warn">
               核心区别：比重差和比值差<b>公式形式相同</b>，但比重差的分子分母<b>单位相同</b>（所以能秒杀）；
-              比值差单位不同（不能秒杀）。比值增长率求的是「<b>增速</b>」而不是「<b>差值</b>」。
+              比值差单位不同（不能秒杀）。比值增长率求的是“<b>增速</b>”而不是“<b>差值</b>”。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 10 · 比值差（注意不可秒杀）</div>
@@ -239,12 +239,12 @@ export default function S10(): ReactElement {
                   问 2023 年该市城镇居民人均可支配收入比上年增加了多少元。
                 </ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 选项单位是「元」→ 这是<b>比值差</b>（若问「增长率」才是比值增长率）。<br />
+                  <b>解</b> 选项单位是“元”→ 这是<b>比值差</b>（若问“增长率”才是比值增长率）。<br />
                   公式：比值差 = 基期分子 ÷ 现期分母 × (R₁ − R₂)<br />
                   = 55000 ÷ 1.065 × (6.5% − 2.1%) = 51643 × 4.4% ≈ <b>2272</b> 元。<br />
                   验证：基期人均 = 55000 × 1.021 ÷ 1.065 ≈ 52728 → 差 = 55000 − 52728 = 2272 ✓<br />
                   <span className="correct">答案：约 2272 元</span>
-                  <div className="ex-note">易错：直接用「现期平均 × 增速差」= 55000 × 4.4% = 2420 元 —— 偏大，老师用的是<b>基期量</b>。</div>
+                  <div className="ex-note">易错：直接用“现期平均 × 增速差”= 55000 × 4.4% = 2420 元 —— 偏大，老师用的是<b>基期量</b>。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>

@@ -21,13 +21,13 @@ export default function S8(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        判断金句：「<b>A 导致 B</b>」。重点区分「多因一果」与「连锁因果」，二级辨析盯紧<b>人为/天然、结果好坏、是否必然</b>。
+        判断金句：“<b>A 导致 B</b>”。重点区分“多因一果”与“连锁因果”，二级辨析盯紧<b>人为/天然、结果好坏、是否必然</b>。
       </div>
 
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>能用「<b>导致</b>」「<b>所以</b>」造句——前者引起后者。
+          <b>判断标准：</b>能用“<b>导致</b>”“<b>所以</b>”造句——前者引起后者。
         </Callout>
         <DataTable>
           <thead>
@@ -73,11 +73,11 @@ export default function S8(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「发炎」会导致「发烧」，且两者均为生理病理现象 → <b>因果关系</b>。</div>
+                <div className="st-v">“发炎”会导致“发烧”，且两者均为生理病理现象 → <b>因果关系</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>D</b> 项「缺铁」会导致「贫血」，同样是因果关系且同属病理范畴，完全匹配。</div>
+                <div className="st-v"><b>D</b> 项“缺铁”会导致“贫血”，同样是因果关系且同属病理范畴，完全匹配。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -112,16 +112,16 @@ export default function S8(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「噪声」会导致「听力」「衰弱」→ 语序为「<b>结果变化 + 原因 + 作用对象</b>」。</div>
+                <div className="st-v">“噪声”会导致“听力”“衰弱”→ 语序为“<b>结果变化 + 原因 + 作用对象</b>”。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项「摩擦」会导致「速度」「降低」→「降低（结果变化）+ 摩擦（原因）+ 速度（对象）」，词序与因果方向全同。</div>
+                <div className="st-v"><b>C</b> 项“摩擦”会导致“速度”“降低”→“降低（结果变化）+ 摩擦（原因）+ 速度（对象）”，词序与因果方向全同。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项锻炼与饮食都是促进健康的途径（手段+结果）；<b>B</b> 项物理要素无此因果动宾结构；<b>D</b> 项气候变暖导致冰层融化，语序为「因→果→宏观领域」。
+                  <b>A</b> 项锻炼与饮食都是促进健康的途径（手段+结果）；<b>B</b> 项物理要素无此因果动宾结构；<b>D</b> 项气候变暖导致冰层融化，语序为“因→果→宏观领域”。
                 </div>
               </div>
               <div className="ex-step">
@@ -159,11 +159,11 @@ export default function S8(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「放养过密」和「饲喂不当」并列，二者<b>各自都能导致</b>「鱼病发生」→ <b>多因一果</b>。</div>
+                <div className="st-v">“放养过密”和“饲喂不当”并列，二者<b>各自都能导致</b>“鱼病发生”→ <b>多因一果</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项「地基下沉」与「结构老化」各自都能导致「房屋倾斜」，属典型多因一果。</div>
+                <div className="st-v"><b>C</b> 项“地基下沉”与“结构老化”各自都能导致“房屋倾斜”，属典型多因一果。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -237,7 +237,7 @@ export default function S8(): ReactElement {
           <span className="formula">坏结果</span>　酒后驾车：交通事故<br />
           <span className="formula">好结果</span>　春雨绵绵：五谷丰登
         </Callout>
-        <Callout variant="warn">此维度易被漏看：因果关系相同时，务必检查「好结果 vs 坏结果」是否匹配。</Callout>
+        <Callout variant="warn">此维度易被漏看：因果关系相同时，务必检查“好结果 vs 坏结果”是否匹配。</Callout>
       </Block>
 
       <Block>

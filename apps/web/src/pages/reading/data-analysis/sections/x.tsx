@@ -11,7 +11,7 @@ export default function S8(): ReactElement {
     <>
       <div className="section-lead">
               增长量 X 一共 <b>3 种考法</b>：一般的增量、两期增长量之比（倍数）、各部分增量相加。
-              另外还有一个几乎年年出现的「首年增量」陷阱，单列一条。
+              另外还有一个几乎年年出现的“首年增量”陷阱，单列一条。
             </div>
       
             <h4>X ① 一般增长量</h4>
@@ -30,17 +30,17 @@ export default function S8(): ReactElement {
                 <ExampleAnswer>
                   <b>解</b> 求增长量 X，B = 17.5，R = 27.4% ≈ 25% = 1/4（<b>估小</b>）。<br />
                   份数比 4 : 1 : 5 → 一份量 = 17.5 ÷ 5 = 3.5 → X′ = 3.5。<br />
-                  「估小则一份变小」→ 真实值要比 3.5 <b>大</b>一点 → 选 D。<br />
+                  “估小则一份变小”→ 真实值要比 3.5 <b>大</b>一点 → 选 D。<br />
                   精确 X = 17.5 × 0.274 ÷ 1.274 ≈ 3.76 ✓<br />
                   <span className="correct">答案：D. 3.8 亿美元</span>
-                  <div className="ex-note">注意问的是「出口」不是「进口」，单位是「额」不是「量」——题干这两个词最容易看错。</div>
+                  <div className="ex-note">注意问的是“出口”不是“进口”，单位是“额”不是“量”——题干这两个词最容易看错。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
             <h4>X ② 两期增长量之比（倍数）</h4>
             <SubPoint>
-              题目给两组「现期 + 基期」或两组「现期 + 增速」，问「A 的增量是 B 的增量的多少倍 / 几倍」。
+              题目给两组“现期 + 基期”或两组“现期 + 增速”，问“A 的增量是 B 的增量的多少倍 / 几倍”。
               <b>分别把两个增量算出来再相除</b>即可。当两个 R 相差不大（10 个百分点以内）时，可用近似：
               <code>增量倍数 ≈ (A₁ ÷ A₂) × (R₁ ÷ R₂)</code>。
             </SubPoint>
@@ -53,7 +53,7 @@ export default function S8(): ReactElement {
                 </ExampleQuestion>
                 <ExampleOptions><span>A. 7</span><span>B. 10</span><span>C. 13</span><span>D. 16</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 两个都是「现期 − 基期」，直接作差：<br />
+                  <b>解</b> 两个都是“现期 − 基期”，直接作差：<br />
                   X物联网 = 10.28 − 6.71 = 3.57 亿户；X移动电话 = 16.01 − 15.66 = 0.35 亿户。<br />
                   倍数 = 3.57 ÷ 0.35 ≈ <b>10.2</b>。<br />
                   <span className="correct">答案：B. 10</span>
@@ -96,7 +96,7 @@ export default function S8(): ReactElement {
                 <ExampleAnswer>
                   <b>解</b> 整体增量 −26.0 = X黄 + X长 + X新 + X其他：<br />
                   X其他 = −26.0 − (−10.0 − 23.0 + 9.1) = −26.0 − (−23.9) = <b>−2.1</b> 万吨。<br />
-                  即「三地之外」减少 2.1 万吨。<br />
+                  即“三地之外”减少 2.1 万吨。<br />
                   <span className="correct">答案：B. 减少 2.1 万吨</span>
                   <div className="ex-note">三个已知增量里有两个是负的，符号写错就全反了。</div>
                 </ExampleAnswer>
@@ -111,7 +111,7 @@ export default function S8(): ReactElement {
                 </ExampleQuestion>
                 <ExampleOptions><span>A. 减少不到 2000 万</span><span>B. 减少 2000 万以上</span><span>C. 增加不到 2000 万</span><span>D. 增加 2000 万以上</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 「网民 = 手机网民 + 非手机网民」→ X非手机 = X总 − X手机。<br />
+                  <b>解</b> “网民 = 手机网民 + 非手机网民”→ X非手机 = X总 − X手机。<br />
                   X非手机 = 4074 − 5734 = <b>−1660</b> 万人 → 减少 1660 万人，不到 2000 万。<br />
                   <span className="correct">答案：A</span>
                 </ExampleAnswer>
@@ -120,7 +120,7 @@ export default function S8(): ReactElement {
       
             <h4>X ④ 首年增量（没有上一年数据）</h4>
             <Callout variant="key">
-              <b>第十讲原话提醒：</b>材料第一年没有「上一年」的数据，所以<b>首年不能用 X = B − A</b>；
+              <b>第十讲原话提醒：</b>材料第一年没有“上一年”的数据，所以<b>首年不能用 X = B − A</b>；
               首年的增量必须用<b>首年自己的量和增长率</b>来求（415 或 X = B×R÷(1+R)）。后面各年才可以相减。
             </Callout>
             <Example>
@@ -143,7 +143,7 @@ export default function S8(): ReactElement {
             <h4>X ⑤ 估算增量：R 很小时用 B × R 代替 A × R</h4>
             <SubPoint>
               R 很小（&lt; 5%）时，A 与 B 相差无几，可以直接 <code>X ≈ B × R</code>，不必再除以 (1+R)。
-              在做「增量占比 / 增量之比」的题里，这一步能省掉一个除法。
+              在做“增量占比 / 增量之比”的题里，这一步能省掉一个除法。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 7 · 用 B×R 估算增量｜2020 国考</div>

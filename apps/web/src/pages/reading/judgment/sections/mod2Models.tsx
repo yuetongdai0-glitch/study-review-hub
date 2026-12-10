@@ -31,7 +31,7 @@ export default function Mod2Models(): ReactElement {
             <div className="q">两组小鼠同环境：实验组喂高脂饲料、对照组喂普通饲料，实验组更易肥胖。结论：高脂饲料导致肥胖。如何削弱？</div>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">预设</span><div className="st-v">找两组小鼠除饲料外的<b>相关不同点</b>，如「实验组小鼠本身携带肥胖基因」。</div></div>
+                <div className="ex-step"><span className="st-k">预设</span><div className="st-v">找两组小鼠除饲料外的<b>相关不同点</b>，如“实验组小鼠本身携带肥胖基因”。</div></div>
               </div>
             </div>
           </ExerciseCard>
@@ -40,7 +40,7 @@ export default function Mod2Models(): ReactElement {
         {/* 模型 2 */}
         <div className="model-box">
           <h4>模型 2 · 双观点</h4>
-          <p><b>识别：</b>原观点认为「A 是 B 的原因」，反对者认为「C 是 B 的原因」。</p>
+          <p><b>识别：</b>原观点认为“A 是 B 的原因”，反对者认为“C 是 B 的原因”。</p>
           <div className="model-pair">
             <div className="mp-add"><b>削弱原观点（支持反对者）：</b>证明 C 是 B 的原因。</div>
             <div className="mp-cut"><b>削弱反对者（最常考）：</b>证明 <b>A 是 C 的原因</b>（根本源头仍是 A）。</div>
@@ -50,7 +50,7 @@ export default function Mod2Models(): ReactElement {
             <div className="q">原观点：全球变暖是二氧化碳排放导致；反对者：是太阳活动导致。如何削弱反对者？</div>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">预设</span><div className="st-v">直接套公式 <code>A 导致 C</code> → 找「二氧化碳排放导致/加剧了太阳活动影响」类表述。</div></div>
+                <div className="ex-step"><span className="st-k">预设</span><div className="st-v">直接套公式 <code>A 导致 C</code> → 找“二氧化碳排放导致/加剧了太阳活动影响”类表述。</div></div>
               </div>
             </div>
           </ExerciseCard>
@@ -59,7 +59,7 @@ export default function Mod2Models(): ReactElement {
         {/* 模型 3 */}
         <div className="model-box">
           <h4>模型 3 · 实践论证（方案 + 目的）</h4>
-          <p><b>识别：</b>出现「方案、措施、建议、计划、应该、通过 A 实现 B」等词。</p>
+          <p><b>识别：</b>出现“方案、措施、建议、计划、应该、通过 A 实现 B”等词。</p>
           <div className="model-pair">
             <div className="mp-add"><b>加强：</b>方案 A <b>可行</b>；实施 A <b>能达到</b>目的 B。</div>
             <div className="mp-cut"><b>削弱：</b>方案 A <b>不可行</b>；实施 A 也<b>达不到</b>目的 B。</div>
@@ -118,7 +118,7 @@ export default function Mod2Models(): ReactElement {
           </div>
           <ExerciseCard>
             <ExerciseTitle>例 · 枚举归纳</ExerciseTitle>
-            <div className="q">调查员只在某高档小区门口采访 100 位居民，多数支持垃圾分类，遂得出「全市市民普遍支持」。<b>最能削弱</b>的是：</div>
+            <div className="q">调查员只在某高档小区门口采访 100 位居民，多数支持垃圾分类，遂得出“全市市民普遍支持”。<b>最能削弱</b>的是：</div>
             <ul className="ex-opts">
               <li><b>A.</b> 高档小区居民环保意识和收入较高</li>
               <li><b>B.</b> 支持者中年轻人居多</li>
@@ -153,8 +153,8 @@ export default function Mod2Models(): ReactElement {
             </ul>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">找断层</span><div className="st-v">论据仅说明「参加培训」与「绩效高」<b>伴随出现（相关）</b>，结论却跳到「培训<b>带来</b>绩效提升（因果）」。</div></div>
-                <div className="ex-step"><span className="st-k">比选项</span><div className="st-v">B 精准补上「伴随 → 因果」这座桥；A 反而削弱（因果倒置/他因）；C 成本、D 流失率与「能否提绩效」无关。</div></div>
+                <div className="ex-step"><span className="st-k">找断层</span><div className="st-v">论据仅说明“参加培训”与“绩效高”<b>伴随出现（相关）</b>，结论却跳到“培训<b>带来</b>绩效提升（因果）”。</div></div>
+                <div className="ex-step"><span className="st-k">比选项</span><div className="st-v">B 精准补上“伴随 → 因果”这座桥；A 反而削弱（因果倒置/他因）；C 成本、D 流失率与“能否提绩效”无关。</div></div>
                 <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">搭桥补齐逻辑跳跃。<span className="ans-pill">选 B</span></div></div>
               </div>
             </div>
@@ -171,7 +171,7 @@ export default function Mod2Models(): ReactElement {
             </thead>
             <tbody>
               <tr><td data-label="子类"><b>绝对数 / 倍数 → 推比例结论</b></td><td data-label="破题动作"><b>补基数（分母）</b>——只给分子没有说服力，补上分母立刻见真章</td></tr>
-              <tr><td data-label="子类"><b>局部比例 → 推「X、Y 相关」</b></td><td data-label="破题动作"><b>补总体占比：</b>总体占比 <b>≥</b> 题干局部占比 ⇒ 不相关（<b>削弱</b>）；总体占比 <b>＜</b> 题干占比 ⇒ 相关（<b>加强</b>）</td></tr>
+              <tr><td data-label="子类"><b>局部比例 → 推“X、Y 相关”</b></td><td data-label="破题动作"><b>补总体占比：</b>总体占比 <b>≥</b> 题干局部占比 ⇒ 不相关（<b>削弱</b>）；总体占比 <b>＜</b> 题干占比 ⇒ 相关（<b>加强</b>）</td></tr>
             </tbody>
           </table>
           <ExerciseCard>
@@ -185,7 +185,7 @@ export default function Mod2Models(): ReactElement {
             </ul>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">补分母</span><div className="st-v">危险程度看「事故率＝事故数 ÷ 车流量」。A 补出分母（夜间车流占 40%，与事故占比 40% 持平）→ 夜间与白天事故率完全相同，直接推翻「更危险」。</div></div>
+                <div className="ex-step"><span className="st-k">补分母</span><div className="st-v">危险程度看“事故率＝事故数 ÷ 车流量”。A 补出分母（夜间车流占 40%，与事故占比 40% 持平）→ 夜间与白天事故率完全相同，直接推翻“更危险”。</div></div>
                 <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">C 是废话重复（5000×60%）；B、D 力度远弱于 A。<span className="ans-pill">选 A</span></div></div>
               </div>
             </div>
@@ -195,7 +195,7 @@ export default function Mod2Models(): ReactElement {
         {/* 模型 8 */}
         <div className="model-box">
           <h4>模型 8 · 结论有比较</h4>
-          <p><b>识别：</b>结论含<b>「比、更、超过、替代、取代」</b>。优先选<b>也在做同类比较</b>的选项；若论据只给一方数据，答案常需<b>补另一方</b>。</p>
+          <p><b>识别：</b>结论含<b>“比、更、超过、替代、取代”</b>。优先选<b>也在做同类比较</b>的选项；若论据只给一方数据，答案常需<b>补另一方</b>。</p>
           <div className="model-pair">
             <div className="mp-add"><b>加强：</b>A 比 B 好（最优）；或强化 A / 贬低 B。</div>
             <div className="mp-cut"><b>削弱：</b>B 比 A 好，或 A、B 一样。</div>
@@ -221,10 +221,10 @@ export default function Mod2Models(): ReactElement {
         {/* 三个低频特色模型 */}
         <div className="model-box">
           <h4>模型 9 · 结论是条件关系（低频易错）</h4>
-          <p>直接找假言矛盾：结论为「只要 A 就 B」（<code>A→B</code>）→ 削弱找 <b>A 且非 B</b>；结论为「只有 A 才 B」（<code>B→A</code>）→ 削弱找 <b>B 且非 A</b>（无 A 也有 B）。若选项无矛盾项，转回因果角度削弱。</p>
+          <p>直接找假言矛盾：结论为“只要 A 就 B”（<code>A→B</code>）→ 削弱找 <b>A 且非 B</b>；结论为“只有 A 才 B”（<code>B→A</code>）→ 削弱找 <b>B 且非 A</b>（无 A 也有 B）。若选项无矛盾项，转回因果角度削弱。</p>
           <ExerciseCard>
             <ExerciseTitle>例 · 条件关系找矛盾</ExerciseTitle>
-            <div className="q">广告宣称：「只要报名冲刺班，就能通过考试。」<b>最能削弱</b>的是：</div>
+            <div className="q">广告宣称：“只要报名冲刺班，就能通过考试。”<b>最能削弱</b>的是：</div>
             <ul className="ex-opts ex-opts-1">
               <li><b>A.</b> 有学员报名了冲刺班，仍未通过考试</li>
               <li><b>B.</b> 冲刺班收费高于同类机构</li>
@@ -233,7 +233,7 @@ export default function Mod2Models(): ReactElement {
             </ul>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">找矛盾</span><div className="st-v">结论 <code>报班 → 通过</code>，矛盾为<b>「报班 且 没通过」</b>即 A。C「没报班也通过」只否定必要条件，对充分条件毫无削弱（高频陷阱）。</div></div>
+                <div className="ex-step"><span className="st-k">找矛盾</span><div className="st-v">结论 <code>报班 → 通过</code>，矛盾为<b>“报班 且 没通过”</b>即 A。C“没报班也通过”只否定必要条件，对充分条件毫无削弱（高频陷阱）。</div></div>
                 <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">直击假言矛盾。<span className="ans-pill">选 A</span></div></div>
               </div>
             </div>
@@ -241,22 +241,22 @@ export default function Mod2Models(): ReactElement {
         </div>
 
         <div className="model-box">
-          <h4>模型 10 · 结论含特殊限定词 &amp; 模型 11 ·「不直接」型（低频秒杀）</h4>
+          <h4>模型 10 · 结论含特殊限定词 &amp; 模型 11 ·“不直接”型（低频秒杀）</h4>
           <ul>
             <li><b>绝对词</b>（一定/必然/都/唯一）→ 举 1 个反例即可推翻；<b>程度词</b>（最/显著）→ 指出程度被夸大；<b>趋势词</b>（越来越/持续）→ 指出趋势不存在或仅阶段性。</li>
-            <li><b>「不直接」型：</b>结论说「A <b>没有直接</b>导致 B / 不直接相关」→ 削弱答案八成是「A <b>间接</b>导致 B / 间接相关」。</li>
+            <li><b>“不直接”型：</b>结论说“A <b>没有直接</b>导致 B / 不直接相关”→ 削弱答案八成是“A <b>间接</b>导致 B / 间接相关”。</li>
           </ul>
           <ExerciseCard>
-            <ExerciseTitle>例 · 绝对词与「不直接」型</ExerciseTitle>
+            <ExerciseTitle>例 · 绝对词与“不直接”型</ExerciseTitle>
             <div className="q">
-              <b>①【绝对词】</b>宣传语：「使用本 App，成绩<b>必然</b>提高。」如何削弱？<br />
-              <b>②【不直接】</b>研究者：「喝咖啡<b>不直接</b>降低该代谢病风险。」以下哪项最能削弱？<br />
+              <b>①【绝对词】</b>宣传语：“使用本 App，成绩<b>必然</b>提高。”如何削弱？<br />
+              <b>②【不直接】</b>研究者：“喝咖啡<b>不直接</b>降低该代谢病风险。”以下哪项最能削弱？<br />
               A. 咖啡中某成分可改善糖脂代谢，而代谢改善可降低该病风险　B. 常喝咖啡者收入较高　C. 该病总体发病率低　D. 有人不喜欢咖啡苦味
             </div>
             <div className="a">
               <div className="ex-steps">
-                <div className="ex-step"><span className="st-k">第①题</span><div className="st-v">针对「必然」直接举反例：「有学生坚持使用一学期，成绩并未提高」即可推翻（界面简洁、家长支持等均与成绩无关，不能反驳）。</div></div>
-                <div className="ex-step"><span className="st-k">第②题</span><div className="st-v">针对「不直接」找「间接链条」：A 给出「喝咖啡 → 改善代谢 → 降低风险」的间接因果链。<span className="ans-pill">选 A</span></div></div>
+                <div className="ex-step"><span className="st-k">第①题</span><div className="st-v">针对“必然”直接举反例：“有学生坚持使用一学期，成绩并未提高”即可推翻（界面简洁、家长支持等均与成绩无关，不能反驳）。</div></div>
+                <div className="ex-step"><span className="st-k">第②题</span><div className="st-v">针对“不直接”找“间接链条”：A 给出“喝咖啡 → 改善代谢 → 降低风险”的间接因果链。<span className="ans-pill">选 A</span></div></div>
               </div>
             </div>
           </ExerciseCard>

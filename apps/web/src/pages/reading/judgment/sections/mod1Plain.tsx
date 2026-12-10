@@ -33,9 +33,9 @@ export default function Mod1Plain(): ReactElement {
             <tr><td data-label="题干特征">常规 · 东南西北、围坐、排队、赛道</td><td data-label="首选方法"><b>画图/数轴法</b></td></tr>
             <tr><td data-label="题干特征">常规 · 信息少或推不动</td><td data-label="首选方法"><b>假设/穷举法</b></td></tr>
             <tr><td data-label="题干特征">套路 · 每行每列（或区域）不重不漏</td><td data-label="首选方法"><b>① 数独题型</b></td></tr>
-            <tr><td data-label="题干特征">套路 · 同一批人按两维分成「3+2」或「4+3」</td><td data-label="首选方法"><b>② 3+2 题型</b></td></tr>
-            <tr><td data-label="题干特征">套路 · 4 人按特征分成「3+2+1」或「4+3+2」</td><td data-label="首选方法"><b>③ 4(3+2+1) 题型</b></td></tr>
-            <tr><td data-label="题干特征">套路 · 问「最多 / 最少可能是多少人」</td><td data-label="首选方法"><b>④ 最多最少题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 同一批人按两维分成“3+2”或“4+3”</td><td data-label="首选方法"><b>② 3+2 题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 4 人按特征分成“3+2+1”或“4+3+2”</td><td data-label="首选方法"><b>③ 4(3+2+1) 题型</b></td></tr>
+            <tr><td data-label="题干特征">套路 · 问“最多 / 最少可能是多少人”</td><td data-label="首选方法"><b>④ 最多最少题型</b></td></tr>
             <tr><td data-label="题干特征">套路 · A&gt;B、C&gt;D（各自为非此即彼两类）</td><td data-label="首选方法"><b>⑤ 多多少少题型</b></td></tr>
             <tr><td data-label="题干特征">套路 · 给若干分类人数之和，求某一部分</td><td data-label="首选方法"><b>⑥ 数量差值题型</b></td></tr>
           </tbody>
@@ -145,7 +145,7 @@ export default function Mod1Plain(): ReactElement {
         </ExerciseCard>
 
         <h5>3. 画图 / 数轴法（方位与排座）</h5>
-        <p>凡见「东南西北 / 紧挨 / 间隔 N 个」，立刻画十字坐标或 1–N 编号数轴，绝不在脑中硬转。</p>
+        <p>凡见“东南西北 / 紧挨 / 间隔 N 个”，立刻画十字坐标或 1–N 编号数轴，绝不在脑中硬转。</p>
         <figure className="fig fig-narrow">
           <svg viewBox="0 0 300 366" role="img" aria-label="画图法示意图：十字路口的东南西北四个方向">
             <text x={150} y={17} textAnchor="middle" fontSize={12} fontWeight="700" fill="#1e293b">先画十字坐标，再按相对方位落位</text>
@@ -176,8 +176,8 @@ export default function Mod1Plain(): ReactElement {
           </div>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">方位题</span><div className="st-v">十字正方向中，东北方仅能是「北在西之东北」或「东在南之东北」；又饭店在火车站西北，即火车站在饭店东南 → 饭店只能在<b>西</b>（南无东南正方向），故书店＝北、火车站＝<b>南</b>、旅馆＝东。<span className="ans-pill">选 B</span></div></div>
-              <div className="ex-step"><span className="st-k">排座题</span><div className="st-v">画 1–7 排：智慧＝1 → 由（4）<b>博识＝5</b> → 由（1）书香＝3 或 7。若书香＝3，剩 2、4、6、7，捆绑体「墨韵-思辩」只能放 6/7，但墨韵占 6 会与博识(5)相邻，违反（2）✗ → 故<b>书香＝7</b>。剩 2、3、4、6，墨韵-思辩只能占 2/3 或 3/4，不论哪种，书海&lt;文脉都把<b>文脉钉死在第 6 排</b>。<span className="ans-pill">选 C</span></div></div>
+              <div className="ex-step"><span className="st-k">方位题</span><div className="st-v">十字正方向中，东北方仅能是“北在西之东北”或“东在南之东北”；又饭店在火车站西北，即火车站在饭店东南 → 饭店只能在<b>西</b>（南无东南正方向），故书店＝北、火车站＝<b>南</b>、旅馆＝东。<span className="ans-pill">选 B</span></div></div>
+              <div className="ex-step"><span className="st-k">排座题</span><div className="st-v">画 1–7 排：智慧＝1 → 由（4）<b>博识＝5</b> → 由（1）书香＝3 或 7。若书香＝3，剩 2、4、6、7，捆绑体“墨韵-思辩”只能放 6/7，但墨韵占 6 会与博识(5)相邻，违反（2）✗ → 故<b>书香＝7</b>。剩 2、3、4、6，墨韵-思辩只能占 2/3 或 3/4，不论哪种，书海&lt;文脉都把<b>文脉钉死在第 6 排</b>。<span className="ans-pill">选 C</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -214,7 +214,7 @@ export default function Mod1Plain(): ReactElement {
         <p><b>解法：</b>先排除同行/同列已有元素，优先从<b>行、列交集最多</b>的格子破题。</p>
         <figure className="fig fig-narrow">
           <svg viewBox="0 0 260 280" role="img" aria-label="数独题型示意图：4×4 的盘面，填入后、起、之、秀四个字">
-            <text x={130} y={16} textAnchor="middle" fontSize={12} fontWeight="700" fill="#1e293b">4×4 数独：每行每列不重不漏填「后起之秀」</text>
+            <text x={130} y={16} textAnchor="middle" fontSize={12} fontWeight="700" fill="#1e293b">4×4 数独：每行每列不重不漏填“后起之秀”</text>
             <rect x={18} y={36} width={216} height={216} fill="#ffffff" stroke="#1e293b" strokeWidth={2.4} />
             <g stroke="#94a3b8" strokeWidth={1}>
               <line x1={72} y1={36} x2={72} y2={252} /><line x1={126} y1={36} x2={126} y2={252} /><line x1={180} y1={36} x2={180} y2={252} />
@@ -240,20 +240,20 @@ export default function Mod1Plain(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">排第3列</span><div className="st-v">第 3 列已有「之」⇒ ②≠之（排 B、C）。</div></div>
-              <div className="ex-step"><span className="st-k">盯交集</span><div className="st-v">第 3 行已有「后、秀」，只缺「起、之」；其中第 3 行第 3 格所在列已有「之」，故该格只能填「起」⇒ <b>③ 必填「之」</b>（排 A）。</div></div>
+              <div className="ex-step"><span className="st-k">排第3列</span><div className="st-v">第 3 列已有“之”⇒ ②≠之（排 B、C）。</div></div>
+              <div className="ex-step"><span className="st-k">盯交集</span><div className="st-v">第 3 行已有“后、秀”，只缺“起、之”；其中第 3 行第 3 格所在列已有“之”，故该格只能填“起”⇒ <b>③ 必填“之”</b>（排 A）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">唯一满足 ②≠之 且 ③＝之 的选项为 D（回验盘面无冲突 ✔）。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
         </ExerciseCard>
 
         <h5>套路 2 · 3+2 题型（含 4+3 变形）</h5>
-        <p><b>口诀：相同归大，去排除。</b>「相同」的两必归入人数多的那一组（否则小分组被占满，会与「不同」条件冲突）。</p>
+        <p><b>口诀：相同归大，去排除。</b>“相同”的两必归入人数多的那一组（否则小分组被占满，会与“不同”条件冲突）。</p>
         <ExerciseCard>
           <ExerciseTitle>例 7 · 3+2 题型｜2024 山东</ExerciseTitle>
           <div className="q">
             赵、钱、孙、李、周 5 人：3 人&lt;20岁、2 人≥20岁；2 人哲学、3 人文学。<br />
-            已知：赵孙年龄同，李周年龄不同；钱周专业同，孙李专业不同。最终选中 1 名「≥20岁且哲学」的学生，他是：
+            已知：赵孙年龄同，李周年龄不同；钱周专业同，孙李专业不同。最终选中 1 名“≥20岁且哲学”的学生，他是：
           </div>
           <ul className="ex-opts">
             <li><b>A.</b> 小赵</li>
@@ -271,11 +271,11 @@ export default function Mod1Plain(): ReactElement {
         </ExerciseCard>
 
         <h5>套路 3 · 4(3+2+1) 题型（含 4+3+2 变形）</h5>
-        <p><b>口诀：① 找 3 人条件里被「孤立」的那 1 人；② 再找他在 2 人条件里的「伙伴」，该伙伴就是核心人物。</b></p>
+        <p><b>口诀：① 找 3 人条件里被“孤立”的那 1 人；② 再找他在 2 人条件里的“伙伴”，该伙伴就是核心人物。</b></p>
         <ExerciseCard>
           <ExerciseTitle>例 8 · 4(3+2+1) 题型｜2022 江苏</ExerciseTitle>
           <div className="q">
-            甲、乙、丙、丁 4 人，组长需同时满足「男、党员、教授」：<br />
+            甲、乙、丙、丁 4 人，组长需同时满足“男、党员、教授”：<br />
             （1）每人至少具 1 个特征；（2）党员 3 人，男 2 人，教授 1 人；<br />
             （3）甲、乙性别相同；（4）乙是党员 ↔ 丙是党员；（5）丙、丁不全是党员。组长是：
           </div>
@@ -288,7 +288,7 @@ export default function Mod1Plain(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">①找孤立</span><div className="st-v">党员 3 人（仅 1 人非党员）：由（4）乙丙同进退 +（5）丙丁不全是 → 若丙非党员则乙也非党员（超 1 人）→ 矛盾！故<b>丁非党员（被孤立者）</b>，甲乙丙都是党员。</div></div>
-              <div className="ex-step"><span className="st-k">②找伙伴</span><div className="st-v">男性 2 人：由（3）甲乙同性 ⇒ 丙丁同性。若丙丁为女，非党员丁只能独吞唯一「教授」，则组长（男+党员+教授）无人可当 → 故<b>丙、丁为男性</b>（丁的 2 人伙伴是<b>丙</b>）。</div></div>
+              <div className="ex-step"><span className="st-k">②找伙伴</span><div className="st-v">男性 2 人：由（3）甲乙同性 ⇒ 丙丁同性。若丙丁为女，非党员丁只能独吞唯一“教授”，则组长（男+党员+教授）无人可当 → 故<b>丙、丁为男性</b>（丁的 2 人伙伴是<b>丙</b>）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">秒杀</span><div className="st-v">男且党员只有丙 ⇒ 组长（兼唯一教授）必是<b>丙</b>。<span className="ans-pill">选 C</span></div></div>
             </div>
           </div>
@@ -301,7 +301,7 @@ export default function Mod1Plain(): ReactElement {
           </thead>
           <tbody>
             <tr><td data-label="套路"><b>最多最少</b></td><td data-label="核心公式与避坑"><b>最多＝两维人数相加</b>（完全不重合）；<b>最少＝取两维较大值</b>（尽量重合）。<b>先剔除包含关系</b>（如吉林人 ⊂ 北方人，不重复计数）</td></tr>
-            <tr><td data-label="套路"><b>多多少少</b></td><td data-label="核心公式与避坑">A&gt;B 且 C&gt;D（各自互补）⇒ 必得 <b>「双多交集」AC &gt; 「双少交集」BD</b>（其余组合均推不出）</td></tr>
+            <tr><td data-label="套路"><b>多多少少</b></td><td data-label="核心公式与避坑">A&gt;B 且 C&gt;D（各自互补）⇒ 必得 <b>“双多交集”AC &gt; “双少交集”BD</b>（其余组合均推不出）</td></tr>
             <tr><td data-label="套路"><b>数量差值</b></td><td data-label="核心公式与避坑">挑出<b>互不重叠</b>的几组加和，与总数作差，立刻锁定剩余单一分组</td></tr>
           </tbody>
         </table>
@@ -360,9 +360,9 @@ export default function Mod1Plain(): ReactElement {
           <Card>
             <h4 style={{ marginTop: '0' }}>🎲 考场应急蒙猜</h4>
             <ul>
-              <li>问「可能」→ 优选含<b>限制最少/未提及元素</b>的项。</li>
-              <li>问「不可能」→ 排除对称的<b>同质元素</b>项。</li>
-              <li>问「最多隔几排」先验<b>最大数</b>；问「最少」先验<b>最小数</b>。</li>
+              <li>问“可能”→ 优选含<b>限制最少/未提及元素</b>的项。</li>
+              <li>问“不可能”→ 排除对称的<b>同质元素</b>项。</li>
+              <li>问“最多隔几排”先验<b>最大数</b>；问“最少”先验<b>最小数</b>。</li>
             </ul>
           </Card>
         </div>
@@ -371,7 +371,7 @@ export default function Mod1Plain(): ReactElement {
           <ExerciseTitle>例 1 · 排序型正推（2025 天津改编）</ExerciseTitle>
           <div className="q">
             A–G 七人周一至周日每天 1 人站岗：① B 周二，E 周四；② A 在 D 前且中间隔 1 位（A□D）；③ F、G 相邻。<br />
-            若补充条件「<b>C 在周一</b>」，则以下哪项<b>一定为真</b>？
+            若补充条件“<b>C 在周一</b>”，则以下哪项<b>一定为真</b>？
           </div>
           <ul className="ex-opts">
             <li><b>A.</b> A 在周三</li>
@@ -401,7 +401,7 @@ export default function Mod1Plain(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">逐条排</span><div className="st-v">A 浙在第 1，违① ✗；C 川在粤前，违③ ✗；B 中浙第 4（符合①）、鲁苏相邻（符合②）、粤第 3 川第 5 恰隔 1 位（符合③）✔。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">问「可能为真」，逐条套题干排除违例项最快。<span className="ans-pill">选 B</span></div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">问“可能为真”，逐条套题干排除违例项最快。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -419,7 +419,7 @@ export default function Mod1Plain(): ReactElement {
           </thead>
           <tbody>
             <tr><td><b>排除法</b></td><td data-label="触发信号">题干<b>全真</b> + <b>选项全面</b>（每个选项给出完整对应）</td><td data-label="操作步骤">读一句题干排一批选项，有一处矛盾立即淘汰</td></tr>
-            <tr><td><b>代入法</b></td><td data-label="触发信号">① 有真有假但选项全面；② 选项有共性；③ 问「补充哪项前提」</td><td data-label="操作步骤">把选项代回题干检验（问可能真→全满足即选；问不可能真→撞冲突即选）</td></tr>
+            <tr><td><b>代入法</b></td><td data-label="触发信号">① 有真有假但选项全面；② 选项有共性；③ 问“补充哪项前提”</td><td data-label="操作步骤">把选项代回题干检验（问可能真→全满足即选；问不可能真→撞冲突即选）</td></tr>
           </tbody>
         </table>
 
@@ -437,7 +437,7 @@ export default function Mod1Plain(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">推锁定</span><div className="st-v">（3）钱、孙≠哲学；（2）+（4）哲学只与中文下棋且李、赵下棋 ⇒ 哲学与中文必在&#123;李,赵&#125;中，且赵胜而哲学从没赢过 ⇒ <b>赵＝中文，李＝哲学</b>。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">秒排</span><div className="st-v">仅凭「赵＝中文、李＝哲学」直接淘汰 A、B、C（由（1）孙≠历史 ⇒ 孙＝英语、钱＝历史 ✔）。<span className="ans-pill">选 D</span></div></div>
+              <div className="ex-step"><span className="st-k st-ans">秒排</span><div className="st-v">仅凭“赵＝中文、李＝哲学”直接淘汰 A、B、C（由（1）孙≠历史 ⇒ 孙＝英语、钱＝历史 ✔）。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -455,9 +455,9 @@ export default function Mod1Plain(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">定框架</span><div className="st-v">甲高于第 3 名 ⇒ 甲＝1 或 2。若甲＝1，由「丁与第 1 是好友」得丁与甲是好友，矛盾！故<b>甲＝2</b>。</div></div>
+              <div className="ex-step"><span className="st-k">定框架</span><div className="st-v">甲高于第 3 名 ⇒ 甲＝1 或 2。若甲＝1，由“丁与第 1 是好友”得丁与甲是好友，矛盾！故<b>甲＝2</b>。</div></div>
               <div className="ex-step"><span className="st-k">排全员</span><div className="st-v">第 3 是甲好友、丁非甲好友 ⇒ 丁≠3；剩 1、3、4 给乙、丙、丁且乙&gt;丙 ⇒ <b>乙＝1、甲＝2、丙＝3、丁＝4</b>。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">对选项</span><div className="st-v">乙正是第 1 名，故 D「乙不可能是第 1 名」明显错误。<span className="ans-pill">选 D</span></div></div>
+              <div className="ex-step"><span className="st-k st-ans">对选项</span><div className="st-v">乙正是第 1 名，故 D“乙不可能是第 1 名”明显错误。<span className="ans-pill">选 D</span></div></div>
             </div>
           </div>
         </ExerciseCard>

@@ -10,7 +10,7 @@ export default function S13(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这一讲全是「<b>不该这样</b>」，考场上靠感情色彩就能排掉。要害在两对：<b>独善其身 / 明哲保身</b>（只顾自己）与<b>虚与委蛇 / 委曲求全</b>（表面应付 vs 勉强求全）；<b>文过饰非 / 怙恶不悛</b>（掩饰错误 vs 坚持作恶，程度递进）。
+              这一讲全是“<b>不该这样</b>”，考场上靠感情色彩就能排掉。要害在两对：<b>独善其身 / 明哲保身</b>（只顾自己）与<b>虚与委蛇 / 委曲求全</b>（表面应付 vs 勉强求全）；<b>文过饰非 / 怙恶不悛</b>（掩饰错误 vs 坚持作恶，程度递进）。
             </Callout>
       
             <Block>
@@ -108,7 +108,7 @@ export default function S13(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>具体而微</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">规模小</span></div>
-              <div className="wg-d">内容大体具备，只是规模较小（<b>不是「具体细致」</b>）</div>
+              <div className="wg-d">内容大体具备，只是规模较小（<b>不是“具体细致”</b>）</div>
               <div className="wg-e">这是一个具体而微的试点，五脏俱全。</div>
             </div>
             </Block>
@@ -197,25 +197,25 @@ export default function S13(): ReactElement {
               <div className="wg-h"><b>好高骛远</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">个人目标</span></div>
               <div className="wg-d">目标定得过高、不切实际，多指个人志向。</div>
               <div className="wg-e">刚入行就想做总导演，未免好高骛远。</div>
-              <div className="wg-cmp">同组区别：重「目标高」；「好大喜功」重「爱立大功」，「贪大求全」重「大而全」（<a href="#b4">见辨析四</a>）</div>
+              <div className="wg-cmp">同组区别：重“目标高”；“好大喜功”重“爱立大功”，“贪大求全”重“大而全”（<a href="#b4">见辨析四</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>好大喜功</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">政绩工程</span></div>
               <div className="wg-d">喜欢做大事、立大功，多指当政者追求显性政绩。</div>
               <div className="wg-e">有的地方热衷上大项目、铺大摊子，好大喜功的心态一目了然。</div>
-              <div className="wg-cmp">同组区别：重「爱立功」；「急功近利」重「图眼前」，「贪大求全」重「贪规模」（<a href="#b4">见辨析四</a>）</div>
+              <div className="wg-cmp">同组区别：重“爱立功”；“急功近利”重“图眼前”，“贪大求全”重“贪规模”（<a href="#b4">见辨析四</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>贪大求全</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">项目规划</span></div>
               <div className="wg-d">贪图规模大、门类全，多指项目、规划。</div>
               <div className="wg-e">县城也规划千亿级产业园，这种贪大求全的毛病该改改了。</div>
-              <div className="wg-cmp">同组区别：重「大而全」；「好大喜功」重「爱立功」，「好高骛远」重「目标过高」（<a href="#b4">见辨析四</a>）</div>
+              <div className="wg-cmp">同组区别：重“大而全”；“好大喜功”重“爱立功”，“好高骛远”重“目标过高”（<a href="#b4">见辨析四</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>急功近利</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">做法心态</span></div>
-              <div className="wg-d">急于求得眼前的成效和利益，重「快」。</div>
+              <div className="wg-d">急于求得眼前的成效和利益，重“快”。</div>
               <div className="wg-e">基础研究最忌急功近利，出成果往往要十年。</div>
-              <div className="wg-cmp">同组区别：重「图眼前」；「好高骛远」重「目标高」，二者常同题作干扰（<a href="#b4">见辨析四</a>）</div>
+              <div className="wg-cmp">同组区别：重“图眼前”；“好高骛远”重“目标高”，二者常同题作干扰（<a href="#b4">见辨析四</a>）</div>
             </div>
             </Block>
       
@@ -228,7 +228,7 @@ export default function S13(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>第一批物资出了问题，他第一时间不是查原因，而是忙着删群里的照片、改通报里的数字。这种____的做法，让原本可控的舆情彻底失控。</ExampleQuestion>
                 <ExampleOptions><span>A. 欲盖弥彰</span><span>B. 敷衍塞责</span><span>C. 怙恶不悛</span><span>D. 文过饰非</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句子落点是「<b>让原本可控的舆情彻底失控</b>」——越想掩盖反而越暴露，正是「欲盖弥彰」。「文过饰非」只描述<b>掩饰过失这个动作</b>，不含「结果反而更明显」；「敷衍塞责」侧重<b>办事马虎、搪塞责任</b>，与「删照片、改数字」的具体行为不贴；「怙恶不悛」指<b>坚持作恶、不肯悔改</b>，语气过重，且需要「屡教不改」的过程。<b>「掩」+「反而更显」＝欲盖弥彰。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句子落点是“<b>让原本可控的舆情彻底失控</b>”——越想掩盖反而越暴露，正是“欲盖弥彰”。“文过饰非”只描述<b>掩饰过失这个动作</b>，不含“结果反而更明显”；“敷衍塞责”侧重<b>办事马虎、搪塞责任</b>，与“删照片、改数字”的具体行为不贴；“怙恶不悛”指<b>坚持作恶、不肯悔改</b>，语气过重，且需要“屡教不改”的过程。<b>“掩”+“反而更显”＝欲盖弥彰。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

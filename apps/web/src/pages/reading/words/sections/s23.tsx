@@ -10,7 +10,7 @@ export default function S24(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「<b>做得好</b>」的四个层次：精雕细琢（肯下功夫）／巧夺天工（人工胜过天然）／鬼斧神工（技艺神奇，多指自然或非人力）／炉火纯青（功夫到家）→ 登峰造极（到最高境界）→ 目无全牛、得心应手（熟到不用想）。<br />「<b>看着好</b>」：引人入胜（内容抓人）／叹为观止（赞叹到极点）／赏心悦目（看了舒服）／蔚为大观（丰富多彩、规模盛大）。
+              “<b>做得好</b>”的四个层次：精雕细琢（肯下功夫）／巧夺天工（人工胜过天然）／鬼斧神工（技艺神奇，多指自然或非人力）／炉火纯青（功夫到家）→ 登峰造极（到最高境界）→ 目无全牛、得心应手（熟到不用想）。<br />“<b>看着好</b>”：引人入胜（内容抓人）／叹为观止（赞叹到极点）／赏心悦目（看了舒服）／蔚为大观（丰富多彩、规模盛大）。
             </Callout>
       
             <Block>
@@ -141,19 +141,19 @@ export default function S24(): ReactElement {
               <div className="wg-h"><b>琳琅满目</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">商品展品</span></div>
               <div className="wg-d">满眼都是美好的东西，<b>多指商品、陈列品</b>，强调多而好。</div>
               <div className="wg-e">展柜里的文创产品琳琅满目，几乎每样都想带走。</div>
-              <div className="wg-cmp">同组区别：重「多而好」；「汗牛充栋」只能指书，「鳞次栉比」指建筑密排（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“多而好”；“汗牛充栋”只能指书，“鳞次栉比”指建筑密排（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>目不暇接</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">景物众多</span></div>
               <div className="wg-d">东西太多太快，来不及看，含赞叹，对象是美好事物。</div>
               <div className="wg-e">车过峡谷，两侧奇峰一个接一个，令人目不暇接。</div>
-              <div className="wg-cmp">同组区别：重「来不及看」；「眼花缭乱」重「看乱了」，「扑朔迷离」重「真相难明」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“来不及看”；“眼花缭乱”重“看乱了”，“扑朔迷离”重“真相难明”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>眼花缭乱</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">纷杂迷乱</span></div>
               <div className="wg-d">看着迷乱、分不清，是主观感受，对象多而杂。</div>
               <div className="wg-e">直播间里灯光闪烁、话术翻飞，看得人眼花缭乱。</div>
-              <div className="wg-cmp">同组区别：重「分不清」；「目不暇接」重「来不及」，不含「迷乱」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“分不清”；“目不暇接”重“来不及”，不含“迷乱”（<a href="#b1">见辨析一</a>）</div>
             </div>
             </Block>
       
@@ -166,7 +166,7 @@ export default function S24(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>张家界的石英砂岩峰林拔地而起，云雾在其间流动，站在观景台上，人人都感叹大自然真是____。</ExampleQuestion>
                 <ExampleOptions><span>A. 精雕细琢</span><span>B. 出神入化</span><span>C. 巧夺天工</span><span>D. 鬼斧神工</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：空处的主语是「<b>大自然</b>」，形容自然形成的奇景，用「鬼斧神工」。「巧夺天工」的前提是<b>人工制品</b>（人工胜过天然），用来形容自然景物在逻辑上自相矛盾——这是本题最大的坑；「精雕细琢」指人工精心加工，与「自然形成」矛盾；「出神入化」多形容<b>技艺、表演</b>达到绝妙境界，不修饰自然景观。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：空处的主语是“<b>大自然</b>”，形容自然形成的奇景，用“鬼斧神工”。“巧夺天工”的前提是<b>人工制品</b>（人工胜过天然），用来形容自然景物在逻辑上自相矛盾——这是本题最大的坑；“精雕细琢”指人工精心加工，与“自然形成”矛盾；“出神入化”多形容<b>技艺、表演</b>达到绝妙境界，不修饰自然景观。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

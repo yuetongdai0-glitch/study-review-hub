@@ -31,14 +31,14 @@ export default function S23(): ReactElement {
               </ExampleBody>
             </Example>
             <Example>
-              <ExampleHeader>📝 例题 2 · 借代要「同一范畴」<span className="src">2023 江苏（42%）</span></ExampleHeader>
+              <ExampleHeader>📝 例题 2 · 借代要“同一范畴”<span className="src">2023 江苏（42%）</span></ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>布衣：百姓</ExampleQuestion>
                 <ExampleOptions><span>A. 鸿雁：书信</span><span>B. 枢纽：关键</span><span>C. 须眉：男子</span><span>D. 巾帼：女子</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>四个选项都是借代，属于「横向定不出唯一答案」的典型题，要靠<b>纵向对比同一范畴</b>：<br />
-                  布衣是<b>服饰</b>，用它借代百姓；D 巾帼是古代女子的<b>头巾发饰</b>，同属「服饰」范畴 → 与题干最贴合；<br />
-                  C 须眉是<b>身体部位</b>（眉毛胡须）；A 鸿雁是动物；B「枢纽 / 关键」本身是同义而非借代。<br />
+                  <b>解析：</b>四个选项都是借代，属于“横向定不出唯一答案”的典型题，要靠<b>纵向对比同一范畴</b>：<br />
+                  布衣是<b>服饰</b>，用它借代百姓；D 巾帼是古代女子的<b>头巾发饰</b>，同属“服饰”范畴 → 与题干最贴合；<br />
+                  C 须眉是<b>身体部位</b>（眉毛胡须）；A 鸿雁是动物；B“枢纽 / 关键”本身是同义而非借代。<br />
                   <span className="correct">答案：D</span>
                 </ExampleAnswer>
               </ExampleBody>

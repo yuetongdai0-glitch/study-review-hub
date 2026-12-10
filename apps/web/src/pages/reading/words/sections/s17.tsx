@@ -10,7 +10,7 @@ export default function S18(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这一讲的「名声」有<b>正反两条线</b>：正线——闻名遐迩（远近闻名）／名噪一时（一时出名）／如雷贯耳（早就听说）／脍炙人口（人人称道）／深入人心（被接受）；反线——<b>甚嚣尘上</b>（坏言论嚣张，贬）／<b>炙手可热</b>（权势盛，贬）／<b>趋之若鹜</b>（争相追逐不好的东西，贬）／<b>过江之鲫</b>（数量多而杂，贬）。
+              这一讲的“名声”有<b>正反两条线</b>：正线——闻名遐迩（远近闻名）／名噪一时（一时出名）／如雷贯耳（早就听说）／脍炙人口（人人称道）／深入人心（被接受）；反线——<b>甚嚣尘上</b>（坏言论嚣张，贬）／<b>炙手可热</b>（权势盛，贬）／<b>趋之若鹜</b>（争相追逐不好的东西，贬）／<b>过江之鲫</b>（数量多而杂，贬）。
             </Callout>
       
             <Block>
@@ -51,12 +51,12 @@ export default function S18(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>大行其道</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">盛行</span></div>
               <div className="wg-d">某种观点、风气广泛流行（多含贬义）</div>
-              <div className="wg-e">「流量至上」一度大行其道。</div>
+              <div className="wg-e">“流量至上”一度大行其道。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>甚嚣尘上</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">坏言论盛</span></div>
               <div className="wg-d">人声喧哗、尘土飞扬，形容<b>坏言论嚣张</b>（贬）</div>
-              <div className="wg-e">「读书无用」的论调一度甚嚣尘上。</div>
+              <div className="wg-e">“读书无用”的论调一度甚嚣尘上。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>煊赫一时</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">气势盛</span></div>
@@ -71,7 +71,7 @@ export default function S18(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>趋之若鹜</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">争相追逐</span></div>
               <div className="wg-d">像鸭子一样成群跑过去，比喻<b>争相追逐不好的事物</b>（贬）</div>
-              <div className="wg-e">一些人对此类「速成班」趋之若鹜。</div>
+              <div className="wg-e">一些人对此类“速成班”趋之若鹜。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>名声大噪</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">名声传开</span></div>
@@ -122,11 +122,11 @@ export default function S18(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>脍炙人口</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">人人称道</span></div>
               <div className="wg-d">像烤肉一样人人爱吃，比喻作品<b>人人称道传诵</b></div>
-              <div className="wg-e">「床前明月光」是脍炙人口的名句。</div>
+              <div className="wg-e">“床前明月光”是脍炙人口的名句。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>津津乐道</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">乐于谈论</span></div>
-              <div className="wg-d">很有兴趣地谈论，<b>后面多接「于」或直接带宾语</b></div>
+              <div className="wg-d">很有兴趣地谈论，<b>后面多接“于”或直接带宾语</b></div>
               <div className="wg-e">老街坊至今仍津津乐道那场比赛。</div>
             </div>
             <div className="wg">
@@ -151,7 +151,7 @@ export default function S18(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>妇孺皆知</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">流传广</span></div>
               <div className="wg-d">妇女小孩都知道，形容<b>流传极广</b></div>
-              <div className="wg-e">「粒粒皆辛苦」妇孺皆知。</div>
+              <div className="wg-e">“粒粒皆辛苦”妇孺皆知。</div>
               <div className="wg-cmp">同组还有：举足轻重 / 无足轻重 / 细枝末节。整组对照见 <a href="#s20">第 20 讲</a>（此处再讲一遍，省得来回翻）。</div>
             </div>
             </Block>
@@ -163,9 +163,9 @@ export default function S18(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>那几年，「××速成」「七天入门」之类的课程在平台上____，报名的人排到几万号，学完却什么也没剩下。</ExampleQuestion>
+                <ExampleQuestion>那几年，“××速成”“七天入门”之类的课程在平台上____，报名的人排到几万号，学完却什么也没剩下。</ExampleQuestion>
                 <ExampleOptions><span>A. 蔚然成风</span><span>B. 大行其道</span><span>C. 脍炙人口</span><span>D. 深入人心</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处的对象是「<b>速成课</b>」这类<b>不该被推崇的东西</b>，且后文「学完什么也没剩下」是明显否定，要选带贬义的「大行其道」。「蔚然成风」是<b>褒义</b>，只用于良好风气；「脍炙人口」专指<b>诗文作品人人称道</b>，对象不对；「深入人心」指<b>正确的主张被广泛接受</b>，也是褒义。<b>这一空只要看出「速成课」是负面对象，就能靠感情色彩直接排掉三个。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处的对象是“<b>速成课</b>”这类<b>不该被推崇的东西</b>，且后文“学完什么也没剩下”是明显否定，要选带贬义的“大行其道”。“蔚然成风”是<b>褒义</b>，只用于良好风气；“脍炙人口”专指<b>诗文作品人人称道</b>，对象不对；“深入人心”指<b>正确的主张被广泛接受</b>，也是褒义。<b>这一空只要看出“速成课”是负面对象，就能靠感情色彩直接排掉三个。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

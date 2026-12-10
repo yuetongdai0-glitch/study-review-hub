@@ -10,7 +10,7 @@ export default function S5(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>设问为「这段文字接下来最有可能讲的是」。<b>核心抓手：</b>把上文和下文看作一个整体，先看尾句落点，再兼顾首句与全文结构（上文讲过的不复述，原因先于对策）。
+        <b>题型识别：</b>设问为“这段文字接下来最有可能讲的是”。<b>核心抓手：</b>把上文和下文看作一个整体，先看尾句落点，再兼顾首句与全文结构（上文讲过的不复述，原因先于对策）。
       </p>
 
       <Card>
@@ -37,7 +37,7 @@ export default function S5(): ReactElement {
             <tr>
               <td><b>尾句给宏观对策</b></td>
               <td data-label="尾句特征">文末给出大方向 / 原则</td>
-              <td data-label="下文内容">具体展开「怎么做」或分述落实举措</td>
+              <td data-label="下文内容">具体展开“怎么做”或分述落实举措</td>
             </tr>
           </tbody>
         </table>
@@ -46,7 +46,7 @@ export default function S5(): ReactElement {
       <figure className="fig">
         <svg viewBox="0 0 640 268" role="img" aria-label="下文推断的三种尾句模式及下文走向">
           <text x={320} y={24} textAnchor="middle" fontSize={14} fontWeight="700" fill="#1e293b">
-            把「上文 + 下文」当成一个整体，套进行文结构
+            把“上文 + 下文”当成一个整体，套进行文结构
           </text>
           <rect x={16} y={48} width={176} height={44} rx={9} fill="#eef2ff" stroke="#a5b4fc" strokeWidth={1.4}></rect>
           <text x={104} y={68} textAnchor="middle" fontSize={12.5} fill="#3730a3">
@@ -98,13 +98,13 @@ export default function S5(): ReactElement {
             下文具体展开（怎么做）
           </text>
           <text x={320} y={246} textAnchor="middle" fontSize={13} fontWeight="700" fill="#b45309">
-            「分析原因」与「解决问题」同时出现 → 先分析、后解决，不能跳步
+            “分析原因”与“解决问题”同时出现 → 先分析、后解决，不能跳步
           </text>
           <text x={320} y={264} textAnchor="middle" fontSize={12.5} fill="#475569">
             切忌只盯尾句：有时要回看首句，甚至要理解整个文段
           </text>
         </svg>
-        <figcaption>图：三种尾句模式各自「接下去该讲什么」，是下文推断题的核心判断依据</figcaption>
+        <figcaption>图：三种尾句模式各自“接下去该讲什么”，是下文推断题的核心判断依据</figcaption>
       </figure>
 
       <Example>
@@ -125,15 +125,15 @@ export default function S5(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">文段抛出「寒冷季节心血管疾病高发且死亡率高」的问题，按「提出问题 → 分析原因 → 解决问题」顺序，紧接着应先解释原因。</div>
+              <div className="st-v">文段抛出“寒冷季节心血管疾病高发且死亡率高”的问题，按“提出问题 → 分析原因 → 解决问题”顺序，紧接着应先解释原因。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B「症状」与前文衔接生硬且偏离「季节差异」焦点；C「治疗」跨度过大；D「预防」属于解决层面，顺序应在分析原因之后。</div>
+              <div className="st-v">B“症状”与前文衔接生硬且偏离“季节差异”焦点；C“治疗”跨度过大；D“预防”属于解决层面，顺序应在分析原因之后。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 直接分析「为何冬季高发」，承接最自然。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 直接分析“为何冬季高发”，承接最自然。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -144,12 +144,12 @@ export default function S5(): ReactElement {
         <ul className="cross">
           <li><b>切忌只盯尾句：</b>有时尾句承接全文，必须回看首句总起或把握全段双支结构。</li>
           <li><b>上文已讲过的不选：</b>前文已经充分展开的内容，下文一般不再重复介绍。</li>
-          <li><b>先分析后解决：</b>「原因」与「对策」同时出现时，先分析原因再讲解决办法，不能跳步。</li>
+          <li><b>先分析后解决：</b>“原因”与“对策”同时出现时，先分析原因再讲解决办法，不能跳步。</li>
         </ul>
         <div className="tip">
           <strong>不易识别的三种二层结构：</strong>
           <ul>
-            <li><b>今昔对比：</b>过去不行 → 下文转向「现在的新突破」。</li>
+            <li><b>今昔对比：</b>过去不行 → 下文转向“现在的新突破”。</li>
             <li><b>总分接续：</b>总说（甲与乙）+ 分 1（甲）→ 下文接着讲分 2（乙）。</li>
             <li><b>欲抑先扬：</b>前文讲好处 → 尾句转折点出隐忧，下文接着展开问题分析。</li>
           </ul>
@@ -174,15 +174,15 @@ export default function S5(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">尾句引出新话题：「听书有时比阅读还多出了一道工序——声音的符号化」，下文应顺着「多一道工序」展开解释。</div>
+              <div className="st-v">尾句引出新话题：“听书有时比阅读还多出了一道工序——声音的符号化”，下文应顺着“多一道工序”展开解释。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B「难以集中注意力」无中生有；C、D 讲的是听书与阅读的相同点，而尾句核心强调两者的差异（多出工序），方向相反。</div>
+              <div className="st-v">B“难以集中注意力”无中生有；C、D 讲的是听书与阅读的相同点，而尾句核心强调两者的差异（多出工序），方向相反。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A「对大脑的要求更高」正是由「多出一道工序」顺推的合理展开。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A“对大脑的要求更高”正是由“多出一道工序”顺推的合理展开。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -208,15 +208,15 @@ export default function S5(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">首句总说「传」与「承」两篇文章，尾句刚刚定义完「承（年轻人创新）」，按照并列分述顺序，下文应具体展开「承」。</div>
+              <div className="st-v">首句总说“传”与“承”两篇文章，尾句刚刚定义完“承（年轻人创新）”，按照并列分述顺序，下文应具体展开“承”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「传授技艺」属于前文已经交代的「传」；C、D 属于偏离结构的无中生有。</div>
+              <div className="st-v">A“传授技艺”属于前文已经交代的“传”；C、D 属于偏离结构的无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 围绕「年轻人如何创新」展开「承」的部分，衔接紧扣。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 围绕“年轻人如何创新”展开“承”的部分，衔接紧扣。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -240,15 +240,15 @@ export default function S5(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">尾句用「但」转折抛出问题：「不少轻食其实并不健康」。按「提出问题 → 分析原因 → 解决问题」，应先剖析症结所在。</div>
+              <div className="st-v">尾句用“但”转折抛出问题：“不少轻食其实并不健康”。按“提出问题 → 分析原因 → 解决问题”，应先剖析症结所在。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 与尾句转折方向相反（前文已交代轻食的定义）；C「如何挑选」属解决措施，应在分析问题之后；D「市场规模」无中生有。</div>
+              <div className="st-v">A 与尾句转折方向相反（前文已交代轻食的定义）；C“如何挑选”属解决措施，应在分析问题之后；D“市场规模”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 直接回应尾句「不健康/营养不均衡」的具体成因，逻辑严密。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 直接回应尾句“不健康/营养不均衡”的具体成因，逻辑严密。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>

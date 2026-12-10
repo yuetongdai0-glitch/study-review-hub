@@ -3,15 +3,15 @@ import { Block, BlockTitle, Callout, DataTable, PointList } from '@/components/c
 import { Memo, Mnemonic } from '../mem'
 
 /**
- * 二十、数字与「第一 / 最」速记（考前 30 分钟）
+ * 二十、数字与“第一 / 最”速记（考前 30 分钟）
  *
  * @returns 该节正文。
  */
 export default function S21(): ReactElement {
   return (
     <>
-      <Callout variant="key">这一节不讲解，只罗列。考前只看这三块：<b>法律数字</b>、<b>时间节点</b>、<b>「第一 / 最」</b>。</Callout>
-      <Memo title="考前 30 分钟：三串数字" sub="这一节不讲解，只背。三串数字：法律期限、周年节点、「第一 / 最」。建议直接背下面这四条口诀，进考场前 5 分钟再看一遍。">
+      <Callout variant="key">这一节不讲解，只罗列。考前只看这三块：<b>法律数字</b>、<b>时间节点</b>、<b>“第一 / 最”</b>。</Callout>
+      <Memo title="考前 30 分钟：三串数字" sub="这一节不讲解，只背。三串数字：法律期限、周年节点、“第一 / 最”。建议直接背下面这四条口诀，进考场前 5 分钟再看一遍。">
         <Mnemonic
           title="法律期限一串"
           hot
@@ -26,13 +26,13 @@ export default function S21(): ReactElement {
         <Mnemonic
           title="比例一串"
           verse={<>修宪<em>全体 2/3</em>，提议<em>1/5</em>；普通法律<em>过半数</em>；定金<em>20%</em>；增值税<em>13%</em>；赤字率红线<em>3%</em>。</>}
-          note={<>「全体代表」这三个字是题眼——写成「出席代表」就错。</>}
+          note={<>“全体代表”这三个字是题眼——写成“出席代表”就错。</>}
         />
         <Mnemonic
-          title="「第一 / 最」一串"
+          title="“第一 / 最”一串"
           hot
           verse={<>第一部诗歌总集<em>诗经</em>，第一部纪传体通史<em>史记</em>，第一部编年体<em>春秋</em>，最早农书<em>氾胜之书</em>，最大淡水湖<em>鄱阳湖</em>，最大盆地<em>塔里木</em>，最长河流<em>长江</em>。</>}
-          note={<>历史「第一」按载体记：<b>诗→诗经，史→史记（纪传体通史），春秋（编年体）</b>；地理「最」按类别记：<b>湖→鄱阳，盆地→塔里木，河→长江，沙漠→塔克拉玛干</b>。</>}
+          note={<>历史“第一”按载体记：<b>诗→诗经，史→史记（纪传体通史），春秋（编年体）</b>；地理“最”按类别记：<b>湖→鄱阳，盆地→塔里木，河→长江，沙漠→塔克拉玛干</b>。</>}
         />
       </Memo>
       
@@ -82,7 +82,7 @@ export default function S21(): ReactElement {
             </Block>
       
             <Block>
-              <BlockTitle>3. 「第一 / 唯一 / 最」清单</BlockTitle>
+              <BlockTitle>3. “第一 / 唯一 / 最”清单</BlockTitle>
               <PointList>
                 <li>第一部诗歌总集《诗经》；第一部浪漫主义诗歌总集《楚辞》；第一首长篇政治抒情诗《离骚》。</li>
                 <li>第一部纪传体通史《史记》；第一部编年体通史《资治通鉴》；第一部纪传体断代史《汉书》；第一部国别体《国语》。</li>

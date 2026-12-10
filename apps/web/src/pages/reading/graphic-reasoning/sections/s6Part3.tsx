@@ -10,7 +10,7 @@ export default function S6Part3(): ReactElement {
   return (
     <>
       <Block>
-        <BlockTitle>7. 画边法 与「1-4-1」变形（2-3-1 / 3-3 / 2-2）</BlockTitle>
+        <BlockTitle>7. 画边法 与“1-4-1”变形（2-3-1 / 3-3 / 2-2）</BlockTitle>
         <p><b>什么是画边法？</b>（专治方向问题）</p>
         <PointList>
           <li>① 结合选项，找一个唯一点或唯一边；</li>
@@ -21,10 +21,10 @@ export default function S6Part3(): ReactElement {
           注意：必须是<b>同一个面、同一个点（或同一条边）、同一方向</b>。<br />
           <b>真实测评：</b>优点——能解决方向问题、细节问题（既可以看点，也可以看边）；缺点——① 速度偏慢；② 左右细节问题需要关注。
         </Callout>
-        <p><b>「1-4-1」变形怎么办？</b>先把变形图「滚」回 1-4-1 再判断。四种基础模型：</p>
+        <p><b>“1-4-1”变形怎么办？</b>先把变形图“滚”回 1-4-1 再判断。四种基础模型：</p>
         <Callout variant="formula"><span className="formula">1-4-1 ｜ 2-3-1 ｜ 3-3 ｜ 2-2</span></Callout>
         <PointList>
-          <li><b>2-3-1 模型</b>：上排 2 格、中排 3 格、下排 1 格，逐排错位（由 1-4-1「平移 1 格」变形而来）；</li>
+          <li><b>2-3-1 模型</b>：上排 2 格、中排 3 格、下排 1 格，逐排错位（由 1-4-1“平移 1 格”变形而来）；</li>
           <li><b>3-3 模型</b>：两排各 3 格，错开 2 格（只共用 1 列）；</li>
           <li><b>2-2 模型</b>：2 格 + 2 格（+2 格）阶梯状，一格一格往上爬；</li>
           <li>变形图判断的核心仍是：<b>相对面（同行/同列隔一个、Z 字两端）+ 公共边（直角边、一列四面的两端）</b>。</li>
@@ -67,8 +67,8 @@ export default function S6Part3(): ReactElement {
             </g>
       </svg><figcaption>图：例题 13 的四个展开图 A / B / C / D（黑白块位置示意还原，D 项为答案）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>「除哪一项外」型，题干的四张图其实是同一个纸盒的不同展开图，规律就是——<b>把每张图都「滚」回 1-4-1</b>，看黑白块的相对位置是否一致。<br />
-              A、B、C 三张「滚」回去后黑白块关系和公共边上「颜色一致」都成立；只有 <b>D 项</b>的黑块位置与另外三张不同（黑块与白块的相邻关系发生错位）→ 不是同一纸盒。
+              <b>解析：</b>“除哪一项外”型，题干的四张图其实是同一个纸盒的不同展开图，规律就是——<b>把每张图都“滚”回 1-4-1</b>，看黑白块的相对位置是否一致。<br />
+              A、B、C 三张“滚”回去后黑白块关系和公共边上“颜色一致”都成立；只有 <b>D 项</b>的黑块位置与另外三张不同（黑块与白块的相邻关系发生错位）→ 不是同一纸盒。
               <br /><span className="correct">答案：D</span>
             </ExampleAnswer>
           </ExampleBody>
@@ -90,7 +90,7 @@ export default function S6Part3(): ReactElement {
               <polygon points="290,40 320,40 320,66 300,52" fill="#1f2937" opacity="0.0" />
               <line x1={262} y1={112} x2={288} y2={90} stroke="#1f2937" strokeWidth={2} />
               <path d="M262 78 L288 78 L288 90 L262 90 Z" fill="#1f2937" />
-            </svg><figcaption>图：例题 14 的立体图（黑块在「上面」，黑圆在「正面」，黑块在「右面」）</figcaption></figure>
+            </svg><figcaption>图：例题 14 的立体图（黑块在“上面”，黑圆在“正面”，黑块在“右面”）</figcaption></figure>
             <figure className="fig"><svg viewBox="0 0 446 133" role="img" aria-label="例题14四个展开图：2-2阶梯形带黑白块">
       <g transform="translate(2,6)">
               <g stroke="#1f2937" strokeWidth={2} fill="none">
@@ -128,8 +128,8 @@ export default function S6Part3(): ReactElement {
             </g>
       </svg><figcaption>图：例题 14 的四个展开图 ①②③④（2-2 阶梯形，黑白块示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>立体图是「<b>1：上面</b>」的黑块 + 黑圆，「<b>2：右边</b>」的黑块。<b>组合题的关键：一定要有「1：上面」</b>——即展开图中必须能折出「黑块在上、黑圆在右」这个面组。<br />
-              逐个把 ①②③④ 滚回 1-4-1 检验：① 能折出「上面黑块 + 右边黑圆」，② 能折出「右面黑块」，③、④ 的黑块方向或位置对不上；故两块分别是 ① 和 ②。
+              <b>解析：</b>立体图是“<b>1：上面</b>”的黑块 + 黑圆，“<b>2：右边</b>”的黑块。<b>组合题的关键：一定要有“1：上面”</b>——即展开图中必须能折出“黑块在上、黑圆在右”这个面组。<br />
+              逐个把 ①②③④ 滚回 1-4-1 检验：① 能折出“上面黑块 + 右边黑圆”，② 能折出“右面黑块”，③、④ 的黑块方向或位置对不上；故两块分别是 ① 和 ②。
               <br /><span className="correct">答案：A（①和②）</span>
             </ExampleAnswer>
           </ExampleBody>
@@ -161,7 +161,7 @@ export default function S6Part3(): ReactElement {
                 <polygon points="152,128 190,128 171,166" fill="#1f2937" />
               </g>
               <text x={171} y={152} fill="#ffffff" fontSize={14} textAnchor="middle" stroke="none">①</text>
-            </svg><figcaption>图：例题 15 的五个纸盒（最左侧的面①为「倒三角」）</figcaption></figure>
+            </svg><figcaption>图：例题 15 的五个纸盒（最左侧的面①为“倒三角”）</figcaption></figure>
             <figure className="fig"><svg viewBox="0 0 458 117" role="img" aria-label="例题15四个选项：黑色三角、小三角、横线、折线">
               <g stroke="#1f2937" strokeWidth={2} fill="none">
                 <rect x={30} y={24} width={46} height={46} />
@@ -181,7 +181,7 @@ export default function S6Part3(): ReactElement {
             </svg><figcaption>选项 A / B / C / D</figcaption></figure>
             <ExampleAnswer>
               <b>解析：</b>思维：<b>斜线与①相邻，且出现多次</b>——也就是说，①（倒三角面）在长条上会反复出现，只要找到与它相邻的、并且重复出现的那条斜线面，就能锁定它的相邻顺序。<br />
-              沿长条依次「滚动」：① 与「斜线面」相邻，「斜线面」与「另一斜线面」相邻……滚动一圈回到起点，即可发现与 ① 相对的是<b>小三角（B 项图形）</b>。
+              沿长条依次“滚动”：① 与“斜线面”相邻，“斜线面”与“另一斜线面”相邻……滚动一圈回到起点，即可发现与 ① 相对的是<b>小三角（B 项图形）</b>。
               <br /><span className="correct">答案：B</span>
             </ExampleAnswer>
           </ExampleBody>
@@ -231,7 +231,7 @@ export default function S6Part3(): ReactElement {
             </g>
       </svg><figcaption>图：例题 16 的展开图（左）与四个部分 ①②③④（示意还原，黑块为拼合位置，答案 ③和④）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>先<b>找「唯一」</b>：展开图里那块「特殊形状的黑块」（黑块只有一格半黑，其余都是整格）是唯一的，抓住它，就能判断两个部分能否拼回原图。<br />
+              <b>解析：</b>先<b>找“唯一”</b>：展开图里那块“特殊形状的黑块”（黑块只有一格半黑，其余都是整格）是唯一的，抓住它，就能判断两个部分能否拼回原图。<br />
               把 ①②③④ 分别拿去与展开图的空缺处比对：① 拼上后黑白接不上（公共边两边颜色不一致）；② 缺的格子形状与空缺处不吻合，无法补齐六面；③ 与 ④ 拼上后，黑块的位置、黑白相接的公共边颜色都完全吻合 → 只有 ③ 和 ④ 能组合成同一纸盒的展开图。
               <br /><span className="correct">答案：B（③和④）</span>
             </ExampleAnswer>
@@ -240,19 +240,19 @@ export default function S6Part3(): ReactElement {
       
       </Block>
       <Block>
-        <BlockTitle>8. 四面体：只有 4 个面，比六面体更好「一眼看穿」</BlockTitle>
+        <BlockTitle>8. 四面体：只有 4 个面，比六面体更好“一眼看穿”</BlockTitle>
         <Callout variant="key">
           <p><b>答题思路（两步）</b></p>
-          <p>第一步：有「唯一边或点」，优先用「<b>箭头法</b>」解题（备选「画边法」）；</p>
-          <p>第二步：没有「唯一边或点」，优先用「<b>公共边</b>」。</p>
+          <p>第一步：有“唯一边或点”，优先用“<b>箭头法</b>”解题（备选“画边法”）；</p>
+          <p>第二步：没有“唯一边或点”，优先用“<b>公共边</b>”。</p>
         </Callout>
         <PointList>
           <li><b>箭头法（口诀：找唯一，定方向）</b>：① 结合选项找唯一点/唯一边；② 以它作参照物画箭头。</li>
-          <li><b>左右混淆怎么办？</b>——四面体最容易出「左右镜像」陷阱，用箭头法/画边法就能区分（画边法：① 找唯一点或唯一边；② 顺时针描边标号（描同一个面）；③ 对应面不一致 → 排除）。</li>
+          <li><b>左右混淆怎么办？</b>——四面体最容易出“左右镜像”陷阱，用箭头法/画边法就能区分（画边法：① 找唯一点或唯一边；② 顺时针描边标号（描同一个面）；③ 对应面不一致 → 排除）。</li>
           <li><b>公共边</b>：① <b>展开图中构成一条直线的两条边，折合之后是同一条边</b>；② <b>平行四边形两端的两条边是同一条边</b>。</li>
         </PointList>
         <Callout variant="tip">
-          最后回到全课结论：<b>箭头法（主）+ 公共边（辅）</b>，五星推荐——「单一技巧有缺陷」。「箭头法」熟悉之后 = 有了「想象力」。
+          最后回到全课结论：<b>箭头法（主）+ 公共边（辅）</b>，五星推荐——“单一技巧有缺陷”。“箭头法”熟悉之后 = 有了“想象力”。
         </Callout>
       
         <Example>
@@ -302,7 +302,7 @@ export default function S6Part3(): ReactElement {
       </svg><figcaption>选项 A / B / C / D（例题 17：黑色三角形位置示意还原）</figcaption></figure>
             <ExampleAnswer>
               <b>解析：</b>先用<b>公共边</b>把展开图折起来：展开图中<b>构成一条直线的两条边折合后是同一条边</b>，<b>平行四边形两端的两条边是同一条边</b>——凭这两条就能定出四个面的相邻顺序（两块黑三角面在折叠后成为相邻面，且黑三角共用同一条公共边）。<br />
-              再用<b>箭头法</b>：以黑三角的「尖」为唯一点画箭头，比对左右。<br />
+              再用<b>箭头法</b>：以黑三角的“尖”为唯一点画箭头，比对左右。<br />
               A、C、D 中黑三角的相对朝向都出现了左右互换；只有 B 项两个可见面上黑三角的位置与朝向与折起的四面体一致 → 正确。
               <br /><span className="correct">答案：B</span>
             </ExampleAnswer>
@@ -349,7 +349,7 @@ export default function S6Part3(): ReactElement {
             </g>
       </svg><figcaption>选项 A / B / C / D（例题 18：黑白三角位置示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>展开图是「大三角形」（中间 1 个正立小三角 + 周围 3 个倒立小三角），折起后中间那个面与周围三个面分别相邻。<br />
+              <b>解析：</b>展开图是“大三角形”（中间 1 个正立小三角 + 周围 3 个倒立小三角），折起后中间那个面与周围三个面分别相邻。<br />
               用<b>公共边</b>：图中<b>构成一条直线的两条边折合后是同一条边</b>，据此把黑三角与灰三角的位置对应到立体图的两个可见面上。<br />
               A、C、D 折起后黑三角与灰三角的相对位置（谁在左、尖朝哪）都与展开图不符；B 项两个可见面上黑/灰三角的位置与朝向完全吻合 → 正确。
               <br /><span className="correct">答案：B</span>

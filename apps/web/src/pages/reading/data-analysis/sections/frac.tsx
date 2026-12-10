@@ -10,8 +10,8 @@ export default function S3(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              415 份数法的前提是「<b>把增长率 R 认成一个分数</b>」。认不出来，415 就无从下手；
-              认出来了但认偏了，就要靠「<b>误差修正</b>」把偏差补回来。这一节就是这两件事。
+              415 份数法的前提是“<b>把增长率 R 认成一个分数</b>”。认不出来，415 就无从下手；
+              认出来了但认偏了，就要靠“<b>误差修正</b>”把偏差补回来。这一节就是这两件事。
             </div>
       
             <h4>1. 必背分数表</h4>
@@ -28,13 +28,13 @@ export default function S3(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>把下面四个百分数各自换成最贴近的分数（分母 ≤ 9）：13.1%、22.2%、37.5%、44.4%。</ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 全部往「分母 2~9」的分数上靠：<br />
+                  <b>解</b> 全部往“分母 2~9”的分数上靠：<br />
                   13.1% —— 14.3% = 1/7 略大，12.5% = 1/8 略小 → 取 <b>1/7（估大）</b>；<br />
                   22.2% —— 20% = 1/5 略小，25% = 1/4 略大 → 取 <b>1/5（估小）</b>；<br />
                   37.5% —— 33.3% = 1/3 略小，42.9% = 3/7 偏大 → 取 <b>3/8</b> 或 <b>1/3（估小）</b>；<br />
                   44.4% —— 42.9% = 3/7 略小 → 取 <b>3/7（估小）</b>。<br />
                   <span className="correct">答案：1/7、1/5、3/8、3/7</span>
-                  <div className="ex-note">「估大 / 估小」这两个字很重要——它决定后面一份量是偏大还是偏小。</div>
+                  <div className="ex-note">“估大 / 估小”这两个字很重要——它决定后面一份量是偏大还是偏小。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -52,7 +52,7 @@ export default function S3(): ReactElement {
                 <ExampleQuestion>某市 2023 年快递业务量 1320 亿件，同比增长 9.1%。求同比增长量。</ExampleQuestion>
                 <ExampleOptions><span>A. 100</span><span>B. 110</span><span>C. 120</span><span>D. 130</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 9.1% = 1/11，属于「除 n+1」的正规口径：<br />
+                  <b>解</b> 9.1% = 1/11，属于“除 n+1”的正规口径：<br />
                   n = 11 → X = B ÷ (n+1) = 1320 ÷ 12 = <b>110</b> 亿件。<br />
                   回代 A = 1320 − 110 = 1210，1210 × 1.091 = 1320.1 ✓<br />
                   <span className="correct">答案：B. 110</span>
@@ -60,7 +60,7 @@ export default function S3(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>3. 误差修正：415 的「补丁」</h4>
+            <h4>3. 误差修正：415 的“补丁”</h4>
             <SubPoint>
               <b>使用时机：</b>R &gt; 10%，且选项差距在 2% 以上最为适用。<br />
               <b>核心用法：</b>先按最接近的分数算出一个 X′，再乘上修正系数 ——
@@ -85,8 +85,8 @@ export default function S3(): ReactElement {
               </DataTable>
             </div>
             <Callout variant="warn">
-              记忆锚点：<b>修正被扔到哪一边</b>——R 比分数大了，真实增量就比你算的 X′ 大，所以要「加」；
-              R 比分数小了，真实增量就小，所以要「减」。符号错了结果就反着偏。
+              记忆锚点：<b>修正被扔到哪一边</b>——R 比分数大了，真实增量就比你算的 X′ 大，所以要“加”；
+              R 比分数小了，真实增量就小，所以要“减”。符号错了结果就反着偏。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 3 · 误差修正（修正系数 ×5）</div>

@@ -20,13 +20,13 @@ export default function S9(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        判断金句：「<b>为了……而做……</b>」（手段 → 目的）。出现<b>政策提倡类举措</b>时高频考目的；二级辨析看<b>目的是否可实现</b>。
+        判断金句：“<b>为了……而做……</b>”（手段 → 目的）。出现<b>政策提倡类举措</b>时高频考目的；二级辨析看<b>目的是否可实现</b>。
       </div>
 
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>存在明确的主观意图，能用「<b>为了</b>」造句——前者（行为/手段）是为了后者（目的）。
+          <b>判断标准：</b>存在明确的主观意图，能用“<b>为了</b>”造句——前者（行为/手段）是为了后者（目的）。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　拍照：留念　促销：提高销量　种树：改善生态　精准脱贫：共同富裕
@@ -52,11 +52,11 @@ export default function S9(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">实行「低碳排放」的目的是「保护环境」→ <b>目的关系</b>（方式：目的）。</div>
+                <div className="st-v">实行“低碳排放”的目的是“保护环境”→ <b>目的关系</b>（方式：目的）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项「收集数据」是为了开展「调查研究」，方式与目的对应完全一致。</div>
+                <div className="st-v"><b>C</b> 项“收集数据”是为了开展“调查研究”，方式与目的对应完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -91,11 +91,11 @@ export default function S9(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「轮作休耕」与「严禁占用」是并列的两种手段，<b>共同服务于中间项「耕地保护」</b>（手段₁：目的：手段₂）。</div>
+                <div className="st-v">“轮作休耕”与“严禁占用”是并列的两种手段，<b>共同服务于中间项“耕地保护”</b>（手段₁：目的：手段₂）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>A</b> 项「植树造林」和「节能减排」都是实现中间项「碳中和」的手段，位置与结构完全一致。</div>
+                <div className="st-v"><b>A</b> 项“植树造林”和“节能减排”都是实现中间项“碳中和”的手段，位置与结构完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -139,16 +139,16 @@ export default function S9(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「刻舟」是为了「求剑」（目的关系），但船已移动、标记静止，该目的<b>不可能实现</b>。</div>
+                <div className="st-v">“刻舟”是为了“求剑”（目的关系），但船已移动、标记静止，该目的<b>不可能实现</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项「缘木」是为了「求鱼」，同样方法违背客观规律、目的<b>不可能实现</b>，完美匹配。</div>
+                <div className="st-v"><b>B</b> 项“缘木”是为了“求鱼”，同样方法违背客观规律、目的<b>不可能实现</b>，完美匹配。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>D</b> 项「围魏」是为了「救赵」，但该计谋<b>可以实现目的</b>（与题干相反）；<b>A</b> 项「杯水车薪」强调力量微薄无济于事（非手段目的）；<b>C</b> 项「画蛇添足」强调多余行为弄巧成拙。
+                  <b>D</b> 项“围魏”是为了“救赵”，但该计谋<b>可以实现目的</b>（与题干相反）；<b>A</b> 项“杯水车薪”强调力量微薄无济于事（非手段目的）；<b>C</b> 项“画蛇添足”强调多余行为弄巧成拙。
                 </div>
               </div>
               <div className="ex-step">

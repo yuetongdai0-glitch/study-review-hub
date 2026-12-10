@@ -18,7 +18,7 @@ import './module.css'
 /** 该模块的元信息，缺失说明路由表与目录不同步。 */
 const meta = findModuleByPath('/graphic-reasoning')
 
-/** 章节内容表：按「总览 → 图形像 → 图形不像 → 立体空间 → 综合复盘」渐进编排。 */
+/** 章节内容表：按“总览 → 图形像 → 图形不像 → 立体空间 → 综合复盘”渐进编排。 */
 const sections: SectionContent[] = [
   {
     id: 'nav',
@@ -31,35 +31,35 @@ const sections: SectionContent[] = [
     id: 's1',
     title: '一、位置规律 + 相邻比较',
     icon: '↔️',
-    tag: '图形「像」',
+    tag: '图形“像”',
     content: <S2 />,
   },
   {
     id: 's2',
     title: '二、样式规律 + 标记',
     icon: '🔀',
-    tag: '图形「像」',
+    tag: '图形“像”',
     content: <S3 />,
   },
   {
     id: 's3',
     title: '三、属性规律 + 图形关系',
     icon: '🔷',
-    tag: '图形「不像」',
+    tag: '图形“不像”',
     content: <S4 />,
   },
   {
     id: 's4',
     title: '四、数量 · 面 / 线 / 点',
     icon: '🔢',
-    tag: '图形「不像」',
+    tag: '图形“不像”',
     content: <S5 />,
   },
   {
     id: 's5',
     title: '五、数量 · 笔画 / 元素 / 直角',
     icon: '✏️',
-    tag: '图形「不像」',
+    tag: '图形“不像”',
     content: <S6 />,
   },
   {

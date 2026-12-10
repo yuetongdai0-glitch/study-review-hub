@@ -10,7 +10,7 @@ export default function CentralStructure(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>设问为「这段文字主要说明 / 意在强调 / 主旨是」。<b>核心抓手：</b>「33555」定结构位置（先判文段类型与关键信息，再找话题与对策落点），「264111」排选项验真伪。
+        <b>题型识别：</b>设问为“这段文字主要说明 / 意在强调 / 主旨是”。<b>核心抓手：</b>“33555”定结构位置（先判文段类型与关键信息，再找话题与对策落点），“264111”排选项验真伪。
       </p>
 
       <div className="highlight">
@@ -79,7 +79,7 @@ export default function CentralStructure(): ReactElement {
               <td><span className="badge badge-blue">新闻类</span></td>
               <td data-label="特征">报道新事件、新突破、新发现</td>
               <td data-label="常见问法">主要讲了什么、意在强调什么</td>
-              <td data-label="解题原则">突出一个<b>「新」</b>：抓住新状况、新成绩、新发现</td>
+              <td data-label="解题原则">突出一个<b>“新”</b>：抓住新状况、新成绩、新发现</td>
             </tr>
           </tbody>
         </table>
@@ -103,15 +103,15 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">前文指出「数据不通、重复注册」的问题根源，末句用「要……就必须……」给出针对性对策，属说理类文段。</div>
+              <div className="st-v">前文指出“数据不通、重复注册”的问题根源，末句用“要……就必须……”给出针对性对策，属说理类文段。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A、C 停留在「问题表现」层面（非重点出处）；D「期待很高」无中生有。</div>
+              <div className="st-v">A、C 停留在“问题表现”层面（非重点出处）；D“期待很高”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 精准对应尾句「打破部门本位，推动数据共享」的对策。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 精准对应尾句“打破部门本位，推动数据共享”的对策。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -135,11 +135,11 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">定性</span>
-              <div className="st-v">全文客观介绍蜜蜂「8 字舞」传递方向与距离信息的机制，属科普说明类，应选中性客观概括。</div>
+              <div className="st-v">全文客观介绍蜜蜂“8 字舞”传递方向与距离信息的机制，属科普说明类，应选中性客观概括。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 为主观对策项，与科普文无关；C「最复杂」绝对化且无中生有；D「蜂蜜产量」原文未提。</div>
+              <div className="st-v">B 为主观对策项，与科普文无关；C“最复杂”绝对化且无中生有；D“蜂蜜产量”原文未提。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -150,7 +150,7 @@ export default function CentralStructure(): ReactElement {
       </Example>
 
       <Example>
-        <div className="example-tag">例 3 · 新闻类（突出「新」）</div>
+        <div className="example-tag">例 3 · 新闻类（突出“新”）</div>
         <ExampleQuestion>
           <p>
             长期以来，深海被视为生命的禁区。近日，我国“奋斗者”号载人潜水器在马里亚纳海沟完成多次下潜，科研人员首次在万米海底发现了多种此前未被记录的深海生物，并成功获取了珍贵的样品。这一发现为研究深海生命的适应机制提供了全新线索。
@@ -167,15 +167,15 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">新闻类抓「新」字：导语「近日……首次在万米海底发现了……提供了全新线索」即为核心信息。</div>
+              <div className="st-v">新闻类抓“新”字：导语“近日……首次在万米海底发现了……提供了全新线索”即为核心信息。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 属首句背景；C「适应机制」只是未来研究的线索方向，文中并未介绍具体机制；D「形成原因」无中生有。</div>
+              <div className="st-v">A 属首句背景；C“适应机制”只是未来研究的线索方向，文中并未介绍具体机制；D“形成原因”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 突出我国深海探测「新发现」这一新闻核心。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 突出我国深海探测“新发现”这一新闻核心。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -229,15 +229,15 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">高频词「管网」「短板」「城市」反复出现，末尾用「只有……才……」给出对策。</div>
+              <div className="st-v">高频词“管网”“短板”“城市”反复出现，末尾用“只有……才……”给出对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 仅对应首句背景；C「根本因素」绝对化且偏离「管网建设」主题；D 偷换概念。</div>
+              <div className="st-v">B 仅对应首句背景；C“根本因素”绝对化且偏离“管网建设”主题；D 偷换概念。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 同时命中高频词「城市地下管网」「短板」与对策重心。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 同时命中高频词“城市地下管网”“短板”与对策重心。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -261,11 +261,11 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">首句围绕「记忆」性质展开，随后用「然而」转折否定静态档案说，点明核心新知：每次回忆都是一次重构。</div>
+              <div className="st-v">首句围绕“记忆”性质展开，随后用“然而”转折否定静态档案说，点明核心新知：每次回忆都是一次重构。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 属末句延伸例子（非主旨），且「取证程序漏洞」无中生有；C「完全推翻」绝对化；D 退回被否定的旧认知。</div>
+              <div className="st-v">B 属末句延伸例子（非主旨），且“取证程序漏洞”无中生有；C“完全推翻”绝对化；D 退回被否定的旧认知。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -293,11 +293,11 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">高频主体为「短视频」与「非遗/传统手艺传承」，首句困境只是引入背景，后两句展开短视频平台对非遗活态传承的积极作用。</div>
+              <div className="st-v">高频主体为“短视频”与“非遗/传统手艺传承”，首句困境只是引入背景，后两句展开短视频平台对非遗活态传承的积极作用。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 停留在首句背景；C 把「参与再创作」偷换为「主要力量」；D「改变大众审美」无中生有。</div>
+              <div className="st-v">A 停留在首句背景；C 把“参与再创作”偷换为“主要力量”；D“改变大众审美”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -324,7 +324,7 @@ export default function CentralStructure(): ReactElement {
           </tr>
           <tr>
             <td><b>转折对比引出</b></td>
-            <td data-label="语言特征">用「过去…如今… / 虽然…但…」对比导入</td>
+            <td data-label="语言特征">用“过去…如今… / 虽然…但…”对比导入</td>
             <td data-label="阅读策略">重点常在转折后，直接引出观点、问题或前对策</td>
           </tr>
           <tr>
@@ -363,7 +363,7 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">首句开门见山锁定话题「算法推荐」，次句说便利，末句用「但与此同时」转折指向核心问题：「信息茧房」。</div>
+              <div className="st-v">首句开门见山锁定话题“算法推荐”，次句说便利，末句用“但与此同时”转折指向核心问题：“信息茧房”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
@@ -371,7 +371,7 @@ export default function CentralStructure(): ReactElement {
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 兼顾主体「算法推荐」与转折后重点「信息茧房」。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 兼顾主体“算法推荐”与转折后重点“信息茧房”。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -395,11 +395,11 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">用「过去……而现在……」对比引出转变，尾句「这种转变说明」直接亮明核心观点。</div>
+              <div className="st-v">用“过去……而现在……”对比引出转变，尾句“这种转变说明”直接亮明核心观点。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B「不再是」绝对化；C 只抓例证中「口袋公园」一项；D 属主观引申，非文段直接观点。</div>
+              <div className="st-v">B“不再是”绝对化；C 只抓例证中“口袋公园”一项；D 属主观引申，非文段直接观点。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -427,11 +427,11 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">前两句为文献数量与损毁隐患的背景铺垫，可快速略读；重点落在末句新态势：「古籍数字化工程让文献载体获得新生」。</div>
+              <div className="st-v">前两句为文献数量与损毁隐患的背景铺垫，可快速略读；重点落在末句新态势：“古籍数字化工程让文献载体获得新生”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B、C 均出自背景铺垫层；D「主要依靠物理修复」与文中「数字化获得新生」背道而驰。</div>
+              <div className="st-v">B、C 均出自背景铺垫层；D“主要依靠物理修复”与文中“数字化获得新生”背道而驰。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -459,15 +459,15 @@ export default function CentralStructure(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">从「全球能源结构」大背景逐步收束至「各国光伏」再到「我国光伏产业」，由大引小锁定的特定对象「我国光伏产业」才是全文主体。</div>
+              <div className="st-v">从“全球能源结构”大背景逐步收束至“各国光伏”再到“我国光伏产业”，由大引小锁定的特定对象“我国光伏产业”才是全文主体。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 停留在引子背景；C 无中生有；D「各国竞争格局」文中未对比展开。</div>
+              <div className="st-v">B 停留在引子背景；C 无中生有；D“各国竞争格局”文中未对比展开。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 紧扣「我国光伏产业」这一真正主语及其从弱到强的过程。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 紧扣“我国光伏产业”这一真正主语及其从弱到强的过程。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -487,8 +487,8 @@ export default function CentralStructure(): ReactElement {
         </ExampleQuestion>
         <ExampleAnswer>
           <div className="ex-steps">
-            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">首句设问，紧接第二句直接作答：「睡眠质量并不完全取决于时长，还与睡眠周期的完整性密切相关」。</div></div>
-            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B「普遍存在」无中生有；C「导致失眠」偷换概念（原文是「无法得到充分修复」）；D 范围过泛，偏离解答重心。</div></div>
+            <div className="ex-step"><span className="st-k">脉络</span><div className="st-v">首句设问，紧接第二句直接作答：“睡眠质量并不完全取决于时长，还与睡眠周期的完整性密切相关”。</div></div>
+            <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B“普遍存在”无中生有；C“导致失眠”偷换概念（原文是“无法得到充分修复”）；D 范围过泛，偏离解答重心。</div></div>
             <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">A 正是对设问核心回答的精准转述。<span className="ans-pill">选 A</span></div></div>
           </div>
         </ExampleAnswer>

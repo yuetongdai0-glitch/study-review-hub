@@ -57,7 +57,7 @@ export default function S35(): ReactElement {
                 <tr><td data-label="词">水火不容</td><td data-label="区别与侧重">像水和火一样不能相容</td><td data-label="例句">两派观点水火不容。</td></tr>
                 <tr><td data-label="词">坚不可摧</td><td data-label="区别与侧重">非常坚固，摧毁不了</td><td data-label="例句">几十年筑起的防线坚不可摧。</td></tr>
                 <tr><td data-label="词">名不虚传</td><td data-label="区别与侧重">名声与实际相符，确实很好</td><td data-label="例句">这家老店果然名不虚传。</td></tr>
-                <tr><td data-label="词">名副其实</td><td data-label="区别与侧重">名称或名声与实际相符</td><td data-label="例句">「铁人」这个称号他名副其实。</td></tr>
+                <tr><td data-label="词">名副其实</td><td data-label="区别与侧重">名称或名声与实际相符</td><td data-label="例句">“铁人”这个称号他名副其实。</td></tr>
                 <tr><td data-label="词">货真价实</td><td data-label="区别与侧重">货物真实、价格公道</td><td data-label="例句">这家店从不掺假，货真价实。</td></tr>
                 <tr><td data-label="词">当之无愧</td><td data-label="区别与侧重">完全担得起，不用惭愧</td><td data-label="例句">这个称号他当之无愧。</td></tr>
                 <tr><td data-label="词">至关重要</td><td data-label="区别与侧重">非常重要，关系到全局</td><td data-label="例句">这一环至关重要，不能出错。</td></tr>
@@ -77,7 +77,7 @@ export default function S35(): ReactElement {
                 <tr><td data-label="词">巧妙</td><td data-label="区别与侧重">灵巧高明，超出寻常</td><td data-label="例句">这个办法很巧妙，一举两得。</td></tr>
                 <tr><td data-label="词">纷繁芜杂</td><td data-label="区别与侧重">多而杂乱，没有条理</td><td data-label="例句">信息纷繁芜杂，更需要判断力。</td></tr>
                 <tr><td data-label="词">微不足道</td><td data-label="区别与侧重">（同前）</td><td data-label="例句">一个人的力量微不足道。</td></tr>
-                <tr><td data-label="词">掷地有声</td><td data-label="区别与侧重">形容话语坚定有力</td><td data-label="例句">那句「一个都不能少」掷地有声。</td></tr>
+                <tr><td data-label="词">掷地有声</td><td data-label="区别与侧重">形容话语坚定有力</td><td data-label="例句">那句“一个都不能少”掷地有声。</td></tr>
                 <tr><td data-label="词">雪中送炭</td><td data-label="区别与侧重">在别人急需时给予帮助</td><td data-label="例句">这批物资是雪中送炭。</td></tr>
                 <tr><td data-label="词">风生水起</td><td data-label="区别与侧重">形容事情做得很有生气、很有声势</td><td data-label="例句">这个产业最近搞得风生水起。</td></tr>
                 <tr><td data-label="词">日薄西山</td><td data-label="区别与侧重">太阳快落山，比喻事物接近衰亡</td><td data-label="例句">传统纸媒一度被认为日薄西山。</td></tr>

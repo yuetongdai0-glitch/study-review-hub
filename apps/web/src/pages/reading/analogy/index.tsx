@@ -34,7 +34,7 @@ import './module.css'
 /** 该模块的元信息，缺失说明路由表与目录不同步。 */
 const meta = findModuleByPath('/analogy')
 
-/** 章节内容表：按「导学原则 → 逻辑关系 → 经验常识 → 言语关系 → 造句法 → 考场纪律」编排。 */
+/** 章节内容表：按“导学原则 → 逻辑关系 → 经验常识 → 言语关系 → 造句法 → 考场纪律”编排。 */
 const sections: SectionContent[] = [
   {
     id: 'nav',

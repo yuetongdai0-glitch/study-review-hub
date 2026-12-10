@@ -10,7 +10,7 @@ export default function S14(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              两组必分：<b>脱胎换骨 / 改头换面</b>——前者是<b>本质变好</b>（褒），后者是<b>只换外表</b>（贬）；<b>改弦更张 / 改弦易辙</b>——都指改变方针办法，前者偏「换一套做法」，后者偏「换一条路」。另有一组表「变化之大」：天翻地覆（程度重）／沧海桑田（时间久）／白云苍狗（世事无常）／恍如隔世（感受）。
+              两组必分：<b>脱胎换骨 / 改头换面</b>——前者是<b>本质变好</b>（褒），后者是<b>只换外表</b>（贬）；<b>改弦更张 / 改弦易辙</b>——都指改变方针办法，前者偏“换一套做法”，后者偏“换一条路”。另有一组表“变化之大”：天翻地覆（程度重）／沧海桑田（时间久）／白云苍狗（世事无常）／恍如隔世（感受）。
             </Callout>
       
             <Block>
@@ -22,7 +22,7 @@ export default function S14(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>从善如流</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">纳谏</span></div>
-              <div className="wg-d">乐于接受好的意见，重在「肯听」</div>
+              <div className="wg-d">乐于接受好的意见，重在“肯听”</div>
               <div className="wg-e">他能从善如流，方案前后改了三稿。</div>
             </div>
             <div className="wg">
@@ -157,7 +157,7 @@ export default function S14(): ReactElement {
               <BlockTitle>同组易混词（这几个也在别处讲过，这里再讲一遍，就地记）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>积重难返</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">问题风气</span></div>
-              <div className="wg-d">长期形成的不良风气、问题很难改变，只用于「坏东西」</div>
+              <div className="wg-d">长期形成的不良风气、问题很难改变，只用于“坏东西”</div>
               <div className="wg-e">形式主义积重难返，必须久久为功。</div>
               <div className="wg-cmp">同组还有：岌岌可危 / 危如累卵 / 命悬一线。整组对照见 <a href="#s4">第 4 讲</a>（此处再讲一遍，省得来回翻）。</div>
             </div>
@@ -182,9 +182,9 @@ export default function S14(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>这家老国企经过三年混改，从管理制度到技术路线全部重建，员工面貌也为之一新，用「____」来形容毫不为过。</ExampleQuestion>
+                <ExampleQuestion>这家老国企经过三年混改，从管理制度到技术路线全部重建，员工面貌也为之一新，用“____”来形容毫不为过。</ExampleQuestion>
                 <ExampleOptions><span>A. 改头换面</span><span>B. 脱胎换骨</span><span>C. 改弦更张</span><span>D. 洗心革面</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中「<b>制度、技术、面貌全部重建</b>」是<b>本质层面的彻底改变</b>，且是往好的方向，选「脱胎换骨」。「改头换面」是贬义，指<b>只换外表、内容不变</b>，与「全部重建」正相反；「改弦更张」只讲<b>换了一套办法</b>，不覆盖「面貌一新」的整体变化；「洗心革面」专指<b>人改过自新</b>，主语应是有过错的人，不能是企业。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中“<b>制度、技术、面貌全部重建</b>”是<b>本质层面的彻底改变</b>，且是往好的方向，选“脱胎换骨”。“改头换面”是贬义，指<b>只换外表、内容不变</b>，与“全部重建”正相反；“改弦更张”只讲<b>换了一套办法</b>，不覆盖“面貌一新”的整体变化；“洗心革面”专指<b>人改过自新</b>，主语应是有过错的人，不能是企业。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

@@ -15,7 +15,7 @@ function readMode(): JudgmentStudyMode {
 }
 
 /**
- * 判断推理页面「学习模式 / 自测模式」控制 Hook。
+ * 判断推理页面“学习模式 / 自测模式”控制 Hook。
  *
  * @remarks 学习模式直接展开全部解析；自测模式遮罩解析区，点击单题解析即可切换显隐。
  */

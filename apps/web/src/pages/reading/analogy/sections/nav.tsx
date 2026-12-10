@@ -32,7 +32,7 @@ export default function S1(): ReactElement {
             <b>务必明确核心原则</b>——常态思维、先横后纵、先整体后局部。
           </li>
           <li>
-            <b>弱化主观语感，强化常考考点识别</b>——先认准「关系类型」，不凭第一印象猜答案。
+            <b>弱化主观语感，强化常考考点识别</b>——先认准“关系类型”，不凭第一印象猜答案。
           </li>
           <li>
             <b>边做题边积累常识</b>——地名别称、历史人物、成语典故、动植物分类，积累得越多越稳。
@@ -68,7 +68,7 @@ export default function S1(): ReactElement {
             </tr>
           </tbody>
         </DataTable>
-        <Callout variant="tip">三项式与括号式本质都是「两项式的组合」—— 拆成两两配对逐个验证即可。</Callout>
+        <Callout variant="tip">三项式与括号式本质都是“两项式的组合”—— 拆成两两配对逐个验证即可。</Callout>
       </Block>
 
       <Block>
@@ -121,7 +121,7 @@ export default function S1(): ReactElement {
           <b>名词集合信号：</b>题干出现多个名词 → 优先往<b>全同、全异、种属、交叉</b>四个外延关系里想。
         </Callout>
         <Callout variant="tip">
-          考前刷题时按「逻辑 → 常识 → 言语」三线归类错题，结合高频考点清单回看，熟练度会快速提升。
+          考前刷题时按“逻辑 → 常识 → 言语”三线归类错题，结合高频考点清单回看，熟练度会快速提升。
         </Callout>
       </Block>
 
@@ -148,11 +148,11 @@ export default function S1(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">物理量公式关系：质量 = 密度 × 体积，即「第一项 = 第二项 × 第三项」（两侧相乘）。</div>
+                <div className="st-v">物理量公式关系：质量 = 密度 × 体积，即“第一项 = 第二项 × 第三项”（两侧相乘）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项「位移 = 速度 × 时间」，同样满足第一项等于后两项之积，结构完全一致。</div>
+                <div className="st-v"><b>B</b> 项“位移 = 速度 × 时间”，同样满足第一项等于后两项之积，结构完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>

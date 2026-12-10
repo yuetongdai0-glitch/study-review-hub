@@ -10,7 +10,7 @@ export default function S4(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              资料分析所有的「量」类问题，本质都是 <b>A、B、X、R 四个量里已知两个、求另外两个</b>。
+              资料分析所有的“量”类问题，本质都是 <b>A、B、X、R 四个量里已知两个、求另外两个</b>。
               先把这四个量认准，后面 415、假设分配、八大考点全部是它们的展开。
             </div>
       
@@ -42,7 +42,7 @@ export default function S4(): ReactElement {
                 <text x={40} y={174} fontSize={13.5} fontWeight="700" fill="#3a5fd9">B = A × (1+R)</text>
                 <text x={180} y={174} fontSize={13.5} fontWeight="700" fill="#3a5fd9">A = B ÷ (1+R)</text>
                 <text x={330} y={174} fontSize={13.5} fontWeight="700" fill="#3a5fd9">R = X ÷ A</text>
-                <text x={40} y={196} fontSize={12.5} fill="#999">四个量知道任意两个，就能求出另外两个 —— 这就是资料分析的「总纲」</text>
+                <text x={40} y={196} fontSize={12.5} fill="#999">四个量知道任意两个，就能求出另外两个 —— 这就是资料分析的“总纲”</text>
               </svg>
               <figcaption>图 2｜ABRX 四量关系：A + X = B，R = X ÷ A，四个量知二求二</figcaption>
             </figure>
@@ -56,17 +56,17 @@ export default function S4(): ReactElement {
                 </ExampleQuestion>
                 <ExampleAnswer>
                   <b>解</b> 逐句拆：<br />
-                  「2019 年 11 月 …… 38094 亿元」→ <b>现期 B = 38094</b>（2019 年 11 月）；<br />
-                  「比 2018 年 11 月」→ <b>基期 A 对应 2018 年 11 月</b>（与谁相比谁是基期）；<br />
-                  「增长 8.0%」→ 带 % → <b>增长率 R = 8.0%</b>；<br />
-                  「增长 2355 亿元」→ 带单位「亿元」→ <b>增长量 X = 2355</b>，此时 32345 亿元是现期 B。<br />
+                  “2019 年 11 月 …… 38094 亿元”→ <b>现期 B = 38094</b>（2019 年 11 月）；<br />
+                  “比 2018 年 11 月”→ <b>基期 A 对应 2018 年 11 月</b>（与谁相比谁是基期）；<br />
+                  “增长 8.0%”→ 带 % → <b>增长率 R = 8.0%</b>；<br />
+                  “增长 2355 亿元”→ 带单位“亿元”→ <b>增长量 X = 2355</b>，此时 32345 亿元是现期 B。<br />
                   <span className="correct">答案：现期 38094 / 32345，基期是 2018 年 11 月，R = 8.0%，X = 2355 亿元</span>
-                  <div className="ex-note">判别口诀：带「%」的是 R，带「单位」的是 X，句子主语是 B，「比」后面的时间是 A。</div>
+                  <div className="ex-note">判别口诀：带“%”的是 R，带“单位”的是 X，句子主语是 B，“比”后面的时间是 A。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
-            <h4>2. 六种已知组合（考频「4334」）</h4>
+            <h4>2. 六种已知组合（考频“4334”）</h4>
             <div className="tw">
               <DataTable>
                 <thead><tr><th className="nowrap">已知</th><th>求</th><th>做法</th><th className="nowrap">出现场合</th></tr></thead>
@@ -96,16 +96,16 @@ export default function S4(): ReactElement {
                   ④ R = 20% → 份数 1:5:6 → A = 120 ÷ 6 × 5 = 100，X = 20；<br />
                   ⑤ X = 100 × 20% = 20，B = 120；<br />
                   ⑥ A = X ÷ R = 20 ÷ 20% = 100，B = 120。<br />
-                  <span className="correct">答案：六种组合都是「20 件 / 20%」，但入手式完全不同</span>
+                  <span className="correct">答案：六种组合都是“20 件 / 20%”，但入手式完全不同</span>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
             <h4>3. 同比与环比（最容易看错的时间口径）</h4>
             <PointList>
-              <li><b>同比：</b>和<b>去年同一时期</b>比。如「2024 年一季度同比」= 和 2023 年一季度比。</li>
-              <li><b>环比：</b>和<b>上一个相邻统计周期</b>比。如「12 月环比」= 和 11 月比；「二季度环比」= 和一季度比。</li>
-              <li><b>易错点：</b>问「某年各季度同比增速」时，<b>每个季度各对各年</b>——一季度与上一年一季度比，四季度与上一年四季度比。</li>
+              <li><b>同比：</b>和<b>去年同一时期</b>比。如“2024 年一季度同比”= 和 2023 年一季度比。</li>
+              <li><b>环比：</b>和<b>上一个相邻统计周期</b>比。如“12 月环比”= 和 11 月比；“二季度环比”= 和一季度比。</li>
+              <li><b>易错点：</b>问“某年各季度同比增速”时，<b>每个季度各对各年</b>——一季度与上一年一季度比，四季度与上一年四季度比。</li>
             </PointList>
             <Example>
               <div className="example-tag">📖 例题 3 · 同比与环比</div>
@@ -118,7 +118,7 @@ export default function S4(): ReactElement {
                   <b>解</b> 先认清分母是谁：<br />
                   <b>同比</b>：与去年同一时期（2022 年 12 月）比 → 分母 1000 → (1200−1000)/1000 = <b>20%</b>；<br />
                   <b>环比</b>：与上一个相邻周期（2023 年 11 月）比 → 分母 1000 → (1200−1000)/1000 = <b>20%</b>。<br />
-                  本题两者恰好都是 20%，但换成不同月份就不等了 —— 一定要看清「和谁比」。<br />
+                  本题两者恰好都是 20%，但换成不同月份就不等了 —— 一定要看清“和谁比”。<br />
                   <span className="correct">答案：同比 20%，环比 20%</span>
                 </ExampleAnswer>
               </ExampleBody>
@@ -142,13 +142,13 @@ export default function S4(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>5. 「最值」类问法的三种口径</h4>
+            <h4>5. “最值”类问法的三种口径</h4>
             <div className="tw">
               <DataTable>
                 <thead><tr><th>题干怎么写</th><th>比什么</th></tr></thead>
                 <tbody>
-                <tr><td data-label="题干怎么写">增加（长）<b>最多</b> / 增量最大</td><td data-label="比什么">比 <b>增长量 X</b>（绝对值，「多少」）</td></tr>
-                <tr><td data-label="题干怎么写">增加（长）<b>最快</b> / 增速最高</td><td data-label="比什么">比 <b>增长率 R</b> 的实际值（「快慢」）</td></tr>
+                <tr><td data-label="题干怎么写">增加（长）<b>最多</b> / 增量最大</td><td data-label="比什么">比 <b>增长量 X</b>（绝对值，“多少”）</td></tr>
+                <tr><td data-label="题干怎么写">增加（长）<b>最快</b> / 增速最高</td><td data-label="比什么">比 <b>增长率 R</b> 的实际值（“快慢”）</td></tr>
                 <tr><td data-label="题干怎么写"><b>变化幅度</b>最大</td><td data-label="比什么">比增长率 R 的 <b>绝对值 |R|</b></td></tr>
                 <tr><td data-label="题干怎么写"><b>增长幅度</b>最大</td><td data-label="比什么">比增长率 R 的 <b>实际值</b></td></tr>
                 <tr><td data-label="题干怎么写">降幅最大</td><td data-label="比什么">只看负值里 R 最小的那个</td></tr>
@@ -156,14 +156,14 @@ export default function S4(): ReactElement {
               </DataTable>
             </div>
             <Example>
-              <div className="example-tag">📖 例题 5 · 「最值」口径辨析</div>
+              <div className="example-tag">📖 例题 5 · “最值”口径辨析</div>
               <ExampleBody>
                 <ExampleQuestion>四行业产值增长率：农业 +3.2%、工业 +7.5%、建筑业 −2.1%、服务业 +5.8%。① 增长最快的是？② 变化幅度最大的是？③ 降幅最大的是？</ExampleQuestion>
                 <ExampleAnswer>
                   <b>解</b><br />
-                  ① 「增长最快」比 R 实际值 → <b>工业 +7.5%</b>；<br />
-                  ② 「变化幅度」比 |R| → 3.2 / 7.5 / 2.1 / 5.8 → <b>工业 7.5%</b>；<br />
-                  ③ 「降幅」只看负值 → 只有建筑业为负 → <b>建筑业 −2.1%</b>。<br />
+                  ① “增长最快”比 R 实际值 → <b>工业 +7.5%</b>；<br />
+                  ② “变化幅度”比 |R| → 3.2 / 7.5 / 2.1 / 5.8 → <b>工业 7.5%</b>；<br />
+                  ③ “降幅”只看负值 → 只有建筑业为负 → <b>建筑业 −2.1%</b>。<br />
                   <span className="correct">答案：工业、工业、建筑业</span>
                 </ExampleAnswer>
               </ExampleBody>

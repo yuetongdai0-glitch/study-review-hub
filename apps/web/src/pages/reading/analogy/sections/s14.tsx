@@ -29,9 +29,9 @@ export default function S16(): ReactElement {
                 <ExampleQuestion>刑事警察　对于　（　　）　相当于　（　　）　对于　对外交涉</ExampleQuestion>
                 <ExampleOptions><span>A. 公安机关　维护主权</span><span>B. 刑事案件　驻外武官</span><span>C. 打击犯罪　外交人员</span><span>D. 交通警察　外交领事</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>把选项代入，让「职业 → 职业内容」两段结构对称。<br />
-                  C 刑事警察的职业内容就是「打击犯罪」，外交人员的职业内容就是「对外交涉」→ 前后完全对称；<br />
-                  A 公安机关是刑事警察的所属单位，「维护主权」是行为而非职业；<br />
+                  <b>解析：</b>把选项代入，让“职业 → 职业内容”两段结构对称。<br />
+                  C 刑事警察的职业内容就是“打击犯罪”，外交人员的职业内容就是“对外交涉”→ 前后完全对称；<br />
+                  A 公安机关是刑事警察的所属单位，“维护主权”是行为而非职业；<br />
                   B、D 代入后两段关系不对称。<br />
                   <span className="correct">答案：C</span>
                 </ExampleAnswer>
@@ -43,7 +43,7 @@ export default function S16(): ReactElement {
               <Callout variant="formula">
                 <span className="formula">水稻：农田：农民</span>　→ 农民在农田种水稻<br />
                 <span className="formula">货物：网络：电商</span>　→ 电商在网络卖货物<br />
-                <span className="formula">捕鱼：海面：渔民</span>　→ 渔民在海面捕鱼（注意「捕鱼」本身就是个动作）
+                <span className="formula">捕鱼：海面：渔民</span>　→ 渔民在海面捕鱼（注意“捕鱼”本身就是个动作）
               </Callout>
               <Callout variant="tip">造的句子要能<b>同时套住题干和选项</b>，结构、顺序都对上才选。</Callout>
             </Block>
@@ -55,7 +55,7 @@ export default function S16(): ReactElement {
                 <ExampleAnswer>
                   <b>解析：</b>诊所与医院都是<b>看病的地方</b>（规模不同、属于同类场所），共同的服务对象是病人。<br />
                   C 杂货铺与商场都是<b>购物的地方</b>，共同的服务对象是顾客 → 一致；<br />
-                  A 家庭与学校不是同类场所（且孩子是成员而非「服务对象」）；<br />
+                  A 家庭与学校不是同类场所（且孩子是成员而非“服务对象”）；<br />
                   B 司机是道路的<b>使用者</b>而不是被服务的对象；D 幼儿园与游乐园不是同类场所。<br />
                   <span className="correct">答案：C</span>
                 </ExampleAnswer>

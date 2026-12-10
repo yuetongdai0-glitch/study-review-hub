@@ -10,7 +10,7 @@ export default function S8(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>设问为「下列说法与文段意思相符/不相符的是」「根据这段文字，下列表述正确的是」。<b>核心抓手：</b>不需要分析宏观结构，先看选项定位关键词，再回文段断句一一比对。
+        <b>题型识别：</b>设问为“下列说法与文段意思相符/不相符的是”“根据这段文字，下列表述正确的是”。<b>核心抓手：</b>不需要分析宏观结构，先看选项定位关键词，再回文段断句一一比对。
       </p>
 
       <Card>
@@ -25,7 +25,7 @@ export default function S8(): ReactElement {
           <tbody>
             <tr>
               <td><span className="badge badge-red">偷换概念</span></td>
-              <td data-label="常见手法与排查重点">悄悄扩大/缩小范围（如「酒精」→「工业酒精」）、替换主语或混搭修饰语</td>
+              <td data-label="常见手法与排查重点">悄悄扩大/缩小范围（如“酒精”→“工业酒精”）、替换主语或混搭修饰语</td>
             </tr>
             <tr>
               <td><span className="badge badge-red">偷换时态</span></td>
@@ -33,7 +33,7 @@ export default function S8(): ReactElement {
             </tr>
             <tr>
               <td><span className="badge badge-red">偷换逻辑</span></td>
-              <td data-label="常见手法与排查重点">强加因果（并列/相关写成「因为」）、因果倒置、充分/必要条件互换</td>
+              <td data-label="常见手法与排查重点">强加因果（并列/相关写成“因为”）、因果倒置、充分/必要条件互换</td>
             </tr>
             <tr>
               <td><span className="badge badge-red">无中生有</span></td>
@@ -41,7 +41,7 @@ export default function S8(): ReactElement {
             </tr>
             <tr>
               <td><span className="badge badge-red">绝对化</span></td>
-              <td data-label="常见手法与排查重点">原文是「之一/可能/部分」，选项改写为「最/唯一/必然/所有/全部」</td>
+              <td data-label="常见手法与排查重点">原文是“之一/可能/部分”，选项改写为“最/唯一/必然/所有/全部”</td>
             </tr>
             <tr>
               <td><span className="badge badge-red">杂糅拼凑</span></td>
@@ -69,11 +69,11 @@ export default function S8(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">比对</span>
-              <div className="st-v">原文仅说「酒精可以酿酒」，随后提到食用酒精与工业酒精工艺有区别，并未说工业酒精可以酿酒。</div>
+              <div className="st-v">原文仅说“酒精可以酿酒”，随后提到食用酒精与工业酒精工艺有区别，并未说工业酒精可以酿酒。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 把「酒精」偷换并扩大为「可食用酒精和工业酒精都可以」，且违背常识。</div>
+              <div className="st-v">B 把“酒精”偷换并扩大为“可食用酒精和工业酒精都可以”，且违背常识。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -98,11 +98,11 @@ export default function S8(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">比对</span>
-              <div className="st-v">注意选「不相符」。原文对医疗、教育的表述是「未来还将拓展应用」（将来时）。</div>
+              <div className="st-v">注意选“不相符”。原文对医疗、教育的表述是“未来还将拓展应用”（将来时）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A、C 分别对应「目前安防已有应用」和「未来拓展」，均符合原文；B 偷换为「已在医疗和教育领域广泛应用」（完成时）。</div>
+              <div className="st-v">A、C 分别对应“目前安防已有应用”和“未来拓展”，均符合原文；B 偷换为“已在医疗和教育领域广泛应用”（完成时）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -115,7 +115,7 @@ export default function S8(): ReactElement {
       <Card>
         <div className="card-title">二、难题处理：抓住致命问题，对比择优</div>
         <div className="tip">
-          正确率较低的细节题中，有时正确选项也会有轻微的概括瑕疵。此时不要钻牛角尖，而是<b>抓「致命错误」</b>（与原文直接矛盾、无中生有、偷换核心概念或逻辑），排掉硬伤项后对比择优。
+          正确率较低的细节题中，有时正确选项也会有轻微的概括瑕疵。此时不要钻牛角尖，而是<b>抓“致命错误”</b>（与原文直接矛盾、无中生有、偷换核心概念或逻辑），排掉硬伤项后对比择优。
         </div>
       </Card>
 
@@ -137,7 +137,7 @@ export default function S8(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 与「并不意味着睡眠时间越长越好」直接矛盾；C「一定」「认知障碍」既绝对化又偷换概念（原文仅说「得分明显偏低」）；D「所有年龄段」无中生有（调查样本为 2000 名成年人）。</div>
+              <div className="st-v">A 与“并不意味着睡眠时间越长越好”直接矛盾；C“一定”“认知障碍”既绝对化又偷换概念（原文仅说“得分明显偏低”）；D“所有年龄段”无中生有（调查样本为 2000 名成年人）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -167,11 +167,11 @@ export default function S8(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 把「之一」绝对化为「所有植物中最快」；C「开花后枯死」、D「储存在叶片」原文均未提及，属于无中生有。</div>
+              <div className="st-v">A 把“之一”绝对化为“所有植物中最快”；C“开花后枯死”、D“储存在叶片”原文均未提及，属于无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 与原文「与其特殊的维管束结构有关」完全对应。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 与原文“与其特殊的维管束结构有关”完全对应。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -195,7 +195,7 @@ export default function S8(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「都是因为」强加因果且绝对化；C「一定很差」绝对化；D「直接决定」既绝对化又偷换逻辑（原文为「分泌多巴胺 → 改善注意力和记忆力 → 提高效率」）。</div>
+              <div className="st-v">A“都是因为”强加因果且绝对化；C“一定很差”绝对化；D“直接决定”既绝对化又偷换逻辑（原文为“分泌多巴胺 → 改善注意力和记忆力 → 提高效率”）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>

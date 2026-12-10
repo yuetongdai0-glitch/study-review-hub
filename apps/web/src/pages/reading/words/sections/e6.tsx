@@ -10,7 +10,7 @@ export default function S36(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              实词篇剩下的组，<b>按「后面接什么」一条条对照</b>。每一行左侧是三个词，中间是「谁用在哪」，右侧是一句带语境的例句——<b>背这一行，就能顶一组</b>。
+              实词篇剩下的组，<b>按“后面接什么”一条条对照</b>。每一行左侧是三个词，中间是“谁用在哪”，右侧是一句带语境的例句——<b>背这一行，就能顶一组</b>。
             </Callout>
       
             <Block>
@@ -32,7 +32,7 @@ export default function S36(): ReactElement {
                 <tr><td data-label="组">指责 / 谴责 / 斥责</td><td data-label="区别与侧重">指出错误 / 严正责备 / 大声训斥</td><td data-label="例句">他当场斥责了推诿的经办人。</td></tr>
                 <tr><td data-label="组">推托 / 推脱</td><td data-label="区别与侧重">找借口拒绝 / 推卸责任</td><td data-label="例句">问他为什么延期，他推托说材料没到。</td></tr>
                 <tr><td data-label="组">承担 / 承接</td><td data-label="区别与侧重">担起责任 / 接过来业务</td><td data-label="例句">这支队伍承接了全市的应急演练。</td></tr>
-                <tr><td data-label="组">抛弃 / 放弃 / 摒弃</td><td data-label="区别与侧重">丢弃人或物 / 不再坚持 / 舍弃观念</td><td data-label="例句">摒弃「唯分数」的评价方式。</td></tr>
+                <tr><td data-label="组">抛弃 / 放弃 / 摒弃</td><td data-label="区别与侧重">丢弃人或物 / 不再坚持 / 舍弃观念</td><td data-label="例句">摒弃“唯分数”的评价方式。</td></tr>
                 <tr><td data-label="组">掩盖 / 隐蔽 / 隐藏</td><td data-label="区别与侧重">遮住真相 / 不易被发现 / 藏起来</td><td data-label="例句">用文件掩盖问题，只会积累矛盾。</td></tr>
                 <tr><td data-label="组">消除 / 清除 / 铲除</td><td data-label="区别与侧重">使消失 / 清理干净 / 连根除掉</td><td data-label="例句">铲除滋生腐败的土壤。</td></tr>
                 <tr><td data-label="组">涌现 / 浮现 / 消失 / 消逝</td><td data-label="区别与侧重">大量冒出 / 渐渐显出 / 不见了 / 随时间流逝</td><td data-label="例句">一批新职业不断涌现。</td></tr>

@@ -59,8 +59,8 @@ export default function S12(): ReactElement {
                   </Example>
                   <Block>
                     <BlockTitle>2. 相遇与追及</BlockTitle>
-                  <Callout variant="key"><b>相向而行的「假设法」（讲义原话）：</b>假设其中<b>一人不动</b>，另一人的相对速度就是<b>两人速度之和</b>
-                    —— 相遇时间 = 总路程 ÷（v₁ + v₂）。同向追及同理：假设前者不动，相对速度 = 速度之差。这一招把「两人同时动」变成「一人动」，
+                  <Callout variant="key"><b>相向而行的“假设法”（讲义原话）：</b>假设其中<b>一人不动</b>，另一人的相对速度就是<b>两人速度之和</b>
+                    —— 相遇时间 = 总路程 ÷（v₁ + v₂）。同向追及同理：假设前者不动，相对速度 = 速度之差。这一招把“两人同时动”变成“一人动”，
                     画不出图时是急救办法。</Callout>
                   <div className="fig-row">
       
@@ -175,7 +175,7 @@ export default function S12(): ReactElement {
                       <ExampleQuestion>父子两人在百米赛道上匀速跑步，两人从赛道起点同时出发，父亲跑到终点时，儿子距离终点还有 40 米。若父亲立即折返跑向赛道起点，则两人相遇时，儿子距离终点还有（　　）米。</ExampleQuestion>
                       <ExampleOptions>A.35　B.30　C.25　D.15</ExampleOptions>
                       <ExampleAnswer>
-                    <b>解析：</b>先用「同时出发、时间相同」求速度比：父亲跑完 100 米时，儿子跑 100 − 40 = 60 米，所以 <b>v父 ∶ v子 = 100 ∶ 60 = 5 ∶ 3</b>。<br />父亲折返的瞬间：父亲在终点（100 米处），儿子在 60 米处，两人相距 <b>40 米</b>，此时变成相向而行。<br />相遇时两人合走这 40 米，按速度比分摊：儿子走 40 × 3 ÷ (5 + 3) = <b>15</b> 米。<br />儿子此时共跑了 60 + 15 = 75 米 → 离终点还有 100 − 75 = <b>25</b> 米。<br /><span style={{ color: '#6b7280' }}>关键：折返后是「相距 40 米的相向相遇」，不是重新跑全程。</span>
+                    <b>解析：</b>先用“同时出发、时间相同”求速度比：父亲跑完 100 米时，儿子跑 100 − 40 = 60 米，所以 <b>v父 ∶ v子 = 100 ∶ 60 = 5 ∶ 3</b>。<br />父亲折返的瞬间：父亲在终点（100 米处），儿子在 60 米处，两人相距 <b>40 米</b>，此时变成相向而行。<br />相遇时两人合走这 40 米，按速度比分摊：儿子走 40 × 3 ÷ (5 + 3) = <b>15</b> 米。<br />儿子此时共跑了 60 + 15 = 75 米 → 离终点还有 100 − 75 = <b>25</b> 米。<br /><span style={{ color: '#6b7280' }}>关键：折返后是“相距 40 米的相向相遇”，不是重新跑全程。</span>
                     <span className="correct">答案：C</span>
                   </ExampleAnswer>
                     </ExampleBody>
@@ -195,7 +195,7 @@ export default function S12(): ReactElement {
                       <ExampleQuestion>一艘船顺水航行的速度是 30 km/h，逆水航行的速度是 20 km/h，则船在静水中的速度是多少 km/h？</ExampleQuestion>
                   <ExampleOptions>A.20　B.22　C.25　D.28</ExampleOptions>
                       <ExampleAnswer>
-                    <b>解析：</b>两个基本式：<b>V顺 = V船 + V水</b>、<b>V逆 = V船 − V水</b>。<br />· 两式<b>相加</b>：V顺 + V逆 = 2V船 → V船 = (30 + 20) ÷ 2 = <b>25</b>；<br />· 两式<b>相减</b>：V顺 − V逆 = 2V水 → V水 = (30 − 20) ÷ 2 = <b>5</b>。<br /><span style={{ color: '#6b7280' }}>口诀：船速取「和的一半」、水速取「差的一半」，别记反。</span>
+                    <b>解析：</b>两个基本式：<b>V顺 = V船 + V水</b>、<b>V逆 = V船 − V水</b>。<br />· 两式<b>相加</b>：V顺 + V逆 = 2V船 → V船 = (30 + 20) ÷ 2 = <b>25</b>；<br />· 两式<b>相减</b>：V顺 − V逆 = 2V水 → V水 = (30 − 20) ÷ 2 = <b>5</b>。<br /><span style={{ color: '#6b7280' }}>口诀：船速取“和的一半”、水速取“差的一半”，别记反。</span>
                     <span className="correct">答案：C</span>
                   </ExampleAnswer>
                     </ExampleBody>
@@ -248,9 +248,9 @@ export default function S12(): ReactElement {
       <Block>
                     <BlockTitle>6. 匀加速（新型热门考法）</BlockTitle>
                     <Callout variant="key">
-                      <b>识别：</b>题干出现「<b>匀加速 / 匀减速 / 均匀加速 / 均匀减速</b>」，或描述「从静止起步、速度均匀变化」。<br />
+                      <b>识别：</b>题干出现“<b>匀加速 / 匀减速 / 均匀加速 / 均匀减速</b>”，或描述“从静止起步、速度均匀变化”。<br />
                       <b>唯一核心公式：</b>匀变速运动的平均速度 <b>V =（V初速度 + V末速度）÷ 2</b><br />
-                      <b>解题两步：</b>① 先用「路程 ÷ 时间」求平均速度；② 代入公式，用已知的一头求另一头。<br />
+                      <b>解题两步：</b>① 先用“路程 ÷ 时间”求平均速度；② 代入公式，用已知的一头求另一头。<br />
                       <b>提醒：</b>匀变速不考位移公式，别去背 s = v₀t + ½at²，用平均速度一步到位。
                     </Callout>
                   </Block>
@@ -265,8 +265,8 @@ export default function S12(): ReactElement {
                               ② 甲的平均速度 = 路程 ÷ 时间 = 250 ÷ 10 = <b>25</b>（米/秒）；
                               ③ 甲是匀加速，套<b>匀变速平均速度公式</b>：平均速度 =（初速 + 末速）÷ 2
                               　 → 25 = (0 + v末) ÷ 2 → v末 = <b>50</b>（米/秒）。
-                              要点：<b>「匀加速 / 匀减速」就用这一个公式</b> —— 平均速度是初速和末速的算术平均；
-                              题目通常先用「路程 ÷ 时间」把平均速度算出来，再反推另一个速度。
+                              要点：<b>“匀加速 / 匀减速”就用这一个公式</b> —— 平均速度是初速和末速的算术平均；
+                              题目通常先用“路程 ÷ 时间”把平均速度算出来，再反推另一个速度。
                     <figure className="fig">
                       <svg viewBox="0 0 460 264" role="img" aria-label="匀加速追赶：初速0、末速v、平均速度v/2">
                         <text x={14} y={22} fontSize={13.5} fill="#4f7cff" fontWeight="700">匀变速：平均速度 =（初速 + 末速）÷ 2</text>
@@ -284,7 +284,7 @@ export default function S12(): ReactElement {
                         <text x={14} y={252} fontSize={13} fill="#6b7280">（0 + v末）÷ 2 = 25　→　v末 = 50 m/s</text>
                       </svg>
                       <figcaption>匀加速（匀减速）只有一个核心公式：<b>平均速度 =（初速 + 末速）÷ 2</b>。
-                        先用「路程 ÷ 时间」求出平均速度，再反推初速或末速，不用记位移公式。</figcaption>
+                        先用“路程 ÷ 时间”求出平均速度，再反推初速或末速，不用记位移公式。</figcaption>
                     </figure>
                         <span className="correct">答案：C</span>
                       </ExampleAnswer>
@@ -292,9 +292,9 @@ export default function S12(): ReactElement {
                   </Example>
                   <Block>
                     <BlockTitle>7. 补充考点 9：等距离平均速度（做猜）</BlockTitle>
-                    <Callout variant="key"><b>特征：</b>题目给出「<b>上坡、下坡、平路</b>」三个速度</Callout>
+                    <Callout variant="key"><b>特征：</b>题目给出“<b>上坡、下坡、平路</b>”三个速度</Callout>
                     <Callout variant="formula"><span className="formula">等距离平均速度 = 2v₁v₂ ÷ (v₁ + v₂)</span></Callout>
-                    <SubPoint>「邪修」：当上坡与下坡的<b>距离相等</b>时，这段的平均速度就等于<b>平路速度</b>（出题人就是这么设计的）→ <b>全程平均速度 = 平路速度</b>，直接选。</SubPoint>
+                    <SubPoint>“邪修”：当上坡与下坡的<b>距离相等</b>时，这段的平均速度就等于<b>平路速度</b>（出题人就是这么设计的）→ <b>全程平均速度 = 平路速度</b>，直接选。</SubPoint>
                     <Callout variant="tip">例：上坡 15、下坡 35 → 2×15×35 ÷ (15+35) = 21，正好等于平路速度 21 → 全程平均就是 <b>21</b>。</Callout>
                   </Block>
                     <Example>
@@ -310,11 +310,11 @@ export default function S12(): ReactElement {
                   </Example>
                   <Block>
                     <BlockTitle>8. 补充考点 10 &amp; 11：多次相遇</BlockTitle>
-                    <Callout variant="key"><b>考点 10「每人都有事做」：</b>行走时间相同、做事时间相同、<b>总时间也相同</b> —— 用「时间等量」列式最省事。</Callout>
+                    <Callout variant="key"><b>考点 10“每人都有事做”：</b>行走时间相同、做事时间相同、<b>总时间也相同</b> —— 用“时间等量”列式最省事。</Callout>
                     <Callout variant="formula">
                       <span className="formula">两端出发的多次相遇：第 1 次相遇两人合走 1 个全程 S；第 2 次合走 3S；第 n 次合走 (2n−1)S</span>
                     </Callout>
-                    <SubPoint><b>考点 11 比例类比：</b>速度恒定 → 各人走的路程与「两人合走的总量」<b>成正比</b>。<br />
+                    <SubPoint><b>考点 11 比例类比：</b>速度恒定 → 各人走的路程与“两人合走的总量”<b>成正比</b>。<br />
                       例：第一次相遇两人合走 S、甲走 100 → 第二次相遇两人合走 3S，甲就走 3 × 100 = <b>300</b>。</SubPoint>
                     <Callout variant="tip">口诀：<b>合走的总量翻几倍，各人走的路程就翻几倍</b>（1S→3S→5S 对应 1 倍→3 倍→5 倍）。</Callout>
                   </Block>
@@ -325,7 +325,7 @@ export default function S12(): ReactElement {
                       <ExampleOptions>A. 200 米　B. 300 米　C. 400 米　D. 500 米</ExampleOptions>
                       <ExampleAnswer>
                         <b>解析：</b>两端出发的多次相遇中，<b>两人合走的总路程</b>是：第 1 次相遇合走 1 个全程 S，第 2 次相遇合走 3S。<br />
-                        两人速度不变 → 各自走的路程与「合走总量」成正比：合走总量变成原来的 <b>3 倍</b>，甲走的路程也变成 3 倍。<br />
+                        两人速度不变 → 各自走的路程与“合走总量”成正比：合走总量变成原来的 <b>3 倍</b>，甲走的路程也变成 3 倍。<br />
                         甲第一次走了 100 米 → 第二次相遇时甲共走 <b>3 × 100 = 300 米</b>。
                       </ExampleAnswer>
                       <span className="correct">答案：B</span>

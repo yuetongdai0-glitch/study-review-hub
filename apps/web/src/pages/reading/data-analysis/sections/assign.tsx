@@ -10,8 +10,8 @@ export default function S6(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              假设分配和拆分一样，都是「<b>抓大放小</b>」——把「大数」分完，「小数」差一点完全不影响结果。
-              它不受「R 像不像分数」的限制，所以<b>熟练之后是万能解</b>。
+              假设分配和拆分一样，都是“<b>抓大放小</b>”——把“大数”分完，“小数”差一点完全不影响结果。
+              它不受“R 像不像分数”的限制，所以<b>熟练之后是万能解</b>。
             </div>
       
             <h4>1. 核心思想：先想 A，再想 X，画一棵分配树</h4>
@@ -20,8 +20,8 @@ export default function S6(): ReactElement {
               假设一个接近的整数 A₁ → 算出 X₁ = A₁ × R → 得到 B₁ = A₁ + X₁ → 与真实现期 B 比较，剩下的继续分。
             </Callout>
             <Callout variant="key">
-              <b>为什么要画树？</b>因为一次分不完，要「分两轮」。树上一眼就能看出：
-              每一轮的 Aᵢ 与 Xᵢ 是并列关系，<b>A = ΣAᵢ，X = ΣXᵢ</b>，而「剩余量」是下一轮的被分配数。
+              <b>为什么要画树？</b>因为一次分不完，要“分两轮”。树上一眼就能看出：
+              每一轮的 Aᵢ 与 Xᵢ 是并列关系，<b>A = ΣAᵢ，X = ΣXᵢ</b>，而“剩余量”是下一轮的被分配数。
             </Callout>
             <figure className="fig">
               <svg viewBox="0 0 460 300" role="img" aria-label="假设分配法分配树：现期38650先分出基期35000和增量2800，剩余850再分出787和63">
@@ -50,7 +50,7 @@ export default function S6(): ReactElement {
                 <line x1={20} y1={262} x2={440} y2={262} stroke="#e0e8ff" strokeWidth={1} />
                 <text x={230} y={284} fontSize={13.5} fontWeight="700" fill="#1a7a45" textAnchor="middle">A = 35000+787 = 35787　　　X = 2800+63 = 2863</text>
               </svg>
-              <figcaption>图 4｜假设分配「分配树」：现期先分出一大块（A₁、X₁），剩下的零头再分一次</figcaption>
+              <figcaption>图 4｜假设分配“分配树”：现期先分出一大块（A₁、X₁），剩下的零头再分一次</figcaption>
             </figure>
             <Example>
               <div className="example-tag">📖 例题 1 · 假设分配基本操作</div>
@@ -84,7 +84,7 @@ export default function S6(): ReactElement {
             </div>
             <Callout variant="key">
               <b>小总结（花生原话）：</b>假设分配第二步时——<b>0 &lt; R ≤ 25%</b> 时用 10% 和 20% 修正；
-              <b>R &gt; 25%</b> 时第二步改用「415」。
+              <b>R &gt; 25%</b> 时第二步改用“415”。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 2 · 第二步用 415（R &gt; 25%）</div>
@@ -144,7 +144,7 @@ export default function S6(): ReactElement {
             <Callout variant="key">
               <b>三条符号规则：</b>① <b>A 和 B 符号一致</b>（都是正的）；② <b>X 和 A 符号相反</b>（R 为负 → X 为负）；
               ③ 于是 <b>X 和 B 也相反</b>。<br />
-              落到操作上就是两句话：<b>负增长时 A 要比 B 大，所以第一步 A₁ 要「往上」给</b>；
+              落到操作上就是两句话：<b>负增长时 A 要比 B 大，所以第一步 A₁ 要“往上”给</b>；
               <b>X₁ 记得带负号</b>。
             </Callout>
             <figure className="fig">
@@ -164,7 +164,7 @@ export default function S6(): ReactElement {
                 <text x={230} y={162} fontSize={12.5} fontWeight="700" fill="#7d3c98" textAnchor="middle">剩余 B₂ = 826 − (900 − 65) = −9</text>
                 <line x1={230} y1={172} x2={230} y2={196} stroke="#9b59b6" strokeWidth={1.5} />
                 <polygon points="230,200 225,190 235,190" fill="#9b59b6" />
-                <text x={248} y={190} fontSize={12} fill="#7d3c98">剩余是负数 → 从 A 里「减掉」</text>
+                <text x={248} y={190} fontSize={12} fill="#7d3c98">剩余是负数 → 从 A 里“减掉”</text>
                 <line x1={20} y1={212} x2={440} y2={212} stroke="#e0e8ff" strokeWidth={1} />
                 <text x={230} y={236} fontSize={13.5} fontWeight="700" fill="#1a7a45" textAnchor="middle">A = 900 − 9 = 891　　　X = −65</text>
                 <text x={230} y={258} fontSize={12} fill="#999" textAnchor="middle">验证：891 × (−7.2%) ≈ −64，891 − 64 = 827 ≈ 826 ✓</text>
@@ -192,7 +192,7 @@ export default function S6(): ReactElement {
             <SubPoint>
               选项极其相近（只差一两个数）时，<b>正向算反而更慢</b>。这时把选项当已知量，
               用 <code>A′ = B − X′</code> 反推基期，再验 <code>X = A′ × R</code> 是否等于选项给的 X′——
-              一步就能锁定答案。误差只有「选项之差 × R」，可以忽略。
+              一步就能锁定答案。误差只有“选项之差 × R”，可以忽略。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 6 · 选项极近｜2018 重庆</div>
@@ -222,7 +222,7 @@ export default function S6(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>6. 两次假设分配：求「某一段」的基期</h4>
+            <h4>6. 两次假设分配：求“某一段”的基期</h4>
             <Example>
               <div className="example-tag">📖 例题 8 · 两次假设分配｜2023 联考</div>
               <ExampleBody>
@@ -232,7 +232,7 @@ export default function S6(): ReactElement {
                 </ExampleQuestion>
                 <ExampleOptions><span>A. 38258</span><span>B. 39851</span><span>C. 40472</span><span>D. 41279</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 「1~6 月的基期」= 「1~7 月的基期」−「7 月的基期」，所以要分配两次：<br />
+                  <b>解</b> “1~6 月的基期”= “1~7 月的基期”−“7 月的基期”，所以要分配两次：<br />
                   <span className="step-label">①</span>求 2021 年 1~7 月：A₁ = 49303 ÷ 1.034 ≈ 47700 → 假设 A = 47700，X = 47700 × 3.4% ≈ 1622，47700 + 1622 = 49322 ≈ 49303 ✓<br />
                   <span className="step-label">②</span>求 2021 年 7 月：A₂ = 8324 ÷ 1.063 ≈ 7830（7830 × 1.063 ≈ 8323 ✓）<br />
                   <span className="step-label">③</span>相减：47700 − 7830 = <b>39870</b>，落在 39851 附近。<br />

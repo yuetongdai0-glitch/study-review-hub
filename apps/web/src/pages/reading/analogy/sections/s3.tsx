@@ -20,19 +20,19 @@ export default function S5(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        判断金句：「<b>A 是 B（的一种 / 一个）</b>」。高频干扰是「组成关系」，三项式需区分「层层嵌套」与「一拖二并列」。
+        判断金句：“<b>A 是 B（的一种 / 一个）</b>”。高频干扰是“组成关系”，三项式需区分“层层嵌套”与“一拖二并列”。
       </div>
 
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
           <b>含义：</b>小概念的外延<b>完全包含</b>于大概念之中。<br />
-          <b>判断标准：</b>能顺畅造句「<b>A 是 B（的一种 / 一个）</b>」。
+          <b>判断标准：</b>能顺畅造句“<b>A 是 B（的一种 / 一个）</b>”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　单人床：床　狗：动物　劳动者：工人：瓦工　车：机动车：货车
         </Callout>
-        <Callout variant="tip">三个词时，先逐级测试包容方向，警惕「大→小」与「小→大」词序颠倒。</Callout>
+        <Callout variant="tip">三个词时，先逐级测试包容方向，警惕“大→小”与“小→大”词序颠倒。</Callout>
       </Block>
 
       <Example>
@@ -110,7 +110,7 @@ export default function S5(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项皇陵属古建筑，但「皇陵」是泛指概念（不止一座）；<b>C</b> 项丝绸是连衣裙的材料（加工关系）；<b>D</b> 项火箭军由军人组成（组成关系）。
+                  <b>A</b> 项皇陵属古建筑，但“皇陵”是泛指概念（不止一座）；<b>C</b> 项丝绸是连衣裙的材料（加工关系）；<b>D</b> 项火箭军由军人组成（组成关系）。
                 </div>
               </div>
               <div className="ex-step">
@@ -166,7 +166,7 @@ export default function S5(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项花苞、花蕊是花的组成部分（组成）；<b>C</b> 项亚洲是地球一部分、中国是亚洲一部分（组成关系）；<b>D</b> 项为「小→中→大」，词序与题干相反。
+                  <b>A</b> 项花苞、花蕊是花的组成部分（组成）；<b>C</b> 项亚洲是地球一部分、中国是亚洲一部分（组成关系）；<b>D</b> 项为“小→中→大”，词序与题干相反。
                 </div>
               </div>
               <div className="ex-step">
@@ -196,11 +196,11 @@ export default function S5(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">①②③ 和 甲乙丙 都是「编号」的具体形式，后两词并列且分别与第 1 词构成种属关系。</div>
+                <div className="st-v">①②③ 和 甲乙丙 都是“编号”的具体形式，后两词并列且分别与第 1 词构成种属关系。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项大写字母与小写字母并列，且分别是「字母」的一种，逻辑结构完全吻合。</div>
+                <div className="st-v"><b>C</b> 项大写字母与小写字母并列，且分别是“字母”的一种，逻辑结构完全吻合。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -235,16 +235,16 @@ export default function S5(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">自助购票、窗口购票都是「购票」的方式（种属并列），且后两词均在前方加修饰语、<b>保留「购票」核心词</b>。</div>
+                <div className="st-v">自助购票、窗口购票都是“购票”的方式（种属并列），且后两词均在前方加修饰语、<b>保留“购票”核心词</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>A</b> 项寄卖货物、赊卖货物都是「卖货」的方式，且均以「卖货」为核心拓展构词，结构一致。</div>
+                <div className="st-v"><b>A</b> 项寄卖货物、赊卖货物都是“卖货”的方式，且均以“卖货”为核心拓展构词，结构一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>B</b> 项抵御灾害、躲避灾害是对付灾害的动宾行为，不是灾害的种类；<b>C</b> 项提供现金、发放实物是救助方式，但未保留「救助」词根；<b>D</b> 项银行贷款、股票筹资是公司融资方式，非「公司」本身种类。
+                  <b>B</b> 项抵御灾害、躲避灾害是对付灾害的动宾行为，不是灾害的种类；<b>C</b> 项提供现金、发放实物是救助方式，但未保留“救助”词根；<b>D</b> 项银行贷款、股票筹资是公司融资方式，非“公司”本身种类。
                 </div>
               </div>
               <div className="ex-step">

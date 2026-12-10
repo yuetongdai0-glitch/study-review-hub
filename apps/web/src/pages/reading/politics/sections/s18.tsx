@@ -10,7 +10,7 @@ import { FrameChain, Memo, Mnemonic } from '../mem'
 export default function S19(): ReactElement {
   return (
     <>
-      <Callout variant="key">行政法只考两件事：<b>这件事归谁管</b>、<b>多少天之内</b>。把「60 日申请复议 / 5 日受理 / 60 日决定 / 6 个月起诉」这条链背顺，行政法就稳了。</Callout>
+      <Callout variant="key">行政法只考两件事：<b>这件事归谁管</b>、<b>多少天之内</b>。把“60 日申请复议 / 5 日受理 / 60 日决定 / 6 个月起诉”这条链背顺，行政法就稳了。</Callout>
       <Memo title="行政法：两条时间轴 + 一张主体表" sub="行政法只考两件事：这件事归谁管、多少天之内。时间轴背顺，行政法就稳了。">
         <FrameChain
           nodes={['知道行为', '60 日 申请复议', '5 日 决定受理', '60 日 作出决定', '6 个月 起诉']}
@@ -50,7 +50,7 @@ export default function S19(): ReactElement {
                 <li><b>其他</b>：高效便民、诚实守信（信赖保护）、权责统一。</li>
                 <li><b>行政法</b>，是指行政主体在行使行政职权和接受行政法治监督过程中而与行政相对人、行政法制监督主体之间发生的各种关系，以及行政主体内部发生的各种关系的法律规范的总称。</li>
               </PointList>
-              <Callout variant="tip"><b>比例原则考法：</b>能用「轻手段」就不用「重手段」。拆一层违建却要求拆整栋楼＝违反比例原则。</Callout>
+              <Callout variant="tip"><b>比例原则考法：</b>能用“轻手段”就不用“重手段”。拆一层违建却要求拆整栋楼＝违反比例原则。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题103 · 行政法原则（小黑母题）</ExampleHeader>
@@ -106,7 +106,7 @@ export default function S19(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>根据《治安管理处罚法》，下列说法正确的是：</ExampleQuestion>
                 <ExampleOptions>A.15 周岁张某初次殴打他人致轻微伤，应作出拘留处罚并实际执行<br />B.李某 1 月赌博、3 月被发现，因超过 1 个月追究时效不再处罚<br />C.美国游客汤姆在我国扰乱公共场所秩序，可罚款并处限期出境<br />D.邻里纠纷致轻微伤，公安机关必须先调解再处罚</ExampleOptions>
-                <ExampleAnswer><b>解析：</b>A 错，14–16 周岁<b>应当给予拘留但不执行</b>；B 错，治安处罚追究时效是<b>6 个月</b>，不是 1 个月；D 错，调解是「<b>可以</b>」不是「必须」。<br /><span className="correct">答案：C</span></ExampleAnswer>
+                <ExampleAnswer><b>解析：</b>A 错，14–16 周岁<b>应当给予拘留但不执行</b>；B 错，治安处罚追究时效是<b>6 个月</b>，不是 1 个月；D 错，调解是“<b>可以</b>”不是“必须”。<br /><span className="correct">答案：C</span></ExampleAnswer>
               </ExampleBody>
             </Example>
       

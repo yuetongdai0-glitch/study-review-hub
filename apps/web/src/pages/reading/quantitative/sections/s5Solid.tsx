@@ -223,7 +223,7 @@ export default function S5Solid(): ReactElement {
             <tr><td>正方体切成两块</td><td data-label="结论">表面积<b>增加 2 个切面</b></td></tr>
             <tr><td>棱长 n 正方体表面涂色切 n³ 块</td><td data-label="结论">三面 = <b>8</b>；两面 = <b>(n−2)×12</b>；一面 = <b>(n−2)²×6</b>；零面 = <b>(n−2)³</b></td></tr>
             <tr><td>同底同高锥体与柱体</td><td data-label="结论">圆锥体积 = 圆柱体积的 <b>⅓</b></td></tr>
-            <tr><td>容器注水 / 水深变化</td><td data-label="结论">抓住<b>水的体积不变</b>，用「底面积 × 高」列式</td></tr>
+            <tr><td>容器注水 / 水深变化</td><td data-label="结论">抓住<b>水的体积不变</b>，用“底面积 × 高”列式</td></tr>
           </tbody>
         </DataTable>
       </Block>
@@ -253,7 +253,7 @@ export default function S5Solid(): ReactElement {
           <span className="formula">长度 × N → 面积 × N² → 体积 × N³（角度不变）</span>
         </Callout>
         <Callout variant="key">
-          <b>区分「变为几倍」与「增长几倍」：</b><br />
+          <b>区分“变为几倍”与“增长几倍”：</b><br />
           · 对应角度<b>永远不变</b>；周长变为 N 倍（增长 N − 1 倍）；面积变为 N² 倍（增长 N² − 1 倍）；体积变为 N³ 倍（增长 N³ − 1 倍）。
         </Callout>
       </Block>

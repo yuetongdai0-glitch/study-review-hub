@@ -10,7 +10,7 @@ export default function S27(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              四对最易混：<b>耸人听闻 / 骇人听闻</b>（前者「故意夸大吓人」，后者「事实本身惊人」）；<b>不容置喙 / 不容置疑</b>（前者「不许插嘴」，后者「不许怀疑」）；<b>李代桃僵 / 张冠李戴</b>（前者「代人受过」，后者「弄错对象」）；<b>弹冠相庆 / 额手相庆</b>（前者「坏人得势互相庆贺」，贬；后者「众人庆幸」，中性）。
+              四对最易混：<b>耸人听闻 / 骇人听闻</b>（前者“故意夸大吓人”，后者“事实本身惊人”）；<b>不容置喙 / 不容置疑</b>（前者“不许插嘴”，后者“不许怀疑”）；<b>李代桃僵 / 张冠李戴</b>（前者“代人受过”，后者“弄错对象”）；<b>弹冠相庆 / 额手相庆</b>（前者“坏人得势互相庆贺”，贬；后者“众人庆幸”，中性）。
             </Callout>
       
             <Block>
@@ -121,7 +121,7 @@ export default function S27(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>耸人听闻</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">故意夸大</span></div>
-              <div className="wg-d">故意说夸大或惊奇的话使人震惊（<b>多指「故意夸大」</b>）</div>
+              <div className="wg-d">故意说夸大或惊奇的话使人震惊（<b>多指“故意夸大”</b>）</div>
               <div className="wg-e">标题耸人听闻，内容却站不住脚。</div>
             </div>
             <div className="wg">
@@ -132,7 +132,7 @@ export default function S27(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>不易之论</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">不可改</span></div>
               <div className="wg-d">不可更改的言论（易＝更改）</div>
-              <div className="wg-e">「实践出真知」是不易之论。</div>
+              <div className="wg-e">“实践出真知”是不易之论。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>不刊之论</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">精当</span></div>
@@ -235,7 +235,7 @@ export default function S27(): ReactElement {
               <div className="wg-h"><b>粉墨登场</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">坏人上台</span></div>
               <div className="wg-d">化好妆上台演戏，比喻<b>坏人登上政治舞台</b>，或含讥讽。</div>
               <div className="wg-e">每逢选举，各种投机政客便粉墨登场。</div>
-              <div className="wg-cmp">同组区别：重「乔装上台」（贬）；「横空出世」是褒义，「应运而生」是顺应需要（<a href="#b2">见辨析二</a>）</div>
+              <div className="wg-cmp">同组区别：重“乔装上台”（贬）；“横空出世”是褒义，“应运而生”是顺应需要（<a href="#b2">见辨析二</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>曲高和寡</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">艺术作品</span></div>
@@ -245,7 +245,7 @@ export default function S27(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>阳春白雪</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">文艺作品</span></div>
-              <div className="wg-d">古代楚国的高雅乐曲，比喻高深的文艺作品（与「下里巴人」相对）</div>
+              <div className="wg-d">古代楚国的高雅乐曲，比喻高深的文艺作品（与“下里巴人”相对）</div>
               <div className="wg-e">这些诗作属阳春白雪，普通读者读来吃力。</div>
               <div className="wg-cmp">同组还有：层出不穷 / 风起云涌 / 雨后春笋。整组对照见 <a href="#s5">第 5 讲</a>（此处再讲一遍，省得来回翻）。</div>
             </div>
@@ -256,9 +256,9 @@ export default function S27(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>偷梁换柱</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">合同方案</span></div>
-              <div className="wg-d">暗中改变事物的内容、性质，比「移花接木」更重，含欺骗。</div>
-              <div className="wg-e">合同里偷梁换柱，把「保修三年」改成了「保修三个月」。</div>
-              <div className="wg-cmp">同组区别：重「改内容性质」；「移花接木」重「换对象」，「改头换面」只换外表（<a href="#b3">见辨析三</a>）</div>
+              <div className="wg-d">暗中改变事物的内容、性质，比“移花接木”更重，含欺骗。</div>
+              <div className="wg-e">合同里偷梁换柱，把“保修三年”改成了“保修三个月”。</div>
+              <div className="wg-cmp">同组区别：重“改内容性质”；“移花接木”重“换对象”，“改头换面”只换外表（<a href="#b3">见辨析三</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>咎由自取</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">自招</span></div>
@@ -275,9 +275,9 @@ export default function S27(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>某自媒体把一起普通的食物中毒说成「全城饭店都在投毒」，这种____的标题，造成了严重的社会恐慌。</ExampleQuestion>
+                <ExampleQuestion>某自媒体把一起普通的食物中毒说成“全城饭店都在投毒”，这种____的标题，造成了严重的社会恐慌。</ExampleQuestion>
                 <ExampleOptions><span>A. 毛骨悚然</span><span>B. 骇人听闻</span><span>C. 耸人听闻</span><span>D. 危言耸听</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：句中「<b>把普通的说成「全城投毒」</b>」是明显的<b>故意夸大</b>，选「耸人听闻」。「骇人听闻」指<b>事实本身惊人、恶劣</b>，不含「故意夸大」这层；「危言耸听」虽也指夸大吓人，但多作谓语（危言耸听），修饰「标题」不如「耸人听闻」常用；「毛骨悚然」形容<b>人的恐惧感受</b>，不能修饰标题。<b>区分要点：故意编的＝耸人听闻，真发生的＝骇人听闻。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：句中“<b>把普通的说成“全城投毒”</b>”是明显的<b>故意夸大</b>，选“耸人听闻”。“骇人听闻”指<b>事实本身惊人、恶劣</b>，不含“故意夸大”这层；“危言耸听”虽也指夸大吓人，但多作谓语（危言耸听），修饰“标题”不如“耸人听闻”常用；“毛骨悚然”形容<b>人的恐惧感受</b>，不能修饰标题。<b>区分要点：故意编的＝耸人听闻，真发生的＝骇人听闻。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

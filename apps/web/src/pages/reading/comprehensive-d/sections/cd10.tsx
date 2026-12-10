@@ -5,25 +5,25 @@ import { Memo, Mnemonic } from '../mem'
 /**
  * 教育常识 · 教育法律法规
  *
- * @remarks 内容整理自「教育常识 2」讲义里的法规部分：教育法、义务教育法、
+ * @remarks 内容整理自“教育常识 2”讲义里的法规部分：教育法、义务教育法、
  * 教师法、未成年人保护法、预防未成年人犯罪法、家庭教育促进法、学生伤害事故处理办法。
  * @returns 该节正文。
  */
 export default function Cd10(): ReactElement {
   return (
     <>
-      <Callout variant="key">法规题的考法只有两种：<b>问「谁的责任 / 哪个部门」</b>和<b>问「数字与年龄」</b>。所以这一节全部按「<b>主体 + 数字 + 一个关键词</b>」来记，不背条文原文。 法规一律套<b>「主体—数字—禁区」</b>三格记：谁执行、几个小时／几天、不许做什么（框架表见第二十八节开头）。 法规一律套<b>「主体—数字—禁区」</b>三格记：谁执行、几个小时／几天、不许做什么（框架表见第二十八节开头）。</Callout>
-      <Memo title="法规：五部法、五个必背数字" sub="法规题不需要通读条文，记住「哪部法管什么 + 几个硬数字」就能排除掉三个错项。">
+      <Callout variant="key">法规题的考法只有两种：<b>问“谁的责任 / 哪个部门”</b>和<b>问“数字与年龄”</b>。所以这一节全部按“<b>主体 + 数字 + 一个关键词</b>”来记，不背条文原文。 法规一律套<b>“主体—数字—禁区”</b>三格记：谁执行、几个小时／几天、不许做什么（框架表见第二十八节开头）。 法规一律套<b>“主体—数字—禁区”</b>三格记：谁执行、几个小时／几天、不许做什么（框架表见第二十八节开头）。</Callout>
+      <Memo title="法规：五部法、五个必背数字" sub="法规题不需要通读条文，记住“哪部法管什么 + 几个硬数字”就能排除掉三个错项。">
         <Mnemonic
           title="六部法各管一件事"
           hot
           verse={<>教育法管<em>基本制度</em>，义务教育法管<em>九年</em>，教师法管<em>教师权利义务</em>，未保法管<em>六大保护</em>，预防法管<em>不良行为</em>，家庭教育促进法管<em>家长责任</em>。</>}
-          note={<>做题先问「这件事归哪部法」，很多选项一看主体就错了（比如「学校开除学生」——义务教育阶段学校无权开除）。</>}
+          note={<>做题先问“这件事归哪部法”，很多选项一看主体就错了（比如“学校开除学生”——义务教育阶段学校无权开除）。</>}
         />
         <Mnemonic
           title="四个硬数字"
           verse={<>义务教育<em>九年</em>；未满<em>十六周岁</em>不得脱离监护单独生活；撤销教师资格后<em>五年</em>内不得重新申请；教师申诉<em>三十日</em>内作出处理。</>}
-          note={<>这四个数字几乎年年出现，选项里常改成「十四周岁」「三年」「十五日」。</>}
+          note={<>这四个数字几乎年年出现，选项里常改成“十四周岁”“三年”“十五日”。</>}
         />
       </Memo>
 
@@ -54,7 +54,7 @@ export default function Cd10(): ReactElement {
           <li>县级以上人民政府及其教育行政部门应<b>缩小学校之间办学条件的差距</b>，促进学校<b>均衡发展</b>。</li>
           <li>教师应<b>尊重学生人格</b>，不得对学生实施<b>体罚、变相体罚</b>或者其他侮辱人格尊严的行为。</li>
         </PointList>
-        <Callout variant="warn">看到「义务教育阶段学校把学生开除 / 劝退 / 停课」的选项，<b>一律错</b>——这是最高频的送分点。</Callout>
+        <Callout variant="warn">看到“义务教育阶段学校把学生开除 / 劝退 / 停课”的选项，<b>一律错</b>——这是最高频的送分点。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题141 · 缩小办学条件差距</ExampleHeader>
@@ -76,7 +76,7 @@ export default function Cd10(): ReactElement {
         
         </tbody></DataTable>
         <PointList>
-          <li>「教师有为人师表的义务」体现教师职业的<b>示范性</b>。</li>
+          <li>“教师有为人师表的义务”体现教师职业的<b>示范性</b>。</li>
           <li>教师是履行教育教学职责的<b>专业人员</b>，国家实行<b>教师资格制度</b>。</li>
           <li><b>撤销</b>教师资格（弄虚作假骗取资格；品行不良、侮辱学生影响恶劣）→ <b>5 年内</b>不得重新申请。</li>
           <li><b>丧失</b>教师资格（被剥夺政治权利，或故意犯罪被判处有期徒刑以上）→ <b>不能重新取得</b>。</li>
@@ -87,7 +87,7 @@ export default function Cd10(): ReactElement {
         <ExampleBody>
           <ExampleQuestion>根据《教师资格条例》，下列哪种情形出现会<b>撤销</b>教师资格？（　）</ExampleQuestion>
           <ExampleOptions>A. 年度考核不合格　B. 品行不良、侮辱学生，影响恶劣　C. 未完成继续教育学时　D. 教学质量排名靠后</ExampleOptions>
-          <ExampleAnswer><b>解析：</b>撤销教师资格的法定情形是「弄虚作假骗取资格」和「品行不良、侮辱学生影响恶劣」，撤销后 <b>5 年</b>内不得重新申请。<br /><span className="correct">答案：B</span></ExampleAnswer>
+          <ExampleAnswer><b>解析：</b>撤销教师资格的法定情形是“弄虚作假骗取资格”和“品行不良、侮辱学生影响恶劣”，撤销后 <b>5 年</b>内不得重新申请。<br /><span className="correct">答案：B</span></ExampleAnswer>
         </ExampleBody>
       </Example>
 
@@ -101,19 +101,19 @@ export default function Cd10(): ReactElement {
           <tr><td data-label="六大保护">家庭保护</td><td data-label="关键点">监护人不得使未满 <b>16 周岁</b>的未成年人脱离监护<b>单独生活</b></td></tr>
           <tr><td data-label="六大保护">学校保护</td><td data-label="关键点">不得违反规定<b>开除、变相开除</b>；不得体罚；突发事件<b>优先救护</b>未成年人</td></tr>
           <tr><td data-label="六大保护">社会保护</td><td data-label="关键点">禁止在未成年人集中活动场所<b>吸烟、饮酒</b>；营业性娱乐场所不得接纳未成年人</td></tr>
-          <tr><td data-label="六大保护">网络保护</td><td data-label="关键点">防沉迷；不得为未成年人提供「打赏、充值」诱导</td></tr>
+          <tr><td data-label="六大保护">网络保护</td><td data-label="关键点">防沉迷；不得为未成年人提供“打赏、充值”诱导</td></tr>
           <tr><td data-label="六大保护">政府保护</td><td data-label="关键点">民政部门承担临时监护、长期监护</td></tr>
           <tr><td data-label="六大保护">司法保护</td><td data-label="关键点">对违法犯罪未成年人：<b>教育、感化、挽救</b>的<b>方针</b>；<b>教育为主、惩罚为辅</b>的<b>原则</b></td></tr>
         
         </tbody></DataTable>
-        <Callout variant="warn"><b>方针 ≠ 原则：</b>「教育、感化、挽救」是<b>方针</b>；「教育为主、惩罚为辅」是<b>原则</b>。选项经常把两个词对调。<br />另外：<b>审理时不满 18 周岁</b>的案件不公开审理；<b>犯罪记录封存</b>适用于<b>犯罪时不满 18 周岁、被判处五年有期徒刑以下刑罚</b>的。</Callout>
+        <Callout variant="warn"><b>方针 ≠ 原则：</b>“教育、感化、挽救”是<b>方针</b>；“教育为主、惩罚为辅”是<b>原则</b>。选项经常把两个词对调。<br />另外：<b>审理时不满 18 周岁</b>的案件不公开审理；<b>犯罪记录封存</b>适用于<b>犯罪时不满 18 周岁、被判处五年有期徒刑以下刑罚</b>的。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题143 · 突发事件优先救护谁</ExampleHeader>
         <ExampleBody>
           <ExampleQuestion>《未成年人保护法》规定，学校、幼儿园、托儿所和公共场所发生突发事件时，应当优先救护（　）。</ExampleQuestion>
           <ExampleOptions>A. 未成年人　B. 老年人　C. 妇女　D. 残疾人</ExampleOptions>
-          <ExampleAnswer><b>解析：</b>法条明确写「优先救护<b>未成年人</b>」。<br /><span className="correct">答案：A</span></ExampleAnswer>
+          <ExampleAnswer><b>解析：</b>法条明确写“优先救护<b>未成年人</b>”。<br /><span className="correct">答案：A</span></ExampleAnswer>
         </ExampleBody>
       </Example>
 
@@ -136,11 +136,11 @@ export default function Cd10(): ReactElement {
         </PointList>
       </Block>
       <Example>
-        <ExampleHeader>📝 例题144 · 父母「不懂就不配合」</ExampleHeader>
+        <ExampleHeader>📝 例题144 · 父母“不懂就不配合”</ExampleHeader>
         <ExampleBody>
-          <ExampleQuestion>班主任要求家长配合「拒绝沉迷网络」教育，有家长说「自己不懂」拒绝配合。家长的做法（　）。</ExampleQuestion>
+          <ExampleQuestion>班主任要求家长配合“拒绝沉迷网络”教育，有家长说“自己不懂”拒绝配合。家长的做法（　）。</ExampleQuestion>
           <ExampleOptions>A. 不正确，父母对未成年人的预防犯罪教育负有直接责任　B. 不正确，学校负全责　C. 正确，学校不能推卸责任　D. 正确，父母没有这项责任</ExampleOptions>
-          <ExampleAnswer><b>解析：</b>父母负<b>直接责任</b>，学校是协助，故家长不能以「不懂」推脱。<br /><span className="correct">答案：A</span></ExampleAnswer>
+          <ExampleAnswer><b>解析：</b>父母负<b>直接责任</b>，学校是协助，故家长不能以“不懂”推脱。<br /><span className="correct">答案：A</span></ExampleAnswer>
         </ExampleBody>
       </Example>
 
@@ -148,10 +148,10 @@ export default function Cd10(): ReactElement {
         <BlockTitle>6. 家庭教育促进法 &amp; 学生伤害事故</BlockTitle>
         <PointList>
           <li>《家庭教育促进法》：<b>立德树人</b>是家庭教育的<b>根本任务</b>；<b>父母或其他监护人负责实施</b>；国家和社会<b>提供指导、支持和服务</b>（不是代替家长教育）。</li>
-          <li>「双减」写进该法：县级以上政府应减轻义务教育阶段学生<b>作业负担和校外培训负担</b>。</li>
+          <li>“双减”写进该法：县级以上政府应减轻义务教育阶段学生<b>作业负担和校外培训负担</b>。</li>
           <li>《学生伤害事故处理办法》：学校<b>负有责任且情节严重</b>的，教育行政部门追究<b>行政责任</b>；责任人触犯刑律的，依法追究<b>刑事责任</b>。</li>
           <li>学校<b>已履行</b>相应职责、行为无不当的，<b>不承担</b>事故责任（如学生自行外出发生意外、学生特异体质学校不知情）。</li>
-          <li><b>教育法律责任三类</b>：<b>行政责任</b>（处分、处罚，最常用于学校与教师）、<b>民事责任</b>（赔偿损失）、<b>刑事责任</b>（构成犯罪时）。题目问「教育行政部门应追究什么责任」，一般答<b>行政责任</b>。</li>
+          <li><b>教育法律责任三类</b>：<b>行政责任</b>（处分、处罚，最常用于学校与教师）、<b>民事责任</b>（赔偿损失）、<b>刑事责任</b>（构成犯罪时）。题目问“教育行政部门应追究什么责任”，一般答<b>行政责任</b>。</li>
         </PointList>
       </Block>
       <Example>
@@ -177,9 +177,9 @@ export default function Cd10(): ReactElement {
           <li>较重惩戒：<b>德育工作负责人训导</b>、承担校内公益服务、暂停参加集体活动。</li>
           <li>严重惩戒：<b>停课、停学</b>（须告知家长，期限一般<b>不超过一周</b>），或由法治副校长训诫。</li>
           <li>教师<b>体罚学生</b>经教育不改的，由所在学校或教育行政部门给予<b>行政处分</b>（警告、记过、降级、撤职、开除）；情节严重构成犯罪的，追究刑责。</li>
-          <li><b>课后服务</b>：为保障课后服务时间，学校可统筹安排教师实行<b>弹性上下班制</b>（「双减」意见）。</li>
+          <li><b>课后服务</b>：为保障课后服务时间，学校可统筹安排教师实行<b>弹性上下班制</b>（“双减”意见）。</li>
         </PointList>
-        <Callout variant="warn"><b>三个高频错误选项：</b>①「成绩不好就惩戒」——错，惩戒针对的是<b>违规违纪</b>，不是成绩；②「一人犯错全班受罚」——错，禁止连坐；③「让班干部代为惩戒」——错，惩戒权在<b>教师</b>。</Callout>
+        <Callout variant="warn"><b>三个高频错误选项：</b>①“成绩不好就惩戒”——错，惩戒针对的是<b>违规违纪</b>，不是成绩；②“一人犯错全班受罚”——错，禁止连坐；③“让班干部代为惩戒”——错，惩戒权在<b>教师</b>。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题156 · 哪种惩戒合法</ExampleHeader>
@@ -212,7 +212,7 @@ export default function Cd10(): ReactElement {
           <li><b>非法办学</b>：未经批准擅自设立学校或其他教育机构的，由<b>教育行政部门</b>予以撤销；有违法所得的，<b>没收违法所得</b>。</li>
           <li><b>专门学校（原工读学校）</b>：对解除教养、专门矫治教育的未成年人，在<b>升学、就业</b>等方面<b>不得歧视</b>，与其他未成年人<b>同等对待</b>。</li>
         </PointList>
-        <Callout variant="warn"><b>两条最容易被改一个词：</b>①「学校应当把<b>德育</b>放在首位」——不是「教学」也不是「智育」；②「教师资格由<b>县级以上</b>教育行政部门认定」——不是「省级」，也不是「国务院」。</Callout>
+        <Callout variant="warn"><b>两条最容易被改一个词：</b>①“学校应当把<b>德育</b>放在首位”——不是“教学”也不是“智育”；②“教师资格由<b>县级以上</b>教育行政部门认定”——不是“省级”，也不是“国务院”。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题157 · 教师资格的认定与撤销</ExampleHeader>
@@ -243,14 +243,14 @@ export default function Cd10(): ReactElement {
           <tr><td data-label="救济途径"><b>人事争议仲裁</b></td><td data-label="适用情形">教师与学校因<b>聘用合同</b>发生争议</td></tr>
         
         </tbody></DataTable>
-        <Callout variant="warn"><b>「先申诉、再复议、后诉讼」</b>是常见排序题；校内申诉不成功才走行政渠道。看到「直接起诉」一般要谨慎——多数情形需<b>先经申诉/复议</b>。</Callout>
+        <Callout variant="warn"><b>“先申诉、再复议、后诉讼”</b>是常见排序题；校内申诉不成功才走行政渠道。看到“直接起诉”一般要谨慎——多数情形需<b>先经申诉/复议</b>。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题162 · 强制报告该报给谁</ExampleHeader>
         <ExampleBody>
           <ExampleQuestion>班主任发现班上一名学生身上多次出现伤痕，疑似遭受家庭暴力。按照强制报告制度，他应当（　）。</ExampleQuestion>
           <ExampleOptions>A. 先与家长沟通，视情况再决定是否上报　B. 立即向公安、民政、教育等部门报告　C. 仅向学校校长口头说明即可　D. 属于家庭私事，学校不便介入</ExampleOptions>
-          <ExampleAnswer><b>解析：</b>密切接触未成年人的单位及工作人员发现侵害或疑似侵害，应当<b>立即</b>向公安、民政、教育等部门报告，<b>不得隐瞒、不得先「私下沟通」</b>。A 拖延、C 层级不够、D 直接违背强制报告义务。<br /><span className="correct">答案：B</span></ExampleAnswer>
+          <ExampleAnswer><b>解析：</b>密切接触未成年人的单位及工作人员发现侵害或疑似侵害，应当<b>立即</b>向公安、民政、教育等部门报告，<b>不得隐瞒、不得先“私下沟通”</b>。A 拖延、C 层级不够、D 直接违背强制报告义务。<br /><span className="correct">答案：B</span></ExampleAnswer>
         </ExampleBody>
       </Example>
 

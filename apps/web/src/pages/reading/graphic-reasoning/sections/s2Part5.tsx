@@ -55,7 +55,7 @@ export default function S2Part5(): ReactElement {
           </thead>
           <tbody>
             <tr><td data-label="黑块数量特征"><b>个数相等</b></td><td data-label="优先考点">图形关系 / 位置 / 对称</td><td data-label="排查动作">看相离、相交、包含、平移或对称分布</td></tr>
-            <tr><td data-label="黑块数量特征"><b>个数不等</b></td><td data-label="优先考点">黑白运算</td><td data-label="排查动作">相同位置列「黑+白=？」做加减同异</td></tr>
+            <tr><td data-label="黑块数量特征"><b>个数不等</b></td><td data-label="优先考点">黑白运算</td><td data-label="排查动作">相同位置列“黑+白=？”做加减同异</td></tr>
           </tbody>
         </DataTable>
         <Callout variant="key">口诀：<b>个数相等看关系，个数不等做运算</b>；常规路不通时，顺手查"黑白互换、对称、直角、直线"。</Callout>

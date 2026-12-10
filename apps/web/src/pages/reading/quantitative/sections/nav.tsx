@@ -16,7 +16,7 @@ export default function S1(): ReactElement {
       <Block>
         <BlockTitle>两大基石</BlockTitle>
         <PointList>
-          <li><b>倍数特性</b>（首选武器）—— 整除、余数、比例、增长率，本质都是「约分后的倍数」。</li>
+          <li><b>倍数特性</b>（首选武器）—— 整除、余数、比例、增长率，本质都是“约分后的倍数”。</li>
           <li><b>方程法</b>（兜底手段）—— 普通方程求谁设谁；不定方程用奇偶、倍数、尾数锁定。</li>
         </PointList>
       </Block>
@@ -29,7 +29,7 @@ export default function S1(): ReactElement {
           <li><b>比例与十字交叉</b>—— 溶液混合、平均数混合、增长率混合的通用武器。</li>
           <li><b>数字特性法</b>—— 奇偶、倍数（整除）、尾数，先排除再代入。</li>
         </PointList>
-        <Callout variant="tip">以上四法的适用特征与例题，详见 <b>「零、速解四法」</b>。</Callout>
+        <Callout variant="tip">以上四法的适用特征与例题，详见 <b>“零、速解四法”</b>。</Callout>
       </Block>
 
       <Block>

@@ -10,14 +10,14 @@ export default function S13(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              比较类的核心思想只有一句：<b>能比就不算</b>。本章把花生第七讲里的方法按「比分数 → 比增量 → 比数值」三类排开，
+              比较类的核心思想只有一句：<b>能比就不算</b>。本章把花生第七讲里的方法按“比分数 → 比增量 → 比数值”三类排开，
               每个方法都配一道能直接照做的例题。
             </div>
       
             <h4>1. 趋势法（借比重趋势比两个分数）</h4>
             <Callout variant="formula">
               <div className="formula">分子增速（倍数） &gt; 分母增速 → 分数变大；分子增速 &lt; 分母增速 → 分数变小</div>
-              看到「比值 / 占比 / 平均数」逐年变化，第一反应就是趋势法：只比两个增速。
+              看到“比值 / 占比 / 平均数”逐年变化，第一反应就是趋势法：只比两个增速。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 1 · 趋势法</div>
@@ -52,22 +52,22 @@ export default function S13(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>3. 「王者荣耀」法（分子分母同时拆分）</h4>
+            <h4>3. “王者荣耀”法（分子分母同时拆分）</h4>
             <SubPoint>
-              利用盐水思想，把分子分母同时拆成「<b>一大杯 + 一小勺</b>」，判断这个分数是大于还是小于某个目标值。
+              利用盐水思想，把分子分母同时拆成“<b>一大杯 + 一小勺</b>”，判断这个分数是大于还是小于某个目标值。
               <br />例：判断 2701/5412 是否超过 50% → 写成 (2700 + 1) / (5400 + 12)：
-              2700/5400 = 50%，而「一小勺」1/12 ≈ 8.3% &lt; 50% → 真值<b>小于</b> 50%。
+              2700/5400 = 50%，而“一小勺”1/12 ≈ 8.3% &lt; 50% → 真值<b>小于</b> 50%。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 3 · 王者荣耀法｜2023 联考</div>
               <ExampleBody>
                 <ExampleQuestion>
                   2016~2020 年城镇人口 / 年末总人口（万人）：2016 年 81924/139232，2017 年 84343/140011，2018 年 86433/140541，
-                  2019 年 88426/141008，2020 年 90220/141212。问「十三五」期间人口城镇化率超过 60% 的年份共有几个。
+                  2019 年 88426/141008，2020 年 90220/141212。问“十三五”期间人口城镇化率超过 60% 的年份共有几个。
                 </ExampleQuestion>
                 <ExampleOptions><span>A. 2 个</span><span>B. 3 个</span><span>C. 4 个</span><span>D. 5 个</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 把年末总人口一律看作 140000，则「超过 60%」等价于城镇人口 &gt; 84000。<br />
+                  <b>解</b> 把年末总人口一律看作 140000，则“超过 60%”等价于城镇人口 &gt; 84000。<br />
                   这样就不用真做除法了，只比分子：<br />
                   2016 年 81924 &lt; 84000 ✗　2017 年 84343 ✓　2018 年 86433 ✓　2019 年 88426 ✓　2020 年 90220 ✓<br />
                   共 <b>4 个</b>年份。<br />
@@ -79,7 +79,7 @@ export default function S13(): ReactElement {
       
             <h4>4. 双线法（增速大小比较专用）</h4>
             <SubPoint>
-              增长率 R = 增量 X ÷ 基期 A。把「分子」和「分母」各自的变化画成<b>上下两条线</b>：
+              增长率 R = 增量 X ÷ 基期 A。把“分子”和“分母”各自的变化画成<b>上下两条线</b>：
               <br />① 先求各年增量 X = B − A，标在上面一条线上（记 x₁、x₂、x₃…）；
               <br />② 把各年基期 A 标在下面一条线上；
               <br />③ 两两比较分数 X/A：分子涨得比分母快 → 增速变大；分母一直上升时，<b>直接比分子大小即可</b>。
@@ -113,7 +113,7 @@ export default function S13(): ReactElement {
                 <ExampleAnswer>
                   <b>解</b> <span className="step-label">①</span>先求增量：X₁₉ ≈ 3.2、X₂₀ ≈ 1.8、X₂₁ ≈ 3.1、X₂₂ ≈ 2.9；<br />
                   <span className="step-label">②</span>基期分别为 25.94、29.17、30.99、34.11；<br />
-                  <span className="step-label">③</span>分母逐年上升，所以分母只用来看「同分子时谁更小」：<br />
+                  <span className="step-label">③</span>分母逐年上升，所以分母只用来看“同分子时谁更小”：<br />
                   　 2019 vs 2020：分子 3.2 &gt; 1.8，分母 25.94 &lt; 29.17 → 2019 大；<br />
                   　 2019 vs 2021：分子 3.2 略大于 3.1，分母 25.94 &lt; 30.99 → 2019 大；<br />
                   　 2019 vs 2022：分子 3.2 &gt; 2.9，分母 25.94 &lt; 34.11 → 2019 大。<br />
@@ -172,7 +172,7 @@ export default function S13(): ReactElement {
       
             <h4>7. 追及问题（利用增量大小判断差值变化）</h4>
             <SubPoint>
-              「A 比 B 的差额是扩大还是缩小」→ <b>只看两边的增量谁大</b>：
+              “A 比 B 的差额是扩大还是缩小”→ <b>只看两边的增量谁大</b>：
               A 的增量 &gt; B 的增量 → 差额扩大；反之缩小。完全不需要算出两期的绝对差。
             </SubPoint>
             <Example>
@@ -186,7 +186,7 @@ export default function S13(): ReactElement {
                   <b>解</b> 差额 = 出口 − 进口，只需比两边的增量：<br />
                   出口增量 = 1.9 × 15.7% ÷ 1.157 ≈ <b>0.258</b> 万亿元；<br />
                   进口增量 = 1.53 × 28.6% ÷ 1.286 ≈ <b>0.340</b> 万亿元。<br />
-                  进口增量更大 → 差额被「追上」→ <b>差额缩小</b>。<br />
+                  进口增量更大 → 差额被“追上”→ <b>差额缩小</b>。<br />
                   验证：2020 年顺差 ≈ 1.642 − 1.190 = 0.452；2021 年顺差 = 1.9 − 1.53 = 0.37 → 缩小 ✓<br />
                   <span className="correct">答案：缩小</span>
                 </ExampleAnswer>
@@ -211,29 +211,29 @@ export default function S13(): ReactElement {
                   <span className="step-label">③</span>逐条筛：A（320 &lt; 410 ✓，18% &gt; 12% ✓）、B（280 ✓，22% ✓）、D（260 ✓，26% ✓）、E（350 ✓，15% ✓）。<br />
                   符合的共有 4 个区。<br />
                   <span className="correct">答案：A、B、D、E 四个区</span>
-                  <div className="ex-note">第十讲提醒：数「几个省份」时，别忘了先把表格里的「全国 / 合计」行划掉。</div>
+                  <div className="ex-note">第十讲提醒：数“几个省份”时，别忘了先把表格里的“全国 / 合计”行划掉。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
             <h4>9. 特殊比较（超过某数值、折线图）</h4>
             <Example>
-              <div className="example-tag">📖 例题 9 · 折线图上看「超过某数值」</div>
+              <div className="example-tag">📖 例题 9 · 折线图上看“超过某数值”</div>
               <ExampleBody>
                 <ExampleQuestion>
                   某指标 2022 年 1~12 月的月度数值（亿元）依次为：88、95、102、110、98、120、135、128、142、150、138、160。
                   问全年月度数值超过 120 亿元的月份有几个。
                 </ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 折线图上「超过 120」就是线在 120 刻度以上的点数：<br />
-                  6 月 120（不是「超过」）、7 月 135 ✓、8 月 128 ✓、9 月 142 ✓、10 月 150 ✓、11 月 138 ✓、12 月 160 ✓ → 共 <b>6 个</b>。<br />
+                  <b>解</b> 折线图上“超过 120”就是线在 120 刻度以上的点数：<br />
+                  6 月 120（不是“超过”）、7 月 135 ✓、8 月 128 ✓、9 月 142 ✓、10 月 150 ✓、11 月 138 ✓、12 月 160 ✓ → 共 <b>6 个</b>。<br />
                   <span className="correct">答案：6 个</span>
-                  <div className="ex-note">两个高频坑：①「超过」是严格大于，等于不算；②先确认纵轴起点是不是 0，否则高度判断会错。</div>
+                  <div className="ex-note">两个高频坑：①“超过”是严格大于，等于不算；②先确认纵轴起点是不是 0，否则高度判断会错。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
-            <h4>10. 基期量比较与「最值」问法关键词</h4>
+            <h4>10. 基期量比较与“最值”问法关键词</h4>
             <div className="tw">
               <DataTable>
                 <thead><tr><th>题干怎么写</th><th>比什么</th></tr></thead>
@@ -256,7 +256,7 @@ export default function S13(): ReactElement {
                 <ExampleAnswer>
                   <b>解</b> 基期 A = B ÷ (1+R)，逐个估算：<br />
                   甲 8500 ÷ 1.085 ≈ 7834；乙 8200 ÷ 1.03 ≈ 7961；丙 8800 ÷ 1.12 ≈ 7857；丁 8100 ÷ 1.015 ≈ 7980。<br />
-                  注意：丙现期最大但增速也最大（12%），基期被「稀释」了；丁现期最小但增速最小（1.5%），基期几乎不变 → 丁反而最大。<br />
+                  注意：丙现期最大但增速也最大（12%），基期被“稀释”了；丁现期最小但增速最小（1.5%），基期几乎不变 → 丁反而最大。<br />
                   <span className="correct">答案：丁城市（≈7980 亿元）</span>
                 </ExampleAnswer>
               </ExampleBody>

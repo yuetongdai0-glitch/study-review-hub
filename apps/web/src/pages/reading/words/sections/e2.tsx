@@ -21,7 +21,7 @@ export default function S32(): ReactElement {
                 <tr><td data-label="词">不可胜数</td><td data-label="释义与侧重">数都数不过来，形容极多</td><td data-label="例句">这类案例在全国不可胜数。</td></tr>
                 <tr><td data-label="词">举不胜举</td><td data-label="释义与侧重">举也举不完，形容很多</td><td data-label="例句">靠苦读起家的事例举不胜举。</td></tr>
                 <tr><td data-label="词">触目皆是</td><td data-label="释义与侧重">眼睛看到的到处都是，形容很多</td><td data-label="例句">街边的广告牌触目皆是。</td></tr>
-                <tr><td data-label="词">比比皆是</td><td data-label="释义与侧重">到处都是</td><td data-label="例句">类似的「网红打卡地」比比皆是。</td></tr>
+                <tr><td data-label="词">比比皆是</td><td data-label="释义与侧重">到处都是</td><td data-label="例句">类似的“网红打卡地”比比皆是。</td></tr>
                 <tr><td data-label="词">俯拾即是</td><td data-label="释义与侧重">弯腰就能捡到，形容多而易得</td><td data-label="例句">这类素材在网上俯拾即是。</td></tr>
                 <tr><td data-label="词">多如牛毛</td><td data-label="释义与侧重">多得像牛毛一样（多含贬义）</td><td data-label="例句">各类评比检查多如牛毛。</td></tr>
                 <tr><td data-label="词">洋洋洒洒</td><td data-label="释义与侧重">形容文章、讲话篇幅长、气势盛</td><td data-label="例句">这篇评论洋洋洒洒写了八千字。</td></tr>

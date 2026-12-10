@@ -59,7 +59,7 @@ export default function S7(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项须先「燃料加注」再「点火飞行」；<b>B</b> 项须先「确认汇率」再「兑换外币」；<b>D</b> 项须先「边境冲突」再「临时休战」「重启谈判」——三项顺序全部颠倒。
+                  <b>A</b> 项须先“燃料加注”再“点火飞行”；<b>B</b> 项须先“确认汇率”再“兑换外币”；<b>D</b> 项须先“边境冲突”再“临时休战”“重启谈判”——三项顺序全部颠倒。
                 </div>
               </div>
               <div className="ex-step">
@@ -107,7 +107,7 @@ export default function S7(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>B</b> 项发出者依次为作者、编辑、读者（主体不同）；<b>C</b> 项通常应先发布公告再投标制作标书（且招标方与投标方主体不同）；<b>D</b> 项「回复邮件」的主体是收件对方，主体切换。
+                  <b>B</b> 项发出者依次为作者、编辑、读者（主体不同）；<b>C</b> 项通常应先发布公告再投标制作标书（且招标方与投标方主体不同）；<b>D</b> 项“回复邮件”的主体是收件对方，主体切换。
                 </div>
               </div>
               <div className="ex-step">
@@ -152,7 +152,7 @@ export default function S7(): ReactElement {
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
-                <div className="st-v"><b>B</b> 项招聘、培训后以「辞职」告终，属于流程中途破裂、未圆满收尾。</div>
+                <div className="st-v"><b>B</b> 项招聘、培训后以“辞职”告终，属于流程中途破裂、未圆满收尾。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-ans">答案</span>
@@ -190,7 +190,7 @@ export default function S7(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项「安全驾驶」是常态驾驶要求而非前两步之后的具体工序；<b>C</b> 项执法检查包含于市场监管之中，非严格先后三段；<b>D</b> 项应先设计量表再问卷调查，顺序倒置。
+                  <b>A</b> 项“安全驾驶”是常态驾驶要求而非前两步之后的具体工序；<b>C</b> 项执法检查包含于市场监管之中，非严格先后三段；<b>D</b> 项应先设计量表再问卷调查，顺序倒置。
                 </div>
               </div>
               <div className="ex-step">
@@ -220,11 +220,11 @@ export default function S7(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">先一方「挑战」，后另一方「应战」 → 存在先后顺序，且<b>两个动作分属不同主体、互为呼应</b>。</div>
+                <div className="st-v">先一方“挑战”，后另一方“应战” → 存在先后顺序，且<b>两个动作分属不同主体、互为呼应</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>A</b> 项先考生「报考」，后院校「录取」，既有先后顺序又是双方互动呼应，结构一致。</div>
+                <div className="st-v"><b>A</b> 项先考生“报考”，后院校“录取”，既有先后顺序又是双方互动呼应，结构一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>

@@ -22,12 +22,12 @@ export default function S14(): ReactElement {
                       <ExampleQuestion>某单位的会议室有 5 排共 40 个座位，每排座位数相同。小张和小李随机入座，则他们坐在同一排的概率（　　）。</ExampleQuestion>
                       <ExampleOptions>A.不高于 15%　B.高于 15% 但低于 20%　C.正好为 20%　D.高于 20%</ExampleOptions>
                       <ExampleAnswer>
-                              <b>解析：</b>「两个人坐同一排 / 同一列 / 同一辆车」有固定套路 —— <b>让一个人先坐好，再看另一个人的可选位置</b>：
+                              <b>解析：</b>“两个人坐同一排 / 同一列 / 同一辆车”有固定套路 —— <b>让一个人先坐好，再看另一个人的可选位置</b>：
                               ① 每排座位数 = 40 ÷ 5 = <b>8</b> 个；
                               ② 小张随便坐（40 个位置对称，先坐不影响结果），坐定后还剩 <b>39</b> 个空位；
                               ③ 其中与小张<b>同一排</b>的空位 = 8 − 1 = <b>7</b> 个；
-                              ④ 概率 = 7 ÷ 39 ≈ <b>17.9%</b> → 落在「高于 15% 但低于 20%」区间。
-                              要点：<b>「先放一个，再放另一个」</b>，分母是"剩下的位置数"，分子是"符合条件的剩下位置数"。
+                              ④ 概率 = 7 ÷ 39 ≈ <b>17.9%</b> → 落在“高于 15% 但低于 20%”区间。
+                              要点：<b>“先放一个，再放另一个”</b>，分母是"剩下的位置数"，分子是"符合条件的剩下位置数"。
                               易错点：分母是 <b>39</b> 不是 40 —— 两个人的位置不能重合。
                         <span className="correct">答案：B</span>
                       </ExampleAnswer>
@@ -46,7 +46,7 @@ export default function S14(): ReactElement {
                       <ExampleQuestion>袋中有 3 个红球、2 个白球，不放回地依次摸出 2 个球，则摸出的两个球都是红球的概率是（　　）。</ExampleQuestion>
                   <ExampleOptions>A.1/5　B.3/10　C.2/5　D.1/2</ExampleOptions>
                       <ExampleAnswer>
-                    <b>解析：</b>「依次摸出、两个都要红」→ <b>分步相乘</b>：<br />· 第 1 个摸到红球：3 ÷ 5 = 3/5；<br />· <b>不放回</b>，袋里还剩 2 红 2 白 → 第 2 个再摸到红球：2 ÷ 4 = 1/2。<br />P = 3/5 × 1/2 = <b>3/10</b>。<br /><span style={{ color: '#6b7280' }}>⚠️ 不放回时，第二次的分母和分子都要减 1 —— 这是最常错的一步。若题目改成「有放回」，第二次仍是 3/5，答案就变成 9/25。</span>
+                    <b>解析：</b>“依次摸出、两个都要红”→ <b>分步相乘</b>：<br />· 第 1 个摸到红球：3 ÷ 5 = 3/5；<br />· <b>不放回</b>，袋里还剩 2 红 2 白 → 第 2 个再摸到红球：2 ÷ 4 = 1/2。<br />P = 3/5 × 1/2 = <b>3/10</b>。<br /><span style={{ color: '#6b7280' }}>⚠️ 不放回时，第二次的分母和分子都要减 1 —— 这是最常错的一步。若题目改成“有放回”，第二次仍是 3/5，答案就变成 9/25。</span>
                     <span className="correct">答案：B</span>
                   </ExampleAnswer>
                     </ExampleBody>
@@ -64,12 +64,12 @@ export default function S14(): ReactElement {
                       <ExampleQuestion>两个大人带四个孩子去坐只有六个位置的圆型旋转木马，那么两个大人不相邻的概率为（　　）。</ExampleQuestion>
                       <ExampleOptions>A.2/5　B.3/5　C.1/3　D.2/3</ExampleOptions>
                       <ExampleAnswer>
-                              <b>解析：</b>求「<b>不相邻</b>」正面很麻烦 → <b>正难则反</b>，先算"相邻"再相减。
+                              <b>解析：</b>求“<b>不相邻</b>”正面很麻烦 → <b>正难则反</b>，先算"相邻"再相减。
                               ① 6 个人<b>环形排列</b>的总数 = (6 − 1)! = <b>120</b> 种；
                               ② 两大人<b>相邻</b>：把两人捆成一个整体参与环形排列 → (5 − 1)! = 24，再乘内部顺序 2! = 2 → <b>48</b> 种；
                               ③ 相邻的概率 = 48 ÷ 120 = 2/5；
                               ④ 不相邻的概率 = 1 − 2/5 = <b>3/5</b>。
-                              要点：看到「<b>不</b>相邻 / <b>不</b>在同一天 / <b>不</b>全对」这类否定问法，先想 <b>1 − P(反面)</b>。
+                              要点：看到“<b>不</b>相邻 / <b>不</b>在同一天 / <b>不</b>全对”这类否定问法，先想 <b>1 − P(反面)</b>。
                               环形排列公式：n 个人围一圈 = <b>(n − 1)!</b>（固定一个人消除旋转重复）。捆成整体后，"人数"要少 1 个再环形排列。
                         <span className="correct">答案：B</span>
                       </ExampleAnswer>
@@ -85,7 +85,7 @@ export default function S14(): ReactElement {
                 <ExampleQuestion>某产品需要经过两道独立工序，第一道工序的合格率为 0.9，第二道为 0.8。该产品的最终合格率是多少？</ExampleQuestion>
                 <ExampleOptions>A.0.70　B.0.72　C.0.74　D.0.85</ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>两道工序相互独立，且<b>必须同时合格</b> → 分步相乘：0.9 × 0.8 = <b>0.72</b>。<br />若题目问的是「至少有一道合格」，则用反向：1 − 0.1 × 0.2 = 0.98。
+                  <b>解析：</b>两道工序相互独立，且<b>必须同时合格</b> → 分步相乘：0.9 × 0.8 = <b>0.72</b>。<br />若题目问的是“至少有一道合格”，则用反向：1 − 0.1 × 0.2 = 0.98。
                   <br />
                   <span className="correct">答案：B</span>
                 </ExampleAnswer>
@@ -124,11 +124,11 @@ export default function S14(): ReactElement {
                       <ExampleOptions>A.3/20　B.1/5　C.1/9　D.2/9</ExampleOptions>
                       <ExampleAnswer>
                               <b>解析：</b>先<b>数清一共有多少种可能的密码</b>，再看有几次机会。
-                              ① 两位是「不相同的奇数」→ 从 1、3、5、7、9 这 5 个奇数中<b>选出 2 个并排顺序</b>（十位、个位不同）：
+                              ① 两位是“不相同的奇数”→ 从 1、3、5、7、9 这 5 个奇数中<b>选出 2 个并排顺序</b>（十位、个位不同）：
                               　 A(5, 2) = 5 × 4 = <b>20</b> 种；
                               ② 连续三次输错才吞卡 → 吞卡前有 <b>3</b> 次尝试机会；
                               ③ 猜中的概率 = 3 ÷ 20 = <b>3/20</b>。
-                              要点：<b>「密码 / 抓阄类」= 等可能概率</b>，只与"总情况数"和"机会数"有关，<b>与先后顺序无关</b>。
+                              要点：<b>“密码 / 抓阄类”= 等可能概率</b>，只与"总情况数"和"机会数"有关，<b>与先后顺序无关</b>。
                               本题的关键在"总情况数"：末两位<b>有序</b>（12 和 21 是两个不同密码），所以用排列 A(5,2) 而不是组合。
                         <span className="correct">答案：A</span>
                       </ExampleAnswer>
@@ -144,7 +144,7 @@ export default function S14(): ReactElement {
                 <ExampleQuestion>袋中有 2 个红球、3 个白球，依次不放回地摸出 2 个球。第 2 次摸到红球的概率是多少？</ExampleQuestion>
                 <ExampleOptions>A.2/5　B.1/2　C.3/5　D.1/5</ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>这是「不放回抽样」——前面摸走的球就不再放回。<br />但要注意：<b>第 k 次摸到红球的概率恒等于红球总数 ÷ 球总数</b>，因为每次抽完后剩余球的颜色比例在期望意义下不变。<br />所以第 2 次摸到红球的概率 = 2 ÷ 5 = <b>2/5</b>。
+                  <b>解析：</b>这是“不放回抽样”——前面摸走的球就不再放回。<br />但要注意：<b>第 k 次摸到红球的概率恒等于红球总数 ÷ 球总数</b>，因为每次抽完后剩余球的颜色比例在期望意义下不变。<br />所以第 2 次摸到红球的概率 = 2 ÷ 5 = <b>2/5</b>。
                   <br />
                   <span className="correct">答案：A</span>
                 </ExampleAnswer>
@@ -160,7 +160,7 @@ export default function S14(): ReactElement {
                 <ExampleQuestion>同时掷两枚均匀骰子，两枚点数之和为 8 的概率是多少？</ExampleQuestion>
                 <ExampleOptions>A.1/9　B.5/36　C.1/6　D.7/36</ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>总情况数 = 6 × 6 = 36 种。<br />列出点数和为 8 的组合：(2,6)(3,5)(4,4)(5,3)(6,2)，共 5 种。<br />概率 = <b>5/36</b>。（骰子题一定要按〈第 1 枚，第 2 枚〉有序列举，别漏掉「反过来」的情况）
+                  <b>解析：</b>总情况数 = 6 × 6 = 36 种。<br />列出点数和为 8 的组合：(2,6)(3,5)(4,4)(5,3)(6,2)，共 5 种。<br />概率 = <b>5/36</b>。（骰子题一定要按〈第 1 枚，第 2 枚〉有序列举，别漏掉“反过来”的情况）
                   <br />
                   <span className="correct">答案：B</span>
                 </ExampleAnswer>
@@ -204,7 +204,7 @@ export default function S14(): ReactElement {
                       <text x={292} y={168} fontSize={13.5} fill="#6b7280">（边长 2 的正方形）</text>
                       <text x={292} y={206} fontSize={13.5} fill="#1a1a2e" fontWeight="700">P = π÷4</text>
                     </svg>
-                    <figcaption>几何概型不看「数」，看「占地盘」：<b>概率 = 满足条件的区域 ÷ 全部可能的区域</b>（面积比，一维时就是长度比）。</figcaption>
+                    <figcaption>几何概型不看“数”，看“占地盘”：<b>概率 = 满足条件的区域 ÷ 全部可能的区域</b>（面积比，一维时就是长度比）。</figcaption>
                   </figure>
                     <Callout variant="key">
                       特征：结果有<b>无穷多个</b>、且"均匀分布"（随机投点、随机取数）。<br />

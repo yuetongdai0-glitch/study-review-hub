@@ -106,7 +106,7 @@ export default function S1Part5(): ReactElement {
           <tr><th>模块</th><th>识别信号</th><th>核心考点与破题技巧</th></tr>
         </thead>
         <tbody>
-          <tr><td data-label="模块"><b>位置规律总览</b></td><td data-label="识别信号">每幅图图案<b>完全一样</b>（重合时数量可能减少）</td><td data-label="核心考点与破题技巧">先分「都在动（平移/旋转翻转）」还是「有不动（相邻比较）」</td></tr>
+          <tr><td data-label="模块"><b>位置规律总览</b></td><td data-label="识别信号">每幅图图案<b>完全一样</b>（重合时数量可能减少）</td><td data-label="核心考点与破题技巧">先分“都在动（平移/旋转翻转）”还是“有不动（相邻比较）”</td></tr>
           <tr><td data-label="模块"><b>平移</b></td><td data-label="识别信号">先看<b>内部有无规律</b></td><td data-label="核心考点与破题技巧">内部有规律 → <b>内外分开绕圈</b>；内部无规律 → <b>直线平移</b>（大区域/数个数定方向；到头后循环/反弹/跳行；步数恒定或递增）</td></tr>
           <tr><td data-label="模块"><b>旋转 / 翻转</b></td><td data-label="识别信号">整体朝向或左右上下颠倒</td><td data-label="核心考点与破题技巧">旋转看方向 + 角度（30°/45°/60°/90°/180°）；翻转看对称轴（左右沿竖轴、上下沿横轴）；技巧：大区域 + 时针法/箭头法</td></tr>
           <tr><td data-label="模块"><b>相邻比较</b></td><td data-label="识别信号"><b>有黑块不动</b>，或平移无规律</td><td data-label="核心考点与破题技巧">前后两图叠着比，只看变动的那一小块（某个 / 局部 / 某排列）</td></tr>

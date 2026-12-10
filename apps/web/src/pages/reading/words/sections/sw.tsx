@@ -10,7 +10,7 @@ export default function S53(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              <b>实词不要背意思，要背搭配。</b>意思往往一样，能接什么词完全不一样。判断口诀：<b>看后面跟的是「人」还是「物」，是「好结果」还是「坏结果」，是「已经发生」还是「将要发生」。</b>
+              <b>实词不要背意思，要背搭配。</b>意思往往一样，能接什么词完全不一样。判断口诀：<b>看后面跟的是“人”还是“物”，是“好结果”还是“坏结果”，是“已经发生”还是“将要发生”。</b>
             </Callout>
       
             <Block>
@@ -32,7 +32,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这部作品没有正面写战争，而是通过一个孩子的眼睛，把战火下的日常____得细致入微。</ExampleQuestion>
                 <ExampleOptions><span>A. 描摹</span><span>B. 刻画</span><span>C. 描绘</span><span>D. 勾勒</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处搭配「<b>战火下的日常</b>」，且后文是「细致入微」，要表达<b>用文字塑造人物与场景形象</b>，选「刻画」。「描绘」多用于<b>整体图景、蓝图</b>，偏宏观；「勾勒」指<b>简略勾出轮廓</b>，与「细致入微」矛盾；「描摹」指<b>照着样子摹写</b>，对象多是字帖、声音。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处搭配“<b>战火下的日常</b>”，且后文是“细致入微”，要表达<b>用文字塑造人物与场景形象</b>，选“刻画”。“描绘”多用于<b>整体图景、蓝图</b>，偏宏观；“勾勒”指<b>简略勾出轮廓</b>，与“细致入微”矛盾；“描摹”指<b>照着样子摹写</b>，对象多是字帖、声音。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -54,7 +54,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这场大赛____了全国各地的能工巧匠，也____起行业对技能人才的新共识。</ExampleQuestion>
                 <ExampleOptions><span>A. 聚集　凝结</span><span>B. 凝结　聚集</span><span>C. 汇聚　凝聚</span><span>D. 凝聚　汇聚</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空对象是「<b>能工巧匠</b>」（人），用「汇聚」；第二空对象是「<b>共识</b>」（抽象），用「凝聚」。「聚集」虽也可指人，但与「全国各地」搭配不如「汇聚」有气势；「凝结」用于「汗水、心血凝成实物」，与「共识」不搭。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空对象是“<b>能工巧匠</b>”（人），用“汇聚”；第二空对象是“<b>共识</b>”（抽象），用“凝聚”。“聚集”虽也可指人，但与“全国各地”搭配不如“汇聚”有气势；“凝结”用于“汗水、心血凝成实物”，与“共识”不搭。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -77,7 +77,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>在老一辈人眼里，那口井不只是取水的地方，它____着整个村子的根。</ExampleQuestion>
                 <ExampleOptions><span>A. 象征</span><span>B. 标志</span><span>C. 代表</span><span>D. 承载</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：空处是「<b>井 → 村子的根</b>」这种<b>具体事物表现抽象意义</b>的关系，用「象征」。「承载」后面接的是<b>记忆、情感、功能</b>这类可「托住」的东西，说「承载着根」不如「象征」准确；「标志」是<b>阶段的记号</b>；「代表」虽也可，但「象征」更强调<b>意象上的对应</b>。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：空处是“<b>井 → 村子的根</b>”这种<b>具体事物表现抽象意义</b>的关系，用“象征”。“承载”后面接的是<b>记忆、情感、功能</b>这类可“托住”的东西，说“承载着根”不如“象征”准确；“标志”是<b>阶段的记号</b>；“代表”虽也可，但“象征”更强调<b>意象上的对应</b>。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -100,7 +100,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>一张薄薄的报销单，____出的往往不只是财务问题，还有作风上的松懈。</ExampleQuestion>
                 <ExampleOptions><span>A. 反映</span><span>B. 折射</span><span>C. 见证</span><span>D. 印证</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：「用<b>小事物照出大问题</b>」是「折射」的典型用法，句中「薄薄一张单子 → 作风问题」正对应这层。「反映」是<b>直接表现</b>，没有「透过现象看本质」的意味；「见证」要求<b>在场经历</b>；「印证」要求<b>先有说法再被证实</b>。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：“用<b>小事物照出大问题</b>”是“折射”的典型用法，句中“薄薄一张单子 → 作风问题”正对应这层。“反映”是<b>直接表现</b>，没有“透过现象看本质”的意味；“见证”要求<b>在场经历</b>；“印证”要求<b>先有说法再被证实</b>。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -110,7 +110,7 @@ export default function S53(): ReactElement {
               <DataTable>
                 <thead><tr><th>词语</th><th>区别</th><th>例句</th></tr></thead>
                 <tbody>
-                <tr><td data-label="词语">诠释</td><td data-label="区别">对作品、概念<b>作出解释</b>（可带主观理解）</td><td data-label="例句">他用一生诠释了什么叫「匠人」。</td></tr>
+                <tr><td data-label="词语">诠释</td><td data-label="区别">对作品、概念<b>作出解释</b>（可带主观理解）</td><td data-label="例句">他用一生诠释了什么叫“匠人”。</td></tr>
                 <tr><td data-label="词语">阐释</td><td data-label="区别">阐明并解释（多用于理论、观点）</td><td data-label="例句">论文系统阐释了这一理论。</td></tr>
                 <tr><td data-label="词语">彰显</td><td data-label="区别">鲜明地<b>显示、显露</b>（多指价值、精神）</td><td data-label="例句">这件小事彰显了制度的温度。</td></tr>
                 <tr><td data-label="词语">凸显</td><td data-label="区别">清楚地<b>显现出来</b>（多指问题、矛盾）</td><td data-label="例句">这次事故凸显了监管的短板。</td></tr>
@@ -123,7 +123,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这次演练____了三方面的问题：预案不细、协同不畅、保障不足。</ExampleQuestion>
                 <ExampleOptions><span>A. 诠释</span><span>B. 彰显</span><span>C. 凸显</span><span>D. 渲染</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处对象是「<b>问题</b>」，要用「凸显」（使问题清楚地显露）。「彰显」多用于<b>正面价值、精神</b>，与「问题」搭配感情色彩不合；「渲染」是<b>夸大形容</b>，含主观加工；「诠释」是<b>解释含义</b>，对象是作品、概念。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处对象是“<b>问题</b>”，要用“凸显”（使问题清楚地显露）。“彰显”多用于<b>正面价值、精神</b>，与“问题”搭配感情色彩不合；“渲染”是<b>夸大形容</b>，含主观加工；“诠释”是<b>解释含义</b>，对象是作品、概念。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -144,9 +144,9 @@ export default function S53(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 实词 渗透 / 裹挟</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>一些打着「国学」旗号的培训，正悄悄____进校园周边的托管机构。</ExampleQuestion>
+                <ExampleQuestion>一些打着“国学”旗号的培训，正悄悄____进校园周边的托管机构。</ExampleQuestion>
                 <ExampleOptions><span>A. 交融</span><span>B. 融合</span><span>C. 融入</span><span>D. 渗透</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中「<b>打着旗号</b>」「<b>悄悄</b>」说明是<b>隐蔽地侵入</b>，带贬义，选「渗透」。「融入」「融合」都是<b>中性或褒义</b>的结合，不含「不该进来而进来」的意味；「交融」强调<b>双向交织</b>，与「单向进入」不符。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中“<b>打着旗号</b>”“<b>悄悄</b>”说明是<b>隐蔽地侵入</b>，带贬义，选“渗透”。“融入”“融合”都是<b>中性或褒义</b>的结合，不含“不该进来而进来”的意味；“交融”强调<b>双向交织</b>，与“单向进入”不符。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -167,7 +167,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>一座城市的文脉不是几年就能造出来的，它需要几代人的读书声慢慢____下来。</ExampleQuestion>
                 <ExampleOptions><span>A. 沉淀</span><span>B. 积聚</span><span>C. 积累</span><span>D. 积淀</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：主语是「<b>文脉</b>」，指一代代累积形成的<b>厚重文化成果</b>，选「积淀」。「沉淀」多指情绪、心绪<b>由浮动到沉静</b>；「积聚」多用于力量、云气，强调物理堆集；「积累」最通用，但搭配「文脉」不如「积淀」有分量。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：主语是“<b>文脉</b>”，指一代代累积形成的<b>厚重文化成果</b>，选“积淀”。“沉淀”多指情绪、心绪<b>由浮动到沉静</b>；“积聚”多用于力量、云气，强调物理堆集；“积累”最通用，但搭配“文脉”不如“积淀”有分量。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -190,7 +190,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>权力一旦失去监督，就容易____腐败；而好的制度，恰恰能____清风正气。</ExampleQuestion>
                 <ExampleOptions><span>A. 滋生　涵养</span><span>B. 滋养　滋生</span><span>C. 腐蚀　浸润</span><span>D. 滋生　腐蚀</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空对象是「<b>腐败</b>」（坏东西），用「滋生」；第二空对象是「<b>清风正气</b>」（好东西），用「涵养」。<b>这一组的判据只有一条：后面接的是好是坏。</b>「滋养」只接好的，「滋生」只接坏的，「腐蚀」是「使变坏」。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空对象是“<b>腐败</b>”（坏东西），用“滋生”；第二空对象是“<b>清风正气</b>”（好东西），用“涵养”。<b>这一组的判据只有一条：后面接的是好是坏。</b>“滋养”只接好的，“滋生”只接坏的，“腐蚀”是“使变坏”。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -211,9 +211,9 @@ export default function S53(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 实词 激发 / 激励</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>这项改革打破了「大锅饭」，把每个人的干劲都____了出来。</ExampleQuestion>
+                <ExampleQuestion>这项改革打破了“大锅饭”，把每个人的干劲都____了出来。</ExampleQuestion>
                 <ExampleOptions><span>A. 培育</span><span>B. 激励</span><span>C. 激发</span><span>D. 引导</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处搭配「<b>干劲……出来</b>」，是<b>把内在的东西刺激出来</b>，用「激发」。「激励」是<b>用手段使人努力</b>，一般说「激励干部担当」，后面不接「出来」；「引导」是<b>指方向</b>；「培育」是<b>培养成长</b>。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处搭配“<b>干劲……出来</b>”，是<b>把内在的东西刺激出来</b>，用“激发”。“激励”是<b>用手段使人努力</b>，一般说“激励干部担当”，后面不接“出来”；“引导”是<b>指方向</b>；“培育”是<b>培养成长</b>。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -233,9 +233,9 @@ export default function S53(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 实词 贯穿 / 贯通</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>「以人民为中心」这条主线，____了报告的全篇；而基础设施的互联____，则让区域协同有了骨架。</ExampleQuestion>
+                <ExampleQuestion>“以人民为中心”这条主线，____了报告的全篇；而基础设施的互联____，则让区域协同有了骨架。</ExampleQuestion>
                 <ExampleOptions><span>A. 贯穿　贯穿</span><span>B. 贯通　贯通</span><span>C. 贯穿　贯通</span><span>D. 贯通　贯穿</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空是「<b>主线贯穿全篇</b>」，用「贯穿」（从头到尾穿过）；第二空是「<b>互联贯通</b>」，指线路全线连通，用「贯通」。<b>记法：贯穿＝一条线穿过整体；贯通＝两头接上、全线通了。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空是“<b>主线贯穿全篇</b>”，用“贯穿”（从头到尾穿过）；第二空是“<b>互联贯通</b>”，指线路全线连通，用“贯通”。<b>记法：贯穿＝一条线穿过整体；贯通＝两头接上、全线通了。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -259,7 +259,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>线上问诊的需求____了互联网医院这一新业态，而支付方式的打通又____了整个流程的重组。</ExampleQuestion>
                 <ExampleOptions><span>A. 催化　催生</span><span>B. 演变　催化</span><span>C. 催生　演变</span><span>D. 催生　催化</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：第一空「<b>需求 → 新业态</b>」是<b>从无到有</b>，用「催生」；第二空「<b>支付打通 → 加速重组</b>」是<b>让已有变化更快</b>，用「催化」。<b>催生＝从无到有；催化＝由慢变快。</b>这一条在真题里反复出现。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：第一空“<b>需求 → 新业态</b>”是<b>从无到有</b>，用“催生”；第二空“<b>支付打通 → 加速重组</b>”是<b>让已有变化更快</b>，用“催化”。<b>催生＝从无到有；催化＝由慢变快。</b>这一条在真题里反复出现。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -281,7 +281,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这片戈壁之下____着丰富的锂矿，而这句朴素的民谚里，也____着同样的道理：好东西往往埋在深处。</ExampleQuestion>
                 <ExampleOptions><span>A. 蕴藏　蕴含</span><span>B. 蕴含　蕴藏</span><span>C. 涵盖　蕴含</span><span>D. 蕴藏　涵盖</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空是「<b>地下矿藏</b>」，用「蕴藏」（蓄积未显露的实物资源）；第二空是「<b>谚语里的道理</b>」，用「蕴含」。<b>记法：蕴藏＝藏着实物；蕴含＝含着道理。</b>「涵盖」强调范围覆盖，与「深处」的语义不合。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：第一空是“<b>地下矿藏</b>”，用“蕴藏”（蓄积未显露的实物资源）；第二空是“<b>谚语里的道理</b>”，用“蕴含”。<b>记法：蕴藏＝藏着实物；蕴含＝含着道理。</b>“涵盖”强调范围覆盖，与“深处”的语义不合。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -304,7 +304,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>要打通产学研，先得拆掉校门与厂门之间的那道____。</ExampleQuestion>
                 <ExampleOptions><span>A. 羁绊</span><span>B. 桎梏</span><span>C. 藩篱</span><span>D. 窠臼</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处指<b>两个主体之间的界限、壁垒</b>，且搭配「拆掉」，用「藩篱」（篱笆＝界限）。「桎梏」指<b>加在人身上的束缚</b>，不说「拆掉桎梏」，多说「打破桎梏」；「窠臼」是<b>旧格式</b>，搭配「不落窠臼」；「羁绊」是<b>牵制拖累</b>，多指人情、关系。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处指<b>两个主体之间的界限、壁垒</b>，且搭配“拆掉”，用“藩篱”（篱笆＝界限）。“桎梏”指<b>加在人身上的束缚</b>，不说“拆掉桎梏”，多说“打破桎梏”；“窠臼”是<b>旧格式</b>，搭配“不落窠臼”；“羁绊”是<b>牵制拖累</b>，多指人情、关系。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -327,7 +327,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>关键技术受制于人，已经成为____产业升级的最大瓶颈；当务之急是____低端重复建设的势头。</ExampleQuestion>
                 <ExampleOptions><span>A. 妨碍　遏止</span><span>B. 阻滞　扼制</span><span>C. 制约　遏制</span><span>D. 遏制　制约</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空是「甲限制乙」，用「制约」（C 制约 D）；第二空宾语是「<b>势头</b>」，用「遏制」。「遏止」宾语多是「脚步、趋势」，语气更重；「扼制」宾语是「要地、咽喉」；「妨碍」程度太轻。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空是“甲限制乙”，用“制约”（C 制约 D）；第二空宾语是“<b>势头</b>”，用“遏制”。“遏止”宾语多是“脚步、趋势”，语气更重；“扼制”宾语是“要地、咽喉”；“妨碍”程度太轻。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -338,7 +338,7 @@ export default function S53(): ReactElement {
                 <thead><tr><th>词语</th><th>区别</th><th>例句</th></tr></thead>
                 <tbody>
                 <tr><td data-label="词语">徜徉</td><td data-label="区别"><b>安闲自在地走动</b>（多指游赏，褒）</td><td data-label="例句">他常在书海里徜徉，一待就是半天。</td></tr>
-                <tr><td data-label="词语">徘徊</td><td data-label="区别">① 在一个地方来回走 ② 比喻<b>犹豫不决</b>或「在某数值上下浮动」</td><td data-label="例句">他在门口徘徊了很久，终究没进去。</td></tr>
+                <tr><td data-label="词语">徘徊</td><td data-label="区别">① 在一个地方来回走 ② 比喻<b>犹豫不决</b>或“在某数值上下浮动”</td><td data-label="例句">他在门口徘徊了很久，终究没进去。</td></tr>
                 <tr><td data-label="词语">蔓延</td><td data-label="区别">像蔓草一样<b>向四周扩展</b>（多指不好的事物）</td><td data-label="例句">火势迅速蔓延到相邻的仓库。</td></tr>
                 <tr><td data-label="词语">秉持</td><td data-label="区别"><b>坚持、持有</b>（理念、原则）</td><td data-label="例句">始终秉持客观公正的立场。</td></tr>
                 <tr><td data-label="词语">沿袭</td><td data-label="区别">照着<b>旧例、旧制</b>继续下去</td><td data-label="例句">这套礼俗沿袭了六百多年。</td></tr>
@@ -350,7 +350,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>他在展厅里____了整整一个下午，一幅一幅看过去，忘了时间。</ExampleQuestion>
                 <ExampleOptions><span>A. 徜徉</span><span>B. 蔓延</span><span>C. 沿袭</span><span>D. 徘徊</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中「<b>一幅一幅看过去，忘了时间</b>」是<b>安闲自在地游赏</b>，用「徜徉」。「徘徊」虽也是来回走，但多含<b>犹豫、焦虑</b>的色彩，或用于数值浮动；「蔓延」是<b>向四周扩展</b>；「沿袭」是<b>照旧例</b>。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中“<b>一幅一幅看过去，忘了时间</b>”是<b>安闲自在地游赏</b>，用“徜徉”。“徘徊”虽也是来回走，但多含<b>犹豫、焦虑</b>的色彩，或用于数值浮动；“蔓延”是<b>向四周扩展</b>；“沿袭”是<b>照旧例</b>。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -374,7 +374,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这种带有说唱元素的民间曲艺，一般认为____于宋元时期的市井勾栏。</ExampleQuestion>
                 <ExampleOptions><span>A. 发轫</span><span>B. 滥觞</span><span>C. 肇始</span><span>D. 孕育</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处要表达「<b>某种文艺形式的源头</b>」，且为书面语，用「滥觞」。「发轫」多指<b>事业、进程的开端</b>（航天发轫）；「肇始」多指<b>制度、时期开始</b>；「孕育」强调<b>在内部萌生</b>，需有母体作主语。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：空处要表达“<b>某种文艺形式的源头</b>”，且为书面语，用“滥觞”。“发轫”多指<b>事业、进程的开端</b>（航天发轫）；“肇始”多指<b>制度、时期开始</b>；“孕育”强调<b>在内部萌生</b>，需有母体作主语。</ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -396,7 +396,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>新落成的市图书馆将于下月正式____，同时____一批年轻馆员担任阅读推广工作。</ExampleQuestion>
                 <ExampleOptions><span>A. 起用　起用</span><span>B. 启用　起用</span><span>C. 起用　启用</span><span>D. 启用　启用</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：第一空对象是「<b>图书馆</b>」（物），用「启用」；第二空对象是「<b>年轻馆员</b>」（人），用「起用」。<b>这一组只看后面跟的是人还是物，不用想意思。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：第一空对象是“<b>图书馆</b>”（物），用“启用”；第二空对象是“<b>年轻馆员</b>”（人），用“起用”。<b>这一组只看后面跟的是人还是物，不用想意思。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>
@@ -406,7 +406,7 @@ export default function S53(): ReactElement {
               <DataTable>
                 <thead><tr><th>词语</th><th>区别</th><th>例句</th></tr></thead>
                 <tbody>
-                <tr><td data-label="词语">以至</td><td data-label="区别">到……的程度（中性，可作「以至于」）</td><td data-label="例句">他读得太投入，以至忘了吃饭。</td></tr>
+                <tr><td data-label="词语">以至</td><td data-label="区别">到……的程度（中性，可作“以至于”）</td><td data-label="例句">他读得太投入，以至忘了吃饭。</td></tr>
                 <tr><td data-label="词语">以致</td><td data-label="区别">因而造成（<b>多接不好的结果</b>）</td><td data-label="例句">他工作疏忽，以致造成了重大损失。</td></tr>
                 <tr><td data-label="词语">必需</td><td data-label="区别"><b>形容词</b>，一定要有的（修饰名词）</td><td data-label="例句">水是生命必需的资源。</td></tr>
                 <tr><td data-label="词语">必须</td><td data-label="区别"><b>副词</b>，一定要（修饰动词）</td><td data-label="例句">你必须今天交稿。</td></tr>
@@ -423,7 +423,7 @@ export default function S53(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>他读书极投入，常常一坐就是一整天，____忘了吃饭；也正因为长期作息紊乱，____身体每况愈下。</ExampleQuestion>
                 <ExampleOptions><span>A. 以至　以至</span><span>B. 以致　以致</span><span>C. 以至　以致</span><span>D. 以致　以至</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空后是「<b>忘了吃饭</b>」，属程度加深带来的<b>自然结果</b>，不含褒贬，用「以至」；第二空后是「<b>身体每况愈下</b>」，是明显<b>坏结果</b>，用「以致」。<b>记法：以至＝到……的程度；以致＝因而造成（多接坏结果）。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：第一空后是“<b>忘了吃饭</b>”，属程度加深带来的<b>自然结果</b>，不含褒贬，用“以至”；第二空后是“<b>身体每况愈下</b>”，是明显<b>坏结果</b>，用“以致”。<b>记法：以至＝到……的程度；以致＝因而造成（多接坏结果）。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
             </Block>

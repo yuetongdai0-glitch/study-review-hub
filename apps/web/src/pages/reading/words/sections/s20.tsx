@@ -10,7 +10,7 @@ export default function S21(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「<b>知道</b>」的五个层次：一无所知（0）／略识之无（认得几个字，极少）／不甚了了（知道个大概，不清楚）／耳熟能详（听多了能说细节）／了如指掌（完全掌握）。<br />「<b>常见</b>」四兄弟：司空见惯（看惯了）／屡见不鲜（见得多了不新鲜）／不足为奇（不值得奇怪）／习以为常（当成平常）。这一组几乎全靠<b>「谁的感受」</b>与<b>「强调什么」</b>来分。
+              “<b>知道</b>”的五个层次：一无所知（0）／略识之无（认得几个字，极少）／不甚了了（知道个大概，不清楚）／耳熟能详（听多了能说细节）／了如指掌（完全掌握）。<br />“<b>常见</b>”四兄弟：司空见惯（看惯了）／屡见不鲜（见得多了不新鲜）／不足为奇（不值得奇怪）／习以为常（当成平常）。这一组几乎全靠<b>“谁的感受”</b>与<b>“强调什么”</b>来分。
             </Callout>
       
             <Block>
@@ -71,7 +71,7 @@ export default function S21(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>妇孺皆知</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">流传广</span></div>
               <div className="wg-d">妇女小孩都知道，形容<b>流传极广</b></div>
-              <div className="wg-e">「粒粒皆辛苦」妇孺皆知。</div>
+              <div className="wg-e">“粒粒皆辛苦”妇孺皆知。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>家喻户晓</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">广为人知</span></div>
@@ -116,22 +116,22 @@ export default function S21(): ReactElement {
               <BlockTitle>词群 4（本讲共 25 词）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>司空见惯</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">见惯</span></div>
-              <div className="wg-d">看惯了就不觉得奇怪，<b>强调「见得多」</b></div>
+              <div className="wg-d">看惯了就不觉得奇怪，<b>强调“见得多”</b></div>
               <div className="wg-e">加班到深夜，在这里已是司空见惯。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>屡见不鲜</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">多次见</span></div>
-              <div className="wg-d">多次见到，已经不新鲜了，<b>强调「频率高」</b></div>
+              <div className="wg-d">多次见到，已经不新鲜了，<b>强调“频率高”</b></div>
               <div className="wg-e">此类投诉屡见不鲜。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>不足为奇</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">不奇怪</span></div>
-              <div className="wg-d">不值得奇怪，<b>强调「合乎情理」</b></div>
+              <div className="wg-d">不值得奇怪，<b>强调“合乎情理”</b></div>
               <div className="wg-e">新人上手慢，不足为奇。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>习以为常</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">习惯</span></div>
-              <div className="wg-d">当成平常的事，<b>强调「习惯了」</b></div>
+              <div className="wg-d">当成平常的事，<b>强调“习惯了”</b></div>
               <div className="wg-e">对噪声习以为常，反而睡不着安静的房间。</div>
             </div>
             <div className="wg">
@@ -163,7 +163,7 @@ export default function S21(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>他在这个街道干了十九年，哪家有独居老人、哪条巷子雨天积水，都____，处理起来自然____。</ExampleQuestion>
                 <ExampleOptions><span>A. 如数家珍　轻车熟路</span><span>B. 烂熟于心　耳熟能详</span><span>C. 一目了然　游刃有余</span><span>D. 了如指掌　驾轻就熟</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：第一空要表达「<b>对辖区情况完全掌握</b>」，「了如指掌」最贴；「如数家珍」多用于<b>讲述藏品、典故</b>时如数家珍，对象偏「珍爱之物」；「烂熟于心」多指<b>内容记得熟</b>（账目、台词），不用于「千家万户的情况」；「一目了然」是<b>看起来清楚</b>，与「掌握」不同。第二空「处理起来驾轻就熟」是固定搭配；「轻车熟路」多作谓语（他轻车熟路），「耳熟能详」对象是听得多的话语，均不合。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：第一空要表达“<b>对辖区情况完全掌握</b>”，“了如指掌”最贴；“如数家珍”多用于<b>讲述藏品、典故</b>时如数家珍，对象偏“珍爱之物”；“烂熟于心”多指<b>内容记得熟</b>（账目、台词），不用于“千家万户的情况”；“一目了然”是<b>看起来清楚</b>，与“掌握”不同。第二空“处理起来驾轻就熟”是固定搭配；“轻车熟路”多作谓语（他轻车熟路），“耳熟能详”对象是听得多的话语，均不合。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

@@ -29,14 +29,14 @@ export default function S31(): ReactElement {
                 <tr><td data-label="词">感同身受</td><td data-label="释义与侧重">如同亲身受到一样，多表示体谅与感激</td><td data-label="例句">对受灾群众的处境，我们感同身受。</td></tr>
                 <tr><td data-label="词">将心比心</td><td data-label="释义与侧重">拿自己的心去比照别人的心，指换位体谅</td><td data-label="例句">将心比心，谁家没有老人孩子。</td></tr>
                 <tr><td data-label="词">推己及人</td><td data-label="释义与侧重">用自己的心思去推想别人的心思</td><td data-label="例句">推己及人，是儒家处理人际关系的起点。</td></tr>
-                <tr><td data-label="词">体会</td><td data-label="释义与侧重">体验领会（多指精神、意味）</td><td data-label="例句">工作三年，他才体会到「基层」两个字的重量。</td></tr>
+                <tr><td data-label="词">体会</td><td data-label="释义与侧重">体验领会（多指精神、意味）</td><td data-label="例句">工作三年，他才体会到“基层”两个字的重量。</td></tr>
                 <tr><td data-label="词">体味</td><td data-label="释义与侧重">仔细品味、体会（多指滋味、意境）</td><td data-label="例句">这句诗要慢慢体味，才觉出余韵。</td></tr>
                 <tr><td data-label="词">体察</td><td data-label="释义与侧重">体验观察（多指情况、情绪）</td><td data-label="例句">干部要常下去体察民情。</td></tr>
-                <tr><td data-label="词">感悟</td><td data-label="释义与侧重">有所感触而领悟（多指道理）</td><td data-label="例句">这场病让他对「健康」有了新的感悟。</td></tr>
+                <tr><td data-label="词">感悟</td><td data-label="释义与侧重">有所感触而领悟（多指道理）</td><td data-label="例句">这场病让他对“健康”有了新的感悟。</td></tr>
                 <tr><td data-label="词">感觉</td><td data-label="释义与侧重">客观事物的个别特性在人脑中的反映</td><td data-label="例句">我感觉今天的风向变了。</td></tr>
                 <tr><td data-label="词">感触</td><td data-label="释义与侧重">跟外界事物接触而引起的思想情绪</td><td data-label="例句">看了老照片，他感触很深。</td></tr>
                 <tr><td data-label="词">领会</td><td data-label="释义与侧重">领悟理解（多指意图、精神）</td><td data-label="例句">要准确领会文件精神，不能层层加码。</td></tr>
-                <tr><td data-label="词">领略</td><td data-label="释义与侧重">了解事物的意义，也指欣赏风光</td><td data-label="例句">在黄山住了三天，才领略到「云海」二字。</td></tr>
+                <tr><td data-label="词">领略</td><td data-label="释义与侧重">了解事物的意义，也指欣赏风光</td><td data-label="例句">在黄山住了三天，才领略到“云海”二字。</td></tr>
                 <tr><td data-label="词">沉浸</td><td data-label="释义与侧重">全神贯注于某种境界（多含褒义）</td><td data-label="例句">他沉浸在实验数据里，忘了下班。</td></tr>
                 <tr><td data-label="词">沉迷</td><td data-label="释义与侧重">深深地迷恋（多含贬义）</td><td data-label="例句">沉迷短视频，一刷就是半夜。</td></tr>
                 <tr><td data-label="词">沉溺</td><td data-label="释义与侧重">陷入不良境地而不能自拔（贬）</td><td data-label="例句">沉溺于过去的成绩，就迈不开下一步。</td></tr>

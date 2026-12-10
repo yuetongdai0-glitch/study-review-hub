@@ -11,7 +11,7 @@ export default function S9(): ReactElement {
     <>
       <div className="section-lead">
               R 一共有 <b>8 种考法</b>：一般增长率、间隔增长率（含逆运用、间隔倍数）、比值增长率（含特殊型、比值倍数）、
-              乘积增长率（含「部分 = 整体 × 占比」型）。<b>辨认题型靠「写出表达式」</b>——
+              乘积增长率（含“部分 = 整体 × 占比”型）。<b>辨认题型靠“写出表达式”</b>——
               写成 A = B ÷ C 就是比值，写成 A = B × C 就是乘积。
             </div>
       
@@ -36,7 +36,7 @@ export default function S9(): ReactElement {
       
             <h4>R ② 间隔增长率</h4>
             <SubPoint>
-              <b>题型识别：</b>必须出现<b>三个时间点</b>，且三者是「累计」关系（今年比去年、去年比前年）。
+              <b>题型识别：</b>必须出现<b>三个时间点</b>，且三者是“累计”关系（今年比去年、去年比前年）。
               <br /><b>公式：</b>R间 = R₁ + R₂ + R₁ × R₂（R₁ 是今年较去年的增速，R₂ 是去年较前年的增速）。
             </SubPoint>
             <figure className="fig">
@@ -63,7 +63,7 @@ export default function S9(): ReactElement {
                 <ExampleQuestion>2022 年全国软件和信息技术服务业规模以上企业累计完成软件业务收入 108126 亿元，同比增长 11.2%，增速较上年同期回落 6.5 个百分点。问 2022 年该业务收入约比 2020 年增长了：</ExampleQuestion>
                 <ExampleOptions><span>A. 16%</span><span>B. 23%</span><span>C. 29%</span><span>D. 31%</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 「回落 6.5 个百分点」→ 2021 年增速 R₂ = 11.2% + 6.5% = <b>17.7%</b>。<br />
+                  <b>解</b> “回落 6.5 个百分点”→ 2021 年增速 R₂ = 11.2% + 6.5% = <b>17.7%</b>。<br />
                   乘积项 = 11.2% × 17.7% ≈ 2.0%（约 2 个百分点，不能丢）。<br />
                   R间 = 11.2% + 17.7% + 2.0% ≈ <b>30.9%</b>。<br />
                   <span className="correct">答案：D. 31%</span>
@@ -93,7 +93,7 @@ export default function S9(): ReactElement {
             <h4>R ④ 间隔倍数</h4>
             <Callout variant="formula">
               <div className="formula">间隔倍数 = 1 + 间隔增长率</div>
-              问「今年是前年的多少倍」时，先算 R间 再加 1。
+              问“今年是前年的多少倍”时，先算 R间 再加 1。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 4 · 间隔倍数</div>
@@ -110,10 +110,10 @@ export default function S9(): ReactElement {
             <h4>R ⑤ 比值增长率（一般型）</h4>
             <Callout variant="formula">
               <div className="formula">A = B ÷ C（如均价 = 金额 ÷ 数量）→ R = (R₁ − R₂) ÷ (1 + R₂)</div>
-              R₁ = 分子（B）的增速，R₂ = 分母（C）的增速。多以「平均数增长率」的形式出现。
+              R₁ = 分子（B）的增速，R₂ = 分母（C）的增速。多以“平均数增长率”的形式出现。
             </Callout>
             <SubPoint>
-              <b>做题三步：</b>① 识别「均价 / 单位 / 人均 + 增长率」→ ② 写出表达式（后 ÷ 前）→ ③ 标好 R₁、R₂ 代入。
+              <b>做题三步：</b>① 识别“均价 / 单位 / 人均 + 增长率”→ ② 写出表达式（后 ÷ 前）→ ③ 标好 R₁、R₂ 代入。
               速算提示：R₁ 与 R₂ 接近时结果趋近 0；负增长注意符号。
             </SubPoint>
             <Example>
@@ -132,7 +132,7 @@ export default function S9(): ReactElement {
       
             <h4>R ⑥ 特殊比值增长率（反求分母增速）</h4>
             <SubPoint>
-              题目给的是「某比值（占比 / 率）的变化」+「分子的增速」，要求<b>分母的增速</b>——
+              题目给的是“某比值（占比 / 率）的变化”+“分子的增速”，要求<b>分母的增速</b>——
               这时把比值增长率公式<b>反着用</b>即可：
               <code>比值 = 分子 ÷ 分母</code>，故 <code>R分母 = (R分子 − R比值) ÷ (1 + R比值)</code>。
             </SubPoint>
@@ -150,7 +150,7 @@ export default function S9(): ReactElement {
                   R₁ = 分子（出口额）增速 = 31.5%，R₂ = 分母（单价）增速 = 9.3%。<br />
                   R = (31.5% − 9.3%) ÷ (1 + 9.3%) = 22.2% ÷ 1.093 ≈ <b>20.3%</b>。<br />
                   <span className="correct">答案：D. 上升 20%</span>
-                  <div className="ex-note">关键在「认出谁是分子谁是分母」：出口量是被求的那个量，它写出来是「出口额 ÷ 单价」。</div>
+                  <div className="ex-note">关键在“认出谁是分子谁是分母”：出口量是被求的那个量，它写出来是“出口额 ÷ 单价”。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -172,7 +172,7 @@ export default function S9(): ReactElement {
                   总流量是 2012 年的 252 倍；人数是 2012 年的 1 + 83.0% = 1.83 倍。<br />
                   人均倍数 = 252 ÷ 1.83 ≈ <b>137.7</b> 倍。<br />
                   <span className="correct">答案：D. 138 倍</span>
-                  <div className="ex-note">「比值倍数」比「比值增长率」少一步减 1，别把 138 和 137 弄混（问「是多少倍」不减 1）。</div>
+                  <div className="ex-note">“比值倍数”比“比值增长率”少一步减 1，别把 138 和 137 弄混（问“是多少倍”不减 1）。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -180,7 +180,7 @@ export default function S9(): ReactElement {
             <h4>R ⑧ 乘积增长率 · 实际含义式子</h4>
             <Callout variant="formula">
               <div className="formula">A = B × C（如总产量 = 亩产 × 面积）→ R = R₁ + R₂ + R₁ × R₂</div>
-              与间隔增长率<b>公式完全相同</b>，只是这里的 R₁、R₂ 是两个「因子」的增速。常见式子：
+              与间隔增长率<b>公式完全相同</b>，只是这里的 R₁、R₂ 是两个“因子”的增速。常见式子：
               总产量 = 亩产 × 面积；销售额 = 单价 × 销量；出口额 = 出口量 × 单价；月产量 = 日均产量 × 天数。
             </Callout>
             <Example>
@@ -196,9 +196,9 @@ export default function S9(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>R ⑨ 乘积增长率 ·「部分 = 整体 × 占比」</h4>
+            <h4>R ⑨ 乘积增长率 ·“部分 = 整体 × 占比”</h4>
             <SubPoint>
-              材料里出现<b>占比图表</b>时，想到「部分 = 整体 × 占比」→ 直接套乘积增长率：
+              材料里出现<b>占比图表</b>时，想到“部分 = 整体 × 占比”→ 直接套乘积增长率：
               <code>R部分 = R整体 + R占比 + R整体 × R占比</code>。
               注意<b>占比的增速要自己先算</b>：R占比 = (现期占比 − 基期占比) ÷ 基期占比。
             </SubPoint>
@@ -219,8 +219,8 @@ export default function S9(): ReactElement {
               </ExampleBody>
             </Example>
             <Callout variant="tip">
-              <b>快速判别表：</b>看到「均 / 每 / 单位 / 人均 / 亩产」→ <b>比值</b>（R = (R₁−R₂)/(1+R₂)）；
-              看到「总 / 合计 / 额 = 量 × 价」或材料给「占比」→ <b>乘积</b>（R = R₁+R₂+R₁R₂）；
+              <b>快速判别表：</b>看到“均 / 每 / 单位 / 人均 / 亩产”→ <b>比值</b>（R = (R₁−R₂)/(1+R₂)）；
+              看到“总 / 合计 / 额 = 量 × 价”或材料给“占比”→ <b>乘积</b>（R = R₁+R₂+R₁R₂）；
               看到三个时间点 → <b>间隔</b>（同乘积公式）。
             </Callout>
     </>

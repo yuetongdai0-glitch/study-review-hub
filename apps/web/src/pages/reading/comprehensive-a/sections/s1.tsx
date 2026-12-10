@@ -79,7 +79,7 @@ export default function S2(): ReactElement {
           <text x={320} y={194} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#b45309">最常见的两种跳步：不审题就下笔（答偏 = 0 分）· 不加工就誊抄（一堆话没层次）</text>
           <text x={320} y={220} textAnchor="middle" fontSize={12.5} fill="#334155">审题口诀：我是谁 · 看哪几则 · 答什么 · 几问 · 多少字（30 秒内完成）</text>
         </svg>
-        <figcaption>图：万能四步与每步的「产出」—— 分数主要丢在跳过③加工、或①审题答偏</figcaption>
+        <figcaption>图：万能四步与每步的“产出”—— 分数主要丢在跳过③加工、或①审题答偏</figcaption>
       </figure>
 
       <h3>1.1 万能四步：审题 → 析点 → 加工 → 书写</h3>
@@ -220,7 +220,7 @@ export default function S2(): ReactElement {
               <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"></path>
             </marker>
           </defs>
-          <text x={320} y={24} textAnchor="middle" fontSize={14} fontWeight="700" fill="#1e293b">边读边标：材料里混着四种信息，先「拆」再挑</text>
+          <text x={320} y={24} textAnchor="middle" fontSize={14} fontWeight="700" fill="#1e293b">边读边标：材料里混着四种信息，先“拆”再挑</text>
           <rect x={16} y={42} width={250} height={186} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1.4}></rect>
           <text x={141} y={62} textAnchor="middle" fontSize={12} fontWeight="700" fill="#475569">给定材料</text>
           <text x={30} y={88} fontSize={13} fontWeight="700" fill="#b45309">☆</text>
@@ -238,14 +238,14 @@ export default function S2(): ReactElement {
           <rect x={344} y={44} width={280} height={40} rx={8} fill="#fef3c7" stroke="#f59e0b" strokeWidth={1.4}></rect>
           <text x={358} y={69} fontSize={12.5} fontWeight="700" fill="#92400e">☆ 原因　多为背景铺垫，题目不要就不写</text>
           <rect x={344} y={92} width={280} height={40} rx={8} fill="#fee2e2" stroke="#ef4444" strokeWidth={1.4}></rect>
-          <text x={358} y={117} fontSize={12.5} fontWeight="700" fill="#991b1b">△ 问题　只在问「问题 / 困难」时才写</text>
+          <text x={358} y={117} fontSize={12.5} fontWeight="700" fill="#991b1b">△ 问题　只在问“问题 / 困难”时才写</text>
           <rect x={344} y={140} width={280} height={40} rx={8} fill="#dbeafe" stroke="#2563eb" strokeWidth={1.4}></rect>
           <text x={358} y={165} fontSize={12.5} fontWeight="700" fill="#1e3a8a">○ 做法　动词打头，做法 / 对策题的主角</text>
           <rect x={344} y={188} width={280} height={40} rx={8} fill="#d1fae5" stroke="#10b981" strokeWidth={1.4}></rect>
-          <text x={358} y={213} fontSize={12.5} fontWeight="700" fill="#065f46">□ 影响　只在问「成效 / 影响」时才写</text>
-          <text x={320} y={252} textAnchor="middle" fontSize={12.5} fill="#334155">标注的意义：标完之后，「题干要哪一个符号」一眼就能挑出来，不会把成效当做法抄上去</text>
+          <text x={358} y={213} fontSize={12.5} fontWeight="700" fill="#065f46">□ 影响　只在问“成效 / 影响”时才写</text>
+          <text x={320} y={252} textAnchor="middle" fontSize={12.5} fill="#334155">标注的意义：标完之后，“题干要哪一个符号”一眼就能挑出来，不会把成效当做法抄上去</text>
         </svg>
-        <figcaption>图：四种符号对应四类信息 —— 符号标注的本质是「把读变成拆」，避免答非所问</figcaption>
+        <figcaption>图：四种符号对应四类信息 —— 符号标注的本质是“把读变成拆”，避免答非所问</figcaption>
       </figure>
 
       <ExerciseCard>
@@ -281,7 +281,7 @@ export default function S2(): ReactElement {
             <tr className="thead-row"><th>归类法</th><th>适用思路</th><th>常见维度 / 示例</th></tr>
           </thead>
           <tbody>
-            <tr><td data-label="归类法"><b>同义法</b></td><td data-label="适用思路">意思相近或语意色彩相近的合并</td><td data-label="常见维度 / 示例">「停车难」「还车难」→ 体验感差</td></tr>
+            <tr><td data-label="归类法"><b>同义法</b></td><td data-label="适用思路">意思相近或语意色彩相近的合并</td><td data-label="常见维度 / 示例">“停车难”“还车难”→ 体验感差</td></tr>
             <tr><td data-label="归类法"><b>同主体法</b></td><td data-label="适用思路">按责任/行为主体归类</td><td data-label="常见维度 / 示例">政府 / 单位 / 工作人员 / 群众 / 社会 / 媒体</td></tr>
             <tr><td data-label="归类法"><b>同层面法</b></td><td data-label="适用思路">按管理与保障要素归类</td><td data-label="常见维度 / 示例">思想观念 / 制度机制 / 监督管理 / 设施设备 / 队伍人才 / 技术 / 资金 / 宣传</td></tr>
             <tr><td data-label="归类法"><b>时间线法</b></td><td data-label="适用思路">按事件推进阶段归类</td><td data-label="常见维度 / 示例">事前—事中—事后（适用于流程类、变化类、应急类）</td></tr>
@@ -295,9 +295,9 @@ export default function S2(): ReactElement {
             <tr className="thead-row"><th>优先级</th><th>方法</th><th>做法与示例</th></tr>
           </thead>
           <tbody>
-            <tr><td data-label="优先级"><b>首选</b></td><td data-label="方法"><b>选大哥</b></td><td data-label="做法与示例">挑最能涵盖其余各点的材料原词（如「维护不到位」「规划不合理」），最稳最省事</td></tr>
-            <tr><td data-label="优先级"><b>次选</b></td><td data-label="方法"><b>选词组合</b></td><td data-label="做法与示例">拼合两个高频词（如「处罚监督不到位」＝处罚不到位＋监督不到位）</td></tr>
-            <tr><td data-label="优先级"><b>兜底</b></td><td data-label="方法"><b>造大哥</b></td><td data-label="做法与示例">自己提炼上位规范词（如「坐着挤、排队久、办证慢」→「服务效能低」）；尽量少用防脱原词</td></tr>
+            <tr><td data-label="优先级"><b>首选</b></td><td data-label="方法"><b>选大哥</b></td><td data-label="做法与示例">挑最能涵盖其余各点的材料原词（如“维护不到位”“规划不合理”），最稳最省事</td></tr>
+            <tr><td data-label="优先级"><b>次选</b></td><td data-label="方法"><b>选词组合</b></td><td data-label="做法与示例">拼合两个高频词（如“处罚监督不到位”＝处罚不到位＋监督不到位）</td></tr>
+            <tr><td data-label="优先级"><b>兜底</b></td><td data-label="方法"><b>造大哥</b></td><td data-label="做法与示例">自己提炼上位规范词（如“坐着挤、排队久、办证慢”→“服务效能低”）；尽量少用防脱原词</td></tr>
           </tbody>
         </table>
         <p className="muted">小提示：<b>并列关系</b>的句子，往往可以用"选词组合"或"造大哥"来收口；<b>问题反推</b>时，问题的反面常常就是现成的总括词。</p>

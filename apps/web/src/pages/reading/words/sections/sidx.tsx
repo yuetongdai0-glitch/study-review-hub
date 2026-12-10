@@ -99,7 +99,7 @@ export default function S56(): ReactElement {
                 <tr><td data-label="词串" className="idx-w">储备金 / 常备军 / 机动性</td><td data-label="核心区别">备用资源 / 常备力量 / 灵活应变</td></tr>
                 </tbody>
               </DataTable>
-              <Callout variant="tip">这类词在材料里多以「<b>是……的×××</b>」出现，考的是<b>喻体与对象是否对应</b>：指方向的用指南针，反映变化的用晴雨表，转发传言的用传声筒。看到「××是……的风向标 / 晴雨表 / 试金石」，先想它究竟在「指示、反映、检验」哪一件事。</Callout>
+              <Callout variant="tip">这类词在材料里多以“<b>是……的×××</b>”出现，考的是<b>喻体与对象是否对应</b>：指方向的用指南针，反映变化的用晴雨表，转发传言的用传声筒。看到“××是……的风向标 / 晴雨表 / 试金石”，先想它究竟在“指示、反映、检验”哪一件事。</Callout>
             </Block>
     </>
   )

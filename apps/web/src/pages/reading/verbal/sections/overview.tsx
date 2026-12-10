@@ -45,19 +45,19 @@ export default function S1(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">定题</span>
-              <div className="st-v">设问为「意在强调」，属说理类中心理解，重点找作者观点或对策。</div>
+              <div className="st-v">设问为“意在强调”，属说理类中心理解，重点找作者观点或对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">前文摆出「重草坪轻乔木导致高温无人问津」的现象，尾句「可见」引出核心观点：不能只追求视觉开阔，还要考虑使用体验。</div>
+              <div className="st-v">前文摆出“重草坪轻乔木导致高温无人问津”的现象，尾句“可见”引出核心观点：不能只追求视觉开阔，还要考虑使用体验。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 是首句背景引入；C 是论证现象的例子/论据（出处有误）；D 只针对「种乔木」这一局部措施，概括片面。</div>
+              <div className="st-v">A 是首句背景引入；C 是论证现象的例子/论据（出处有误）；D 只针对“种乔木”这一局部措施，概括片面。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 准确对应尾句「兼顾开阔美观与实际使用体验」的主张。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 准确对应尾句“兼顾开阔美观与实际使用体验”的主张。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -66,7 +66,7 @@ export default function S1(): ReactElement {
       <Card>
         <div className="card-title">二、阅读文段方法：句号划斜线分层</div>
         <p>
-          读长文段时在<b>句号处划斜线</b>（① / ② / ③ / ④），把每一句的角色标出来（背景 / 论证 / 转折 / 总结），从宏观上抓结构，避免「只见树木不见森林」。
+          读长文段时在<b>句号处划斜线</b>（① / ② / ③ / ④），把每一句的角色标出来（背景 / 论证 / 转折 / 总结），从宏观上抓结构，避免“只见树木不见森林”。
         </p>
       </Card>
 
@@ -88,15 +88,15 @@ export default function S1(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">分层</span>
-              <div className="st-v">按句号切分：①②③均在铺垫分析（数据量 → 质量 → 低质量后果），④由「因此」引出总结性对策，为全文重点。</div>
+              <div className="st-v">按句号切分：①②③均在铺垫分析（数据量 → 质量 → 低质量后果），④由“因此”引出总结性对策，为全文重点。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A、B、D 均出自「因此」之前的铺垫论证层，属于非重点出处（出处有误）。</div>
+              <div className="st-v">A、B、D 均出自“因此”之前的铺垫论证层，属于非重点出处（出处有误）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">C 精准对应④句「必须建立严格的数据清洗机制」。<span className="ans-pill">选 C</span></div>
+              <div className="st-v">C 精准对应④句“必须建立严格的数据清洗机制”。<span className="ans-pill">选 C</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -146,15 +146,15 @@ export default function S1(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">先说好处 → 「然而」转折引出噪音、隐私问题 → 「可见」收尾提出对策，属典型「后对策」结构，重点在尾句。</div>
+              <div className="st-v">先说好处 → “然而”转折引出噪音、隐私问题 → “可见”收尾提出对策，属典型“后对策”结构，重点在尾句。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 出自转折之前（出处有误）；C 是问题引发的现象，非对策本身；D「面临倒闭风险」无中生有。</div>
+              <div className="st-v">A 出自转折之前（出处有误）；C 是问题引发的现象，非对策本身；D“面临倒闭风险”无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 对应尾句「必须在开放与私密之间找到平衡」。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 对应尾句“必须在开放与私密之间找到平衡”。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -165,7 +165,7 @@ export default function S1(): ReactElement {
         <ul className="check">
           <li>抓住关键信息并确定文段结构后，若选项干扰弱，<b>直接锁定答案</b>，不反复犹豫。</li>
           <li>套入行文结构找准主旨或对策所在句，<b>优先比对核心句对应项</b>。</li>
-          <li>二选一纠结时，用选项分析排掉有硬伤的干扰项，让正确选项自己<b>「跳出来」</b>。</li>
+          <li>二选一纠结时，用选项分析排掉有硬伤的干扰项，让正确选项自己<b>“跳出来”</b>。</li>
         </ul>
       </Card>
 
@@ -187,15 +187,15 @@ export default function S1(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">背景引入 → 「然而」引出空心化困境 → 尾句用「既要……也要……」给出并列对策。</div>
+              <div className="st-v">背景引入 → “然而”引出空心化困境 → 尾句用“既要……也要……”给出并列对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 是转折前背景；B 只停留在问题层面（原文已有明确对策）；D「资金投入」原文未提，无中生有。</div>
+              <div className="st-v">A 是转折前背景；B 只停留在问题层面（原文已有明确对策）；D“资金投入”原文未提，无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">C 将「留住村民 + 发展产业 + 自我发展能力」准确概括为「留人兴业以增强内生动力」。<span className="ans-pill">选 C</span></div>
+              <div className="st-v">C 将“留住村民 + 发展产业 + 自我发展能力”准确概括为“留人兴业以增强内生动力”。<span className="ans-pill">选 C</span></div>
             </div>
           </div>
         </ExampleAnswer>

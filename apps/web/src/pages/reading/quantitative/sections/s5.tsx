@@ -13,7 +13,7 @@ export default function S7(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        几何问题高频且套路固定：公式熟记直接套，复杂图形善用「割补、比例、建系」三大化简手段。
+        几何问题高频且套路固定：公式熟记直接套，复杂图形善用“割补、比例、建系”三大化简手段。
       </div>
 
       <div className="stage-bar">

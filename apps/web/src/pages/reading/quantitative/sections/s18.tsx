@@ -35,7 +35,7 @@ export default function S20(): ReactElement {
                               ② 进门时夹角还是 110°：分针已经<b>追上并超过</b>时针 110°；
                               ③ 所以这期间分针相对时针多走了 110 + 110 = <b>220°</b>；
                               ④ 时间 = 220 ÷ 5.5 = <b>40</b>（分钟）。
-                              要点：<b>「两次夹角相同」→ 相对多转的角度 = 两个夹角之和</b>（一个在追上前，一个在追上后）。
+                              要点：<b>“两次夹角相同”→ 相对多转的角度 = 两个夹角之和</b>（一个在追上前，一个在追上后）。
                               三个必背数据要脱口而出：分针 <b>6°/分</b>、时针 <b>0.5°/分</b>、速度差 <b>5.5°/分</b>。
                         <span className="correct">答案：C</span>
                       </ExampleAnswer>
@@ -68,7 +68,7 @@ export default function S20(): ReactElement {
                       <text x={222} y={180} fontSize={14} fill="#1a1a2e" fontWeight="700">分针 6°/分，时针 0.5°/分</text>
                       <text x={222} y={206} fontSize={14} fill="#1a1a2e" fontWeight="700">速度差 = 5.5°/分</text>
                     </svg>
-                    <figcaption>把钟面当成「环形跑道」：分针每分走 6°，时针每分走 0.5°，<b>分针追时针的速度差恒为 5.5°/分钟</b>。求重合 / 垂直 / 成直线，都是「追及角度 ÷ 5.5」。</figcaption>
+                    <figcaption>把钟面当成“环形跑道”：分针每分走 6°，时针每分走 0.5°，<b>分针追时针的速度差恒为 5.5°/分钟</b>。求重合 / 垂直 / 成直线，都是“追及角度 ÷ 5.5”。</figcaption>
                   </figure>
                     <DataTable>
                       <thead><tr><th>问法</th><th>追及角度</th><th>公式</th></tr></thead><tbody>

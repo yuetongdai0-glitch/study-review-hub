@@ -10,14 +10,14 @@ export default function S22(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「<b>说不到一块</b>」五兄弟：各持己见（各人坚持自己的）／众说纷纭（说法多而乱）／莫衷一是（不能得出一致结论）／各执一词（各人坚持一种说法，互不相让）／见仁见智（各自角度不同，各有道理，中性）。<br />「<b>看偏了</b>」六兄弟：以偏概全（用局部代替整体）／一孔之见（见识狭窄，谦辞）／管窥蠡测（看得少、量得浅）／管中窥豹（只看到一部分）／坐井观天（眼界小）／一叶障目（被局部遮蔽）。
+              “<b>说不到一块</b>”五兄弟：各持己见（各人坚持自己的）／众说纷纭（说法多而乱）／莫衷一是（不能得出一致结论）／各执一词（各人坚持一种说法，互不相让）／见仁见智（各自角度不同，各有道理，中性）。<br />“<b>看偏了</b>”六兄弟：以偏概全（用局部代替整体）／一孔之见（见识狭窄，谦辞）／管窥蠡测（看得少、量得浅）／管中窥豹（只看到一部分）／坐井观天（眼界小）／一叶障目（被局部遮蔽）。
             </Callout>
       
             <Block>
               <BlockTitle>词群 1（本讲共 41 词）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>各持己见</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">争论</span></div>
-              <div className="wg-d">各人坚持自己的意见，<b>强调「坚持」</b></div>
+              <div className="wg-d">各人坚持自己的意见，<b>强调“坚持”</b></div>
               <div className="wg-e">会上各持己见，讨论了三个小时也没定下来。</div>
             </div>
             <div className="wg">
@@ -37,7 +37,7 @@ export default function S22(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>见仁见智</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">各有道理</span></div>
-              <div className="wg-d">从不同角度看各有道理（中性，不含「错」）</div>
+              <div className="wg-d">从不同角度看各有道理（中性，不含“错”）</div>
               <div className="wg-e">对这部作品的评价见仁见智。</div>
             </div>
             <div className="wg">
@@ -160,7 +160,7 @@ export default function S22(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>一语成谶</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">不幸言中</span></div>
               <div className="wg-d">一句不吉利的话竟然应验了（谶＝预言）</div>
-              <div className="wg-e">他开玩笑说「这楼要塌」，不想一语成谶。</div>
+              <div className="wg-e">他开玩笑说“这楼要塌”，不想一语成谶。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>字字珠玑</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">文辞美</span></div>
@@ -202,7 +202,7 @@ export default function S22(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>差强人意</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">勉强满意</span></div>
-              <div className="wg-d">大体上还能使人满意（<b>不是「不满意」</b>）</div>
+              <div className="wg-d">大体上还能使人满意（<b>不是“不满意”</b>）</div>
               <div className="wg-e">初稿虽粗糙，但已差强人意。</div>
             </div>
             <div className="wg">
@@ -251,9 +251,9 @@ export default function S22(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>抽样调查只覆盖了城区的三个社区，就据此判断「全市养老需求已饱和」，这种____的结论，容易误导决策。</ExampleQuestion>
+                <ExampleQuestion>抽样调查只覆盖了城区的三个社区，就据此判断“全市养老需求已饱和”，这种____的结论，容易误导决策。</ExampleQuestion>
                 <ExampleOptions><span>A. 以偏概全</span><span>B. 管中窥豹</span><span>C. 一叶障目</span><span>D. 坐井观天</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中「<b>三个社区 → 全市</b>」是明显的<b>用局部代替整体做结论</b>，选「以偏概全」。「管中窥豹」只是<b>看到一部分</b>，不一定下结论，语气更轻；「一叶障目」强调<b>被局部现象蒙蔽</b>，多指主观上被遮住；「坐井观天」强调<b>眼界狭小</b>，多形容人的格局，不用于「抽样结论」。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：句中“<b>三个社区 → 全市</b>”是明显的<b>用局部代替整体做结论</b>，选“以偏概全”。“管中窥豹”只是<b>看到一部分</b>，不一定下结论，语气更轻；“一叶障目”强调<b>被局部现象蒙蔽</b>，多指主观上被遮住；“坐井观天”强调<b>眼界狭小</b>，多形容人的格局，不用于“抽样结论”。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

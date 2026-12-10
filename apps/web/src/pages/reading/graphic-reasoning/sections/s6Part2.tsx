@@ -12,12 +12,12 @@ export default function S6Part2(): ReactElement {
       <Block>
         <BlockTitle>4. 公共边：两个面共用同一条边</BlockTitle>
         <p><b>什么是公共边？</b>公共边是两个图形共同拥有的边。</p>
-        <Callout variant="formula"><span className="formula">口诀：构成直角的两条边是同一个边 / 一列（行）连着 4 个面，两端是同一条边 / 「直角边」随便「滚」</span></Callout>
-        <p><b>「公共边」快速记忆：</b></p>
+        <Callout variant="formula"><span className="formula">口诀：构成直角的两条边是同一个边 / 一列（行）连着 4 个面，两端是同一条边 / “直角边”随便“滚”</span></Callout>
+        <p><b>“公共边”快速记忆：</b></p>
         <PointList>
           <li>① <b>构成直角的两条边</b>——折起后是同一条边；</li>
           <li>② <b>一列/一行连着 4 个面的两端</b>——是同一条边；</li>
-          <li>③ <b>「直角边」随便「滚」</b>（1-4-1 里，直角处的边可以沿圈滚动着找）。</li>
+          <li>③ <b>“直角边”随便“滚”</b>（1-4-1 里，直角处的边可以沿圈滚动着找）。</li>
         </PointList>
         <Callout variant="tip">
           <b>真实测评：</b>优点——公共边周边图案，区分很快；缺点——两边的图案一样时，左右容易混淆（<b>搭配箭头法</b>可以解决）。<br />
@@ -62,9 +62,9 @@ export default function S6Part2(): ReactElement {
             </g>
       </svg><figcaption>选项 A / B / C / D（斜线位置示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>三个可见面各有一条斜线。以立体图中「三条斜线共用一个顶点、其中一条在顶面」为参照，用<b>公共边</b>把展开图上的斜线「滚」到一起比对：<br />
+              <b>解析：</b>三个可见面各有一条斜线。以立体图中“三条斜线共用一个顶点、其中一条在顶面”为参照，用<b>公共边</b>把展开图上的斜线“滚”到一起比对：<br />
               B、C、D 折起后斜线的走向（与公共边的尖角位置）都与立体图对不上；<br />
-              A 项折起后，顶面斜线与正面斜线正好在公共边上「共点」，与立体图一致 → 正确。
+              A 项折起后，顶面斜线与正面斜线正好在公共边上“共点”，与立体图一致 → 正确。
               <br /><span className="correct">答案：A</span>
             </ExampleAnswer>
           </ExampleBody>
@@ -120,14 +120,14 @@ export default function S6Part2(): ReactElement {
       <Block>
         <BlockTitle>5. 公共点：三个面交汇处的那一个点</BlockTitle>
         <PointList>
-          <li><b>相邻三个面的公共点是唯一的</b>——所以它天然是一个「唯一点」；</li>
+          <li><b>相邻三个面的公共点是唯一的</b>——所以它天然是一个“唯一点”；</li>
           <li><b>折叠前后相邻关系（公共点引出的线或图形）保持不变</b>。</li>
         </PointList>
         <Callout variant="tip">
           <b>真实测评：</b>优点——① 唯一性，不用纠结选哪个公共边；② 图案和线条排除快。<br />
           缺点——三个面的相对位置（顺时针还是逆时针）区分不了，需要靠箭头法/画边法补。
         </Callout>
-        <p>适用信号：<b>没有「唯一」，且三个面离得很近</b> → 优先用公共点。</p>
+        <p>适用信号：<b>没有“唯一”，且三个面离得很近</b> → 优先用公共点。</p>
       
         <Example>
           <ExampleHeader>📝 例题8 · 六面体（公共点 · 2025 山东事业）</ExampleHeader>
@@ -182,7 +182,7 @@ export default function S6Part2(): ReactElement {
             </g>
       </svg><figcaption>选项 A / B / C / D（三角、半圆、折线位置示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>立体图三面很近、而且没有明显「唯一」的点或边 → 用<b>公共点</b>：三个面交汇的那个点是唯一的，折叠前后「从公共点引出的线」不变。<br />
+              <b>解析：</b>立体图三面很近、而且没有明显“唯一”的点或边 → 用<b>公共点</b>：三个面交汇的那个点是唯一的，折叠前后“从公共点引出的线”不变。<br />
               把立体图公共点处的三条线（一条走向左前、一条走向右前、一条竖直向下）与各选项展开图对应的三面交点比对：B、C、D 在对应公共点处引出的线数目/方向都对不上；<br />
               A 项在对应公共点处的三条线方向与立体图一致 → 正确。
               <br /><span className="correct">答案：A</span>
@@ -237,7 +237,7 @@ export default function S6Part2(): ReactElement {
               <text x={391} y={110} fill="#1f2937" fontSize={14} textAnchor="middle">D</text>
             </svg><figcaption>选项 A / B / C / D</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>展开图中有黑三角（左面）与灰三角（下面）「位置很近」，且面上图案多为交叉线，没有明显唯一 → 用<b>公共点</b>。<br />
+              <b>解析：</b>展开图中有黑三角（左面）与灰三角（下面）“位置很近”，且面上图案多为交叉线，没有明显唯一 → 用<b>公共点</b>。<br />
               关键点：黑三角、灰三角与某一交叉面的<b>三面公共点</b>只有一个。折叠后从这个公共点引出的线（黑三角的一条边 + 交叉线的一段）必须同时出现，且方向一致。<br />
               A、C、D 在对应公共点处引出的线条数目或方向都不符（C 甚至把灰三角与交叉线的相对位置放反）；B 项黑三角的直角边、交叉线交点与公共点的位置关系与展开图完全一致 → 正确。
               <br /><span className="correct">答案：B</span>
@@ -246,7 +246,7 @@ export default function S6Part2(): ReactElement {
         </Example>
       
         <Example>
-          <ExampleHeader>📝 例题10 · 六面体（6 个面都一样 → 找「特殊关系」· 2024 山东）</ExampleHeader>
+          <ExampleHeader>📝 例题10 · 六面体（6 个面都一样 → 找“特殊关系”· 2024 山东）</ExampleHeader>
           <ExampleBody>
             <ExampleQuestion>左图是给定纸盒的外表面展开图，下面哪一项能由它折叠而成？</ExampleQuestion>
             <figure className="fig"><svg viewBox="0 0 286 170" role="img" aria-label="例题10展开图：阶梯形，各面均为含黑白小三角与线条的面">
@@ -268,7 +268,7 @@ export default function S6Part2(): ReactElement {
                 <line x1={222} y1={50} x2={222} y2={92} />
               </g>
             </g>
-      </svg><figcaption>图：例题 10 的展开图（阶梯形；6 个面图案相似 → 必须找「特殊关系」）</figcaption></figure>
+      </svg><figcaption>图：例题 10 的展开图（阶梯形；6 个面图案相似 → 必须找“特殊关系”）</figcaption></figure>
             <figure className="fig"><svg viewBox="0 0 457 135" role="img" aria-label="例题10四个选项：正方体各面为黑白小三角与线条">
               <g stroke="#1f2937" strokeWidth={2} fill="none">
                 <rect x={26} y={46} width={46} height={46} /><polygon points="26,46 47,31 93,31 72,46" /><polygon points="72,46 93,31 93,77 72,92" />
@@ -297,26 +297,26 @@ export default function S6Part2(): ReactElement {
               <text x={391} y={110} fill="#1f2937" fontSize={14} textAnchor="middle">D</text>
             </svg><figcaption>选项 A / B / C / D（黑白三角位置示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>6 个面长得都差不多（都有黑三角 + 斜线）→ <b>不能看图案本身，要找「特殊关系」</b>：先定相对面，再看相邻面的<b>黑白三角朝向</b>是否与展开图一致。<br />
-              A、C、D 折起后，黑三角的「尖」相对公共边的方向都反了；只有 B 项三个可见面的黑三角朝向组合与展开图相符 → 正确。
+              <b>解析：</b>6 个面长得都差不多（都有黑三角 + 斜线）→ <b>不能看图案本身，要找“特殊关系”</b>：先定相对面，再看相邻面的<b>黑白三角朝向</b>是否与展开图一致。<br />
+              A、C、D 折起后，黑三角的“尖”相对公共边的方向都反了；只有 B 项三个可见面的黑三角朝向组合与展开图相符 → 正确。
               <br /><span className="correct">答案：B</span>
             </ExampleAnswer>
           </ExampleBody>
         </Example>
       </Block>
       <Block>
-        <BlockTitle>6. 拔高：图形唯一性、外形轮廓与「特殊关系」</BlockTitle>
+        <BlockTitle>6. 拔高：图形唯一性、外形轮廓与“特殊关系”</BlockTitle>
         <PointList>
-          <li><b>利用图形的唯一性做题（箭头法）</b>：同一个立方体的不同视角题，面与面的位置关系不变，把「唯一的面」当作参照即可代入选项。</li>
-          <li><b>外部轮廓定方向</b>：只能帮我们确定「哪个方向是哪个方向」，判断相邻关系时仍要回到箭头法/公共边。</li>
-          <li><b>6 个面都一样 → 找「特殊关系」</b>：找那个特殊的角、特殊的尖，或者黑白块拼成的那条唯一的边。</li>
-          <li><b>黑白色块粘成的长方体</b>：核心是「<b>公共边两边的颜色保持一致</b>」（两边的格子颜色必须接得上）。</li>
+          <li><b>利用图形的唯一性做题（箭头法）</b>：同一个立方体的不同视角题，面与面的位置关系不变，把“唯一的面”当作参照即可代入选项。</li>
+          <li><b>外部轮廓定方向</b>：只能帮我们确定“哪个方向是哪个方向”，判断相邻关系时仍要回到箭头法/公共边。</li>
+          <li><b>6 个面都一样 → 找“特殊关系”</b>：找那个特殊的角、特殊的尖，或者黑白块拼成的那条唯一的边。</li>
+          <li><b>黑白色块粘成的长方体</b>：核心是“<b>公共边两边的颜色保持一致</b>”（两边的格子颜色必须接得上）。</li>
         </PointList>
       
         <Example>
           <ExampleHeader>📝 例题11 · 六面体（同一立方体不同视角 · 2025 上海）</ExampleHeader>
           <ExampleBody>
-            <ExampleQuestion>以下是同一个立方体的不同视角，则「？」处的图形是：</ExampleQuestion>
+            <ExampleQuestion>以下是同一个立方体的不同视角，则“？”处的图形是：</ExampleQuestion>
             <figure className="fig"><svg viewBox="0 0 438 112" role="img" aria-label="例题11：四个正方体为同一立方体不同视角，第四个体为问号">
       <g transform="translate(6,0)">
               <g stroke="#1f2937" strokeWidth={2} fill="none">
@@ -335,7 +335,7 @@ export default function S6Part2(): ReactElement {
                 <text x={368} y={80} fill="#1f2937" fontSize={30} textAnchor="middle">?</text>
               </g>
             </g>
-      </svg><figcaption>图：例题 11 的四个视角（第 4 个为「？」）</figcaption></figure>
+      </svg><figcaption>图：例题 11 的四个视角（第 4 个为“？”）</figcaption></figure>
             <figure className="fig"><svg viewBox="0 0 420 111" role="img" aria-label="例题11四个选项：小于号、E、山、V">
       <g transform="translate(0,2)">
               <g stroke="#1f2937" strokeWidth={2.2} fill="none">
@@ -354,9 +354,9 @@ export default function S6Part2(): ReactElement {
             </g>
       </svg><figcaption>选项 A（&lt;） / B（E） / C（山） / D（V）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>同一个立方体的不同视角 → <b>图形位置关系不变</b>，用「<b>代入选项</b>」的办法试。<br />
-              由前三个视角可以先锁定各面之间的相邻顺序（例如「N」与「V」相邻、「X」与「N」相邻，且同一个字的斜边始终朝着同一条边，「V」与「X」的开口方向也可互相印证）。<br />
-              把 B、C、D 依次代入，都会在某个视角上出现相邻关系矛盾（B 的 E 朝向、C 的「山」缺口方向、D 的 V 开口方向都对不上）；只有 A 项（&lt;）代入后四个视角能同时自洽 → 正确。
+              <b>解析：</b>同一个立方体的不同视角 → <b>图形位置关系不变</b>，用“<b>代入选项</b>”的办法试。<br />
+              由前三个视角可以先锁定各面之间的相邻顺序（例如“N”与“V”相邻、“X”与“N”相邻，且同一个字的斜边始终朝着同一条边，“V”与“X”的开口方向也可互相印证）。<br />
+              把 B、C、D 依次代入，都会在某个视角上出现相邻关系矛盾（B 的 E 朝向、C 的“山”缺口方向、D 的 V 开口方向都对不上）；只有 A 项（&lt;）代入后四个视角能同时自洽 → 正确。
               <br /><span className="correct">答案：A</span>
             </ExampleAnswer>
           </ExampleBody>
@@ -405,8 +405,8 @@ export default function S6Part2(): ReactElement {
               <text x={392} y={110} fill="#1f2937" fontSize={14} textAnchor="middle">D</text>
             </svg><figcaption>选项 A / B / C / D（面内四格的小三角/圆点示意还原）</figcaption></figure>
             <ExampleAnswer>
-              <b>解析：</b>提示——<b>利用图形的唯一性做题（箭头法）</b>，讲义把这里分成「外部」与「内部」两套标记：先看面与面之间的<b>外部轮廓</b>（哪个角是尖的、哪个方向朝外），再看面内小三角的<b>内部</b>朝向。<br />
-              A、B、C 都会出现「小三角的尖朝向错误」或「圆点所在格的位置不对」；只有 D 项两个可见面的内部小三角朝向与外部轮廓方向同时吻合 → 正确。
+              <b>解析：</b>提示——<b>利用图形的唯一性做题（箭头法）</b>，讲义把这里分成“外部”与“内部”两套标记：先看面与面之间的<b>外部轮廓</b>（哪个角是尖的、哪个方向朝外），再看面内小三角的<b>内部</b>朝向。<br />
+              A、B、C 都会出现“小三角的尖朝向错误”或“圆点所在格的位置不对”；只有 D 项两个可见面的内部小三角朝向与外部轮廓方向同时吻合 → 正确。
               <br /><span className="correct">答案：D</span>
             </ExampleAnswer>
           </ExampleBody>

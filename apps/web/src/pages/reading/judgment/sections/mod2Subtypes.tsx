@@ -29,13 +29,13 @@ export default function Mod2Subtypes(): ReactElement {
           </tbody>
         </table>
         <div className="jingle">
-          <div className="jt">✏️「如果没有 X……」反事实判别（针对「X 有效 / X 是好措施」类结论）</div>
+          <div className="jt">✏️“如果没有 X……”反事实判别（针对“X 有效 / X 是好措施”类结论）</div>
           <b>加强：</b>如果没有 X，情况会<b>更差</b>（反向证明 X 确实起了正向作用）。<br />
           <b>削弱：</b>如果没有 X，情况会<b>更好</b>（说明 X 没帮上忙甚至起反作用）。
         </div>
         <ExerciseCard>
           <ExerciseTitle>例 · 一般型削弱</ExerciseTitle>
-          <div className="q">某市推行「错峰上下班」三月后早高峰拥堵指数降 12%，市政府认为该政策缓解了交通压力。<b>最能削弱</b>的是：</div>
+          <div className="q">某市推行“错峰上下班”三月后早高峰拥堵指数降 12%，市政府认为该政策缓解了交通压力。<b>最能削弱</b>的是：</div>
           <ul className="ex-opts ex-opts-1">
             <li><b>A.</b> 同期该市新开通 3 条地铁线路，分流了大量通勤客流</li>
             <li><b>B.</b> 部分市民反映错峰上下班影响工作效率</li>
@@ -67,7 +67,7 @@ export default function Mod2Subtypes(): ReactElement {
         </table>
 
         <h4>① 前提型（必要条件）</h4>
-        <p><b>核心分辨：</b>前提是必要条件（没它不行）——「是前提 ⇒ 必能加强」✔，但「能加强 ⇒ 必是前提」<b>✗</b>。操作：找结论与核心论据的<b>跳跃概念搭桥</b>；若无明显搭桥，只对「加强项/貌似加强项」做<b>否定代入验证</b>（无关和削弱项直接跳过）。考场没时间可优先盯<b>结论中出现的新概念</b>。</p>
+        <p><b>核心分辨：</b>前提是必要条件（没它不行）——“是前提 ⇒ 必能加强”✔，但“能加强 ⇒ 必是前提”<b>✗</b>。操作：找结论与核心论据的<b>跳跃概念搭桥</b>；若无明显搭桥，只对“加强项/貌似加强项”做<b>否定代入验证</b>（无关和削弱项直接跳过）。考场没时间可优先盯<b>结论中出现的新概念</b>。</p>
         <ExerciseCard>
           <ExerciseTitle>例 1 · 前提型（搭桥 + 反向验证）</ExerciseTitle>
           <div className="q">中学生要提升逻辑能力，所以中学生要学数学课。最可能的前提是：</div>
@@ -79,7 +79,7 @@ export default function Mod2Subtypes(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">搭桥</span><div className="st-v">论据「提升逻辑能力」→ 结论「学数学课」，B 直接搭桥。</div></div>
+              <div className="ex-step"><span className="st-k">搭桥</span><div className="st-v">论据“提升逻辑能力”→ 结论“学数学课”，B 直接搭桥。</div></div>
               <div className="ex-step"><span className="st-k st-ans">反验</span><div className="st-v">否定 B（提升逻辑不必学数学）→ 原论证立刻坍塌 ✔。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
@@ -94,14 +94,14 @@ export default function Mod2Subtypes(): ReactElement {
           </div>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">解释型</span><div className="st-v">需同时解释「广告少」且「销量涨」。A「口碑自发推荐」说明不靠广告照样拉动销量，兼顾双方（B/C/D 均无法解释销量反增）。<span className="ans-pill">选 A</span></div></div>
-              <div className="ex-step"><span className="st-k">结论型</span><div className="st-v">A、C 绝对化，D 偷换为「治疗」；B 用「可能有助于」精准同义转述。<span className="ans-pill">选 B</span></div></div>
+              <div className="ex-step"><span className="st-k">解释型</span><div className="st-v">需同时解释“广告少”且“销量涨”。A“口碑自发推荐”说明不靠广告照样拉动销量，兼顾双方（B/C/D 均无法解释销量反增）。<span className="ans-pill">选 A</span></div></div>
+              <div className="ex-step"><span className="st-k">结论型</span><div className="st-v">A、C 绝对化，D 偷换为“治疗”；B 用“可能有助于”精准同义转述。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
         </ExerciseCard>
 
         <h4>④ 评价型 · 三条解题路线</h4>
-        <p><span className="pill pill-key">问法注意</span>问「最能说明上述推理<b>不成立</b>的是」，依然是<b>找与题干结构/错误相同</b>的选项（用同类荒谬推理反讽题干）。</p>
+        <p><span className="pill pill-key">问法注意</span>问“最能说明上述推理<b>不成立</b>的是”，依然是<b>找与题干结构/错误相同</b>的选项（用同类荒谬推理反讽题干）。</p>
 
         <h5>路线一 · 结合必然性（字母抠骨架 · 最高频）</h5>
         <table className="tight">
@@ -143,8 +143,8 @@ export default function Mod2Subtypes(): ReactElement {
           </div>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">例 5</span><div className="st-v">题干骨架：<code>A→B；所以 非A→非B</code>（把充分当必要）。C「对接→有生命；不对接→没生命」完全一致（B 是正确必要条件推理）。<span className="ans-pill">选 C</span></div></div>
-              <div className="ex-step"><span className="st-k">例 6</span><div className="st-v">题干骨架：<code>A→B；非A→B ⇒ B</code>（两条路归于同一结论 B）。B「工作/不工作均不得安闲」完全一致（A 得两个不同结论，C 得矛盾，D 为有效逆否）。<span className="ans-pill">选 B</span></div></div>
+              <div className="ex-step"><span className="st-k">例 5</span><div className="st-v">题干骨架：<code>A→B；所以 非A→非B</code>（把充分当必要）。C“对接→有生命；不对接→没生命”完全一致（B 是正确必要条件推理）。<span className="ans-pill">选 C</span></div></div>
+              <div className="ex-step"><span className="st-k">例 6</span><div className="st-v">题干骨架：<code>A→B；非A→B ⇒ B</code>（两条路归于同一结论 B）。B“工作/不工作均不得安闲”完全一致（A 得两个不同结论，C 得矛盾，D 为有效逆否）。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -161,7 +161,7 @@ export default function Mod2Subtypes(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">概括</span><div className="st-v">题干为「列举若干个体样本 → 推出全体」（枚举归纳）。B 同样列举个体天鹅推全体；A 是整体子集推更大集合，C 为证言佐证，D 为有效演绎三段论。</div></div>
+              <div className="ex-step"><span className="st-k">概括</span><div className="st-v">题干为“列举若干个体样本 → 推出全体”（枚举归纳）。B 同样列举个体天鹅推全体；A 是整体子集推更大集合，C 为证言佐证，D 为有效演绎三段论。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">枚举归纳结构完全一致的是 B。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
@@ -173,28 +173,28 @@ export default function Mod2Subtypes(): ReactElement {
             <tr><th style={{ width: '96px' }}>谬误名</th><th>本质特征</th><th>典型示例</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>自相矛盾</b></td><td data-label="本质特征">同一论证既肯定又否定同一命题</td><td data-label="示例">「我从不说谎——上次说谎是被逼的」</td></tr>
-            <tr><td><b>偷换概念</b></td><td data-label="本质特征">同一词前后含义不同却混为一谈</td><td data-label="示例">「群众是英雄，我是群众，所以我是英雄」（集合 vs 个体）</td></tr>
-            <tr><td><b>转移话题</b></td><td data-label="本质特征">答非所问，回避核心问题</td><td data-label="示例">问「为何迟到？」答「今天天气真好」</td></tr>
-            <tr><td><b>并列不当</b></td><td data-label="本质特征">把包含关系（属与种）并列</td><td data-label="示例">「爱吃苹果、香蕉和水果」</td></tr>
-            <tr><td><b>诉诸无知</b></td><td data-label="本质特征">以「无法证伪」推「为真」（或反之）</td><td data-label="示例">「没人证明鬼不存在，所以鬼存在」</td></tr>
-            <tr><td><b>诉诸权威</b></td><td data-label="本质特征">以名望/权威代替实质论证</td><td data-label="示例">「某明星说这药有效，所以一定有效」</td></tr>
-            <tr><td><b>非黑即白</b></td><td data-label="本质特征">把多种可能强压成两种极端</td><td data-label="示例">「你不支持我，就是反对我」</td></tr>
-            <tr><td><b>强加因果</b></td><td data-label="本质特征">把先后发生或偶然相关说成因果</td><td data-label="示例">「吃药后次日感冒好了，故是这药治好的」</td></tr>
-            <tr><td><b>循环论证</b></td><td data-label="本质特征">用结论本身（换种说法）证明结论</td><td data-label="示例">「他一定对，因为他从不说错话」</td></tr>
+            <tr><td><b>自相矛盾</b></td><td data-label="本质特征">同一论证既肯定又否定同一命题</td><td data-label="示例">“我从不说谎——上次说谎是被逼的”</td></tr>
+            <tr><td><b>偷换概念</b></td><td data-label="本质特征">同一词前后含义不同却混为一谈</td><td data-label="示例">“群众是英雄，我是群众，所以我是英雄”（集合 vs 个体）</td></tr>
+            <tr><td><b>转移话题</b></td><td data-label="本质特征">答非所问，回避核心问题</td><td data-label="示例">问“为何迟到？”答“今天天气真好”</td></tr>
+            <tr><td><b>并列不当</b></td><td data-label="本质特征">把包含关系（属与种）并列</td><td data-label="示例">“爱吃苹果、香蕉和水果”</td></tr>
+            <tr><td><b>诉诸无知</b></td><td data-label="本质特征">以“无法证伪”推“为真”（或反之）</td><td data-label="示例">“没人证明鬼不存在，所以鬼存在”</td></tr>
+            <tr><td><b>诉诸权威</b></td><td data-label="本质特征">以名望/权威代替实质论证</td><td data-label="示例">“某明星说这药有效，所以一定有效”</td></tr>
+            <tr><td><b>非黑即白</b></td><td data-label="本质特征">把多种可能强压成两种极端</td><td data-label="示例">“你不支持我，就是反对我”</td></tr>
+            <tr><td><b>强加因果</b></td><td data-label="本质特征">把先后发生或偶然相关说成因果</td><td data-label="示例">“吃药后次日感冒好了，故是这药治好的”</td></tr>
+            <tr><td><b>循环论证</b></td><td data-label="本质特征">用结论本身（换种说法）证明结论</td><td data-label="示例">“他一定对，因为他从不说错话”</td></tr>
           </tbody>
         </table>
 
         <ExerciseCard>
           <ExerciseTitle>例 8 · 谬误辨析（转移话题 &amp; 诉诸无知）</ExerciseTitle>
           <div className="q">
-            <b>①</b> 妈妈：「你不是喜欢吃鱼吗？怎么不多吃点？」孩子：「我今天心情特别好。」（犯了什么错误？）<br />
-            <b>②</b>「谁也没法证明外星人不存在，所以外星人一定存在。」（犯了什么错误？）
+            <b>①</b> 妈妈：“你不是喜欢吃鱼吗？怎么不多吃点？”孩子：“我今天心情特别好。”（犯了什么错误？）<br />
+            <b>②</b>“谁也没法证明外星人不存在，所以外星人一定存在。”（犯了什么错误？）
           </div>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">第①题</span><div className="st-v">绕开「为什么不多吃鱼」改谈心情 → <b>转移话题</b>。</div></div>
-              <div className="ex-step"><span className="st-k">第②题</span><div className="st-v">以「无法证明不存在」推「一定存在」→ <b>诉诸无知</b>。</div></div>
+              <div className="ex-step"><span className="st-k">第①题</span><div className="st-v">绕开“为什么不多吃鱼”改谈心情 → <b>转移话题</b>。</div></div>
+              <div className="ex-step"><span className="st-k">第②题</span><div className="st-v">以“无法证明不存在”推“一定存在”→ <b>诉诸无知</b>。</div></div>
             </div>
           </div>
         </ExerciseCard>

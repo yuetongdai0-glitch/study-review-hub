@@ -10,7 +10,7 @@ export default function S6(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>设问为「填入文中画横线部分最恰当的一项是」。<b>核心抓手：</b>宏观先看空缺站位（开头总起 / 中间过渡 / 结尾总结），微观盯紧主语一致、代词指代与关联搭配。
+        <b>题型识别：</b>设问为“填入文中画横线部分最恰当的一项是”。<b>核心抓手：</b>宏观先看空缺站位（开头总起 / 中间过渡 / 结尾总结），微观盯紧主语一致、代词指代与关联搭配。
       </p>
 
       <Card>
@@ -46,7 +46,7 @@ export default function S6(): ReactElement {
       <figure className="fig">
         <svg viewBox="0 0 640 272" role="img" aria-label="填入句在开头、中间、结尾分别承担的作用">
           <text x={320} y={24} textAnchor="middle" fontSize={14} fontWeight="700" fill="#1e293b">
-            填入句的作用由「它站在哪个位置」决定
+            填入句的作用由“它站在哪个位置”决定
           </text>
           <text x={115} y={56} textAnchor="middle" fontSize={14} fontWeight="700" fill="#92400e">
             填在开头
@@ -119,11 +119,11 @@ export default function S6(): ReactElement {
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 落脚「自主权」，后文并未围绕自主权展开；C 侧重「影响深」、D 侧重「资源要素流动」，均无法统摄后文「顶层设计 + 干部素质 + 社会基础」的多维度举措。</div>
+              <div className="st-v">B 落脚“自主权”，后文并未围绕自主权展开；C 侧重“影响深”、D 侧重“资源要素流动”，均无法统摄后文“顶层设计 + 干部素质 + 社会基础”的多维度举措。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A「事关国家发展大局」与后文多维度国家层面的建设举措高度呼应。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A“事关国家发展大局”与后文多维度国家层面的建设举措高度呼应。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -147,15 +147,15 @@ export default function S6(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">微观关联词：「越……越……」表正相关联动，空前为「接种的社区成员越多」，空处须接「就越……」且与首句主体「整个社区」保持一致。</div>
+              <div className="st-v">微观关联词：“越……越……”表正相关联动，空前为“接种的社区成员越多”，空处须接“就越……”且与首句主体“整个社区”保持一致。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B、D 用「才能」，「越……才……」关联词搭配错误；C 主体偷换为「少数拒绝接种疫苗的人群」，偏离首句「保护整个社区」。</div>
+              <div className="st-v">B、D 用“才能”，“越……才……”关联词搭配错误；C 主体偷换为“少数拒绝接种疫苗的人群”，偏离首句“保护整个社区”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 既满足「越……越……」句式搭配，又呼应首句「保护整个社区免受疾病侵害」。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 既满足“越……越……”句式搭配，又呼应首句“保护整个社区免受疾病侵害”。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -165,16 +165,16 @@ export default function S6(): ReactElement {
         <div className="card-title">二、微观盯细节（六条硬尺子）</div>
         <ul className="check">
           <li><b>语法结构一致：</b>主谓宾搭配顺畅，前后分句结构尽量对称。</li>
-          <li><b>逻辑关联词搭配：</b>「越…越…」「只有…才…」「只要…就…」「不是…而是…」严格配对。</li>
+          <li><b>逻辑关联词搭配：</b>“越…越…”“只有…才…”“只要…就…”“不是…而是…”严格配对。</li>
           <li><b>全文主语一致：</b>空缺句主语不得擅自切换成无关小主体。</li>
-          <li><b>指示代词回指明确：</b>后文出现「这、其、该、两者」，空缺句里必须留出对应指代对象。</li>
+          <li><b>指示代词回指明确：</b>后文出现“这、其、该、两者”，空缺句里必须留出对应指代对象。</li>
           <li><b>二选一比句式：</b>意思都通时，优先选与前后文句式、节奏最接近的一句。</li>
           <li><b>前后提示不足看首句：</b>临近上下句线索不够时，必须回头呼应首句中心。</li>
         </ul>
       </Card>
 
       <Example>
-        <div className="example-tag">例 3 · 真题 2022 国考｜填在中间（代词「两者」承上启下）</div>
+        <div className="example-tag">例 3 · 真题 2022 国考｜填在中间（代词“两者”承上启下）</div>
         <ExampleQuestion>
           <p>
             依托数字文化资源进行新文旅业态和产品的开发，是文物古迹焕发新活力、增强吸引力的重要手段。但科技应用应有边界，即______。一旦两者有冲突，理应遵循<b>保护优先原则</b>。
@@ -191,15 +191,15 @@ export default function S6(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">「即」是对「科技应用应有边界」的解释；后文说「一旦两者有冲突，遵循保护优先」——「两者」指前文的「开发利用」与「文物保护」。</div>
+              <div className="st-v">“即”是对“科技应用应有边界”的解释；后文说“一旦两者有冲突，遵循保护优先”——“两者”指前文的“开发利用”与“文物保护”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「适度开发」重复转折前话题；B「真实性与娱乐性」、C「沉浸式体验与文化内涵」均无法直接对应后文「保护优先」的保护底线。</div>
+              <div className="st-v">A“适度开发”重复转折前话题；B“真实性与娱乐性”、C“沉浸式体验与文化内涵”均无法直接对应后文“保护优先”的保护底线。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">D「不能对资源本身及其价值造成破坏」正是「保护边界」，与后文「保护优先」无缝咬合。<span className="ans-pill">选 D</span></div>
+              <div className="st-v">D“不能对资源本身及其价值造成破坏”正是“保护边界”，与后文“保护优先”无缝咬合。<span className="ans-pill">选 D</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -225,15 +225,15 @@ export default function S6(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">站位</span>
-              <div className="st-v">空缺在中间，前句讲「地图是文化符号」，后句紧接「老地图记录城市变迁、承载集体记忆」，须起到承上启下过渡。</div>
+              <div className="st-v">空缺在中间，前句讲“地图是文化符号”，后句紧接“老地图记录城市变迁、承载集体记忆”，须起到承上启下过渡。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 转向「现代地图」与后文「老地图」背离；C「技术落后」无中生有；D「依赖程度」脱离语境。</div>
+              <div className="st-v">B 转向“现代地图”与后文“老地图”背离；C“技术落后”无中生有；D“依赖程度”脱离语境。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 用「它」承接地图，并引出下文「记录城市变迁」。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 用“它”承接地图，并引出下文“记录城市变迁”。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -257,11 +257,11 @@ export default function S6(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">站位</span>
-              <div className="st-v">空缺在开头，后文「这些传统元素被提取重组、融入现代生活用品」是例证展开，首句必须总起「传统文化 + 融入现代生活」。</div>
+              <div className="st-v">空缺在开头，后文“这些传统元素被提取重组、融入现代生活用品”是例证展开，首句必须总起“传统文化 + 融入现代生活”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 谈中西差异、C 谈法律保障，后文均未提及；D「已经失传」与后文「不断提取重组」矛盾。</div>
+              <div className="st-v">B 谈中西差异、C 谈法律保障，后文均未提及；D“已经失传”与后文“不断提取重组”矛盾。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>

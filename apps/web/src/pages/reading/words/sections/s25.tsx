@@ -10,7 +10,7 @@ export default function S26(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              前半段写「<b>穷与富</b>」：一文不名（一个钱没有）／身无长物（身上没多余东西）／一穷二白（底子薄）／筚门圭窦、桑枢瓮牖（住得破）／钟鸣鼎食、肥马轻裘（吃得排场、穿得讲究）。<br />后半段写「<b>慌与稳</b>」：泰然处之、从容不迫、神色自若（稳）／无所适从、不知所措、手足无措（慌）／如坐针毡、如芒在背、寝食难安（坐不住）／杯弓蛇影、噤若寒蝉、谈虎色变、投鼠忌器（怕）。
+              前半段写“<b>穷与富</b>”：一文不名（一个钱没有）／身无长物（身上没多余东西）／一穷二白（底子薄）／筚门圭窦、桑枢瓮牖（住得破）／钟鸣鼎食、肥马轻裘（吃得排场、穿得讲究）。<br />后半段写“<b>慌与稳</b>”：泰然处之、从容不迫、神色自若（稳）／无所适从、不知所措、手足无措（慌）／如坐针毡、如芒在背、寝食难安（坐不住）／杯弓蛇影、噤若寒蝉、谈虎色变、投鼠忌器（怕）。
             </Callout>
       
             <Block>
@@ -157,21 +157,21 @@ export default function S26(): ReactElement {
               <BlockTitle>同组易混词（这几个也在别处讲过，这里再讲一遍，就地记）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>随遇而安</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">适应环境</span></div>
-              <div className="wg-d">到哪都能适应，<b>重在「随」</b>。</div>
+              <div className="wg-d">到哪都能适应，<b>重在“随”</b>。</div>
               <div className="wg-e">他性子淡，调到哪个岗位都随遇而安。</div>
-              <div className="wg-cmp">同组区别：重「适应」；「泰然自若」重「临事不乱」，「安之若素」重「不以为意」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“适应”；“泰然自若”重“临事不乱”，“安之若素”重“不以为意”（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>安之若素</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">反常处境</span></div>
-              <div className="wg-d">遇到反常或不利的情况，像平常一样对待，<b>重在「不以为意」</b>。</div>
+              <div className="wg-d">遇到反常或不利的情况，像平常一样对待，<b>重在“不以为意”</b>。</div>
               <div className="wg-e">住在漏雨的宿舍里，他一住三年，安之若素。</div>
-              <div className="wg-cmp">同组区别：重「不当回事」；「随遇而安」重「随环境」，「泰然自若」重「神色不变」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“不当回事”；“随遇而安”重“随环境”，“泰然自若”重“神色不变”（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>泰然自若</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">临事镇定</span></div>
-              <div className="wg-d">遇到紧急情况仍镇定如常，<b>重在「临事不乱」</b>。</div>
+              <div className="wg-d">遇到紧急情况仍镇定如常，<b>重在“临事不乱”</b>。</div>
               <div className="wg-e">检查组的车刚进院，他仍在会客室里泰然自若地泡茶。</div>
-              <div className="wg-cmp">同组区别：重「当下镇定」；「安之若素」重「长期不以为意」，「从容不迫」只讲「不慌」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“当下镇定”；“安之若素”重“长期不以为意”，“从容不迫”只讲“不慌”（<a href="#b7">见辨析七</a>）</div>
             </div>
             </Block>
       
@@ -184,7 +184,7 @@ export default function S26(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>三个部门给出三套口径，一个说要备案、一个说不用、一个说先审后办，企业跑了六趟也没办成，最后____。</ExampleQuestion>
                 <ExampleOptions><span>A. 不知所措</span><span>B. 无所适从</span><span>C. 手足无措</span><span>D. 如坐针毡</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中「<b>三套口径、三个说法</b>」是核心，问题在于<b>不知道该听谁的</b>，选「无所适从」（适从＝跟从）。「不知所措」只讲<b>慌张、不知道怎么办</b>，不含「多个标准互相冲突」这层；「手足无措」多形容<b>临场慌张的动作</b>；「如坐针毡」形容<b>坐立不安的心情</b>，与「跑六趟办不成」的处境不对应。<b>「多个说法」＝无所适从，这是唯一判据。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中“<b>三套口径、三个说法</b>”是核心，问题在于<b>不知道该听谁的</b>，选“无所适从”（适从＝跟从）。“不知所措”只讲<b>慌张、不知道怎么办</b>，不含“多个标准互相冲突”这层；“手足无措”多形容<b>临场慌张的动作</b>；“如坐针毡”形容<b>坐立不安的心情</b>，与“跑六趟办不成”的处境不对应。<b>“多个说法”＝无所适从，这是唯一判据。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

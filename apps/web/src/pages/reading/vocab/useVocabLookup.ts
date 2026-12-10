@@ -179,7 +179,7 @@ export function useVocabLookup() {
       if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current)
       copyTimerRef.current = window.setTimeout(() => setCopiedId(null), 1600)
       message.success({
-        content: label ? `已复制「${label}」` : '已复制到剪贴板',
+        content: label ? `已复制“${label}”` : '已复制到剪贴板',
         duration: 1.5,
       })
     },

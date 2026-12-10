@@ -68,16 +68,16 @@ export default function S10(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">没有「水」就没有「生命」→ 前者是后者生存的<b>必要条件</b>。</div>
+                <div className="st-v">没有“水”就没有“生命”→ 前者是后者生存的<b>必要条件</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项没有「空气」就没有「人」，空气是人生存的必要条件，方向完全一致。</div>
+                <div className="st-v"><b>B</b> 项没有“空气”就没有“人”，空气是人生存的必要条件，方向完全一致。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项玩耍不是海豚存活的必要条件；<b>C</b> 项应为「食物是动物生存的必要条件」，词序方向与题干相反；<b>D</b> 项咖喱与西方人无必然条件关系。
+                  <b>A</b> 项玩耍不是海豚存活的必要条件；<b>C</b> 项应为“食物是动物生存的必要条件”，词序方向与题干相反；<b>D</b> 项咖喱与西方人无必然条件关系。
                 </div>
               </div>
               <div className="ex-step">
@@ -107,11 +107,11 @@ export default function S10(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">只要进行「考试」就一定少不了「试题」（考试 → 试题，即试题是考试的必要条件）。</div>
+                <div className="st-v">只要进行“考试”就一定少不了“试题”（考试 → 试题，即试题是考试的必要条件）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项只要进行「拔罐」就一定少不了「杯罐」（拔罐 → 杯罐），逻辑方向完全吻合。</div>
+                <div className="st-v"><b>B</b> 项只要进行“拔罐”就一定少不了“杯罐”（拔罐 → 杯罐），逻辑方向完全吻合。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -141,12 +141,12 @@ export default function S10(): ReactElement {
             <tr><td data-label="条件类型"><b>必要条件</b></td><td data-label="提示词">不…不 / 焉得 / 才</td><td data-label="高频成语俗语">不入虎穴：焉得虎子、无风：不起浪、知己知彼：百战百胜、不经一事：不长一智</td></tr>
           </tbody>
         </DataTable>
-        <Callout variant="tip">见到「则、就、必」先想充分条件；见到「不…不」「才」先想必要条件。</Callout>
+        <Callout variant="tip">见到“则、就、必”先想充分条件；见到“不…不”“才”先想必要条件。</Callout>
       </Block>
 
       <Example>
         <ExampleHeader>
-          📝 例题 3 · 含「则」的充分条件<span className="src">2023 联考（28%）</span>
+          📝 例题 3 · 含“则”的充分条件<span className="src">2023 联考（28%）</span>
         </ExampleHeader>
         <ExampleBody>
           <ExampleQuestion>小不忍：则乱大谋</ExampleQuestion>
@@ -160,16 +160,16 @@ export default function S10(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「小不忍则乱大谋」意为「如果不能忍耐小事，就会扰乱大计划」→ 反面假设型<b>充分条件</b>。</div>
+                <div className="st-v">“小不忍则乱大谋”意为“如果不能忍耐小事，就会扰乱大计划”→ 反面假设型<b>充分条件</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项「锲而舍之，朽木不折」意为「如果中途放弃，连朽木也折不断」，同样是反面假设型充分条件（未做到→出后果）。</div>
+                <div className="st-v"><b>C</b> 项“锲而舍之，朽木不折”意为“如果中途放弃，连朽木也折不断”，同样是反面假设型充分条件（未做到→出后果）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项「不鸣则已，一鸣惊人」表示要么不鸣、一鸣就惊人的转折对比，非条件推出；<b>B</b> 项「知己知彼：百战百胜」多作必要条件（或正向条件），与题干反面假设结构不符；<b>D</b> 项未雨绸缪与临渴掘井构成反义。
+                  <b>A</b> 项“不鸣则已，一鸣惊人”表示要么不鸣、一鸣就惊人的转折对比，非条件推出；<b>B</b> 项“知己知彼：百战百胜”多作必要条件（或正向条件），与题干反面假设结构不符；<b>D</b> 项未雨绸缪与临渴掘井构成反义。
                 </div>
               </div>
               <div className="ex-step">
@@ -185,7 +185,7 @@ export default function S10(): ReactElement {
 
       <Example>
         <ExampleHeader>
-          📝 例题 4 · 「不…不」的必要条件<span className="src">2022 联考（52%）</span>
+          📝 例题 4 · “不…不”的必要条件<span className="src">2022 联考（52%）</span>
         </ExampleHeader>
         <ExampleBody>
           <ExampleQuestion>不经一事：不长一智</ExampleQuestion>
@@ -199,11 +199,11 @@ export default function S10(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「不经历一事，就不能增长一智」→ 「不 A 就不能 B」的<b>必要条件</b>。</div>
+                <div className="st-v">“不经历一事，就不能增长一智”→ “不 A 就不能 B”的<b>必要条件</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项「不入虎穴，安得虎子」（不进入虎穴，怎么得到虎子）同样是「不 A 就不能 B」的必要条件。</div>
+                <div className="st-v"><b>B</b> 项“不入虎穴，安得虎子”（不进入虎穴，怎么得到虎子）同样是“不 A 就不能 B”的必要条件。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -228,7 +228,7 @@ export default function S10(): ReactElement {
           <span className="formula">必要条件（没前者没后者）</span>　水：生命　空气：人<br />
           <span className="formula">充分条件（有前者有后者）</span>　移动：跑步（跑步一定在移动）　考试：试题（考试必然用试题）
         </Callout>
-        <SubPoint>造句验证必须先定清箭头方向：「有 A 必有 B」（A→B）还是「没 A 必没 B」（B→A）。</SubPoint>
+        <SubPoint>造句验证必须先定清箭头方向：“有 A 必有 B”（A→B）还是“没 A 必没 B”（B→A）。</SubPoint>
       </Block>
     </>
   )

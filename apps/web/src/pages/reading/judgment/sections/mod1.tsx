@@ -31,7 +31,7 @@ export default function S3(): ReactElement {
       <Card>
         <h3><span className="dot" style={{ background: '#1f6f8b' }}></span>1.5 直接找矛盾（知假求真 / 知真求假）</h3>
         <div className="kp-meta">
-          <div><b>识别问法：</b>「上述为假，哪项为真」「反对/否认题干」「哪项不可能为真 / 说明没兑现承诺」。</div>
+          <div><b>识别问法：</b>“上述为假，哪项为真”“反对/否认题干”“哪项不可能为真 / 说明没兑现承诺”。</div>
           <div><b>解题核心：</b><b>单句直接找矛盾</b>（见 1.4 矛盾总表）；<b>多句先串联成链，再盯头尾找矛盾</b>。</div>
         </div>
 
@@ -52,7 +52,7 @@ export default function S3(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>甲 → 乙</code>；② <code>丙 → 非丁</code>；③ <code>乙 → 丙</code>。</div></div>
               <div className="ex-step"><span className="st-k">串联</span><div className="st-v">合并为一条长链：<b>甲 → 乙 → 丙 → 非丁</b>，头尾即 <code>甲 → 非丁</code>。</div></div>
-              <div className="ex-step"><span className="st-k">找矛盾</span><div className="st-v">问「不可能为真」＝ 找 <code>甲 → 非丁</code> 的矛盾 ＝ <b>甲 且 丁</b>（甲参加且丁参加）。</div></div>
+              <div className="ex-step"><span className="st-k">找矛盾</span><div className="st-v">问“不可能为真”＝ 找 <code>甲 → 非丁</code> 的矛盾 ＝ <b>甲 且 丁</b>（甲参加且丁参加）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">C 与链条头尾直接矛盾；A、B、D 均与链条兼容。<span className="ans-pill">选 C</span></div></div>
             </div>
           </div>
@@ -62,8 +62,8 @@ export default function S3(): ReactElement {
           <ExerciseTitle>例 2 · 假言矛盾（p → q 与 p 且 非q）</ExerciseTitle>
           <div className="q">
             从陈、姜、曾、丁 4 人中选人，4 人猜测中只有 1 人猜对：<br />
-            陈：「我不会入选。」　姜：「如果我入选，则小曾会入选。」<br />
-            曾：「除非小丁入选，否则小姜不入选。」　丁：「小姜会入选但小曾不会入选。」<br />
+            陈：“我不会入选。”　姜：“如果我入选，则小曾会入选。”<br />
+            曾：“除非小丁入选，否则小姜不入选。”　丁：“小姜会入选但小曾不会入选。”<br />
             必然为真的是：
           </div>
           <ul className="ex-opts">
@@ -87,7 +87,7 @@ export default function S3(): ReactElement {
       <Card>
         <h3><span className="dot" style={{ background: '#1f6f8b' }}></span>1.6 综合推理（多条件连锁 · 三档递进）</h3>
         <div className="kp-meta">
-          <div><b>识别特征：</b>① 题干含多句假言命题；② 选项多为具体事实；③ 问法多为「知真求真」（默认条件全真）。</div>
+          <div><b>识别特征：</b>① 题干含多句假言命题；② 选项多为具体事实；③ 问法多为“知真求真”（默认条件全真）。</div>
           <div><b>三档破题顺序：</b><b>确定信息 → 数量限定 → 假设 / 二难</b>（前一档能解绝不跳下一档）。</div>
         </div>
 
@@ -97,8 +97,8 @@ export default function S3(): ReactElement {
             <tr><th style={{ width: '120px' }}>方向</th><th>问法特征</th><th>破题动作</th></tr>
           </thead>
           <tbody>
-            <tr><td><b>给前提推结论</b></td><td data-label="问法">「由此可以推出」</td><td data-label="做法">先翻译，再按三档顺序顺推到底</td></tr>
-            <tr><td><b>给结论推前提</b></td><td data-label="问法">「需补充哪项前提才能推出……」</td><td data-label="做法">把结论当已知倒推，或结合选项代入（优先留意「箭头前后与已知/结论对应」的选项）</td></tr>
+            <tr><td><b>给前提推结论</b></td><td data-label="问法">“由此可以推出”</td><td data-label="做法">先翻译，再按三档顺序顺推到底</td></tr>
+            <tr><td><b>给结论推前提</b></td><td data-label="问法">“需补充哪项前提才能推出……”</td><td data-label="做法">把结论当已知倒推，或结合选项代入（优先留意“箭头前后与已知/结论对应”的选项）</td></tr>
           </tbody>
         </table>
 
@@ -121,7 +121,7 @@ export default function S3(): ReactElement {
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>哈尔滨 → 冰雪 且 中央</code>；② <code>冰雪 或 索菲亚 → 同游</code>；③ <code>同游 → 约定</code>；④ <code>约定 → 有时间</code>。</div></div>
               <div className="ex-step"><span className="st-k">起点</span><div className="st-v">确定信息＝<b>小刘没时间</b>。</div></div>
               <div className="ex-step"><span className="st-k">逆否链</span><div className="st-v">没时间 → ④否后得<b>没约定</b> → ③否后得<b>没同游</b> → ②否后得<b>非(冰雪或索菲亚)＝不去冰雪 且 不去索菲亚</b>。</div></div>
-              <div className="ex-step"><span className="st-k st-ans">收口</span><div className="st-v">不去冰雪 → 「冰雪 且 中央」为假 → ①否后得<b>不去哈尔滨</b>。<span className="ans-pill">选 C</span></div></div>
+              <div className="ex-step"><span className="st-k st-ans">收口</span><div className="st-v">不去冰雪 → “冰雪 且 中央”为假 → ①否后得<b>不去哈尔滨</b>。<span className="ans-pill">选 C</span></div></div>
             </div>
           </div>
         </ExerciseCard>
@@ -144,18 +144,18 @@ export default function S3(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">（1）<code>苏 且 潘 且 葛 → 云</code>；（2）<code>非苏 → 非潘</code>；（3）<code>非潘 → 非奚</code>。</div></div>
               <div className="ex-step"><span className="st-k">链①</span><div className="st-v">从（5）<b>奚参加</b>出发：由（3）否后得<b>潘参加</b> → 由（2）否后得<b>苏参加</b>。</div></div>
-              <div className="ex-step"><span className="st-k">链②</span><div className="st-v">从（4）<b>云没参加</b>出发：由（1）否后得「非(苏且潘且葛)」＝至少一人没参加；苏、潘已参加 → <b>葛没参加</b>。</div></div>
+              <div className="ex-step"><span className="st-k">链②</span><div className="st-v">从（4）<b>云没参加</b>出发：由（1）否后得“非(苏且潘且葛)”＝至少一人没参加；苏、潘已参加 → <b>葛没参加</b>。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">苏、潘都参加了，葛没参加。<span className="ans-pill">选 B</span></div></div>
             </div>
           </div>
         </ExerciseCard>
 
         <h4>第二档 · 有数量限定 → 先算数量，再代假言</h4>
-        <p>题干出现「只有 3 盏亮」「3 人选 2 人」等数量约束时，先结合人数/名额反推确定事实，再代入假言触发推理。</p>
+        <p>题干出现“只有 3 盏亮”“3 人选 2 人”等数量约束时，先结合人数/名额反推确定事实，再代入假言触发推理。</p>
         <div className="jingle">
           <div className="jt">⚡ 数量限定提速规律</div>
-          <b>①「3 选 2」⇒「其中任意 2 人至少选 1 人」</b>（因为最多只落选 1 人，不可能 2 人同时不选）。<br />
-          <b>② 同时出现「3 选至少 1」和「3 选至少 2」</b>：优先关注两句的<b>共同元素</b>，常为破题点（时间充裕再验证）。
+          <b>①“3 选 2”⇒“其中任意 2 人至少选 1 人”</b>（因为最多只落选 1 人，不可能 2 人同时不选）。<br />
+          <b>② 同时出现“3 选至少 1”和“3 选至少 2”</b>：优先关注两句的<b>共同元素</b>，常为破题点（时间充裕再验证）。
         </div>
         <ExerciseCard>
           <ExerciseTitle>例 3 · 数量限定反推｜2023 全国事业单位</ExerciseTitle>
@@ -185,7 +185,7 @@ export default function S3(): ReactElement {
         <div className="formula">二难推理：A → B；非A → B　⇒　B 恒真（两条路都通向 B，故 B 必真）</div>
         <p><b>二难的两种形态：</b>① 假设 A 推出矛盾 ⇒ <b>非A 必真</b>（归谬）；② 假设 A 得 B，假设非 A 也得 B ⇒ <b>B 恒真</b>。</p>
 
-        <h5>假设法的「起点」怎么选（避免无效试错）</h5>
+        <h5>假设法的“起点”怎么选（避免无效试错）</h5>
         <table className="tight">
           <thead>
             <tr><th>题干形态</th><th>优先起点</th></tr>
@@ -214,7 +214,7 @@ export default function S3(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>喜欢 → 报研</code>；② <code>不喜欢 → 程序员</code>；③ <code>非报研 → 非程序员</code>（逆否：<code>程序员 → 报研</code>）。</div></div>
-              <div className="ex-step"><span className="st-k">二难</span><div className="st-v">② 与 ③ 串联得 <code>不喜欢 → 程序员 → 报研</code>。无论「喜欢」还是「不喜欢」，都能推出<b>报研</b> → <b>报研恒真</b>。</div></div>
+              <div className="ex-step"><span className="st-k">二难</span><div className="st-v">② 与 ③ 串联得 <code>不喜欢 → 程序员 → 报研</code>。无论“喜欢”还是“不喜欢”，都能推出<b>报研</b> → <b>报研恒真</b>。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">报考计算机研究生必然为真。<span className="ans-pill">选 A</span></div></div>
             </div>
           </div>
@@ -250,7 +250,7 @@ export default function S3(): ReactElement {
           <table className="tight">
             <thead><tr><th style={{ width: 104 }}>情况</th><th>假设推下去会看到</th><th>怎么收口</th></tr></thead><tbody>
             <tr><td data-label="情况"><b>① 撞题干</b></td><td data-label="假设推下去会看到">推出一条与题干某条件<b>直接相反</b>的结论</td><td data-label="怎么收口">假设假，取另一支</td></tr>
-            <tr><td data-label="情况"><b>② 自相矛盾</b></td><td data-label="假设推下去会看到">推出<b>两句话互相打架</b>（如既「丙去」又「丙不去」）</td><td data-label="怎么收口">假设假，取另一支</td></tr>
+            <tr><td data-label="情况"><b>② 自相矛盾</b></td><td data-label="假设推下去会看到">推出<b>两句话互相打架</b>（如既“丙去”又“丙不去”）</td><td data-label="怎么收口">假设假，取另一支</td></tr>
             <tr><td data-label="情况"><b>③ 两头都通</b></td><td data-label="假设推下去会看到">假设 A 能推出 B，假设非 A <b>也能</b>推出 B</td><td data-label="怎么收口"><b>B 恒真</b>，直接选（二难）</td></tr>
             <tr><td data-label="情况"><b>④ 数量不够</b></td><td data-label="假设推下去会看到">表面不冲突，但人数 / 名额<b>多一个或少一个</b></td><td data-label="怎么收口">用数量限定反推，假设不成立</td></tr>
           </tbody></table>
@@ -281,7 +281,7 @@ export default function S3(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">甲：<code>非李 → 非张</code>；乙：<code>非张 → 李</code>；丙：<code>李 → 非张</code>。</div></div>
-              <div className="ex-step"><span className="st-k">假设</span><div className="st-v">设<b>非李</b> → 甲肯前得<b>非张</b> → 乙肯前得<b>李</b>。同一对象既「非李」又「李」→ <b>自相矛盾</b> → 必为<b>录取李勇</b>。</div></div>
+              <div className="ex-step"><span className="st-k">假设</span><div className="st-v">设<b>非李</b> → 甲肯前得<b>非张</b> → 乙肯前得<b>李</b>。同一对象既“非李”又“李”→ <b>自相矛盾</b> → 必为<b>录取李勇</b>。</div></div>
               <div className="ex-step"><span className="st-k">收口</span><div className="st-v">录取李勇 → 丙肯前得<b>不录取张琳</b>。回验甲、乙、丙均满足 ✔。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">只录取李勇。<span className="ans-pill">选 B</span></div></div>
             </div>
@@ -305,7 +305,7 @@ export default function S3(): ReactElement {
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">确定</span><div className="st-v">丙在初二 → ③肯前得<b>丁不在初二</b>；由④得<b>戊不在初二</b> → ②否后得<b>己在初三</b>（A 直接成立）。</div></div>
-              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">若假设甲在初一 → ①得乙、丁都在初二，不仅撞上「丁不在初二」，还让初二挤进丙、乙、丁 3 人（超每日 2 人上限）→ 甲不在初一；但乙、戊在初一或初三均未固定，故 B、C、D 均不确定。</div></div>
+              <div className="ex-step"><span className="st-k">排错</span><div className="st-v">若假设甲在初一 → ①得乙、丁都在初二，不仅撞上“丁不在初二”，还让初二挤进丙、乙、丁 3 人（超每日 2 人上限）→ 甲不在初一；但乙、戊在初一或初三均未固定，故 B、C、D 均不确定。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">唯一确定的是己在初三。<span className="ans-pill">选 A</span></div></div>
             </div>
           </div>
@@ -315,13 +315,13 @@ export default function S3(): ReactElement {
           <ExerciseTitle>例 3 · 情况② 变体：真假话里假设找冲突</ExerciseTitle>
           <div className="q">
             3 个洞门中只有 1 个通向师父处：<br />
-            1 号：「此门通向师父处。」　2 号：「此门不通向师父处。」　3 号：「他二位所言，只有一个可取信。」<br />
+            1 号：“此门通向师父处。”　2 号：“此门不通向师父处。”　3 号：“他二位所言，只有一个可取信。”<br />
             若 3 号所说为真，通向师父处的是几号门？
           </div>
           <div className="a">
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">转译</span><div className="st-v">3 号为真 ⇒ 1 号与 2 号<b>恰有一真一假</b>。</div></div>
-              <div className="ex-step"><span className="st-k">假设</span><div className="st-v">设 <b>1 号为真</b> → 师父在 1 号门 → 2 号说的「2 号不通」也为真 → 两人同真，<b>冲突</b>！故 1 号必假（不在 1 号门）。</div></div>
+              <div className="ex-step"><span className="st-k">假设</span><div className="st-v">设 <b>1 号为真</b> → 师父在 1 号门 → 2 号说的“2 号不通”也为真 → 两人同真，<b>冲突</b>！故 1 号必假（不在 1 号门）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">1 号假 ⇒ 2 号必真（不在 2 号门）→ 只能是 <b>3 号门</b>。</div></div>
             </div>
           </div>
@@ -330,14 +330,14 @@ export default function S3(): ReactElement {
         <div className="warn">
           <div className="wt">⚠️ 假设法四大避坑</div>
           <ul>
-            <li><b>顺序不能反：</b>永远是「确定信息 → 数量限定 → 假设 / 二难」，有确定信息别乱假设。</li>
+            <li><b>顺序不能反：</b>永远是“确定信息 → 数量限定 → 假设 / 二难”，有确定信息别乱假设。</li>
             <li><b>起点不能孤：</b>选边缘概念假设两步就断，优先二选一和出现次数最多的元素。</li>
             <li><b>收口必回验：</b>推完不冲突不代表结束，必须回验名额、人数等数量限定。</li>
             <li><b>卡住≠成立：</b>没推出矛盾可能是还没推到底，别把半截推理当成假设成立。</li>
           </ul>
         </div>
 
-        <h5>考场应急策略（「给结论推前提」兜底两招）</h5>
+        <h5>考场应急策略（“给结论推前提”兜底两招）</h5>
         <div className="jingle">
           <div className="jt">⚡ 消重代入法</div>
           <b>① 题干中出现 2 次的概念全部先消掉（它们通常是串联中转站）；② 剩下的 2 个选项直接代入验证。</b>
@@ -346,7 +346,7 @@ export default function S3(): ReactElement {
           <ExerciseTitle>例 · 应急策略｜2025 江苏</ExerciseTitle>
           <div className="q">
             已知：（1）小赵哲学 → 小周非经济；（2）小钱法医 或 小赵哲学；（3）小李计算机 或 小孙计算机；（4）小孙计算机 → 小钱非法医。<br />
-            增加哪项前提，可以推出「小李是计算机专业的」？
+            增加哪项前提，可以推出“小李是计算机专业的”？
           </div>
           <ul className="ex-opts">
             <li><b>A.</b> 小钱不是法医专业的</li>
@@ -356,7 +356,7 @@ export default function S3(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">消重</span><div className="st-v">「小赵哲学」出现 2 次（1、2 句），「小孙计算机」出现 2 次（3、4 句）→ 先排除 B、C，只验 A、D。</div></div>
+              <div className="ex-step"><span className="st-k">消重</span><div className="st-v">“小赵哲学”出现 2 次（1、2 句），“小孙计算机”出现 2 次（3、4 句）→ 先排除 B、C，只验 A、D。</div></div>
               <div className="ex-step"><span className="st-k">验 D</span><div className="st-v">小周经济 →（1）否后得<b>小赵非哲学</b> →（2）否一推肯一得<b>小钱法医</b> →（4）否后得<b>小孙非计算机</b> →（3）否一推肯一得<b>小李计算机</b> ✔。</div></div>
               <div className="ex-step"><span className="st-k">排 A</span><div className="st-v">小钱非法医只肯了（4）的后件，推不出小孙与小李的确定情况 ✗。</div></div>
               <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">补充 D 可完整推出结论。<span className="ans-pill">选 D</span></div></div>
@@ -370,8 +370,8 @@ export default function S3(): ReactElement {
             <tr><th>公式</th><th>实战用法</th></tr>
           </thead>
           <tbody>
-            <tr><td data-label="公式"><b>打包推演：</b>A → B；C → D ⇒ <b>A 或 C → B 或 D</b></td><td data-label="实战用法">已知条件推不出单个事实、只推出「A 或 C」时，把两条箭头打包带走得出「B 或 D」</td></tr>
-            <tr><td data-label="公式"><b>易错翻译：</b>「A、B 不能都有」＝ <b>至多选 1 个</b> ＝ <b>非A 或 非B</b></td><td data-label="实战用法">「不能都有」≠「都不能有」，必须翻成「或」，绝不能翻成「非A 且 非B」</td></tr>
+            <tr><td data-label="公式"><b>打包推演：</b>A → B；C → D ⇒ <b>A 或 C → B 或 D</b></td><td data-label="实战用法">已知条件推不出单个事实、只推出“A 或 C”时，把两条箭头打包带走得出“B 或 D”</td></tr>
+            <tr><td data-label="公式"><b>易错翻译：</b>“A、B 不能都有”＝ <b>至多选 1 个</b> ＝ <b>非A 或 非B</b></td><td data-label="实战用法">“不能都有”≠“都不能有”，必须翻成“或”，绝不能翻成“非A 且 非B”</td></tr>
           </tbody>
         </table>
         <ExerciseCard>
@@ -400,7 +400,7 @@ export default function S3(): ReactElement {
           <ul>
             <li><b>绝不肯后：</b><code>A → B</code> 中已知 B 真，推不出 A 真。</li>
             <li><b>绝不否前：</b><code>A → B</code> 中已知非 A，推不出非 B。</li>
-            <li><b>绝不跳档：</b>按「整句翻译 → 确定信息 → 数量限定 → 假设 / 二难」依次推进。</li>
+            <li><b>绝不跳档：</b>按“整句翻译 → 确定信息 → 数量限定 → 假设 / 二难”依次推进。</li>
           </ul>
         </div>
       </Card>

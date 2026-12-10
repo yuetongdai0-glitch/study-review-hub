@@ -205,7 +205,7 @@ export default function S9Part2(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「平面拼合」小结：</b>解密三件套——①特殊线条（唯一的长线或横竖线）②等长的线 ③拆分选项。记住题干条件（能不能旋转、翻转），这是最容易掉的分。</Callout>
+        <Callout variant="tip"><b>“平面拼合”小结：</b>解密三件套——①特殊线条（唯一的长线或横竖线）②等长的线 ③拆分选项。记住题干条件（能不能旋转、翻转），这是最容易掉的分。</Callout>
       </Block>
       <Block>
         <BlockTitle>5. 平面拼合 · 黑白面：本质是"区分旋转与翻转"</BlockTitle>
@@ -318,7 +318,7 @@ export default function S9Part2(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「黑白面」小结：</b>解密就一句话——<strong>时针法</strong>。三块"同一"（同一起点、同一路径、同一终点）定下来以后，方向一致就是旋转、方向相反就是翻转。</Callout>
+        <Callout variant="tip"><b>“黑白面”小结：</b>解密就一句话——<strong>时针法</strong>。三块"同一"（同一起点、同一路径、同一终点）定下来以后，方向一致就是旋转、方向相反就是翻转。</Callout>
       </Block>
     </>
   )

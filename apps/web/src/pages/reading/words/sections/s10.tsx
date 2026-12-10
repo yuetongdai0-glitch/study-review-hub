@@ -10,7 +10,7 @@ export default function S11(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              两组最容易混：<b>殚精竭虑 / 呕心沥血 / 苦心孤诣</b>——都是「费尽心力」，但呕心沥血多指创作，苦心孤诣指「独到境地」；<b>孜孜不倦 / 孜孜以求 / 孜孜矻矻</b>——都是「勤奋不倦」，但孜孜以求后面要带宾语（求什么）。治学六法：条分缕析（拆细）／抽丝剥茧（层层深入）／深入浅出（讲得浅）／纲举目张（抓总纲）／提纲挈领（抓要点）／以一持万（抓根本）。
+              两组最容易混：<b>殚精竭虑 / 呕心沥血 / 苦心孤诣</b>——都是“费尽心力”，但呕心沥血多指创作，苦心孤诣指“独到境地”；<b>孜孜不倦 / 孜孜以求 / 孜孜矻矻</b>——都是“勤奋不倦”，但孜孜以求后面要带宾语（求什么）。治学六法：条分缕析（拆细）／抽丝剥茧（层层深入）／深入浅出（讲得浅）／纲举目张（抓总纲）／提纲挈领（抓要点）／以一持万（抓根本）。
             </Callout>
       
             <Block>
@@ -32,7 +32,7 @@ export default function S11(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>殚精竭虑</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">费心力</span></div>
-              <div className="wg-d">用尽精力、绞尽脑汁，强调「思虑之苦」</div>
+              <div className="wg-d">用尽精力、绞尽脑汁，强调“思虑之苦”</div>
               <div className="wg-e">为了这套方案，团队殚精竭虑了三个月。</div>
             </div>
             <div className="wg">
@@ -201,7 +201,7 @@ export default function S11(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>为了把这门失传的技艺复原出来，他翻遍了三省的地方志，走访了四十多位老人，前后____二十余年，终于让整套工序重新跑通。</ExampleQuestion>
                 <ExampleOptions><span>A. 废寝忘食</span><span>B. 殚精竭虑</span><span>C. 呕心沥血</span><span>D. 苦心孤诣</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句子强调「<b>翻遍三省志书、走访四十多位老人、二十年</b>」，落点在「<b>达到别人达不到的独到境地</b>」，选「苦心孤诣」。「殚精竭虑」偏<b>思虑之苦</b>，多用于谋划方案；「呕心沥血」多用于<b>文艺创作、教育事业</b>，与「复原工序」不完全对应；「废寝忘食」只讲<b>一时投入</b>，撑不起「二十余年」这个时间跨度。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句子强调“<b>翻遍三省志书、走访四十多位老人、二十年</b>”，落点在“<b>达到别人达不到的独到境地</b>”，选“苦心孤诣”。“殚精竭虑”偏<b>思虑之苦</b>，多用于谋划方案；“呕心沥血”多用于<b>文艺创作、教育事业</b>，与“复原工序”不完全对应；“废寝忘食”只讲<b>一时投入</b>，撑不起“二十余年”这个时间跨度。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

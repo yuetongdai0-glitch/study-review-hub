@@ -23,14 +23,14 @@ export default function S1(): ReactElement {
             <Block>
               <BlockTitle>1. 三步记词法</BlockTitle>
               <PointList>
-                <li><b>第一步：先记「一句话区别」。</b>只回答一个问题——<b>这几个词的差别到底在哪个字上</b>。
+                <li><b>第一步：先记“一句话区别”。</b>只回答一个问题——<b>这几个词的差别到底在哪个字上</b>。
                   例：潜移默化＝<b>变了</b>；耳濡目染＝<b>染上了</b>；耳闻目睹＝<b>知道了</b>。</li>
                 <li><b>第二步：记一句例句，不记释义。</b>释义是抽象概括，例句是具体场景。考场上你回忆起来的永远是场景。</li>
-                <li><b>第三步：用例题反查。</b>做完先别看答案，先问自己「这题考的是<b>侧重</b>还是<b>对象</b>还是<b>褒贬</b>」，再对答案。</li>
+                <li><b>第三步：用例题反查。</b>做完先别看答案，先问自己“这题考的是<b>侧重</b>还是<b>对象</b>还是<b>褒贬</b>”，再对答案。</li>
               </PointList>
               <Callout variant="tip">
                 <b>复习节奏：</b>一天 1 讲词群 + 1 个辨析精讲组（约 25 词 + 4 组词 + 1 题），30 天走完一遍；
-                第二遍只看<b>橙色「一句话区别」</b>与<b>「200 组索引」</b>；第三遍只刷<b>例题</b>。
+                第二遍只看<b>橙色“一句话区别”</b>与<b>“200 组索引”</b>；第三遍只刷<b>例题</b>。
               </Callout>
             </Block>
       
@@ -42,8 +42,8 @@ export default function S1(): ReactElement {
                 <tr><td data-label="陷阱">望文生义</td><td data-label="怎么考">按字面理解，与真义相反</td><td data-label="典型例子">七月流火（天气转凉）、差强人意（大体满意）、不刊之论（不能改动）、空穴来风（事出有因）</td></tr>
                 <tr><td data-label="陷阱">褒贬误用</td><td data-label="怎么考">贬词褒用 / 褒词贬用</td><td data-label="典型例子">无所不至（贬）、处心积虑（贬）、叹为观止（褒）、蔚然成风（褒）</td></tr>
                 <tr><td data-label="陷阱">对象误用</td><td data-label="怎么考">适用对象不对</td><td data-label="典型例子">汗牛充栋（只指书）、豆蔻年华（只指少女）、相敬如宾（只指夫妻）、罄竹难书（只指罪恶）</td></tr>
-                <tr><td data-label="陷阱">语义重复</td><td data-label="怎么考">与句中某词意思重叠</td><td data-label="典型例子">「更加弥足珍贵」「被人贻笑大方」「让人望其项背」</td></tr>
-                <tr><td data-label="陷阱">语法不合</td><td data-label="怎么考">不及物、不能带宾语</td><td data-label="典型例子">「望其项背」多用于否定；「相形见绌」后不能带宾语；「首当其冲」不能当「首先」</td></tr>
+                <tr><td data-label="陷阱">语义重复</td><td data-label="怎么考">与句中某词意思重叠</td><td data-label="典型例子">“更加弥足珍贵”“被人贻笑大方”“让人望其项背”</td></tr>
+                <tr><td data-label="陷阱">语法不合</td><td data-label="怎么考">不及物、不能带宾语</td><td data-label="典型例子">“望其项背”多用于否定；“相形见绌”后不能带宾语；“首当其冲”不能当“首先”</td></tr>
                 <tr><td data-label="陷阱">谦敬错位</td><td data-label="怎么考">敬辞用于自己 / 谦辞用于他人</td><td data-label="典型例子">蓬荜生辉（谦）、抛砖引玉（谦）、鼎力相助（敬）</td></tr>
                 </tbody>
               </DataTable>
@@ -54,12 +54,12 @@ export default function S1(): ReactElement {
               <DataTable>
                 <thead><tr><th>标题写法</th><th>含义</th><th>用法</th></tr></thead>
                 <tbody>
-                <tr><td data-label="标题写法">真题 + 年份地区</td><td data-label="含义">往年<b>公考原题</b>，题目与选项按原卷</td><td data-label="用法">先按考场节奏做，做完再对解析；这类题的选项设置最「毒」</td></tr>
-                <tr><td data-label="标题写法">真题改编 · 同考点仿题</td><td data-label="含义">按同一考点<b>改写</b>的仿题，题干换了、考点没换</td><td data-label="用法">用来「定点练」，专治某一个词的错用</td></tr>
+                <tr><td data-label="标题写法">真题 + 年份地区</td><td data-label="含义">往年<b>公考原题</b>，题目与选项按原卷</td><td data-label="用法">先按考场节奏做，做完再对解析；这类题的选项设置最“毒”</td></tr>
+                <tr><td data-label="标题写法">真题改编 · 同考点仿题</td><td data-label="含义">按同一考点<b>改写</b>的仿题，题干换了、考点没换</td><td data-label="用法">用来“定点练”，专治某一个词的错用</td></tr>
                 </tbody>
               </DataTable>
               <Callout variant="tip">
-                <b>答案与解析默认收起</b>：题干和选项一直摆着，先自己选，选完再点「查看答案与解析」对照——
+                <b>答案与解析默认收起</b>：题干和选项一直摆着，先自己选，选完再点“查看答案与解析”对照——
                 上来就读解析，等于白做。<br />
                 全页共 <b>176 道例题</b>：29 讲各 1 道（29）+ 16 组辨析各 4 道（64）+ 实词 18 道 + 望文生义 2 道 +
                 综合 1 道 + <b>高频 62 题专练</b>（62），另有 6 个补遗板块供查漏。
@@ -68,8 +68,8 @@ export default function S1(): ReactElement {
               </Callout>
       
               <div className="memo">
-                <b>一句话总纲：</b>辨析题的答案，八成不在「意思」，而在<b>侧重、对象、褒贬、搭配</b>这四把尺子上。
-                拿不准的时候，不要想「这个词什么意思」，而要想「<b>这个词能不能这样用</b>」。
+                <b>一句话总纲：</b>辨析题的答案，八成不在“意思”，而在<b>侧重、对象、褒贬、搭配</b>这四把尺子上。
+                拿不准的时候，不要想“这个词什么意思”，而要想“<b>这个词能不能这样用</b>”。
               </div>
             </Block>
     </>

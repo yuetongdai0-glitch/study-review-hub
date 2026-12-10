@@ -58,7 +58,7 @@ type Command =
   | { type: 'add'; s: Stroke }
   | { type: 'clear'; s: Stroke[]; photos: Photo[] }
   | { type: 'photos'; prev: Photo[]; next: Photo[] }
-  /** 只换笔迹、不碰图片（「重新做这道题」用），所以单独一条命令而不是复用 clear。 */
+  /** 只换笔迹、不碰图片（“重新做这道题”用），所以单独一条命令而不是复用 clear。 */
   | { type: 'ink'; prev: Stroke[]; next: Stroke[] }
 /** 工具偏好。 */
 type Prefs = { tool: Tool; color: string; custom: boolean; size: number; paper: Paper }
@@ -176,7 +176,7 @@ function encodeImage(image: HTMLImageElement, limitW: number): string {
  * @remarks 三层画布是硬约束：纸纹在 #paper、图片在 #photo、笔迹在 #ink，
  * 橡皮用 destination-out 只擦笔迹层，合层会把纸与图一起擦掉。
  *
- * 这里是「答题」的总入口：右上角可开选择题答题卡（右侧抽屉，不遮画布）
+ * 这里是“答题”的总入口：右上角可开选择题答题卡（右侧抽屉，不遮画布）
  * 与格纸答题纸（全屏，可关闭），两者与独立路由页共用同一份存档。
  */
 export default function ScratchpadPage() {
@@ -218,16 +218,16 @@ export default function ScratchpadPage() {
   /**
    * 材料视图：导入 PDF/DOCX/PPT 并在上面写笔记。
    *
-   * @remarks 初始值**同步**读上次会话：用户要求「刷新过后应该还是这个页面，
-   * 不应该关闭回到了草稿纸」。若用 useEffect 异步补开，会先渲染一帧草稿纸再跳，
-   * 看起来就是「刷新后闪一下」。localStorage 是同步 API，首帧就能拿到。
+   * @remarks 初始值**同步**读上次会话：用户要求“刷新过后应该还是这个页面，
+   * 不应该关闭回到了草稿纸”。若用 useEffect 异步补开，会先渲染一帧草稿纸再跳，
+   * 看起来就是“刷新后闪一下”。localStorage 是同步 API，首帧就能拿到。
    */
   const [materialOpen, setMaterialOpen] = useState(() => readSession().open)
   /**
    * 关闭材料视图。
    *
    * @returns 无返回。
-   * @remarks **必须把「记会话」放在这里**：MaterialView 里的「关闭」按钮
+   * @remarks **必须把“记会话”放在这里**：MaterialView 里的“关闭”按钮
    * 直接调 `onClose`，不会触发 Drawer 的 `onClose`，只有一处写会话就会漏。
    * 漏了的表现正是用户报的：关掉后再刷新，页面又被材料视图顶起来。
    */
@@ -243,7 +243,7 @@ export default function ScratchpadPage() {
 
   useEffect(() => {
     register('/scratchpad', navSections)
-    // 首屏就把答题卡摘要读出来，按钮上能直接看到「已答 3/10」。
+    // 首屏就把答题卡摘要读出来，按钮上能直接看到“已答 3/10”。
     setQuizSummary(readQuizSummary())
     return () => clear('/scratchpad')
   }, [register, clear])
@@ -386,7 +386,7 @@ export default function ScratchpadPage() {
   }, [])
 
   /**
-   * 窗口变窄时把「跑出可视区」的内容整体平移回来。
+   * 窗口变窄时把“跑出可视区”的内容整体平移回来。
    *
    * @returns 是否发生了平移。
    * @remarks 必须**图片与笔迹同吃一个位移**：只挪图片会让用户在图上画的
@@ -688,7 +688,7 @@ export default function ScratchpadPage() {
   }
 
   /**
-   * 只清掉全部笔迹，**保留图片**（「重新做这道题」的核心操作）。
+   * 只清掉全部笔迹，**保留图片**（“重新做这道题”的核心操作）。
    *
    * @returns 无返回。
    * @remarks 粘贴的题目图片是题目本身，不是作答痕迹；只擦手写与辅助线，
@@ -1043,7 +1043,7 @@ export default function ScratchpadPage() {
       prefsState = 'bad'
     }
 
-    // 只有「从没存过偏好」才用旧存档里的纸张兜底。
+    // 只有“从没存过偏好”才用旧存档里的纸张兜底。
     if (prefsState === 'missing' && paperFromArchive) paper = paperFromArchive
 
     setPrefs({ tool, color, custom, size, paper })
@@ -1090,7 +1090,7 @@ export default function ScratchpadPage() {
       const files = data ? Array.from(data.files) : []
       if (!files.length) {
         // 纯文本剪贴板静默忽略：用户很可能只是习惯性按了 Cmd+V，
-        // 每次都弹「只支持图片」会很吵。
+        // 每次都弹“只支持图片”会很吵。
         return
       }
       event.preventDefault()
@@ -1188,15 +1188,15 @@ export default function ScratchpadPage() {
   }, [writePrefs, save])
 
   /**
-   * 点周边关掉答题卡（用户要的行为），但不能误伤「边打草稿边记答案」。
+   * 点周边关掉答题卡（用户要的行为），但不能误伤“边打草稿边记答案”。
    *
    * @returns 清理函数。
    * @remarks 不能用 mask 实现：mask 会挡住画布，画不了草稿。
-   * 这里用「按下到抬起几乎没有位移」来区分「点一下」与「画一笔」：
+   * 这里用“按下到抬起几乎没有位移”来区分“点一下”与“画一笔”：
    * - 点在抽屉里 → 不关；
    * - 点在画布上并拖动（>6px）→ 是在写字，不关；
-   * - 点在画布上、几乎没动（<6px 且 <500ms）→ 视为「点周边」，关闭。
-   * 开合按钮本身排除，否则会「关了又开」。
+   * - 点在画布上、几乎没动（<6px 且 <500ms）→ 视为“点周边”，关闭。
+   * 开合按钮本身排除，否则会“关了又开”。
    */
   useEffect(() => {
     if (!quizOpen) return
@@ -1231,10 +1231,10 @@ export default function ScratchpadPage() {
    *
    * @returns 清理函数（还原原有 inline overflow）。
    * @remarks 这里踩过一个很隐蔽的坑：Tooltip 是绝对定位的浮层，鼠标移到右上角
-   * 「清空」时它会从按钮中心向右偏移、越出视口 19px，于是出现横向滚动条；
+   * “清空”时它会从按钮中心向右偏移、越出视口 19px，于是出现横向滚动条；
    * 滚动条又把 clientWidth 挤小 15px → 布局重排 → antd 重算浮层位置 → 不再越界 →
    * 滚动条消失 → 又越界……一秒钟内反复横跳，整页看起来在抖。
-   * 浮层位置已按「靠右对齐」修正，这里再兜一层：页面根本不产生滚动条，
+   * 浮层位置已按“靠右对齐”修正，这里再兜一层：页面根本不产生滚动条，
    * 任何浮层越界都不会再引发重排循环。
    */
   useEffect(() => {
@@ -1390,7 +1390,7 @@ export default function ScratchpadPage() {
         {/*
           笔宽滑块：外层必须给足宽度且让 Slider 自己撑满（flex-1 + min-w-0）。
           之前写成固定 w-[104px] 且 Slider 未设 flex，实测滑块根元素宽度被压成 0，
-          表现为「拖不动、也没有轨道」。
+          表现为“拖不动、也没有轨道”。
         */}
         <div className="flex w-[168px] shrink-0 items-center gap-2">
           <span className="shrink-0 text-[11.5px] text-ink-3">笔粗</span>
@@ -1415,7 +1415,7 @@ export default function ScratchpadPage() {
 
         <div className="ml-auto flex items-center gap-1">
           {/*
-            答题卡按钮放动作组最左边：它是「边打草稿边记答案」的入口，
+            答题卡按钮放动作组最左边：它是“边打草稿边记答案”的入口，
             比撤销/导出更常用。抽屉不遮画布（mask 关掉），关掉也不销毁草稿。
           */}
           <Tooltip title="选择题答题卡（F2 开合，边打草稿边记答案）" placement="bottomRight">
@@ -1452,7 +1452,7 @@ export default function ScratchpadPage() {
               size="small"
               icon={<BookOpen size={14} />}
               onClick={() => {
-                // 记下「材料视图是开着的」，刷新后才能自动回到这里。
+                // 记下“材料视图是开着的”，刷新后才能自动回到这里。
                 writeSession({ open: true })
                 setMaterialOpen(true)
               }}
@@ -1479,8 +1479,8 @@ export default function ScratchpadPage() {
             <Button size="small" icon={<RotateCw size={14} />} disabled={!canRedo} onClick={redo} />
           </Tooltip>
           {/*
-            「重新做这道题」的主力按钮：只擦手写，题目图片留着。
-            和右边的「清空」是两件事，不要合并——图片是题目本身，不是作答痕迹。
+            “重新做这道题”的主力按钮：只擦手写，题目图片留着。
+            和右边的“清空”是两件事，不要合并——图片是题目本身，不是作答痕迹。
           */}
           <Tooltip title="清除笔记（保留题目图片，可撤销）" placement="bottomRight">
             <Button
@@ -1560,7 +1560,7 @@ export default function ScratchpadPage() {
       >
         <p className="m-0 text-[13.5px] text-ink-2">
           {photoCount > 0
-            ? '手写笔记和粘贴的题目图片会一起清空。只想重做这道题、保留题目图片的话，请用工具栏的「清除笔记」。'
+            ? '手写笔记和粘贴的题目图片会一起清空。只想重做这道题、保留题目图片的话，请用工具栏的“清除笔记”。'
             : '会清空全部手写笔记（没有粘贴图片）。'}
           清空后仍可用撤销（Cmd/Ctrl+Z）恢复，但关闭页面后不可找回。
         </p>
@@ -1569,12 +1569,12 @@ export default function ScratchpadPage() {
       {/*
         答题卡抽屉。
         - `mask={false}`：不遮画布，真的可以一边打草稿一边点答案；
-        - 「点周边关闭」由下面那个 pointerdown/pointerup 判定处理，不能靠 mask：
+        - “点周边关闭”由下面那个 pointerdown/pointerup 判定处理，不能靠 mask：
           mask 会挡住画布，就没法边打草稿边记答案了；
         - 手机端只占 80% 宽度（不用 100%），左侧留约 78px 能落笔的草稿区，
-          否则铺满后「边打草稿边记答案」就失效了；
+          否则铺满后“边打草稿边记答案”就失效了；
         - 关闭只卸载面板，草稿（笔迹 / 图片）完全不受影响；
-        - 面板走的是「选择题答题卡」页的同一个存档键，两边数据互通。
+        - 面板走的是“选择题答题卡”页的同一个存档键，两边数据互通。
       */}
       <Drawer
         title="选择题答题卡"
@@ -1616,7 +1616,7 @@ export default function ScratchpadPage() {
         材料视图改成自绘全屏层（不再用 antd Drawer）。
         原因：Drawer 展开时会给 `.ant-drawer-content-wrapper` 写
         `transform: translateY(-180px)`（100dvh 的垂直居中换算），
-        整层内容被上移 —— 用户看到的「左边的滚动上去了」就是这个。
+        整层内容被上移 —— 用户看到的“左边的滚动上去了”就是这个。
         自绘层是 `position:fixed; inset:0`，不参与布局、没有位移动画。
       */}
       <FullScreenLayer

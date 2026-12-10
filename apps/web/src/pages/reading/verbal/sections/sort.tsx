@@ -10,7 +10,7 @@ export default function S7(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>给出 4–6 个打乱顺序的句子，选出最恰当的语序。<b>核心抓手：</b>先从选项入手排除首尾错误，再用「指代词 / 关联词 / 时间轴 / 话题衔接」捆绑成块，最后通读验证。
+        <b>题型识别：</b>给出 4–6 个打乱顺序的句子，选出最恰当的语序。<b>核心抓手：</b>先从选项入手排除首尾错误，再用“指代词 / 关联词 / 时间轴 / 话题衔接”捆绑成块，最后通读验证。
       </p>
 
       <Card>
@@ -85,13 +85,13 @@ export default function S7(): ReactElement {
             因此 · 总之 · 总结对策
           </text>
           <text x={320} y={228} textAnchor="middle" fontSize={13} fontWeight="700" fill="#b45309">
-            排除法优先：含指代词/关联词「半截」的句子绝不能做首句
+            排除法优先：含指代词/关联词“半截”的句子绝不能做首句
           </text>
           <text x={320} y={252} textAnchor="middle" fontSize={12.5} fill="#475569">
-            「因此、总之、可见」引导的句子通常做尾句；先排掉一片选项，再验证捆绑是否自洽
+            “因此、总之、可见”引导的句子通常做尾句；先排掉一片选项，再验证捆绑是否自洽
           </text>
         </svg>
-        <figcaption>图：语句排序的三步骨架 + 「首句—捆绑块—尾句」装配示意</figcaption>
+        <figcaption>图：语句排序的三步骨架 + “首句—捆绑块—尾句”装配示意</figcaption>
       </figure>
 
       <Example>
@@ -113,15 +113,15 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">首尾</span>
-              <div className="st-v">②「研究表明……」总起引出「注意力节律波动」，适合做首句；①以「因此」引导总结对策，做尾句。先排除 B、D。</div>
+              <div className="st-v">②“研究表明……”总起引出“注意力节律波动”，适合做首句；①以“因此”引导总结对策，做尾句。先排除 B、D。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">顺序</span>
-              <div className="st-v">对比 A（②④③①）与 C（②③④①）：先正面说明「注意力集中的时段」（④），再反面说明「低谷期强行学习的后果」（③），顺承更自然，排除 C。</div>
+              <div className="st-v">对比 A（②④③①）与 C（②③④①）：先正面说明“注意力集中的时段”（④），再反面说明“低谷期强行学习的后果”（③），顺承更自然，排除 C。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">②④③① 符合「总起 → 正反分述 → 得出对策」。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">②④③① 符合“总起 → 正反分述 → 得出对策”。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -151,11 +151,11 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">首尾</span>
-              <div className="st-v">④以「因此」开头作总结尾句，绝不能放首句，直接排除 B、D。</div>
+              <div className="st-v">④以“因此”开头作总结尾句，绝不能放首句，直接排除 B、D。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">捆绑</span>
-              <div className="st-v">③中的「其」和①中的「这些新技术的应用」均承接②；逻辑上应先讲「技术涌现」（②）→ 再讲「企业融入生产流程」（③）→ 再讲「应用后提供支撑」（①），排除 C。</div>
+              <div className="st-v">③中的“其”和①中的“这些新技术的应用”均承接②；逻辑上应先讲“技术涌现”（②）→ 再讲“企业融入生产流程”（③）→ 再讲“应用后提供支撑”（①），排除 C。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -179,17 +179,17 @@ export default function S7(): ReactElement {
             <tr>
               <td><b>适合做首句</b></td>
               <td data-label="常见特征">下定义 / 引出话题（范围由大到小）</td>
-              <td data-label="实战判据">如「XX是指……」「XX是……」「近年来……」适合领起全文</td>
+              <td data-label="实战判据">如“XX是指……”“XX是……”“近年来……”适合领起全文</td>
             </tr>
             <tr>
               <td><b>非首句特征</b></td>
               <td data-label="常见特征">含指代词、关联词后半截、总结词</td>
-              <td data-label="实战判据">出现「这、那、其、该、此」或「但是、因此、也」通常不能作首句</td>
+              <td data-label="实战判据">出现“这、那、其、该、此”或“但是、因此、也”通常不能作首句</td>
             </tr>
             <tr>
               <td><b>适合做尾句</b></td>
               <td data-label="常见特征">总结结论 / 对策收束</td>
-              <td data-label="实战判据">以「因此、所以、总之、可见」引导的句子一般收尾</td>
+              <td data-label="实战判据">以“因此、所以、总之、可见”引导的句子一般收尾</td>
             </tr>
           </tbody>
         </table>
@@ -216,11 +216,11 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">捆绑</span>
-              <div className="st-v">①⑥③三句并列说明「缺少书籍的后果」，③含「也」字收尾并列，故顺序必为 ①⑥③（⑥在③前），排除 B、D（两项均为 ①③⑥）。</div>
+              <div className="st-v">①⑥③三句并列说明“缺少书籍的后果”，③含“也”字收尾并列，故顺序必为 ①⑥③（⑥在③前），排除 B、D（两项均为 ①③⑥）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">首句</span>
-              <div className="st-v">对比 A、C：①是反面假设论证，②是下定义（「读书是门槛最低的高贵举动」），下定义更适合做首句；⑤「这是对读书意义的……精辟总结」紧承②，排除 A。</div>
+              <div className="st-v">对比 A、C：①是反面假设论证，②是下定义（“读书是门槛最低的高贵举动”），下定义更适合做首句；⑤“这是对读书意义的……精辟总结”紧承②，排除 A。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -233,10 +233,10 @@ export default function S7(): ReactElement {
       <Card>
         <div className="card-title">四、第三步：捆绑组合与避坑</div>
         <ul className="check">
-          <li><b>转折词捆绑：</b>看到「但是 / 然而」，前一句必有语义相对的铺垫。</li>
-          <li><b>指代词捆绑：</b>「这 / 其 / 该 / 此 / 它」必须紧跟被指代对象之后，中间不要插入无关句。</li>
-          <li><b>相同关键词与并列「也」：</b>高频同词相连；多句并列时，带「也」的句子通常放在并列最后。</li>
-          <li><b>时间轴与逻辑顺序：</b>按朝代/年份推进；按「提出观点 → 解释说明」或「问题 → 原因 → 对策」排列。</li>
+          <li><b>转折词捆绑：</b>看到“但是 / 然而”，前一句必有语义相对的铺垫。</li>
+          <li><b>指代词捆绑：</b>“这 / 其 / 该 / 此 / 它”必须紧跟被指代对象之后，中间不要插入无关句。</li>
+          <li><b>相同关键词与并列“也”：</b>高频同词相连；多句并列时，带“也”的句子通常放在并列最后。</li>
+          <li><b>时间轴与逻辑顺序：</b>按朝代/年份推进；按“提出观点 → 解释说明”或“问题 → 原因 → 对策”排列。</li>
         </ul>
         <div className="tip">
           <strong>避坑提醒：</strong>确定尾句或残余选项二选一时，务必通读验证指代链是否闭环，切忌只凭某一处顺口就草率落笔。
@@ -262,11 +262,11 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">先看指代：②含「它」，指代④中的「航空母舰」，故 ④② 相连（本题四项均保留 ④②，须进一步看首句与后续逻辑）。</div>
+              <div className="st-v">先看指代：②含“它”，指代④中的“航空母舰”，故 ④② 相连（本题四项均保留 ④②，须进一步看首句与后续逻辑）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">⑤以「因此」开头，属总结句，不能做首句，排除 B、C；对比 A 与 D：应先介绍航母作用（④②）→ 得出结论「各国都在发展航母」（⑤）→ 再由⑥「众多大国的实例都已充分证明了这一点」印证⑤，D 把⑥放在⑤前造成因果倒置，排除 D。</div>
+              <div className="st-v">⑤以“因此”开头，属总结句，不能做首句，排除 B、C；对比 A 与 D：应先介绍航母作用（④②）→ 得出结论“各国都在发展航母”（⑤）→ 再由⑥“众多大国的实例都已充分证明了这一点”印证⑤，D 把⑥放在⑤前造成因果倒置，排除 D。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -297,15 +297,15 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">首句</span>
-              <div className="st-v">①总起提出「数字技术改变博物馆展陈方式」，适合做首句，排除 C。</div>
+              <div className="st-v">①总起提出“数字技术改变博物馆展陈方式”，适合做首句，排除 C。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">捆绑</span>
-              <div className="st-v">③中的「这种“沉浸式”体验」需承接②「赋予动态生命」与④「走进文物背后故事」，故③排在②④之后，排除 D；且逻辑上先有技术赋能（②），再有观众视角转变（④），排除 B。</div>
+              <div className="st-v">③中的“这种“沉浸式”体验”需承接②“赋予动态生命”与④“走进文物背后故事”，故③排在②④之后，排除 D；且逻辑上先有技术赋能（②），再有观众视角转变（④），排除 B。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">①②④③ 呈现「总起 → 技术手段 → 观众体验 → 总结感受」。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">①②④③ 呈现“总起 → 技术手段 → 观众体验 → 总结感受”。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -331,11 +331,11 @@ export default function S7(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">抓手</span>
-              <div className="st-v">时间线清晰：①「19 世纪末」→ ②「20 世纪初」→ ③「此后」→ ④「近年来」，直接排除时间错乱的 B、C。</div>
+              <div className="st-v">时间线清晰：①“19 世纪末”→ ②“20 世纪初”→ ③“此后”→ ④“近年来”，直接排除时间错乱的 B、C。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">⑤以「可以说」引导，是对整段发展历程的宏观总结，应置于尾句，排除 D。</div>
+              <div className="st-v">⑤以“可以说”引导，是对整段发展历程的宏观总结，应置于尾句，排除 D。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>

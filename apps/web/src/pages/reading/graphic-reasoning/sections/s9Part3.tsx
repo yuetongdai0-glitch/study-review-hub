@@ -212,7 +212,7 @@ export default function S9Part3(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「俄罗斯方块」小结：</b>形式一（拼接成选项）用"优先代入大的 + 贴边拼"，考场优先不旋转；形式二（找规律）先数方块，再往"规则图案"上凑。</Callout>
+        <Callout variant="tip"><b>“俄罗斯方块”小结：</b>形式一（拼接成选项）用"优先代入大的 + 贴边拼"，考场优先不旋转；形式二（找规律）先数方块，再往"规则图案"上凑。</Callout>
       </Block>
       <Block>
         <BlockTitle>7. 折叠：本质上考查"对称性"</BlockTitle>
@@ -371,7 +371,7 @@ export default function S9Part3(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「折叠」小结：</b>解密就是两个字——<strong>对称</strong>。做题三步：①数折了几次（剪口被复制 2ⁿ 份）；②看剪口是在纸边还是纸中间；③按折痕方向做镜像对称。</Callout>
+        <Callout variant="tip"><b>“折叠”小结：</b>解密就是两个字——<strong>对称</strong>。做题三步：①数折了几次（剪口被复制 2ⁿ 份）；②看剪口是在纸边还是纸中间；③按折痕方向做镜像对称。</Callout>
       </Block>
     </>
   )

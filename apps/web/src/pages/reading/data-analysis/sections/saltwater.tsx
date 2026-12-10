@@ -10,7 +10,7 @@ export default function S11(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              「盐水」是花生体系里最好用的一招：把<b>混合增长率</b>当成<b>混合浓度</b>。
+              “盐水”是花生体系里最好用的一招：把<b>混合增长率</b>当成<b>混合浓度</b>。
               它的三种考法依次是：定性判断（一眼出）、求量之比（十字交叉）、求第三个 R（十字交叉或线段法）。
             </div>
       
@@ -22,18 +22,18 @@ export default function S11(): ReactElement {
             </Callout>
             <Callout variant="warn">
               <b>必须记住的一点：</b>增长率 R 是针对<b>基期 A</b> 而言的，
-              所以十字交叉法里「溶液质量」对应的是<b>基期值</b>（选项差距大时可用现期值近似代替）。
+              所以十字交叉法里“溶液质量”对应的是<b>基期值</b>（选项差距大时可用现期值近似代替）。
             </Callout>
             <Example>
-              <div className="example-tag">📖 例题 1 · 认出「这就是盐水」</div>
+              <div className="example-tag">📖 例题 1 · 认出“这就是盐水”</div>
               <ExampleBody>
                 <ExampleQuestion>判断下面四组数据能否用盐水思想：① 进出口总额增速 vs 进口、出口增速；② 1-12 月累计增速 vs 1-11 月、12 月增速；③ 全国人均收入增速 vs 城镇、农村人均收入增速；④ 某市 GDP 增速 vs 该市人口增速。</ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 判断标准只有一条：<b>「整体 = 部分 A + 部分 B」，且整体与部分都能写成「A = B ÷ C」的比值形式</b>。<br />
-                  ① 进出口总额 = 进口 + 出口，且都是「额」→ ✅ 可以；<br />
+                  <b>解</b> 判断标准只有一条：<b>“整体 = 部分 A + 部分 B”，且整体与部分都能写成“A = B ÷ C”的比值形式</b>。<br />
+                  ① 进出口总额 = 进口 + 出口，且都是“额”→ ✅ 可以；<br />
                   ② 1-12 月累计 = 1-11 月 + 12 月 → ✅ 可以；<br />
                   ③ 全国人均 = 总收入 ÷ 总人数，由城镇、农村两部分合成 → ✅ 可以；<br />
-                  ④ GDP 与人口不是「两部分相加」的关系 → ❌ 不能用盐水。<br />
+                  ④ GDP 与人口不是“两部分相加”的关系 → ❌ 不能用盐水。<br />
                   <span className="correct">答案：①②③ 可用，④ 不可用</span>
                 </ExampleAnswer>
               </ExampleBody>
@@ -58,11 +58,11 @@ export default function S11(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>2023 年某国出口额同比增长 10%，进口额同比增长 4%，贸易顺差同比增长 30%。这三者能不能构成盐水关系？</ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 能。因为 <b>出口额 = 贸易顺差 + 进口额</b>——「整体 = 部分 A + 部分 B」成立。<br />
-                  此时整体是「出口额」（10%），两个部分是「顺差」（30%）与「进口额」（4%）。<br />
+                  <b>解</b> 能。因为 <b>出口额 = 贸易顺差 + 进口额</b>——“整体 = 部分 A + 部分 B”成立。<br />
+                  此时整体是“出口额”（10%），两个部分是“顺差”（30%）与“进口额”（4%）。<br />
                   检验：10% 确实在 4% 与 30% 之间 ✓，且更靠近进口额（4%）→ 说明进口额的基期量远大于顺差。<br />
                   <span className="correct">答案：能，整体是出口额</span>
-                  <div className="ex-note">这类题的关键是先把「谁 = 谁 + 谁」写出来，整体就是那个被加出来的量。</div>
+                  <div className="ex-note">这类题的关键是先把“谁 = 谁 + 谁”写出来，整体就是那个被加出来的量。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -71,7 +71,7 @@ export default function S11(): ReactElement {
             <PointList>
               <li>① 混合浓度一定<b>在两个部分浓度之间</b>。</li>
               <li>② 混合浓度一定<b>靠近溶液质量（基期值）大的那一边</b>。</li>
-              <li>③ 一句话记牢：<b>「在中间，不在正中间」</b>。</li>
+              <li>③ 一句话记牢：<b>“在中间，不在正中间”</b>。</li>
               <li>④ 由此得到<b>三浓度排序</b>：部分A &gt; 整体 &gt; 部分B（当部分 A 的量小于 B 时）。</li>
             </PointList>
             <Callout variant="key">
@@ -108,9 +108,9 @@ export default function S11(): ReactElement {
                 <line x1={272} y1={96} x2={300} y2={76} stroke="#2ecc71" strokeWidth={1.5} />
                 <line x1={272} y1={110} x2={300} y2={130} stroke="#2ecc71" strokeWidth={1.5} />
                 <text x={306} y={72} fontSize={12.5} fill="#1a7a45">r − b = 7 − 4 = 3</text>
-                <text x={306} y={90} fontSize={12} fill="#999">→ 记在「出口」这一侧</text>
+                <text x={306} y={90} fontSize={12} fill="#999">→ 记在“出口”这一侧</text>
                 <text x={306} y={130} fontSize={12.5} fill="#1a7a45">a − r = 10 − 7 = 3</text>
-                <text x={306} y={148} fontSize={12} fill="#999">→ 记在「进口」这一侧</text>
+                <text x={306} y={148} fontSize={12} fill="#999">→ 记在“进口”这一侧</text>
                 <line x1={20} y1={164} x2={440} y2={164} stroke="#e0e8ff" strokeWidth={1} />
                 <text x={20} y={184} fontSize={13.5} fontWeight="700" fill="#3a5fb9">出口基期 : 进口基期 = (r−b) : (a−r) = 3 : 3 = 1 : 1</text>
               </svg>
@@ -122,8 +122,8 @@ export default function S11(): ReactElement {
                 <ExampleQuestion>2023 年某市出口额增长 10%，进口额增长 4%，进出口总额增长 7%。求出口额与进口额的基期之比。</ExampleQuestion>
                 <ExampleAnswer>
                   <b>解</b> 交叉相减：<br />
-                  r − b = 7% − 4% = 3%（这一侧记给「出口」）；<br />
-                  a − r = 10% − 7% = 3%（这一侧记给「进口」）。<br />
+                  r − b = 7% − 4% = 3%（这一侧记给“出口”）；<br />
+                  a − r = 10% − 7% = 3%（这一侧记给“进口”）。<br />
                   出口基期 : 进口基期 = 3 : 3 = <b>1 : 1</b>。<br />
                   验证：7% 恰好是 10% 与 4% 的正中间 → 两侧量相等 ✓<br />
                   <span className="correct">答案：1 : 1</span>
@@ -188,7 +188,7 @@ export default function S11(): ReactElement {
             <h4>6. 时间分段的盐水（累计 vs 当期）</h4>
             <SubPoint>
               把 1~7 月分成 1~6 月与 7 月，则 <b>累计量 = 上月累计 + 当月量</b>，同样适用盐水思维：
-              累计增速一定在「上月累计增速」与「当月增速」之间。
+              累计增速一定在“上月累计增速”与“当月增速”之间。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 7 · 累计 vs 当期</div>
@@ -202,7 +202,7 @@ export default function S11(): ReactElement {
                   <b>解</b> 1~7 月（累计）= 1~6 月（累计）+ 7 月（当月）→ 盐水。<br />
                   混合值 3.4% 必须落在两个部分之间；7 月是 6.3%，<b>高于</b> 3.4% → 1~6 月必须<b>低于</b> 3.4%，才能把整体拉下来到 3.4%。<br />
                   <span className="correct">答案：C. 低于 3.4%</span>
-                  <div className="ex-note">第十讲提醒：8 月累计 = 1~8 月，别当成「8 月单月」——这是最常见的看错。</div>
+                  <div className="ex-note">第十讲提醒：8 月累计 = 1~8 月，别当成“8 月单月”——这是最常见的看错。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>

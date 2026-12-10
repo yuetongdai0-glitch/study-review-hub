@@ -10,7 +10,7 @@ export default function S4(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>设问出现「最适合做这段文字标题的是」。<b>核心抓手：</b>标题＝主旨精炼化（核心主体＋观点/对策＋凝练可读）。
+        <b>题型识别：</b>设问出现“最适合做这段文字标题的是”。<b>核心抓手：</b>标题＝主旨精炼化（核心主体＋观点/对策＋凝练可读）。
       </p>
 
       <Card>
@@ -20,7 +20,7 @@ export default function S4(): ReactElement {
           <li><b>主语一致：</b>标题主语需与文段核心论述对象一致，不偷换范围。</li>
           <li><b>体现观点或对策：</b>说理类文段标题应落在观点或对策上，对策类标题通常简洁有力。</li>
           <li><b>有可读性与凝练感：</b>比普通主旨句更精炼，避免冗长啰嗦或只陈述局部细节。</li>
-          <li><b>留意「双引号」选项：</b>对文段核心概念、金句或形象化对策加双引号的选项，正确概率很高。</li>
+          <li><b>留意“双引号”选项：</b>对文段核心概念、金句或形象化对策加双引号的选项，正确概率很高。</li>
         </ul>
       </Card>
 
@@ -42,15 +42,15 @@ export default function S4(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">引出露营热话题 → 指出不文明现象问题 → 结尾呼吁对策「文明出游 + 无痕露营」。</div>
+              <div className="st-v">引出露营热话题 → 指出不文明现象问题 → 结尾呼吁对策“文明出游 + 无痕露营”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A、B 均缺少核心主题词「露营」；C 中的「做环保达人」原文未提及，属于无中生有。</div>
+              <div className="st-v">A、B 均缺少核心主题词“露营”；C 中的“做环保达人”原文未提及，属于无中生有。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">D 包含关键词「无痕露营」与「文明出游」，双引号突出对策重心且表达有力。<span className="ans-pill">选 D</span></div>
+              <div className="st-v">D 包含关键词“无痕露营”与“文明出游”，双引号突出对策重心且表达有力。<span className="ans-pill">选 D</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -59,7 +59,7 @@ export default function S4(): ReactElement {
       <Card>
         <div className="card-title">二、易错避坑清单</div>
         <ul className="cross">
-          <li><b>防「标题党」：</b>有些文段开头先抛大话题吸引注意，结尾才缩小范围给出具体对策，标题必须以核心主体为准。</li>
+          <li><b>防“标题党”：</b>有些文段开头先抛大话题吸引注意，结尾才缩小范围给出具体对策，标题必须以核心主体为准。</li>
           <li><b>并列结构防片面：</b>若文段为分总或并列结构，标题应能统摄整体逻辑，不能只抓其中一条分论点。</li>
           <li><b>看清文段性质：</b>新闻/科普类标题重在客观概括新发现或核心原理，不强行编造原文没有的对策。</li>
         </ul>
@@ -83,15 +83,15 @@ export default function S4(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">分总结构：分述深海鱼舍弃鱼鳔、少骨肉多脂质、软骨比例高等适应特征，末句总结为「适应深海高压作出的妥协」。</div>
+              <div className="st-v">分总结构：分述深海鱼舍弃鱼鳔、少骨肉多脂质、软骨比例高等适应特征，末句总结为“适应深海高压作出的妥协”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 仅对应分述 3，片面；C「以柔克刚」无中生有；D 只渲染压力痛点，偏离「适应进化」主题。</div>
+              <div className="st-v">A 仅对应分述 3，片面；C“以柔克刚”无中生有；D 只渲染压力痛点，偏离“适应进化”主题。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 以「抗压」点明深海适应背景，用「鱼鳔的“断舍离”」生动切入全文核心变化，兼具准确性与可读性。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 以“抗压”点明深海适应背景，用“鱼鳔的“断舍离””生动切入全文核心变化，兼具准确性与可读性。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -117,7 +117,7 @@ export default function S4(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">背景铺垫 → 流浪动物问题凸显 → 尾句「不能只靠……更需要……」给出源头治理对策。</div>
+              <div className="st-v">背景铺垫 → 流浪动物问题凸显 → 尾句“不能只靠……更需要……”给出源头治理对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
@@ -125,7 +125,7 @@ export default function S4(): ReactElement {
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 兼具「流浪动物」关键词与「规范养宠、源头治理」核心对策。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 兼具“流浪动物”关键词与“规范养宠、源头治理”核心对策。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -149,15 +149,15 @@ export default function S4(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">首句摆问题 → 尾句「关键不在于……而在于……」引出核心对策：建立信用体系和监管规则。</div>
+              <div className="st-v">首句摆问题 → 尾句“关键不在于……而在于……”引出核心对策：建立信用体系和监管规则。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A 只讲问题；C 把主体「共享经济」缩小为「共享单车」；D 只抓「押金」局部细节且未给出结论。</div>
+              <div className="st-v">A 只讲问题；C 把主体“共享经济”缩小为“共享单车”；D 只抓“押金”局部细节且未给出结论。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">B 完整包含主体「共享经济」与「信用体系、监管规则」核心对策。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">B 完整包含主体“共享经济”与“信用体系、监管规则”核心对策。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>

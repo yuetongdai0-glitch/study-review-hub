@@ -10,8 +10,8 @@ import { Frame, Memo, Mnemonic } from '../mem'
 export default function S12(): ReactElement {
   return (
     <>
-      <Callout variant="key">化学只考两件事：<b>元素之「最」</b>与<b>物质俗称 / 用途</b>。把下面两张表背下来，化学常识基本满分。</Callout>
-      <Memo title="化学两件事：之最 + 俗称" sub="化学常识只有两问：这是哪个元素的「最」？这个物质的俗称是什么、干什么用？">
+      <Callout variant="key">化学只考两件事：<b>元素之“最”</b>与<b>物质俗称 / 用途</b>。把下面两张表背下来，化学常识基本满分。</Callout>
+      <Memo title="化学两件事：之最 + 俗称" sub="化学常识只有两问：这是哪个元素的“最”？这个物质的俗称是什么、干什么用？">
         <Frame
           cells={[
             { k: '氢', v: '宇宙最多 · 密度最小' },
@@ -21,7 +21,7 @@ export default function S12(): ReactElement {
             { k: '硫', v: '酸雨主因（pH<5.6）' },
             { k: '硅', v: '半导体 · 芯片 · 光导纤维' },
           ]}
-          caption="六个元素就是六个「最」，几乎每年考一个。含量排序：人体 氧>碳>氢>氮>钙；地壳 氧>硅>铝>铁；海洋 氧>氢>氯>钠。"
+          caption="六个元素就是六个“最”，几乎每年考一个。含量排序：人体 氧>碳>氢>氮>钙；地壳 氧>硅>铝>铁；海洋 氧>氢>氯>钠。"
         />
         <Mnemonic
           title="三大气体分工"
@@ -32,7 +32,7 @@ export default function S12(): ReactElement {
           title="俗称七连"
           hot
           verse={<>火碱烧碱苛性钠＝<em>NaOH</em>，纯碱苏打＝<em>Na₂CO₃</em>，小苏打＝<em>NaHCO₃</em>，熟石灰＝<em>Ca(OH)₂</em>，生石灰＝<em>CaO</em>，水银＝<em>Hg</em>，干冰＝<em>CO₂</em>。</>}
-          note={<>「烧碱不是碱、纯碱不是碱」——<b>NaOH 是碱，Na₂CO₃ 是盐</b>。这是化学最经典的坑。澄清石灰水是 Ca(OH)₂ 溶液，专门用来<b>检验 CO₂</b>。</>}
+          note={<>“烧碱不是碱、纯碱不是碱”——<b>NaOH 是碱，Na₂CO₃ 是盐</b>。这是化学最经典的坑。澄清石灰水是 Ca(OH)₂ 溶液，专门用来<b>检验 CO₂</b>。</>}
         />
         <Mnemonic
           title="有机物四个"
@@ -42,7 +42,7 @@ export default function S12(): ReactElement {
       </Memo>
       
             <Block>
-              <BlockTitle>1. 非金属元素：五组「最」</BlockTitle>
+              <BlockTitle>1. 非金属元素：五组“最”</BlockTitle>
               <PointList>
                 <li><b>氢</b>：宇宙中含量最多的元素，元素周期表第一个；氢气密度最小、极易燃烧。</li>
                 <li><b>碳</b>：形成化合物种类最多的元素，构成细胞最基本的元素；CO 与血红蛋白结合致煤气中毒；干冰（固态 CO₂）用于制冷、人工降雨、舞台烟雾。</li>
@@ -57,7 +57,7 @@ export default function S12(): ReactElement {
                 <li>非真空食品袋内的气体通常是二氧化碳或氮气。液氮由液体变为气体时，汽化过程会吸收热量，可作用制冷剂。</li>
                 <li><b>酸雨的形成</b>是自然因素与人为因素共同作用的结果，其中人为因素是主导。主要污染物为二氧化硫（SO₂）和氮氧化物（如NO、NO₂）。</li>
               </PointList>
-              <Callout variant="tip"><b>「最多的元素」三连问：</b>宇宙最多＝氢；地壳/人体/海洋最多＝氧；空气最多＝氮。三个答案各不相同，每年都考。</Callout>
+              <Callout variant="tip"><b>“最多的元素”三连问：</b>宇宙最多＝氢；地壳/人体/海洋最多＝氧；空气最多＝氮。三个答案各不相同，每年都考。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题60 · 非金属（小黑母题）</ExampleHeader>
@@ -71,13 +71,13 @@ export default function S12(): ReactElement {
             <Block>
               <BlockTitle>2. 金属元素</BlockTitle>
               <DataTable>
-                <thead><tr><th>金属</th><th>核心特点 /「之最」</th><th>高频考点与用途</th></tr></thead><tbody>
-                <tr><td data-label="金属"><b>钛</b></td><td data-label="核心特点 /「之最」">「<b>太空金属</b>」，耐高低温、抗酸碱、高强低密</td><td data-label="高频考点与用途">钛合金用于人造骨骼、飞机火箭结构件</td></tr>
-                <tr><td data-label="金属"><b>铁</b></td><td data-label="核心特点 /「之最」">应用最广；铁粉可作「双吸剂」（吸氧吸水）</td><td data-label="高频考点与用途">生铁含碳 2.11%–4.3%（硬脆），钢含碳 0.02%–2.11%（韧）；不锈钢含铬 12%–30%</td></tr>
-                <tr><td data-label="金属"><b>铜</b></td><td data-label="核心特点 /「之最」">纯铜紫红色，导电导热极佳，人类最早使用的金属</td><td data-label="高频考点与用途">黄铜（锌）、白铜（镍）、<b>青铜（锡/铝，最早出现的合金）</b></td></tr>
-                <tr><td data-label="金属"><b>钙</b></td><td data-label="核心特点 /「之最」"><b>人体内含量最多</b>的金属元素</td><td data-label="高频考点与用途">主要存在于骨骼与牙齿中</td></tr>
-                <tr><td data-label="金属"><b>汞</b></td><td data-label="核心特点 /「之最」">俗称水银，<b>常温唯一液态金属</b>，熔点最低</td><td data-label="高频考点与用途">温度计、气压计等（有毒）</td></tr>
-                <tr><td data-label="金属"><b>铝</b></td><td data-label="核心特点 /「之最」"><b>地壳中含量最多</b>的金属元素</td><td data-label="高频考点与用途">纯铝导热好、强度低、耐磨差，多以铝合金形式使用</td></tr>
+                <thead><tr><th>金属</th><th>核心特点 /“之最”</th><th>高频考点与用途</th></tr></thead><tbody>
+                <tr><td data-label="金属"><b>钛</b></td><td data-label="核心特点 /“之最”">“<b>太空金属</b>”，耐高低温、抗酸碱、高强低密</td><td data-label="高频考点与用途">钛合金用于人造骨骼、飞机火箭结构件</td></tr>
+                <tr><td data-label="金属"><b>铁</b></td><td data-label="核心特点 /“之最”">应用最广；铁粉可作“双吸剂”（吸氧吸水）</td><td data-label="高频考点与用途">生铁含碳 2.11%–4.3%（硬脆），钢含碳 0.02%–2.11%（韧）；不锈钢含铬 12%–30%</td></tr>
+                <tr><td data-label="金属"><b>铜</b></td><td data-label="核心特点 /“之最”">纯铜紫红色，导电导热极佳，人类最早使用的金属</td><td data-label="高频考点与用途">黄铜（锌）、白铜（镍）、<b>青铜（锡/铝，最早出现的合金）</b></td></tr>
+                <tr><td data-label="金属"><b>钙</b></td><td data-label="核心特点 /“之最”"><b>人体内含量最多</b>的金属元素</td><td data-label="高频考点与用途">主要存在于骨骼与牙齿中</td></tr>
+                <tr><td data-label="金属"><b>汞</b></td><td data-label="核心特点 /“之最”">俗称水银，<b>常温唯一液态金属</b>，熔点最低</td><td data-label="高频考点与用途">温度计、气压计等（有毒）</td></tr>
+                <tr><td data-label="金属"><b>铝</b></td><td data-label="核心特点 /“之最”"><b>地壳中含量最多</b>的金属元素</td><td data-label="高频考点与用途">纯铝导热好、强度低、耐磨差，多以铝合金形式使用</td></tr>
               </tbody></DataTable>
             </Block>
             <Example>
@@ -126,7 +126,7 @@ export default function S12(): ReactElement {
                 <li><b>甲醛（HCHO）</b>：强烈刺激性，装修污染；福尔马林＝35%–40% 甲醛水溶液，用于防腐消毒。</li>
                 <li>新制的酒存放期间，酒里的醛不断氧化为羧酸，而羧酸再和酒精发生酯化反应，生成具有芳香气味的乙酸乙酯。时间越久，就有越多的乙酸乙酯生成，因此酒越陈越香。</li>
               </PointList>
-              <Callout variant="warn">「放盆水除甲醛」是错的——甲醛虽溶于水，但室内浓度极低、接触面积小，实际无效；正确做法是<b>通风</b>。</Callout>
+              <Callout variant="warn">“放盆水除甲醛”是错的——甲醛虽溶于水，但室内浓度极低、接触面积小，实际无效；正确做法是<b>通风</b>。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题63 · 有机物（小黑母题）</ExampleHeader>

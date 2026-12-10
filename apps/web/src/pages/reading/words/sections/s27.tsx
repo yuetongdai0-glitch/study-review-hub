@@ -10,7 +10,7 @@ export default function S28(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              前半段是「<b>世道好坏</b>」：颠沛流离、流离失所、背井离乡（人跑散了）／民不聊生（活不下去）／安居乐业、海晏河清、国泰民安（太平日子）／安土重迁（不愿搬）。<br />后半段是「<b>关系远近</b>」：休戚与共（同甘共苦）／息息相关（关联紧）／唇齿相依（互相依存）／同舟共济（共渡难关）／同心同德（想法一致）／和衷共济（齐心渡难）／水乳交融（融合无间）／相濡以沫（困境互扶）／守望相助（邻里互帮）／一衣带水（仅隔一水）。
+              前半段是“<b>世道好坏</b>”：颠沛流离、流离失所、背井离乡（人跑散了）／民不聊生（活不下去）／安居乐业、海晏河清、国泰民安（太平日子）／安土重迁（不愿搬）。<br />后半段是“<b>关系远近</b>”：休戚与共（同甘共苦）／息息相关（关联紧）／唇齿相依（互相依存）／同舟共济（共渡难关）／同心同德（想法一致）／和衷共济（齐心渡难）／水乳交融（融合无间）／相濡以沫（困境互扶）／守望相助（邻里互帮）／一衣带水（仅隔一水）。
             </Callout>
       
             <Block>
@@ -159,7 +159,7 @@ export default function S28(): ReactElement {
               <div className="wg-h"><b>息息相关</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">关联紧密</span></div>
               <div className="wg-d">关系非常密切，<b>中性</b>，可用于事物之间。</div>
               <div className="wg-e">空气质量与每个人的健康息息相关。</div>
-              <div className="wg-cmp">同组区别：重「关联紧」；「休戚与共」重「利害一致」，「唇齿相依」重「互相依存」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“关联紧”；“休戚与共”重“利害一致”，“唇齿相依”重“互相依存”（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>休戚相关</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">利害相连</span></div>
@@ -170,13 +170,13 @@ export default function S28(): ReactElement {
               <div className="wg-h"><b>休戚与共</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">同甘共苦</span></div>
               <div className="wg-d">忧喜祸福彼此共同承担，<b>多指人、民族、国家，带感情</b>。</div>
               <div className="wg-e">两个村子共守一座山口，一荣俱荣、一损俱损，早已是休戚与共的命运共同体。</div>
-              <div className="wg-cmp">同组区别：重「利害一致」；「息息相关」只讲关联，不含「同甘共苦」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“利害一致”；“息息相关”只讲关联，不含“同甘共苦”（<a href="#b7">见辨析七</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>唇齿相依</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">互相依存</span></div>
               <div className="wg-d">像嘴唇和牙齿一样互相依存，<b>多指地理、安全</b>。</div>
               <div className="wg-e">这两座城市隔江相望，产业互补，可谓唇齿相依。</div>
-              <div className="wg-cmp">同组区别：重「缺一不可的依存」；「休戚与共」偏「情」，「息息相关」偏「关联」（<a href="#b7">见辨析七</a>）</div>
+              <div className="wg-cmp">同组区别：重“缺一不可的依存”；“休戚与共”偏“情”，“息息相关”偏“关联”（<a href="#b7">见辨析七</a>）</div>
             </div>
             </Block>
       
@@ -189,7 +189,7 @@ export default function S28(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这条河上游在山区、下游在城区，上游保水源、下游付水费，两地____，任何一方单干都治不好。</ExampleQuestion>
                 <ExampleOptions><span>A. 同舟共济</span><span>B. 休戚与共</span><span>C. 息息相关</span><span>D. 唇齿相依</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中强调「<b>上游保水源、下游付水费</b>」的<b>互相依存、缺一不可</b>，选「唇齿相依」。「息息相关」只说<b>关联紧密</b>，不含「必须合作」的刚性；「休戚与共」侧重<b>同甘共苦的情感与利害一致</b>，多用于人、民族；「同舟共济」侧重<b>共同渡过眼前的难关</b>，而这里是长期的结构性依存，不是一时之难。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中强调“<b>上游保水源、下游付水费</b>”的<b>互相依存、缺一不可</b>，选“唇齿相依”。“息息相关”只说<b>关联紧密</b>，不含“必须合作”的刚性；“休戚与共”侧重<b>同甘共苦的情感与利害一致</b>，多用于人、民族；“同舟共济”侧重<b>共同渡过眼前的难关</b>，而这里是长期的结构性依存，不是一时之难。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

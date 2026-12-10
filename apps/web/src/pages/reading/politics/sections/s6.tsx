@@ -10,8 +10,8 @@ import { FrameChain, Memo, Mnemonic } from '../mem'
 export default function S7(): ReactElement {
   return (
     <>
-      <Callout variant="key">古代史只考两种能力：<b>把事件排对顺序</b>、<b>把人物/朝代与事件对上号</b>。所以下面全部按「朝代 → 关键词」组织，看到朝代先想关键词。</Callout>
-      <Memo title="朝代轴 + 三张对应表" sub="古代史的记忆单位不是「事件」，是「朝代 + 关键词」。先把朝代轴钉死，再记每个朝代的三件套（制度、选官、农水）。">
+      <Callout variant="key">古代史只考两种能力：<b>把事件排对顺序</b>、<b>把人物/朝代与事件对上号</b>。所以下面全部按“朝代 → 关键词”组织，看到朝代先想关键词。</Callout>
+      <Memo title="朝代轴 + 三张对应表" sub="古代史的记忆单位不是“事件”，是“朝代 + 关键词”。先把朝代轴钉死，再记每个朝代的三件套（制度、选官、农水）。">
         <FrameChain
           nodes={['夏商周', '秦汉', '魏晋南北朝', '隋唐', '宋元', '明清']}
           caption="朝代顺序不能错，这是排序题的地基。记法：三代—秦汉—南北—隋唐—宋元—明清。"
@@ -19,7 +19,7 @@ export default function S7(): ReactElement {
         <Mnemonic
           title="制度演变一句话"
           verse={<>秦<em>三公九卿郡县</em>，汉<em>郡国并行推恩</em>，隋唐<em>三省六部</em>，宋<em>二府三司</em>，元<em>行省</em>，明<em>废相设内阁</em>，清<em>军机处</em>。</>}
-          note={<>每条只记一个特征词：秦=郡县，汉=推恩，唐=三省六部，宋=分割相权，元=行省开端，明=废丞相，清=专制顶峰。<b>「行省制是中国省制开端」和「军机处标志君主专制到顶峰」两句必背</b>。</>}
+          note={<>每条只记一个特征词：秦=郡县，汉=推恩，唐=三省六部，宋=分割相权，元=行省开端，明=废丞相，清=专制顶峰。<b>“行省制是中国省制开端”和“军机处标志君主专制到顶峰”两句必背</b>。</>}
         />
         <Mnemonic
           title="选官制度五段"
@@ -29,7 +29,7 @@ export default function S7(): ReactElement {
         <Mnemonic
           title="赋税四改"
           verse={<>初税亩、租庸调、两税法、一条鞭法、摊丁入亩。</>}
-          note={<>记「谁开头、谁收尾」：<b>初税亩＝中国征收土地税的开端</b>；<b>摊丁入亩＝延续数千年的人头税结束</b>。张居正改革的核心是<b>一条鞭法</b>。</>}
+          note={<>记“谁开头、谁收尾”：<b>初税亩＝中国征收土地税的开端</b>；<b>摊丁入亩＝延续数千年的人头税结束</b>。张居正改革的核心是<b>一条鞭法</b>。</>}
         />
         <Mnemonic
           title="九大遗址一句话"
@@ -48,11 +48,11 @@ export default function S7(): ReactElement {
                 <tr><td data-label="遗址">良渚</td><td data-label="地点">浙江杭州</td><td data-label="关键词">实证中华五千年文明史，<b>玉器</b>为最大特色</td></tr>
                 <tr><td data-label="遗址">大汶口</td><td data-label="地点">山东泰安</td><td data-label="关键词">中晚期出现<b>夫妻合葬</b>，进入父系氏族，贫富分化</td></tr>
                 <tr><td data-label="遗址">龙山</td><td data-label="地点">山东济南</td><td data-label="关键词"><b>黑陶文化</b>、轮制陶器</td></tr>
-                <tr><td data-label="遗址">二里头</td><td data-label="地点">河南偃师</td><td data-label="关键词">夏朝中晚期都城、<b>「最早的中国」</b>、最早宫城与青铜礼器群</td></tr>
+                <tr><td data-label="遗址">二里头</td><td data-label="地点">河南偃师</td><td data-label="关键词">夏朝中晚期都城、<b>“最早的中国”</b>、最早宫城与青铜礼器群</td></tr>
                 <tr><td data-label="遗址">殷墟</td><td data-label="地点">河南安阳</td><td data-label="关键词">商代后期都城、<b>甲骨文</b>、<b>后母戊鼎</b>（现存最大最重青铜器）</td></tr>
                 <tr><td data-label="遗址">三星堆</td><td data-label="地点">四川广汉</td><td data-label="关键词"><b>长江文明之源</b>、青铜立人像/神树/纵目面具</td></tr>
               </tbody></DataTable>
-              <Callout variant="tip"><b>两个「最早」别混：</b>最早种<b>粟</b>＝仰韶（半坡）；最早种<b>水稻</b>＝河姆渡。彩陶＝仰韶，黑陶＝龙山。</Callout>
+              <Callout variant="tip"><b>两个“最早”别混：</b>最早种<b>粟</b>＝仰韶（半坡）；最早种<b>水稻</b>＝河姆渡。彩陶＝仰韶，黑陶＝龙山。</Callout>
               <PointList>
                 <li><b>河姆渡文化</b>：位于浙江省余姚市，发现了大量人工栽培水稻的遗迹，创造了以榫卯结构为特点的“干栏式建筑”。</li>
                 <li><b>仰韶文化</b>：位于河南省仰韶村，分布于黄河上中游地区，被称为“彩陶文化”。代表性遗址包括西安半坡遗址，是我国最早种植粟的文化遗存，出土文物有人面鱼纹彩陶盆等。</li>
@@ -70,7 +70,7 @@ export default function S7(): ReactElement {
               <ExampleHeader>📝 例题30 · 史前遗址（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列关于我国史前文化与早期王朝遗址的说法，正确的是：</ExampleQuestion>
-                <ExampleOptions>A.河姆渡文化位于黄河流域，是我国最早种植粟的文化遗存<br />B.龙山文化以彩陶为典型特征，被称为「彩陶文化」<br />C.殷墟出土的后母戊鼎是目前中国现存最大、最重的青铜器<br />D.红山文化主要分布于长江下游，代表性器物为玉猪龙</ExampleOptions>
+                <ExampleOptions>A.河姆渡文化位于黄河流域，是我国最早种植粟的文化遗存<br />B.龙山文化以彩陶为典型特征，被称为“彩陶文化”<br />C.殷墟出土的后母戊鼎是目前中国现存最大、最重的青铜器<br />D.红山文化主要分布于长江下游，代表性器物为玉猪龙</ExampleOptions>
                 <ExampleAnswer><b>解析：</b>A 错，河姆渡在<b>长江流域</b>、种<b>水稻</b>；B 错，龙山是<b>黑陶</b>；D 错，红山在<b>内蒙古中南部</b>。<br /><span className="correct">答案：C</span></ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -89,7 +89,7 @@ export default function S7(): ReactElement {
                 <li><b>长平之战</b>：秦胜赵，<b>纸上谈兵</b>，古代最早规模最大的围歼战。</li>
                 <li><b>邯郸之战</b>：赵合纵败秦，<b>毛遂自荐</b>。</li>
               </PointList>
-              <Callout variant="warn"><b>易混：</b>围魏救赵＝桂陵（齐国救赵）；退避三舍＝城濮（晋楚）。「背水一战」是<b>韩信</b>，不是孙膑。</Callout>
+              <Callout variant="warn"><b>易混：</b>围魏救赵＝桂陵（齐国救赵）；退避三舍＝城濮（晋楚）。“背水一战”是<b>韩信</b>，不是孙膑。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题31 · 古代战役（小黑母题）</ExampleHeader>
@@ -110,7 +110,7 @@ export default function S7(): ReactElement {
                 <li>元：中央中书省，地方<b>行中书省</b>（行省制＝中国省制开端）。</li>
                 <li>明：太祖<b>废丞相</b>；成祖<b>内阁</b>正式确立；地方设<b>三司</b>（承宣布政使司、提刑按察使司、都指挥使司）。</li>
                 <li>清：雍正设<b>军机处</b>，标志<b>君主专制发展到顶峰</b>。</li>
-                <li><b>选官</b>：世卿世禄（先秦）→ 军功爵（战国）→ 察举征辟（两汉）→ 九品中正（魏晋，「上品无寒门」）→ <b>科举（隋唐至清末）</b>。</li>
+                <li><b>选官</b>：世卿世禄（先秦）→ 军功爵（战国）→ 察举征辟（两汉）→ 九品中正（魏晋，“上品无寒门”）→ <b>科举（隋唐至清末）</b>。</li>
                 <li>科举：隋炀帝<b>始建进士科</b>（正式形成）；武则天创<b>武举、殿试、糊名</b>；宋行<b>誊录</b>；明清<b>八股取士</b>；<b>1905 年废除</b>。</li>
                 <li><b>明清科举四级</b>：童试（秀才）→ 乡试（秋闱，举人，第一解元）→ 会试（春闱，贡士，第一会元）→ 殿试（状元、榜眼、探花）。</li>
                 <li>连中三元考生在科举考试中身兼乡试第一，会试第一，殿试第一，即解元、会元、状元。</li>
@@ -122,7 +122,7 @@ export default function S7(): ReactElement {
               <ExampleHeader>📝 例题32 · 古代官制（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列对中国古代中央官制演变的叙述，正确的是：</ExampleQuestion>
-                <ExampleOptions>A.西汉「三公」中御史大夫负责军事，太尉掌管监察<br />B.宋朝设参知政事、枢密使、三司使，旨在分割相权、加强皇权<br />C.明朝内阁自设立之初即为法定中央行政机构，可指挥六部<br />D.元朝行省长官拥有独立的军政财政权力，不受中央节制</ExampleOptions>
+                <ExampleOptions>A.西汉“三公”中御史大夫负责军事，太尉掌管监察<br />B.宋朝设参知政事、枢密使、三司使，旨在分割相权、加强皇权<br />C.明朝内阁自设立之初即为法定中央行政机构，可指挥六部<br />D.元朝行省长官拥有独立的军政财政权力，不受中央节制</ExampleOptions>
                 <ExampleAnswer><b>解析：</b>A 错，太尉管军事、御史大夫掌监察；C 错，内阁是<b>皇帝的内侍咨询机构</b>，非法定行政机构；D 错，行省受中央（中书省）节制。<br /><span className="correct">答案：B</span></ExampleAnswer>
               </ExampleBody>
             </Example>
@@ -133,10 +133,10 @@ export default function S7(): ReactElement {
                 <thead><tr><th>制度 / 改革</th><th>朝代 · 人物</th><th>核心</th></tr></thead><tbody>
                 <tr><td data-label="制度 / 改革">初税亩</td><td data-label="朝代 · 人物">春秋 · 鲁国</td><td data-label="核心">按土地数量征税，<b>中国征收土地税的开端</b></td></tr>
                 <tr><td data-label="制度 / 改革">租庸调制</td><td data-label="朝代 · 人物">隋唐前期</td><td data-label="核心">租＝田租、调＝人头税、<b>庸＝纳绢代役</b></td></tr>
-                <tr><td data-label="制度 / 改革">两税法</td><td data-label="朝代 · 人物">唐后期</td><td data-label="核心">按资产纳户税、按田亩纳地税，夏秋两季征；<b>从「以人丁为主」转向「以财产土地为核心」</b></td></tr>
+                <tr><td data-label="制度 / 改革">两税法</td><td data-label="朝代 · 人物">唐后期</td><td data-label="核心">按资产纳户税、按田亩纳地税，夏秋两季征；<b>从“以人丁为主”转向“以财产土地为核心”</b></td></tr>
                 <tr><td data-label="制度 / 改革">一条鞭法</td><td data-label="朝代 · 人物">明 · 张居正</td><td data-label="核心">田赋徭役杂征合并征银，<b>实物税转向货币税</b></td></tr>
                 <tr><td data-label="制度 / 改革">摊丁入亩</td><td data-label="朝代 · 人物">清 · 雍正</td><td data-label="核心">丁银摊入田亩，<b>废除延续数千年的人头税</b></td></tr>
-                <tr><td data-label="制度 / 改革">管仲改革</td><td data-label="朝代 · 人物">春秋 · 齐桓公</td><td data-label="核心">「叁其国而伍其鄙」「<b>相地而衰征</b>」；齐国强盛，齐桓公成为<b>春秋首霸</b></td></tr>
+                <tr><td data-label="制度 / 改革">管仲改革</td><td data-label="朝代 · 人物">春秋 · 齐桓公</td><td data-label="核心">“叁其国而伍其鄙”“<b>相地而衰征</b>”；齐国强盛，齐桓公成为<b>春秋首霸</b></td></tr>
                 <tr><td data-label="制度 / 改革">商鞅变法</td><td data-label="朝代 · 人物">战国 · 秦孝公</td><td data-label="核心">废井田开阡陌、奖励耕织军功、<b>分户令</b>、县制</td></tr>
                 <tr><td data-label="制度 / 改革">李悝变法</td><td data-label="朝代 · 人物">战国 · 魏文侯</td><td data-label="核心"><b>《法经》</b>——中国第一部系统成文法典；第一次系统地主阶级改革</td></tr>
                 <tr><td data-label="制度 / 改革">孝文帝改革</td><td data-label="朝代 · 人物">北魏</td><td data-label="核心">均田令、迁都洛阳、汉化；<b>最成功的少数民族汉化改革</b></td></tr>
@@ -161,8 +161,8 @@ export default function S7(): ReactElement {
               <ExampleHeader>📝 例题33 · 赋税改革（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列赋税制度与其特点对应错误的是：</ExampleQuestion>
-                <ExampleOptions>A.两税法——按户税和地税分夏秋两季征收<br />B.租庸调制——「调」指征收粮食作为人头税<br />C.摊丁入亩——将丁银分摊至田亩征收<br />D.一条鞭法——赋役合并折银征收</ExampleOptions>
-                <ExampleAnswer><b>解析：</b>B 错。「调」是征收<b>绢帛等土产</b>，人头税的说法不准确；「庸」才是纳绢代役。<br /><span className="correct">答案：B</span></ExampleAnswer>
+                <ExampleOptions>A.两税法——按户税和地税分夏秋两季征收<br />B.租庸调制——“调”指征收粮食作为人头税<br />C.摊丁入亩——将丁银分摊至田亩征收<br />D.一条鞭法——赋役合并折银征收</ExampleOptions>
+                <ExampleAnswer><b>解析：</b>B 错。“调”是征收<b>绢帛等土产</b>，人头税的说法不准确；“庸”才是纳绢代役。<br /><span className="correct">答案：B</span></ExampleAnswer>
               </ExampleBody>
             </Example>
       
@@ -173,10 +173,10 @@ export default function S7(): ReactElement {
                 <li><b>新疆</b>：西汉<b>西域都护府</b>（正式归属中央之始）；唐<b>安西都护府</b>（太宗）、<b>北庭都护府</b>（武则天）；清乾隆设<b>伊犁将军</b>，光绪建新疆省。</li>
                 <li><b>台湾</b>：元<b>澎湖巡检司</b>；1662 年郑成功收复；清康熙设<b>台湾府</b>（隶属福建），光绪建台湾省。</li>
                 <li><b>改土归流</b>：明清在西南废除世袭土司、改设中央任命的流官。</li>
-                <li>西汉张骞两次出使西域，打通陆上丝绸之路，被誉为<b>「凿空之旅」</b>。</li>
+                <li>西汉张骞两次出使西域，打通陆上丝绸之路，被誉为<b>“凿空之旅”</b>。</li>
                 <li>东汉班超重开丝路（投笔从戎、不入虎穴焉得虎子）；佛教传入，建<b>白马寺</b>。</li>
                 <li>唐：玄奘西行著《大唐西域记》；鉴真东渡日本；日本派<b>遣唐使</b>。</li>
-                <li>宋元：设<b>市舶司</b>管理海外贸易；<b>泉州</b>为「东方第一大港」；《马可·波罗游记》。</li>
+                <li>宋元：设<b>市舶司</b>管理海外贸易；<b>泉州</b>为“东方第一大港”；《马可·波罗游记》。</li>
                 <li>明：郑和<b>七下西洋</b>，最远到达<b>红海沿岸和非洲东海岸</b>，目的是<b>宣扬国威</b>（不是殖民掠夺）。</li>
                 <li><b>宋元时期</b>，对外交流的重心从陆路转向海路，海上丝绸之路进入鼎盛时期。中国的四大发明（造纸术、印刷术、指南针、火药）通过阿拉伯商人等渠道大规模西传，对世界文明进程产生了革命性影响。</li>
               </PointList>
@@ -185,8 +185,8 @@ export default function S7(): ReactElement {
               <ExampleHeader>📝 例题34 · 对外交流（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>下列关于中国古代对外交流的表述，正确的是：</ExampleQuestion>
-                <ExampleOptions>A.张骞出使西域时已将造纸术传入欧洲<br />B.班超重开丝绸之路，「投笔从戎」出自其事迹<br />C.鉴真东渡日本，将四大发明全部传入日本<br />D.宋元时期海上丝路鼎盛，广州港成为「东方第一大港」</ExampleOptions>
-                <ExampleAnswer><b>解析：</b>A 错，造纸术西传远晚于张骞；C 错，「全部」绝对化；D 错，应为<b>泉州</b>。<br /><span className="correct">答案：B</span></ExampleAnswer>
+                <ExampleOptions>A.张骞出使西域时已将造纸术传入欧洲<br />B.班超重开丝绸之路，“投笔从戎”出自其事迹<br />C.鉴真东渡日本，将四大发明全部传入日本<br />D.宋元时期海上丝路鼎盛，广州港成为“东方第一大港”</ExampleOptions>
+                <ExampleAnswer><b>解析：</b>A 错，造纸术西传远晚于张骞；C 错，“全部”绝对化；D 错，应为<b>泉州</b>。<br /><span className="correct">答案：B</span></ExampleAnswer>
               </ExampleBody>
             </Example>
       
@@ -205,7 +205,7 @@ export default function S7(): ReactElement {
               <ExampleHeader>📝 例题35 · 农业水利（小黑母题）</ExampleHeader>
               <ExampleBody>
                 <ExampleQuestion>关于都江堰，下列说法正确的是：</ExampleQuestion>
-                <ExampleOptions>A.由战国时期秦国蜀郡太守李冰主持修建，核心工程灵渠沟通岷江与长江<br />B.鱼嘴分水堤洪水期六成水入内江，枯水期六成水入外江<br />C.飞沙堰是内江的「安全阀」，可将 80% 以上泥沙排入外江<br />D.都江堰是世界现存年代最久的有坝引水工程</ExampleOptions>
+                <ExampleOptions>A.由战国时期秦国蜀郡太守李冰主持修建，核心工程灵渠沟通岷江与长江<br />B.鱼嘴分水堤洪水期六成水入内江，枯水期六成水入外江<br />C.飞沙堰是内江的“安全阀”，可将 80% 以上泥沙排入外江<br />D.都江堰是世界现存年代最久的有坝引水工程</ExampleOptions>
                 <ExampleAnswer><b>解析：</b>A 错，灵渠是秦朝另一工程；B 分水比例说反（枯水六成入内江、洪水六成入外江）；D 错，是<b>无坝</b>引水。<br /><span className="correct">答案：C</span></ExampleAnswer>
               </ExampleBody>
             </Example>

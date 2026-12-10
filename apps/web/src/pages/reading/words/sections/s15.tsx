@@ -10,7 +10,7 @@ export default function S16(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「<b>各自</b>」三兄弟：各行其是（各按自己的一套做，贬）／各自为政（各搞一套、不配合，贬）／人浮于事（人多事少，贬）。「<b>空想</b>」五兄弟：纸上谈兵／坐而论道／画饼充饥／空中楼阁／镜花水月／海市蜃楼——分别是「空谈理论」「只说不做」「空想止渴」「基础不牢」「虚幻美好」「遥远不实」。
+              “<b>各自</b>”三兄弟：各行其是（各按自己的一套做，贬）／各自为政（各搞一套、不配合，贬）／人浮于事（人多事少，贬）。“<b>空想</b>”五兄弟：纸上谈兵／坐而论道／画饼充饥／空中楼阁／镜花水月／海市蜃楼——分别是“空谈理论”“只说不做”“空想止渴”“基础不牢”“虚幻美好”“遥远不实”。
             </Callout>
       
             <Block>
@@ -134,7 +134,7 @@ export default function S16(): ReactElement {
               <BlockTitle>同组易混词（这几个也在别处讲过，这里再讲一遍，就地记）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>无人问津</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">商品作品</span></div>
-              <div className="wg-d">没人过问、没人尝试，重在「没人理」</div>
+              <div className="wg-d">没人过问、没人尝试，重在“没人理”</div>
               <div className="wg-e">好书若无人推介，也可能长期无人问津。</div>
               <div className="wg-cmp">同组还有：层出不穷 / 风起云涌 / 雨后春笋。整组对照见 <a href="#s5">第 5 讲</a>（此处再讲一遍，省得来回翻）。</div>
             </div>
@@ -155,7 +155,7 @@ export default function S16(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>这份规划把未来二十年的产业、人口、交通都画得清清楚楚，可当地既没有龙头产业，也留不住年轻人，说到底只是____。</ExampleQuestion>
                 <ExampleOptions><span>A. 画饼充饥</span><span>B. 坐而论道</span><span>C. 纸上谈兵</span><span>D. 空中楼阁</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中「<b>既没有龙头产业，也留不住年轻人</b>」说明规划<b>没有现实基础</b>，选「空中楼阁」。「纸上谈兵」侧重<b>只会空谈理论、不能实践</b>，主语多是人；「画饼充饥」侧重<b>用空想安慰自己</b>，强调「自我安慰」；「坐而论道」侧重<b>只说不做</b>，与「规划脱离实际」的落点不同。<b>「没有基础」＝空中楼阁，这是唯一的判据。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：句中“<b>既没有龙头产业，也留不住年轻人</b>”说明规划<b>没有现实基础</b>，选“空中楼阁”。“纸上谈兵”侧重<b>只会空谈理论、不能实践</b>，主语多是人；“画饼充饥”侧重<b>用空想安慰自己</b>，强调“自我安慰”；“坐而论道”侧重<b>只说不做</b>，与“规划脱离实际”的落点不同。<b>“没有基础”＝空中楼阁，这是唯一的判据。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

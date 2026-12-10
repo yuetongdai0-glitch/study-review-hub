@@ -47,7 +47,7 @@ export default function S7Part1(): ReactElement {
       <rect x={378} y={96} width={12} height={9} fill="#3b82f6" />
       <circle cx={339} cy={92} r={4.5} fill="#2563eb" />
       <text x={373} y={142} fontSize={12} fill="#1f2937" textAnchor="middle" fontWeight="normal">俯视图</text></svg><figcaption>图：同一个立体的三视图：左视图、主视图、俯视图</figcaption></figure>
-        <p>记牢四个「难点」，它们是所有三视图题的坑：</p>
+        <p>记牢四个“难点”，它们是所有三视图题的坑：</p>
         <PointList>
           <li>（1）观察到的三视图<b>都是平面图</b>（"立体感"要自己脑补）；</li>
           <li>（2）<b>原图有线，选项不一定有线；原图没线，选项一定没线</b>——前者是"同一平面压平"，后者是"无中生有"；</li>
@@ -60,7 +60,7 @@ export default function S7Part1(): ReactElement {
       <Block>
         <BlockTitle>2. 出题者的"小心思"：线条画不画 &amp; 空间还是平面</BlockTitle>
         <p><b>小心思一：该不该有线？</b>三视图题真正的分水岭不在外轮廓，而在内部那几条线。老师给的判定流程：</p>
-        <figure className="fig"><svg viewBox="0 0 488 174" role="img" aria-label="「是否画线」的判断流程：原图无线不画；原图有线再看是否同一平面">
+        <figure className="fig"><svg viewBox="0 0 488 174" role="img" aria-label="“是否画线”的判断流程：原图无线不画；原图有线再看是否同一平面">
       <g transform="translate(14,14)">
       <defs><marker id="L7-a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1f2937" /></marker></defs><rect x={8} y={52} width={92} height={38} rx={8} fill="#dbeafe" stroke="#1f2937" strokeWidth={1.8} />
       <text x={54} y={76} fontSize={13} fill="#1f2937" textAnchor="middle" fontWeight="normal">是否画线?</text>
@@ -73,7 +73,7 @@ export default function S7Part1(): ReactElement {
       <path d="M100,62 L146,25" stroke="#1f2937" strokeWidth={1.6} markerEnd="url(#L7-a2)" fill="none" />
       <path d="M100,71 L146,73" stroke="#1f2937" strokeWidth={1.6} markerEnd="url(#L7-a2)" fill="none" />
       <path d="M100,80 L146,121" stroke="#1f2937" strokeWidth={1.6} markerEnd="url(#L7-a2)" fill="none" /></g>
-      </svg><figcaption>图：「是否画线」的判断流程：原图无线不画；原图有线再看是否同一平面</figcaption></figure>
+      </svg><figcaption>图：“是否画线”的判断流程：原图无线不画；原图有线再看是否同一平面</figcaption></figure>
         <Callout variant="key">口诀：<b>原图无线 → 一定不画；原图有线 → 压平到同一平面就不画，不同平面才要画。</b></Callout>
         <p><b>小心思二：这题考的是"空间"还是"平面"？</b>同一个九宫格，可以是空间题（三视图），也可以是平面题（面数量）。区分办法：</p>
         <PointList>

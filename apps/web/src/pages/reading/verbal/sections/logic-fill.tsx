@@ -10,7 +10,7 @@ export default function S3(): ReactElement {
   return (
     <>
       <p className="sec-desc">
-        <b>题型识别：</b>文段留 1–3 个空，选出最恰当实词或成语。<b>核心抓手：</b>「技巧」是法，「词语积累」是根——生词不要只看简短解析，务必查清词典释义与地道例句，结合语境逻辑做排除。
+        <b>题型识别：</b>文段留 1–3 个空，选出最恰当实词或成语。<b>核心抓手：</b>“技巧”是法，“词语积累”是根——生词不要只看简短解析，务必查清词典释义与地道例句，结合语境逻辑做排除。
       </p>
 
       <h3 id="lf-dims">一、四大解题维度</h3>
@@ -26,11 +26,11 @@ export default function S3(): ReactElement {
           <tbody>
             <tr>
               <td><b>固定用法</b></td>
-              <td data-label="考察落点">动宾、主谓或介词搭配习惯（如「热衷于」「音素流失」）</td>
+              <td data-label="考察落点">动宾、主谓或介词搭配习惯（如“热衷于”“音素流失”）</td>
             </tr>
             <tr>
               <td><b>程度轻重</b></td>
-              <td data-label="考察落点">近义词语义强弱需匹配「甚至 / 更 / 略微」等程度提示</td>
+              <td data-label="考察落点">近义词语义强弱需匹配“甚至 / 更 / 略微”等程度提示</td>
             </tr>
             <tr>
               <td><b>感情色彩</b></td>
@@ -42,11 +42,11 @@ export default function S3(): ReactElement {
             </tr>
             <tr>
               <td><b>近义/反义</b></td>
-              <td data-label="考察落点">同素近义词重在「不同字」的语义侧重点</td>
+              <td data-label="考察落点">同素近义词重在“不同字”的语义侧重点</td>
             </tr>
             <tr>
               <td><b>主体数量</b></td>
-              <td data-label="考察落点">区分单一主体还是多方双向互动（如「并驾齐驱」须双主体）</td>
+              <td data-label="考察落点">区分单一主体还是多方双向互动（如“并驾齐驱”须双主体）</td>
             </tr>
           </tbody>
         </table>
@@ -69,15 +69,15 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">语境</span>
-              <div className="st-v">「999 个想法无结果，第 1000 个才可能改变世界」说明好想法需要漫长挫折与积累，不可能一下子成功。</div>
+              <div className="st-v">“999 个想法无结果，第 1000 个才可能改变世界”说明好想法需要漫长挫折与积累，不可能一下子成功。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「随心所欲」含贬义；D「信手拈来」多形容写诗文时取材随手自如，不搭「科学想法」；B「轻而易举」仅指容易，未体现「经过漫长反复过程」。</div>
+              <div className="st-v">A“随心所欲”含贬义；D“信手拈来”多形容写诗文时取材随手自如，不搭“科学想法”；B“轻而易举”仅指容易，未体现“经过漫长反复过程”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">C「一蹴而就」强调踏一步就成功，否定后与「999 次失败积累」形成严密对照。<span className="ans-pill">选 C</span></div>
+              <div className="st-v">C“一蹴而就”强调踏一步就成功，否定后与“999 次失败积累”形成严密对照。<span className="ans-pill">选 C</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -85,7 +85,7 @@ export default function S3(): ReactElement {
 
       <div className="framework-box" data-label="维度二 · 词句逻辑对应">
         <ul>
-          <li><b>关联词提示对应：</b>「甚至」表程度递进，顿号/分号表并列，转折词前后语义反向。</li>
+          <li><b>关联词提示对应：</b>“甚至”表程度递进，顿号/分号表并列，转折词前后语义反向。</li>
           <li><b>词句解释对应：</b>空前后的破折号、冒号、分句往往直接给出空缺词的定义或反例。</li>
           <li><b>深层逻辑对应：</b>不要只机械找字面重复，要找语义和逻辑上的呼应关系。</li>
         </ul>
@@ -108,15 +108,15 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">切入</span>
-              <div className="st-v">第二空紧接解释句「敢于放弃不切实际的理想」，强调及时调整方向，最贴「改弦易辙」。</div>
+              <div className="st-v">第二空紧接解释句“敢于放弃不切实际的理想”，强调及时调整方向，最贴“改弦易辙”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「无功而返」、C「偃旗息鼓」含被动失败或停止活动意味，非主动转向；B「知错就改」程度过重，「不切实际的理想」不是道德或原则性错误。</div>
+              <div className="st-v">A“无功而返”、C“偃旗息鼓”含被动失败或停止活动意味，非主动转向；B“知错就改”程度过重，“不切实际的理想”不是道德或原则性错误。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">验证第一空：「偏颇」程度轻于「错误」，构成「偏颇甚至错误」的合理递进。<span className="ans-pill">选 D</span></div>
+              <div className="st-v">验证第一空：“偏颇”程度轻于“错误”，构成“偏颇甚至错误”的合理递进。<span className="ans-pill">选 D</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -124,12 +124,12 @@ export default function S3(): ReactElement {
 
       <div className="framework-box" data-label="维度三 · 揣摩意图与对象特征">
         <ul>
-          <li><b>揣摩作者意图：</b>换位思考作者想传达什么判断，避免凭语感「读着顺」而选错。</li>
+          <li><b>揣摩作者意图：</b>换位思考作者想传达什么判断，避免凭语感“读着顺”而选错。</li>
           <li><b>对象本质特征：</b>选项必须符合描述对象的固有属性（状态 vs 动作、人 vs 物）。</li>
           <li><b>符合客观实际：</b>语义、搭配、常识三者同时成立。</li>
         </ul>
         <div className="tip">
-          <strong>示例：</strong>「中国文化是博大精深的」，不能写成「推陈出新的」——因为「博大精深」描述静态特质，「推陈出新」表示动态创新动作。
+          <strong>示例：</strong>“中国文化是博大精深的”，不能写成“推陈出新的”——因为“博大精深”描述静态特质，“推陈出新”表示动态创新动作。
         </div>
       </div>
 
@@ -150,15 +150,15 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">对应</span>
-              <div className="st-v">「然而」构成前后对比：小族群「更快地发生变化」，大族群则相反，即倾向于保持「稳定」。</div>
+              <div className="st-v">“然而”构成前后对比：小族群“更快地发生变化”，大族群则相反，即倾向于保持“稳定”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">「音素流失」是语言学常见固定搭配；B「异化」侧重性质变质；C「消亡」程度绝对，仅说「有些音素」在世代交替中丢失用「流失」更准确；D「式微」多指文化、势力的衰落，不搭「音素」。</div>
+              <div className="st-v">“音素流失”是语言学常见固定搭配；B“异化”侧重性质变质；C“消亡”程度绝对，仅说“有些音素”在世代交替中丢失用“流失”更准确；D“式微”多指文化、势力的衰落，不搭“音素”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A「稳定 / 流失」前后对比与固定搭配双成立。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A“稳定 / 流失”前后对比与固定搭配双成立。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -166,7 +166,7 @@ export default function S3(): ReactElement {
 
       <div className="framework-box" data-label="维度四 · 实用技巧">
         <ul>
-          <li><b>比喻一致：</b>文段使用比喻时，选项喻体或动作必须和前文喻体一致（如「病症」配「开方」）。</li>
+          <li><b>比喻一致：</b>文段使用比喻时，选项喻体或动作必须和前文喻体一致（如“病症”配“开方”）。</li>
           <li><b>语体得体：</b>政论、公文语境优先规范积极、庄重书面词汇，避开口语或网络词。</li>
           <li><b>熟语提示：</b>留心空前后的成语、俗语提示（状态句 vs 动作句）。</li>
         </ul>
@@ -190,15 +190,15 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">切入</span>
-              <div className="st-v">从第二空入手：「不能……而应当着眼长远」，「着眼长远」的反面正是指只图眼前利益的「急功近利」。</div>
+              <div className="st-v">从第二空入手：“不能……而应当着眼长远”，“着眼长远”的反面正是指只图眼前利益的“急功近利”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">第一空对比「数十年甚至几代人才结出硕果」，侧重「应用研究见效快」，选「立竿见影」；C「事半功倍」只谈效率高，不体现周期短；D「行之有效」重在有效而非见效快；B 两空搭配均偏。</div>
+              <div className="st-v">第一空对比“数十年甚至几代人才结出硕果”，侧重“应用研究见效快”，选“立竿见影”；C“事半功倍”只谈效率高，不体现周期短；D“行之有效”重在有效而非见效快；B 两空搭配均偏。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A「立竿见影 / 急功近利」与前后文时间与价值对照精准匹配。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A“立竿见影 / 急功近利”与前后文时间与价值对照精准匹配。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -208,7 +208,7 @@ export default function S3(): ReactElement {
       <Card>
         <ul className="check">
           <li>多空题优先从<b>提示最明确、最容易判断的空</b>切入，直接淘汰干扰项。</li>
-          <li>不要孤立看局部「顺不顺」，要联系整句甚至全段逻辑再做取舍。</li>
+          <li>不要孤立看局部“顺不顺”，要联系整句甚至全段逻辑再做取舍。</li>
           <li>选项出现两个极近义词时，命题点通常就在这两个词的<b>细微差别</b>（对象/程度/侧重/语法）。</li>
           <li>复盘时不仅看错因，更要看清正确选项<b>为什么精准契合语境</b>，遇到生词务必查词典。</li>
         </ul>
@@ -232,11 +232,11 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">切入</span>
-              <div className="st-v">从第一空即可快速排错：「空前绝后」「无与伦比」均为褒义，不能修饰「危机」；「刻不容缓」修饰行动/形势，较少作「……的危机」定语；「前所未有的危机」搭配自然。</div>
+              <div className="st-v">从第一空即可快速排错：“空前绝后”“无与伦比”均为褒义，不能修饰“危机”；“刻不容缓”修饰行动/形势，较少作“……的危机”定语；“前所未有的危机”搭配自然。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">验证</span>
-              <div className="st-v">第二空「全球齐心协力」搭配流畅，主语覆盖各国共同行动。</div>
+              <div className="st-v">第二空“全球齐心协力”搭配流畅，主语覆盖各国共同行动。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -354,11 +354,11 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">口诀</span>
-              <div className="st-v">主观要求用「必须」（修饰动词），客观需要用「必需」（修饰名词）。</div>
+              <div className="st-v">主观要求用“必须”（修饰动词），客观需要用“必需”（修饰名词）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">比对</span>
-              <div className="st-v">第一空后为动词「回应」，属干部主观工作要求，用「必须」；第二空修饰名词「条件」，表客观离不开，用「必需」。</div>
+              <div className="st-v">第一空后为动词“回应”，属干部主观工作要求，用“必须”；第二空修饰名词“条件”，表客观离不开，用“必需”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -388,15 +388,15 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">第一空修饰「田野」，「浩瀚」多指海洋/星海/文献，「浩大」多指工程/声势，排除 B、D。</div>
+              <div className="st-v">第一空修饰“田野”，“浩瀚”多指海洋/星海/文献，“浩大”多指工程/声势，排除 B、D。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">对照</span>
-              <div className="st-v">第二空与「源于数十年如一日的坚守」构成「不是……而是……」反义对比，「一蹴而就」（一下子成功）直接对应时间上的长期积累；A「灵光一现」指灵感闪现，与「长期坚守」对应不够直接。</div>
+              <div className="st-v">第二空与“源于数十年如一日的坚守”构成“不是……而是……”反义对比，“一蹴而就”（一下子成功）直接对应时间上的长期积累；A“灵光一现”指灵感闪现，与“长期坚守”对应不够直接。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">C「广阔 / 一蹴而就」搭配与逻辑对照最严谨。<span className="ans-pill">选 C</span></div>
+              <div className="st-v">C“广阔 / 一蹴而就”搭配与逻辑对照最严谨。<span className="ans-pill">选 C</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -420,11 +420,11 @@ export default function S3(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">搭配</span>
-              <div className="st-v">第二空修饰「阻力」：「阻力巨大」为标准搭配；「阻力强大」「阻力沉重」搭配不当；「阻力微弱」与「触及深层次利益格局」逻辑相反。</div>
+              <div className="st-v">第二空修饰“阻力”：“阻力巨大”为标准搭配；“阻力强大”“阻力沉重”搭配不当；“阻力微弱”与“触及深层次利益格局”逻辑相反。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">验证第一空：「不可能一帆风顺，也不可能一劳永逸」与后文「遇到阻力、迎难而上」严丝合缝。<span className="ans-pill">选 B</span></div>
+              <div className="st-v">验证第一空：“不可能一帆风顺，也不可能一劳永逸”与后文“遇到阻力、迎难而上”严丝合缝。<span className="ans-pill">选 B</span></div>
             </div>
           </div>
         </ExampleAnswer>

@@ -19,25 +19,25 @@ export default function S15(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        识别信号：题干出现「<b>XX 性 / XX 化 / XX 式</b>」或形容词描述事物固有特点。核心区分：<b>必然特征 vs 或然特征</b>、<b>特征 vs 功能</b>。
+        识别信号：题干出现“<b>XX 性 / XX 化 / XX 式</b>”或形容词描述事物固有特点。核心区分：<b>必然特征 vs 或然特征</b>、<b>特征 vs 功能</b>。
       </div>
 
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>后者是事物<b>自身固有的特性</b>，能造句「<b>A 是……的</b>」。
+          <b>判断标准：</b>后者是事物<b>自身固有的特性</b>，能造句“<b>A 是……的</b>”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　盐：咸　汽车：快　花：美
         </Callout>
         <Callout variant="tip">
-          <b>高频信号词：</b>出现「<b>XX 性 / XX 化 / XX 式</b>」时，大概率考查特征（属性）关系。
+          <b>高频信号词：</b>出现“<b>XX 性 / XX 化 / XX 式</b>”时，大概率考查特征（属性）关系。
         </Callout>
       </Block>
 
       <Example>
         <ExampleHeader>
-          📝 例题 1 · 「XX 性」特征属性<span className="src">2025 国考</span>
+          📝 例题 1 · “XX 性”特征属性<span className="src">2025 国考</span>
         </ExampleHeader>
         <ExampleBody>
           <ExampleQuestion>直观性：即时性：网络直播</ExampleQuestion>
@@ -51,16 +51,16 @@ export default function S15(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「直观性」和「即时性」均是「网络直播」<b>自身必然具备的双重特征属性</b>。</div>
+                <div className="st-v">“直观性”和“即时性”均是“网络直播”<b>自身必然具备的双重特征属性</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>B</b> 项「公开性」和「权威性」均是「行政法律」必然具备的特征属性，二者且需同时成立。</div>
+                <div className="st-v"><b>B</b> 项“公开性”和“权威性”均是“行政法律”必然具备的特征属性，二者且需同时成立。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项等腰梯形只有两腰相等，不具备「等边性」；<b>C</b> 项机械钟摆具有周期性，但不具备「延展性」；<b>D</b> 项石棉纤维阻燃保温，但不具备「挥发性」。
+                  <b>A</b> 项等腰梯形只有两腰相等，不具备“等边性”；<b>C</b> 项机械钟摆具有周期性，但不具备“延展性”；<b>D</b> 项石棉纤维阻燃保温，但不具备“挥发性”。
                 </div>
               </div>
               <div className="ex-step">
@@ -125,10 +125,10 @@ export default function S15(): ReactElement {
         <BlockTitle>3. 易错点：特征与功能的区别</BlockTitle>
         <Callout variant="formula">
           <span className="formula">特征</span>　事物<b>自身具有</b>的属性（汽车：快　灯光：亮）<br />
-          <span className="formula">功能</span>　<b>能用来做什么</b>——能用「用 X 来……」（汽车：载人　灯光：照明）
+          <span className="formula">功能</span>　<b>能用来做什么</b>——能用“用 X 来……”（汽车：载人　灯光：照明）
         </Callout>
         <Callout variant="tip">
-          快速区分法：花：美（特征）vs 花：装饰（功能）；灯光：亮（特征）vs 灯光：照明（功能）。<b>能加「用…来」的是功能，加不进去的是特征。</b>
+          快速区分法：花：美（特征）vs 花：装饰（功能）；灯光：亮（特征）vs 灯光：照明（功能）。<b>能加“用…来”的是功能，加不进去的是特征。</b>
         </Callout>
       </Block>
 
@@ -148,16 +148,16 @@ export default function S15(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">潮汐能与生物质能并列，「可再生」是两者<b>自身具备的属性特征</b>（不能说「用潮汐能来再生」）。</div>
+                <div className="st-v">潮汐能与生物质能并列，“可再生”是两者<b>自身具备的属性特征</b>（不能说“用潮汐能来再生”）。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>C</b> 项易拉罐与塑料瓶并列，「可回收」是二者自身材质带来的特征属性，而非使用功能。</div>
+                <div className="st-v"><b>C</b> 项易拉罐与塑料瓶并列，“可回收”是二者自身材质带来的特征属性，而非使用功能。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项「可除菌」、<b>B</b> 项「可防寒」、<b>D</b> 项「可助眠」均可表述为「用来除菌 / 防寒 / 助眠」，均属于<b>功能</b>而非特征属性。
+                  <b>A</b> 项“可除菌”、<b>B</b> 项“可防寒”、<b>D</b> 项“可助眠”均可表述为“用来除菌 / 防寒 / 助眠”，均属于<b>功能</b>而非特征属性。
                 </div>
               </div>
               <div className="ex-step">

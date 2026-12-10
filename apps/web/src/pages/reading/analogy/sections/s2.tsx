@@ -21,7 +21,7 @@ export default function S4(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        同一大类下<b>互不相交</b>的两个概念。做题先判「是否同属一大类」，再走二级辨析（矛盾/反对、有无顺序、同/跨层级、动力来源、身份转化）。
+        同一大类下<b>互不相交</b>的两个概念。做题先判“是否同属一大类”，再走二级辨析（矛盾/反对、有无顺序、同/跨层级、动力来源、身份转化）。
       </div>
 
       <Block>
@@ -33,7 +33,7 @@ export default function S4(): ReactElement {
           <span className="formula">示例</span>　成年人：未成年人　香蕉：苹果　吸尘器：加湿器　土豆：香菜
         </Callout>
         <Callout variant="warn">
-          注意：全异必须是<b>「同一大类下的分类」</b>——「卫生纸：猫」这类毫无共同大类的词不是考点中的全异。
+          注意：全异必须是<b>“同一大类下的分类”</b>——“卫生纸：猫”这类毫无共同大类的词不是考点中的全异。
         </Callout>
       </Block>
 
@@ -129,11 +129,11 @@ export default function S4(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「收入」按是否合法划分，非合法即非法，只有这两种情况 → <b>矛盾全异</b>。</div>
+                <div className="st-v">“收入”按是否合法划分，非合法即非法，只有这两种情况 → <b>矛盾全异</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>D</b> 项「服务」按是否有偿划分，只有有偿和无偿两种，同为矛盾全异。</div>
+                <div className="st-v"><b>D</b> 项“服务”按是否有偿划分，只有有偿和无偿两种，同为矛盾全异。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
@@ -177,7 +177,7 @@ export default function S4(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>A</b> 项「鸳」与「鸯」是同一种鸟（鸳鸯）的雄雌个体（近乎矛盾全异/同一物种雌雄分称，非两种并列事物）；<b>B</b> 项地下水与饮用水有交集（交叉）；<b>C</b> 项电子是原子的组成部分（组成）。
+                  <b>A</b> 项“鸳”与“鸯”是同一种鸟（鸳鸯）的雄雌个体（近乎矛盾全异/同一物种雌雄分称，非两种并列事物）；<b>B</b> 项地下水与饮用水有交集（交叉）；<b>C</b> 项电子是原子的组成部分（组成）。
                 </div>
               </div>
               <div className="ex-step">
@@ -303,7 +303,7 @@ export default function S4(): ReactElement {
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>
                 <div className="st-v">
-                  <b>B</b> 项地支寅、卯、巳中间跳过了「辰」；<b>C</b> 项生肖牛、虎、龙中间跳过了「兔」；<b>D</b> 项朝代秦、汉、隋中间隔了三国两晋南北朝。
+                  <b>B</b> 项地支寅、卯、巳中间跳过了“辰”；<b>C</b> 项生肖牛、虎、龙中间跳过了“兔”；<b>D</b> 项朝代秦、汉、隋中间隔了三国两晋南北朝。
                 </div>
               </div>
               <div className="ex-step">
@@ -358,7 +358,7 @@ export default function S4(): ReactElement {
 
       <Block>
         <BlockTitle>4. 二级辨析 ②：不同层级全异</BlockTitle>
-        <SubPoint>一个概念是<b>「子类 / 个体」</b>，另一个是<b>「同一大类下的另一个大类」</b>，虽不在同一层级但外延互不相交。</SubPoint>
+        <SubPoint>一个概念是<b>“子类 / 个体”</b>，另一个是<b>“同一大类下的另一个大类”</b>，虽不在同一层级但外延互不相交。</SubPoint>
         <Callout variant="formula">
           <span className="formula">示例</span>　青蛙：哺乳动物（青蛙属两栖动物）　狗：植物　中国：发达国家　自行车：机动车　金星：恒星
         </Callout>
@@ -380,7 +380,7 @@ export default function S4(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">青蛙属于两栖动物而非哺乳动物，二者属于「脊椎动物下的不同子类」，呈<b>不同层级全异</b>。</div>
+                <div className="st-v">青蛙属于两栖动物而非哺乳动物，二者属于“脊椎动物下的不同子类”，呈<b>不同层级全异</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
@@ -407,7 +407,7 @@ export default function S4(): ReactElement {
         <BlockTitle>5. 二级辨析 ③：动力来源</BlockTitle>
         <SubPoint>并列的交通工具或器械，看<b>动力来源是否一致</b>（人力 vs 机械/电力）。</SubPoint>
         <Callout variant="formula">
-          <span className="formula">示例</span>　飞机：汽车 → 动力均来自「<b>非人力</b>」
+          <span className="formula">示例</span>　飞机：汽车 → 动力均来自“<b>非人力</b>”
         </Callout>
       </Block>
 
@@ -472,7 +472,7 @@ export default function S4(): ReactElement {
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>A</b> 项昨天、今天、明天会随时间流逝发生转化（今天的「明天」会变成明天的「今天」），属同一主体的动态转化。</div>
+                <div className="st-v"><b>A</b> 项昨天、今天、明天会随时间流逝发生转化（今天的“明天”会变成明天的“今天”），属同一主体的动态转化。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>

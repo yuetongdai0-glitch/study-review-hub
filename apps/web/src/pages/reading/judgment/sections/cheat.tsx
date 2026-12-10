@@ -12,7 +12,7 @@ export default function S6(): ReactElement {
       <div className="mnemo-grid">
         <div className="mnemo">
           <div className="mt">总纲 · 逻辑心法</div>
-          <div className="mc"><b>严谨性</b>（没说就不知道）+ <b>形式性</b>（只看规则不看内容）+ <b>有些 = 至少有一个</b>（含全部；已知有些是，仅「所有非」必假，其余不确定）。</div>
+          <div className="mc"><b>严谨性</b>（没说就不知道）+ <b>形式性</b>（只看规则不看内容）+ <b>有些 = 至少有一个</b>（含全部；已知有些是，仅“所有非”必假，其余不确定）。</div>
         </div>
         <div className="mnemo">
           <div className="mt">假言翻译口诀</div>
@@ -36,7 +36,7 @@ export default function S6(): ReactElement {
         </div>
         <div className="mnemo">
           <div className="mt">三段论</div>
-          <div className="mc"><b>结论型画图</b>（先所有画圈，后有些画点；圆环可空，点可放大）；<b>前提型四排除</b>（概念各两次、所有配所有、否定奇偶一致、中项配「所有」）。</div>
+          <div className="mc"><b>结论型画图</b>（先所有画圈，后有些画点；圆环可空，点可放大）；<b>前提型四排除</b>（概念各两次、所有配所有、否定奇偶一致、中项配“所有”）。</div>
         </div>
         <div className="mnemo">
           <div className="mt">朴素逻辑 &amp; 一拖N</div>

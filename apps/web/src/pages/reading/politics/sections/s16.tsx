@@ -10,11 +10,11 @@ import { FrameChain, Memo, Mnemonic } from '../mem'
 export default function S17(): ReactElement {
   return (
     <>
-      <Callout variant="key">民法是「数字 + 主体」的考试：<b>8 岁、18 岁、16 岁、3 年、20 年、30 日、20%</b>。每个数字后面都要能说出一件事，否则等于没背。</Callout>
-      <Memo title="民法：一张年龄轴 + 一条时间轴" sub="民法是「数字 + 主体」的考试。数字记不住，条文背得再熟也做不出来。所以先钉两条轴。">
+      <Callout variant="key">民法是“数字 + 主体”的考试：<b>8 岁、18 岁、16 岁、3 年、20 年、30 日、20%</b>。每个数字后面都要能说出一件事，否则等于没背。</Callout>
+      <Memo title="民法：一张年龄轴 + 一条时间轴" sub="民法是“数字 + 主体”的考试。数字记不住，条文背得再熟也做不出来。所以先钉两条轴。">
         <FrameChain
           nodes={['不满 8 周岁 无行为能力', '8 周岁 限制', '16 周岁 视为完全（以自己劳动收入为主）', '18 周岁 完全']}
-          caption="年龄轴只记这四个点。8 和 18 是「一般线」，16 是「例外线」（视为完全）。"
+          caption="年龄轴只记这四个点。8 和 18 是“一般线”，16 是“例外线”（视为完全）。"
         />
         <Mnemonic
           title="四个年龄一句话"
@@ -80,7 +80,7 @@ export default function S17(): ReactElement {
                 <li><br />（2）法律后果①相对人的催告权及法定代理人（被代理人）的追认权：相对人可以催告法定代理人（被代理人）自收到通知之日起30 日内予以追认。法定代理人（被代理人）未作表示的，视为拒绝追认。</li>
                 <li>②善意相对人的撤销权：民事法律行为被追认前，善意相对人有撤销的权利。撤销应当以通知的方式作出。</li>
               </PointList>
-              <Callout variant="tip"><b>一句话分「无效 / 可撤销」：</b>违法背俗、虚假串通、无能力 → <b>无效</b>；被坑被骗被胁迫、自己搞错 → <b>可撤销</b>。</Callout>
+              <Callout variant="tip"><b>一句话分“无效 / 可撤销”：</b>违法背俗、虚假串通、无能力 → <b>无效</b>；被坑被骗被胁迫、自己搞错 → <b>可撤销</b>。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题92 · 行为效力（小黑母题）</ExampleHeader>
@@ -104,7 +104,7 @@ export default function S17(): ReactElement {
                   ③ 请求支付抚养费、赡养费、扶养费；④ 依法不适用时效的其他请求权。</li>
                 <li><b>为什么这几类不适用</b>：它们属于<b>物权请求权</b>、<b>人身权请求权</b>或具有公益性质的请求，
                   权利本身持续存在、不因时间经过而消灭；只有<b>债权请求权</b>（要钱、要赔偿）才适用诉讼时效。
-                  <b>「是否适用时效」的判断路径＝先看是物权请求权还是债权请求权。</b></li></PointList>
+                  <b>“是否适用时效”的判断路径＝先看是物权请求权还是债权请求权。</b></li></PointList>
             </Block>
             <Example>
               <ExampleHeader>📝 例题93 · 诉讼时效（小黑母题）</ExampleHeader>
@@ -159,7 +159,7 @@ export default function S17(): ReactElement {
                 <li><b>代位继承</b>：被继承人子女<b>先于</b>被继承人死亡，由其直系晚辈血亲代位（兄弟姐妹先死，由其子女代位）。</li>
                 <li><b>转继承</b>：继承人在被继承人死亡<b>后、遗产分割前</b>死亡，其应继份额转由其合法继承人继承。</li>
               </PointList>
-              <Callout variant="warn"><b>代位 vs 转继承</b>：一个「死在前面」（代位），一个「死在后面」（转）。这是继承题唯一的难点。</Callout>
+              <Callout variant="warn"><b>代位 vs 转继承</b>：一个“死在前面”（代位），一个“死在后面”（转）。这是继承题唯一的难点。</Callout>
             </Block>
             <Example>
               <ExampleHeader>📝 例题95 · 继承（小黑母题）</ExampleHeader>

@@ -17,7 +17,7 @@ export default function S4(): ReactElement {
           <li><b>设中间量</b>：甲、丙均与乙关联 → 设中间量乙为 x。</li>
         </PointList>
         <Callout variant="key">
-          <b>解题三步：</b>① <b>设未知数</b>（按以上技巧择优设元）→ ② <b>找等量关系</b>（抓住「一共 / 相等 / 是几倍」）→ ③ <b>先约分再计算</b>。
+          <b>解题三步：</b>① <b>设未知数</b>（按以上技巧择优设元）→ ② <b>找等量关系</b>（抓住“一共 / 相等 / 是几倍”）→ ③ <b>先约分再计算</b>。
         </Callout>
       </Block>
       <Example>
@@ -32,7 +32,7 @@ export default function S4(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">设元</span><div className="st-v">三人都与「李」成倍数 → 设李为 x，则张 = 2x，王 = 5x。</div></div>
+              <div className="ex-step"><span className="st-k">设元</span><div className="st-v">三人都与“李”成倍数 → 设李为 x，则张 = 2x，王 = 5x。</div></div>
               <div className="ex-step"><span className="st-k">列式</span><div className="st-v">2x + 5x + x = 120 → 8x = 120 → x = 15 → 王 = 5x = <b>75</b>。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">王有 75 本书。<span className="ans-pill">选 C</span></div></div>
             </div>
@@ -192,12 +192,12 @@ export default function S4(): ReactElement {
 
       <Block>
         <BlockTitle>5. 补充考点 2：A 和非 A 思想（普通方程）</BlockTitle>
-        <Callout variant="key"><b>识别：</b>题目给的是「<b>不是甲 / 不是乙 / 不是丙</b>」的数量，却问「某一个主体」有多少。</Callout>
+        <Callout variant="key"><b>识别：</b>题目给的是“<b>不是甲 / 不是乙 / 不是丙</b>”的数量，却问“某一个主体”有多少。</Callout>
         <Callout variant="formula">
           <span className="formula">A = (非B + 非C − 非A) ÷ 2</span>
         </Callout>
         <SubPoint>推导：非A = B + C，非B = A + C，非C = A + B。非B + 非C − 非A = (A+C) + (A+B) − (B+C) = 2A，除以 2 即得 A。</SubPoint>
-        <Callout variant="tip">口诀：<b>把另外两个的「非」相加，减去自己的「非」，再除以 2</b>。</Callout>
+        <Callout variant="tip">口诀：<b>把另外两个的“非”相加，减去自己的“非”，再除以 2</b>。</Callout>
       </Block>
       <Example>
         <ExampleHeader>📝 例题8 · A 和非 A 思想（2020 深圳）</ExampleHeader>
@@ -220,7 +220,7 @@ export default function S4(): ReactElement {
 
       <Block>
         <BlockTitle>6. 补充考点 3：方程中的排比句</BlockTitle>
-        <Callout variant="key"><b>特征：</b>总量相同、两种不同分配方案（出现「多了 / 少了」等余数表述）。</Callout>
+        <Callout variant="key"><b>特征：</b>总量相同、两种不同分配方案（出现“多了 / 少了”等余数表述）。</Callout>
         <Callout variant="formula">
           <span className="formula">人数 = 余数差 ÷ 每人分配数之差</span>（同向作差、反向作和）
         </Callout>
@@ -238,7 +238,7 @@ export default function S4(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">套公式</span><div className="st-v">一次「剩 22」、一次「少 15」→ 反向作和：22 + 15 = 37。</div></div>
+              <div className="ex-step"><span className="st-k">套公式</span><div className="st-v">一次“剩 22”、一次“少 15”→ 反向作和：22 + 15 = 37。</div></div>
               <div className="ex-step"><span className="st-k">计算</span><div className="st-v">人数 = 37 ÷ (3 − 2) = <b>37</b>（人）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">该班共有 37 名学生。<span className="ans-pill">选 A</span></div></div>
             </div>

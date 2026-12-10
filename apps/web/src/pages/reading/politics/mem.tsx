@@ -3,12 +3,12 @@ import type { ReactElement, ReactNode } from 'react'
 /**
  * 记忆层原语：口诀 / 框架图 / 骨架总览。
  *
- * @remarks 用户反馈「学完了都不知道五位一体是哪五个、没有口诀、很乱」。
- * 正文只回答「这个知识点是什么」，这一层回答「**怎么记、记成几块**」：
- * - `Mnemonic` 口诀：一句押韵 + 拆解，解决「背不下来」；
- * - `Frame` 并列框架：N 个方面摊开成格子，解决「只见过名字、不知道里面是什么」；
- * - `FrameChain` 顺序链条：用 → 串起先后，解决「顺序题靠猜」；
- * - `Skeleton` 骨架表：左标签右内容，用来给整节做「一页纸地图」。
+ * @remarks 用户反馈“学完了都不知道五位一体是哪五个、没有口诀、很乱”。
+ * 正文只回答“这个知识点是什么”，这一层回答“**怎么记、记成几块**”：
+ * - `Mnemonic` 口诀：一句押韵 + 拆解，解决“背不下来”；
+ * - `Frame` 并列框架：N 个方面摊开成格子，解决“只见过名字、不知道里面是什么”；
+ * - `FrameChain` 顺序链条：用 → 串起先后，解决“顺序题靠猜”；
+ * - `Skeleton` 骨架表：左标签右内容，用来给整节做“一页纸地图”。
  *
  * 视觉只在 `module.css`（`.legacy-politics .mnemonic / .frame / .skeleton`）。
  */
@@ -16,9 +16,9 @@ import type { ReactElement, ReactNode } from 'react'
 /**
  * 口诀盒。
  *
- * @param props `title` 小标题（如「五位一体」）、`verse` 口诀正文、
+ * @param props `title` 小标题（如“五位一体”）、`verse` 口诀正文、
  * `note` 逐字拆解，`hot` 为真时整句加粗提示高频。
- * @returns 带「口诀」角标的卡片。
+ * @returns 带“口诀”角标的卡片。
  */
 export function Mnemonic({
   title,
@@ -101,9 +101,9 @@ export function FrameChain({ nodes, caption }: { nodes: string[]; caption?: Reac
 /**
  * 本节记忆图：把口诀与框架打包在每节开头。
  *
- * @remarks **故意不用 `Block` / `BlockTitle`**：结构测试要求「每个知识点块后紧跟例题」，
+ * @remarks **故意不用 `Block` / `BlockTitle`**：结构测试要求“每个知识点块后紧跟例题”，
  * 记忆图不是知识点、后面也没有例题，用块会让那条断言误判。
- * 这里用独立容器，视觉上仍是「节内小标题 + 卡片」。
+ * 这里用独立容器，视觉上仍是“节内小标题 + 卡片”。
  * @param props `title` 小标题、`sub` 一句导语。
  * @returns 带浅蓝描边的记忆卡容器。
  */

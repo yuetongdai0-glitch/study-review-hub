@@ -36,15 +36,15 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">标准「后对策」结构：成绩铺垫 → 「然而」转折摆出种业自主创新差距 → 「这就要求我们」在文末给出保护资源、核心攻关等一揽子对策。</div>
+              <div className="st-v">标准“后对策”结构：成绩铺垫 → “然而”转折摆出种业自主创新差距 → “这就要求我们”在文末给出保护资源、核心攻关等一揽子对策。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B 丢失核心主体「种子」；C 偏向农业收益结果，未体现核心技术攻关；D「启示」侧重已总结出的经验，与文末正在推进的对策不符。</div>
+              <div className="st-v">B 丢失核心主体“种子”；C 偏向农业收益结果，未体现核心技术攻关；D“启示”侧重已总结出的经验，与文末正在推进的对策不符。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 保留主体「种子」，并用双引号「芯片」精准概括其关键核心技术地位，对策号召感强。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 保留主体“种子”，并用双引号“芯片”精准概括其关键核心技术地位，对策号召感强。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -68,15 +68,15 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">前三句背景铺垫大数据优势，第四句「但是，值得注意的是」转折点出后端隐患——大数据信息品质参差不齐、并非都有参考价值。</div>
+              <div className="st-v">前三句背景铺垫大数据优势，第四句“但是，值得注意的是”转折点出后端隐患——大数据信息品质参差不齐、并非都有参考价值。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A、B 均在「但是」之前（出处有误）；C 只陈述表层对比现象，未落到作者提醒的重点上。</div>
+              <div className="st-v">A、B 均在“但是”之前（出处有误）；C 只陈述表层对比现象，未落到作者提醒的重点上。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">D 基于转折后问题合理提醒关注「信息品质」，符合说理意在强调的作答原则。<span className="ans-pill">选 D</span></div>
+              <div className="st-v">D 基于转折后问题合理提醒关注“信息品质”，符合说理意在强调的作答原则。<span className="ans-pill">选 D</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -106,11 +106,11 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">首句引出老旧小区利益协调背景 → 第二句「必须健全……」直接亮出核心对策 → 后两句「只有……才……」与「实践中……」均是对该对策的道理论证与效果佐证，属标准「前对策」结构。</div>
+              <div className="st-v">首句引出老旧小区利益协调背景 → 第二句“必须健全……”直接亮出核心对策 → 后两句“只有……才……”与“实践中……”均是对该对策的道理论证与效果佐证，属标准“前对策”结构。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">A「资金短缺」无中生有；C「彻底消除所有矛盾」绝对化；D「自行承担」过度推论。</div>
+              <div className="st-v">A“资金短缺”无中生有；C“彻底消除所有矛盾”绝对化；D“自行承担”过度推论。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -122,15 +122,15 @@ export default function CentralFlows(): ReactElement {
 
       <details open>
         <summary>结构三：总分 / 分总</summary>
-        <p><b>总分：</b>首句总括观点 → 后文分点解释或举例。<b>「总」在段首</b>，选项紧盯首句概括。</p>
-        <p><b>分总：</b>分述现象或原因 → 「因此 / 可见 / 这些表明」总结收尾。<b>「总」在段尾</b>，选项紧盯总结句。</p>
+        <p><b>总分：</b>首句总括观点 → 后文分点解释或举例。<b>“总”在段首</b>，选项紧盯首句概括。</p>
+        <p><b>分总：</b>分述现象或原因 → “因此 / 可见 / 这些表明”总结收尾。<b>“总”在段尾</b>，选项紧盯总结句。</p>
       </details>
 
       <details open>
         <summary>结构四：并列 / 大并列</summary>
-        <p><b>并列（分分）：</b>出现「一方面…另一方面」「同时」「此外」「也」「还」或排比同构句，各句地位平等。</p>
+        <p><b>并列（分分）：</b>出现“一方面…另一方面”“同时”“此外”“也”“还”或排比同构句，各句地位平等。</p>
         <p><b>大并列（分分分）：</b>按时间、地区、环节或对象分块平铺，无总起也无总结句。</p>
-        <p><b>分堆概括法：</b>先给每个并列块贴标签再合并（常见「A 且 B」或上位词统摄全段），只提其中一块必为<b>片面</b>。</p>
+        <p><b>分堆概括法：</b>先给每个并列块贴标签再合并（常见“A 且 B”或上位词统摄全段），只提其中一块必为<b>片面</b>。</p>
       </details>
 
       <details open>
@@ -147,17 +147,17 @@ export default function CentralFlows(): ReactElement {
             <tr>
               <td><b>对比</b></td>
               <td data-label="行文特征">古今时间对比、国内外对比</td>
-              <td data-label="重点与选项方向">重点在「当今」「我国」的现实转变或优势</td>
+              <td data-label="重点与选项方向">重点在“当今”“我国”的现实转变或优势</td>
             </tr>
             <tr>
               <td><b>转折</b></td>
-              <td data-label="行文特征">「但是 / 然而 / 不过 / 却」连接两层</td>
+              <td data-label="行文特征">“但是 / 然而 / 不过 / 却”连接两层</td>
               <td data-label="重点与选项方向">重点常在转折后；若前有肯定后有保留，须兼顾重心判断</td>
             </tr>
             <tr>
               <td><b>因果 / 果因</b></td>
               <td data-label="行文特征">先果后因（原因在于 / 并非偶然）或先因后果</td>
-              <td data-label="重点与选项方向">果因常选「……的原因」；因果常选总结出的结论</td>
+              <td data-label="重点与选项方向">果因常选“……的原因”；因果常选总结出的结论</td>
             </tr>
             <tr>
               <td><b>设问回答</b></td>
@@ -167,14 +167,14 @@ export default function CentralFlows(): ReactElement {
             <tr>
               <td><b>背景 + 正文</b></td>
               <td data-label="行文特征">前文宏观/历史背景 + 正文我国新突破/新变化</td>
-              <td data-label="重点与选项方向">略读背景，突出正文里的「我国 + 新动态」</td>
+              <td data-label="重点与选项方向">略读背景，突出正文里的“我国 + 新动态”</td>
             </tr>
           </tbody>
         </table>
       </details>
 
       <Example>
-        <div className="example-tag">例 19 · 结构三｜总分（「总」在首句）</div>
+        <div className="example-tag">例 19 · 结构三｜总分（“总”在首句）</div>
         <ExampleQuestion>
           <p>
             城市治理的精细化，往往体现在对“小事”的态度上。井盖是否平整、路灯是否明亮、盲道是否通畅，这些看似琐碎的细节直接关系到市民的日常体验；而一处积水、一处破损长期无人处理，也会迅速耗损人们对城市的信任。
@@ -191,11 +191,11 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">典型总分结构：首句亮明总观点，后文从正反两方面用井盖、路灯、积水等具体「小事」做分述例证。</div>
+              <div className="st-v">典型总分结构：首句亮明总观点，后文从正反两方面用井盖、路灯、积水等具体“小事”做分述例证。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B「维护成本高」无中生有；C 与「迅速耗损信任」相悖；D 只抓分述举例之一，属于片面。</div>
+              <div className="st-v">B“维护成本高”无中生有；C 与“迅速耗损信任”相悖；D 只抓分述举例之一，属于片面。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
@@ -206,7 +206,7 @@ export default function CentralFlows(): ReactElement {
       </Example>
 
       <Example>
-        <div className="example-tag">例 20 · 结构三｜分总（「因此」收尾）</div>
+        <div className="example-tag">例 20 · 结构三｜分总（“因此”收尾）</div>
         <ExampleQuestion>
           <p>
             在一些农村地区，快递“最后一公里”仍然不畅：网点少、派送慢、取件要跑几公里。电商下乡带来了大量订单，但因为物流成本高，不少网点难以为继。因此，要让农村消费真正“活”起来，必须先把物流网络的“毛细血管”打通。
@@ -223,15 +223,15 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">分总结构：前两句陈述农村快递瓶颈与网点困难，末句用「因此」引出结论与对策：「必须打通物流网络毛细血管，才能让农村消费活起来」。</div>
+              <div className="st-v">分总结构：前两句陈述农村快递瓶颈与网点困难，末句用“因此”引出结论与对策：“必须打通物流网络毛细血管，才能让农村消费活起来”。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B、C、D 均停留在「因此」之前的分述事实（非重点出处）。</div>
+              <div className="st-v">B、C、D 均停留在“因此”之前的分述事实（非重点出处）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 对应尾句「让农村消费活起来」与「打通物流网络」的核心条件关系。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 对应尾句“让农村消费活起来”与“打通物流网络”的核心条件关系。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -255,15 +255,15 @@ export default function CentralFlows(): ReactElement {
           <div className="ex-steps">
             <div className="ex-step">
               <span className="st-k">脉络</span>
-              <div className="st-v">首句总领「作用是多方面的」，随后分号并列三层：①调节微气候、②维护生物多样性（均属生态功能）+ ③提供休憩社交场所（属社会服务功能）。</div>
+              <div className="st-v">首句总领“作用是多方面的”，随后分号并列三层：①调节微气候、②维护生物多样性（均属生态功能）+ ③提供休憩社交场所（属社会服务功能）。</div>
             </div>
             <div className="ex-step">
               <span className="st-k">排错</span>
-              <div className="st-v">B、C、D 各自只对应并列中的单一分句，犯了「片面」错误。</div>
+              <div className="st-v">B、C、D 各自只对应并列中的单一分句，犯了“片面”错误。</div>
             </div>
             <div className="ex-step">
               <span className="st-k st-ans">答案</span>
-              <div className="st-v">A 用「生态与社会等多重功能」把三层分述全部包圆。<span className="ans-pill">选 A</span></div>
+              <div className="st-v">A 用“生态与社会等多重功能”把三层分述全部包圆。<span className="ans-pill">选 A</span></div>
             </div>
           </div>
         </ExampleAnswer>
@@ -324,10 +324,10 @@ export default function CentralFlows(): ReactElement {
           <rect x={472} y={264} width={124} height={32} rx={7} fill="#fef3c7" stroke="#f59e0b" strokeWidth={1.6}></rect>
           <text x={534} y={285} textAnchor="middle" fontSize={12.5} fontWeight="700" fill="#92400e">分论点 ③</text>
           <text x={320} y={318} textAnchor="middle" fontSize={12.5} fill="#475569">
-            并列结构没有唯一重点 → 正确选项必须「概括全面」，常见 A 且 B 型
+            并列结构没有唯一重点 → 正确选项必须“概括全面”，常见 A 且 B 型
           </text>
         </svg>
-        <figcaption>图：五种行文结构的「重点位置」—— 先套结构，再抓重点，最后才比对选项</figcaption>
+        <figcaption>图：五种行文结构的“重点位置”—— 先套结构，再抓重点，最后才比对选项</figcaption>
       </figure>
     </>
   )

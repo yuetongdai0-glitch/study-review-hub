@@ -10,7 +10,7 @@ export default function S7(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              ABRX 里的「A 和 B」在考场上是两个独立题型：<b>求过去的量（基期 A）</b>和
+              ABRX 里的“A 和 B”在考场上是两个独立题型：<b>求过去的量（基期 A）</b>和
               <b>推未来的量（现期 B）</b>。基期 4 种考法、现期 3 种考法，全部来自第三讲 2.1 / 2.2。
             </div>
       
@@ -35,7 +35,7 @@ export default function S7(): ReactElement {
       
             <h4>A ② 间隔基期（隔年基期）</h4>
             <SubPoint>
-              求「前年」的量：<b>先用间隔增长率把两个增速合成一个，再当普通基期求</b>。
+              求“前年”的量：<b>先用间隔增长率把两个增速合成一个，再当普通基期求</b>。
               <br />R间 = R₁ + R₂ + R₁ × R₂　→　A = B ÷ (1 + R间)
             </SubPoint>
             <Example>
@@ -54,7 +54,7 @@ export default function S7(): ReactElement {
       
             <h4>A ③ 基期和 / 基期差</h4>
             <SubPoint>
-              求「两年/两个部分基期之和或之差」→ <b>分别做两次假设分配，再加减</b>。
+              求“两年/两个部分基期之和或之差”→ <b>分别做两次假设分配，再加减</b>。
               没有捷径，但两次分配都是心算，比列两个除法快得多。
             </SubPoint>
             <Example>
@@ -78,7 +78,7 @@ export default function S7(): ReactElement {
             <h4>A ④ 已知变化情况求基期</h4>
             <Callout variant="formula">
               <div className="formula">已知增长量 X 和增长率 R → A = X ÷ R</div>
-              材料只给「比上年增加／减少多少」时，别去找 B，直接用 X ÷ R。
+              材料只给“比上年增加／减少多少”时，别去找 B，直接用 X ÷ R。
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 4 · 已知 X 和 R 求 A</div>
@@ -95,7 +95,7 @@ export default function S7(): ReactElement {
       
             <h4>B ① 假设增量求后期（列不等式）</h4>
             <SubPoint>
-              题干说「若每年增量保持某值」→ 现期 B = A + nX，<b>列不等式解 n</b>，取满足条件的最小整数。
+              题干说“若每年增量保持某值”→ 现期 B = A + nX，<b>列不等式解 n</b>，取满足条件的最小整数。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 5 · 假设增量求后期</div>
@@ -105,15 +105,15 @@ export default function S7(): ReactElement {
                   <b>解</b> 设需要 n 年：5000 + 300n ≥ 6000 → 300n ≥ 1000 → n ≥ 3.33 → 取 n = <b>4</b>。<br />
                   2023 + 4 = <b>2027 年</b>（2026 年为 5900 亿元，尚未突破）。<br />
                   <span className="correct">答案：2027 年</span>
-                  <div className="ex-note">「首次突破」= 取满足不等式的最小整数 n，不能四舍五入。</div>
+                  <div className="ex-note">“首次突破”= 取满足不等式的最小整数 n，不能四舍五入。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
       
             <h4>B ② 假设增速求后期（一年一年往后推）</h4>
             <SubPoint>
-              题干说「若年均增速保持某值」→ B = A × (1+R)ⁿ。考场上<b>只需要算到选项能区分为止</b>，
-              不必算出精确值；问「几年后翻番」时要解不等式 (1+R)ⁿ ≥ 2。
+              题干说“若年均增速保持某值”→ B = A × (1+R)ⁿ。考场上<b>只需要算到选项能区分为止</b>，
+              不必算出精确值；问“几年后翻番”时要解不等式 (1+R)ⁿ ≥ 2。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 6 · 假设增速求后期</div>
@@ -134,7 +134,7 @@ export default function S7(): ReactElement {
             <h4>B ③ 名义增速 vs 实际增速（按实际增长率求后期）</h4>
             <Callout variant="formula">
               <div className="formula">基期值 A = B ÷ (1 + R₁)　→　按不变价推后期 = A × (1 + R₂)</div>
-              R₁ = 名义增长率，R₂ = 实际增长率。先「剥离价格」再「按实际增速还原」，
+              R₁ = 名义增长率，R₂ = 实际增长率。先“剥离价格”再“按实际增速还原”，
               两者之差就是价格因素。
             </Callout>
             <Example>

@@ -63,8 +63,8 @@ export default function S4Part6(): ReactElement {
             </g>
             <text x={120} y={132} fontSize={12} textAnchor="middle" fill="#6b7280">立体堆积图</text>
             <text x={230} y={80} fontSize={13} textAnchor="middle" fill="#10b981">→</text>
-            <text x={360} y={58} fontSize={12.5} textAnchor="middle" fill="#2563eb">整体数「面」</text>
-            <text x={360} y={80} fontSize={12.5} textAnchor="middle" fill="#f59e0b">其次数「点」</text>
+            <text x={360} y={58} fontSize={12.5} textAnchor="middle" fill="#2563eb">整体数“面”</text>
+            <text x={360} y={80} fontSize={12.5} textAnchor="middle" fill="#f59e0b">其次数“点”</text>
             <text x={360} y={102} fontSize={11.5} textAnchor="middle" fill="#6b7280">（三视图 / 拼合不通时）</text>
           </svg>
           <figcaption>图：立体图形但考平面数量（面为主、点其次）</figcaption>

@@ -80,7 +80,7 @@ const sections: SectionContent[] = [
     id: 's5',
     title: "五、马克思主义政治经济学",
     icon: "💰",
-    tag: "记住「谁决定谁」",
+    tag: "记住“谁决定谁”",
     content: <S6 />,
   },
   {
@@ -150,7 +150,7 @@ const sections: SectionContent[] = [
     id: 's15',
     title: "十五、地理常识",
     icon: "🌍",
-    tag: "「最」与「线」",
+    tag: "“最”与“线”",
     content: <S16 />,
   },
   {
@@ -183,7 +183,7 @@ const sections: SectionContent[] = [
   },
   {
     id: 's20',
-    title: "二十、数字与「第一 / 最」速记（考前 30 分钟）",
+    title: "二十、数字与“第一 / 最”速记（考前 30 分钟）",
     icon: "🔢",
     tag: "冲刺专用",
     content: <S21 />,

@@ -10,7 +10,7 @@ export default function S10(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              前半段讲「<b>怎么教</b>」：春风化雨（润物无声，重效果）／循循善诱（一步步引，重方法）／苦口婆心（反复劝，重苦心）／耳提面命（当面叮嘱，重「当面」）／醍醐灌顶（一下子点通，重「顿悟」）。<br />后半段讲「<b>怎么说话</b>」：口若悬河（能说）／夸夸其谈（空说）／巧舌如簧（会说假话）／娓娓道来（慢慢说）／信口雌黄（乱说）。
+              前半段讲“<b>怎么教</b>”：春风化雨（润物无声，重效果）／循循善诱（一步步引，重方法）／苦口婆心（反复劝，重苦心）／耳提面命（当面叮嘱，重“当面”）／醍醐灌顶（一下子点通，重“顿悟”）。<br />后半段讲“<b>怎么说话</b>”：口若悬河（能说）／夸夸其谈（空说）／巧舌如簧（会说假话）／娓娓道来（慢慢说）／信口雌黄（乱说）。
             </Callout>
       
             <Block>
@@ -32,17 +32,17 @@ export default function S10(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>苦口婆心</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">劝说</span></div>
-              <div className="wg-d">反复恳切地劝说，重在「苦」与「反复」</div>
+              <div className="wg-d">反复恳切地劝说，重在“苦”与“反复”</div>
               <div className="wg-e">老师苦口婆心劝了半个月，他终于回到课堂。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>循循善诱</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">教学方法</span></div>
-              <div className="wg-d">有步骤地引导、启发，重在「方法」</div>
+              <div className="wg-d">有步骤地引导、启发，重在“方法”</div>
               <div className="wg-e">她循循善诱，从不直接把答案说破。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>诲人不倦</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">教学态度</span></div>
-              <div className="wg-d">教导别人不知疲倦，重在「耐心」</div>
+              <div className="wg-d">教导别人不知疲倦，重在“耐心”</div>
               <div className="wg-e">老先生诲人不倦，八十岁还带研究生。</div>
             </div>
             </Block>
@@ -75,7 +75,7 @@ export default function S10(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>春风化雨</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">教化效果</span></div>
-              <div className="wg-d">良好的教育像春风细雨滋润人心，重「教化效果」</div>
+              <div className="wg-d">良好的教育像春风细雨滋润人心，重“教化效果”</div>
               <div className="wg-e">老师的春风化雨，让一个自卑的孩子慢慢抬起了头。</div>
             </div>
             </Block>
@@ -155,7 +155,7 @@ export default function S10(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>老生常谈</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">平常话</span></div>
               <div className="wg-d">老书生常讲的话，指听惯了的平常话（中性）</div>
-              <div className="wg-e">虽是老生常谈，但「安全第一」永远不过时。</div>
+              <div className="wg-e">虽是老生常谈，但“安全第一”永远不过时。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>绘声绘色</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">叙述生动</span></div>
@@ -197,49 +197,49 @@ export default function S10(): ReactElement {
               <div className="wg-h"><b>潜移默化</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">思想性格</span></div>
               <div className="wg-d">人的思想、性格在不知不觉中受到感染而<b>发生变化</b>，重结果，主体可为事或物。</div>
               <div className="wg-e">家风不是写在纸上的规矩，而是在一日三餐里潜移默化地塑造着孩子。</div>
-              <div className="wg-cmp">同组区别：重「变了」；「耳濡目染」重「染上了」且主体须是人，「耳闻目睹」只讲「知道」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“变了”；“耳濡目染”重“染上了”且主体须是人，“耳闻目睹”只讲“知道”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>耳濡目染</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">技能风气</span></div>
               <div className="wg-d">耳朵经常听到、眼睛经常看到，不知不觉受到影响，<b>主体必须是人</b>。</div>
               <div className="wg-e">他从小在剧场后台长大，耳濡目染，十岁便能登台。</div>
-              <div className="wg-cmp">同组区别：重「染上了」；「潜移默化」主体可为事物，「耳闻目睹」不含「受影响」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“染上了”；“潜移默化”主体可为事物，“耳闻目睹”不含“受影响”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>耳提面命</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">长辈教导</span></div>
               <div className="wg-d">提着耳朵、当面教导，形容<b>恳切地教导</b>，<b>只能用于上对下</b>。</div>
               <div className="wg-e">临行前父亲耳提面命，叮嘱再三。</div>
-              <div className="wg-cmp">同组区别：重「当面叮嘱」；「言传身教」重「说做一致」，「春风化雨」重「润物无声」（<a href="#b8">见辨析八</a>）</div>
+              <div className="wg-cmp">同组区别：重“当面叮嘱”；“言传身教”重“说做一致”，“春风化雨”重“润物无声”（<a href="#b8">见辨析八</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>言传身教</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">师长示范</span></div>
-              <div className="wg-d">既用言语教导，又以行动示范，<b>强调「说做一致」</b>。</div>
+              <div className="wg-d">既用言语教导，又以行动示范，<b>强调“说做一致”</b>。</div>
               <div className="wg-e">他从不讲大道理，只是每天最早到实验室、最晚离开，这种言传身教，学生都看在眼里。</div>
-              <div className="wg-cmp">同组区别：重「说做一致」；「耳提面命」只有「说」，「身体力行」只讲「自己做」（<a href="#b8">见辨析八</a>）</div>
+              <div className="wg-cmp">同组区别：重“说做一致”；“耳提面命”只有“说”，“身体力行”只讲“自己做”（<a href="#b8">见辨析八</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>人云亦云</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">意见态度</span></div>
-              <div className="wg-d">别人怎么说就跟着怎么说，<b>没有主见</b>，对象是「话」。</div>
+              <div className="wg-d">别人怎么说就跟着怎么说，<b>没有主见</b>，对象是“话”。</div>
               <div className="wg-e">会上没人提反对意见，大多是怕出错而人云亦云。</div>
-              <div className="wg-cmp">同组区别：重「跟着说」；「随波逐流」重「跟着走」，「拾人牙慧」重「抄人话当自己的」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“跟着说”；“随波逐流”重“跟着走”，“拾人牙慧”重“抄人话当自己的”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>拾人牙慧</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">言论文字</span></div>
               <div className="wg-d">拾取别人现成的言论当作自己的话，<b>含抄袭意味</b>。</div>
               <div className="wg-e">这篇文章并无新见，多是拾人牙慧。</div>
-              <div className="wg-cmp">同组区别：重「把别人的话当自己的」；「人云亦云」只是附和，不涉及据为己有（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“把别人的话当自己的”；“人云亦云”只是附和，不涉及据为己有（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>含糊其辞</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">回答表态</span></div>
-              <div className="wg-d">话说得<b>内容不明确</b>，有意回避，重在「内容不清」。</div>
-              <div className="wg-e">报告里对这一笔支出含糊其辞，只写「其他费用」四个字。</div>
-              <div className="wg-cmp">同组区别：重「说不清」；「闪烁其词」重「不敢说」，「语焉不详」重「说得不细」（<a href="#b8">见辨析八</a>）</div>
+              <div className="wg-d">话说得<b>内容不明确</b>，有意回避，重在“内容不清”。</div>
+              <div className="wg-e">报告里对这一笔支出含糊其辞，只写“其他费用”四个字。</div>
+              <div className="wg-cmp">同组区别：重“说不清”；“闪烁其词”重“不敢说”，“语焉不详”重“说得不细”（<a href="#b8">见辨析八</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>闪烁其词</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">追问回避</span></div>
-              <div className="wg-d">说话吞吞吐吐、躲躲闪闪，<b>重在「不敢明说」</b>。</div>
+              <div className="wg-d">说话吞吞吐吐、躲躲闪闪，<b>重在“不敢明说”</b>。</div>
               <div className="wg-e">面对追问，他闪烁其词，眼神一直往门口飘。</div>
-              <div className="wg-cmp">同组区别：重「躲闪」；「含糊其辞」是「说得模糊」，不强调「躲」（<a href="#b8">见辨析八</a>）</div>
+              <div className="wg-cmp">同组区别：重“躲闪”；“含糊其辞”是“说得模糊”，不强调“躲”（<a href="#b8">见辨析八</a>）</div>
             </div>
             </Block>
       
@@ -252,7 +252,7 @@ export default function S10(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>他很少给学生讲大道理，只是每天最早到实验室、最晚一个离开，实验记录一笔一画写得工工整整。这种____，学生们都看在眼里。</ExampleQuestion>
                 <ExampleOptions><span>A. 耳提面命</span><span>B. 言传身教</span><span>C. 春风化雨</span><span>D. 潜移默化</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中先否定「讲大道理」（无「言传」），再强调「<b>每天最早到、最晚走</b>」（有「身教」），一正一反正对应「言传身教」。「耳提面命」侧重<b>当面反复叮嘱</b>，与「很少讲大道理」矛盾；「春风化雨」侧重<b>教化滋润的效果</b>，多作定语（春风化雨般的教育），不能直接指「这种行为」；「潜移默化」是<b>方式状语</b>（潜移默化地影响），不能作「这种____」的中心语。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">B</span></b><br />解析：句中先否定“讲大道理”（无“言传”），再强调“<b>每天最早到、最晚走</b>”（有“身教”），一正一反正对应“言传身教”。“耳提面命”侧重<b>当面反复叮嘱</b>，与“很少讲大道理”矛盾；“春风化雨”侧重<b>教化滋润的效果</b>，多作定语（春风化雨般的教育），不能直接指“这种行为”；“潜移默化”是<b>方式状语</b>（潜移默化地影响），不能作“这种____”的中心语。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

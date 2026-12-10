@@ -9,7 +9,7 @@ export type ProgressItem = {
 }
 
 export const PROGRESS_ITEMS: ProgressItem[] = [
-  { id: 'core', stage: '地基', label: '底层心法：严谨性 / 形式性 / 核心词「有些」' },
+  { id: 'core', stage: '地基', label: '底层心法：严谨性 / 形式性 / 核心词“有些”' },
   { id: 'm1-props', stage: '模块一', label: '1.1–1.4 基础命题：直言 / 联言 / 选言 / 假言（翻译 + 逆否 + 矛盾）' },
   { id: 'm1-contra', stage: '模块一', label: '1.5 直接找矛盾：知假求真 / 知真求假（单句与多句串联）' },
   { id: 'm1-comp', stage: '模块一', label: '1.6 综合推理：确定信息 → 数量限定 → 假设四种情况 / 二难推理' },

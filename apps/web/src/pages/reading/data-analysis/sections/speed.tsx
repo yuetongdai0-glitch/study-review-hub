@@ -10,14 +10,14 @@ export default function S2(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              资料分析里每一道题最后都要落成「<b>一次加减乘除</b>」。这一步不快，后面所有方法都白搭。
-              本节的四则速算全部取自花生十三第一讲，按「加 → 减 → 乘 → 除」顺序排。
+              资料分析里每一道题最后都要落成“<b>一次加减乘除</b>”。这一步不快，后面所有方法都白搭。
+              本节的四则速算全部取自花生十三第一讲，按“加 → 减 → 乘 → 除”顺序排。
             </div>
       
             <h4>1. 加法 · 尾数法</h4>
             <SubPoint>
-              <b>做法：</b>多个数字精确求和或求差时，从「尾数」入手，为保证精确与速度，<b>一般观察末两位</b>。
-              <br /><b>前提：</b>题干与选项的数据都<b>非常精确</b>。选项写成「4.9 万 / 2.1 万」这种近似值时不能用尾数法，
+              <b>做法：</b>多个数字精确求和或求差时，从“尾数”入手，为保证精确与速度，<b>一般观察末两位</b>。
+              <br /><b>前提：</b>题干与选项的数据都<b>非常精确</b>。选项写成“4.9 万 / 2.1 万”这种近似值时不能用尾数法，
               因为 4.9 万很可能实际是 4.94 万，尾数早被约掉了。选项末位都是 5 时，必须用<b>两位</b>尾数。
             </SubPoint>
             <Example>
@@ -84,7 +84,7 @@ export default function S2(): ReactElement {
                 <ExampleAnswer>
                   <b>解</b> 1~6 月 = 809+497+754+759+666+861，选项是区间不是精确数 → 用高位叠加：<br />
                   百位 8+4+7+7+6+8 = 40；十位 0+9+5+5+6+6 = 31；个位 9+7+4+9+6+1 = 36。<br />
-                  合计 4000+310+36 = <b>4346</b> 支 → 落在「不到 4400 支」。<br />
+                  合计 4000+310+36 = <b>4346</b> 支 → 落在“不到 4400 支”。<br />
                   <span className="correct">答案：A</span>
                 </ExampleAnswer>
               </ExampleBody>
@@ -95,7 +95,7 @@ export default function S2(): ReactElement {
               <b>分段法：</b>把三位/四位减法<b>分成两段</b>，尽量保证不用借位；实在要借位，就用<b>负数代替借位</b>。<br />
               <b>基准值法：</b>被减数与减数都靠近某个整数时，绕开整数算——
               <code>721 − 688 = (721 − 700) + (700 − 688) = 21 + 12 = 33</code>。<br />
-              <b>实战用法（最常用）：</b>比较「增量是否超过某个数」时，<b>只看前三位</b>——
+              <b>实战用法（最常用）：</b>比较“增量是否超过某个数”时，<b>只看前三位</b>——
               前三位相减已大于目标值 → 一定超过；小于 → 一定不到；正好相等，再看后两位够不够减。
             </SubPoint>
             <Example>
@@ -131,7 +131,7 @@ export default function S2(): ReactElement {
       
             <h4>4. 乘法 · 小分互换法（变乘为除）</h4>
             <SubPoint>
-              乘法里若某个乘数能近似化成<b>常见分数</b>，就把「多位数乘法」换成「简单除法」。
+              乘法里若某个乘数能近似化成<b>常见分数</b>，就把“多位数乘法”换成“简单除法”。
               另外：<b>一个数乘 5、25、125 = 除 2、4、8</b>。
             </SubPoint>
             <Callout variant="formula">
@@ -152,10 +152,10 @@ export default function S2(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>5. 乘法 · 拆分法（包子法，巧用「1%」）</h4>
+            <h4>5. 乘法 · 拆分法（包子法，巧用“1%”）</h4>
             <SubPoint>
               百分数能拆成两个简单数（50%、10%、5%、1%）时，拆开分别乘再相加。
-              <b>「1%」就是一个包子</b>：任何数 ×1% 只要把小数点往前挪两位。
+              <b>“1%”就是一个包子</b>：任何数 ×1% 只要把小数点往前挪两位。
             </SubPoint>
             <Callout variant="formula">
               45% = 50% − 5%　55% = 50% + 5%　48% = 50% − 2%　15% = 10% + 5%　60% = 50% + 10%　95% = 1 − 5%　90% = 1 − 10%　103% = 100% + 3%
@@ -189,8 +189,8 @@ export default function S2(): ReactElement {
       
             <h4>6. 乘法 · 放缩法</h4>
             <SubPoint>
-              某个乘数能拆成「<b>整百 × (1 ± 10% 以内)</b>」时，先乘整百，再按百分比调整——
-              一次就把大数乘法变成「乘整百 + 加一点点」。
+              某个乘数能拆成“<b>整百 × (1 ± 10% 以内)</b>”时，先乘整百，再按百分比调整——
+              一次就把大数乘法变成“乘整百 + 加一点点”。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 9 · 乘法放缩</div>
@@ -209,7 +209,7 @@ export default function S2(): ReactElement {
       
             <h4>7. 除法 · 拆分法</h4>
             <SubPoint>
-              拆分法是<b>对直除的优化</b>：借助选项「猜」出答案，尤其适合分子位数 ≤ 分母位数的除法（比重、占比）。
+              拆分法是<b>对直除的优化</b>：借助选项“猜”出答案，尤其适合分子位数 ≤ 分母位数的除法（比重、占比）。
               三类拆法各有触发条件：
             </SubPoint>
             <div className="tw">
@@ -270,7 +270,7 @@ export default function S2(): ReactElement {
       
             <h4>9. 加法 · 削峰填谷（相近数求和）</h4>
             <SubPoint>
-              几个数都很接近时，先取一个<b>基准值</b>，再单独算「偏离总和」。若这些数本身构成等差数列，直接套等差数列求和更快。
+              几个数都很接近时，先取一个<b>基准值</b>，再单独算“偏离总和”。若这些数本身构成等差数列，直接套等差数列求和更快。
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 13 · 削峰填谷</div>
@@ -284,7 +284,7 @@ export default function S2(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>10. 速算总口诀与「除法分类」</h4>
+            <h4>10. 速算总口诀与“除法分类”</h4>
             <Callout variant="key">
               <b>四则速算对应：</b>加法 → 尾数法 / 高位叠加；减法 → 分段法 / 基准值法；
               乘法 → 小分互换 / 拆分 / 放缩；除法 → 拆分 / 放缩。
@@ -294,7 +294,7 @@ export default function S2(): ReactElement {
                 <thead><tr><th className="nowrap">遇到什么</th><th>用什么</th><th>说明</th></tr></thead>
                 <tbody>
                 <tr><td data-label="遇到什么" className="nowrap">求 A、X（基期 / 增量）</td><td data-label="用什么">415 修正 · 假设分配</td><td data-label="说明">R 靠近某个分数走 415；R 很小或很整走假设分配</td></tr>
-                <tr><td data-label="遇到什么" className="nowrap">比重（部分小 ÷ 整体大）</td><td data-label="用什么">拆分（50% / 100% 起步）</td><td data-label="说明">分子分母可拆成「一大杯 + 一小勺」</td></tr>
+                <tr><td data-label="遇到什么" className="nowrap">比重（部分小 ÷ 整体大）</td><td data-label="用什么">拆分（50% / 100% 起步）</td><td data-label="说明">分子分母可拆成“一大杯 + 一小勺”</td></tr>
                 <tr><td data-label="遇到什么" className="nowrap">比重（要靠范围夹）</td><td data-label="用什么">放缩（同进同舍）</td><td data-label="说明">分子往小看、分母往大看（或反之），夹出真值区间</td></tr>
                 <tr><td data-label="遇到什么" className="nowrap">平均数、倍数</td><td data-label="用什么">直接直除</td><td data-label="说明">分子位数常大于分母，拆不动就直接除</td></tr>
                 </tbody>
@@ -306,7 +306,7 @@ export default function S2(): ReactElement {
                 <ExampleQuestion>4860 ÷ 12300 约为多少？</ExampleQuestion>
                 <ExampleOptions><span>A. 32.5%</span><span>B. 39.5%</span><span>C. 46.2%</span><span>D. 52.8%</span></ExampleOptions>
                 <ExampleAnswer>
-                  <b>解</b> 上下各取一个「小看」和一个「大看」，夹出区间：<br />
+                  <b>解</b> 上下各取一个“小看”和一个“大看”，夹出区间：<br />
                   小分子 ÷ 大分母：4800 ÷ 12400 ≈ 38.7%；大分子 ÷ 小分母：4900 ÷ 12200 ≈ 40.2%。<br />
                   真值必在 38.7%～40.2% 之间 → 只有 39.5% 符合。<br />
                   <span className="correct">答案：B. 39.5%</span>（精确 39.51%）

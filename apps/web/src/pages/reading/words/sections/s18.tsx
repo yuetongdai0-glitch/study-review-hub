@@ -10,7 +10,7 @@ export default function S19(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「没了」有四种没：灰飞烟灭（彻底消灭）／化为乌有（全部落空）／烟消云散（疑虑、气氛消散）／销声匿迹（不再公开露面）。「回来了」有三个：死灰复燃（坏东西重新得势，贬）／卷土重来（失败者重新扑来，中性偏贬）／沉渣泛起（旧东西重新冒出，贬）。「垮了」有两个：土崩瓦解（彻底崩溃）／分崩离析（内部分裂）。
+              “没了”有四种没：灰飞烟灭（彻底消灭）／化为乌有（全部落空）／烟消云散（疑虑、气氛消散）／销声匿迹（不再公开露面）。“回来了”有三个：死灰复燃（坏东西重新得势，贬）／卷土重来（失败者重新扑来，中性偏贬）／沉渣泛起（旧东西重新冒出，贬）。“垮了”有两个：土崩瓦解（彻底崩溃）／分崩离析（内部分裂）。
             </Callout>
       
             <Block>
@@ -28,7 +28,7 @@ export default function S19(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>子虚乌有</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">虚构</span></div>
               <div className="wg-d">指虚构的、根本不存在的事（子虚、乌有＝虚拟人名）</div>
-              <div className="wg-e">所谓「内部消息」纯属子虚乌有。</div>
+              <div className="wg-e">所谓“内部消息”纯属子虚乌有。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>稍纵即逝</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">易逝</span></div>
@@ -106,7 +106,7 @@ export default function S19(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>专项行动结束后，个别地方的地条钢生产又____，白天停产、夜里开工，监管稍一放松就反弹。</ExampleQuestion>
                 <ExampleOptions><span>A. 东山再起</span><span>B. 卷土重来</span><span>C. 死灰复燃</span><span>D. 沉渣泛起</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处的主语是「<b>地条钢生产</b>」——被取缔过的<b>坏东西</b>重新出现，选「死灰复燃」。「卷土重来」多指<b>失败的一方重新组织力量进攻</b>，含「有主体、有组织」的意味，用于「生产活动」不贴；「沉渣泛起」多指<b>旧思想、旧势力</b>趁着形势冒头，一般不用于具体生产；「东山再起」是<b>褒义</b>，指失势后重新得势，绝不能用于违法生产。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处的主语是“<b>地条钢生产</b>”——被取缔过的<b>坏东西</b>重新出现，选“死灰复燃”。“卷土重来”多指<b>失败的一方重新组织力量进攻</b>，含“有主体、有组织”的意味，用于“生产活动”不贴；“沉渣泛起”多指<b>旧思想、旧势力</b>趁着形势冒头，一般不用于具体生产；“东山再起”是<b>褒义</b>，指失势后重新得势，绝不能用于违法生产。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

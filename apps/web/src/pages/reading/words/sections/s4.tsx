@@ -10,7 +10,7 @@ export default function S5(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这一讲按「<b>危险到哪一步</b>」排：随时会垮（岌岌可危 / 危如累卵）→ 只剩一口气（命悬一线 / 奄奄一息）→ 马上就到（危在旦夕）→ 很快消失（危若朝露）→ 局势不稳（风雨飘摇）。后一半转到「<b>使不上劲</b>」：力不从心、力有未逮、鞭长莫及、望洋兴叹、爱莫能助、独木难支、回天乏术——七个词全是「做不到」，差别只在<b>为什么做不到</b>。
+              这一讲按“<b>危险到哪一步</b>”排：随时会垮（岌岌可危 / 危如累卵）→ 只剩一口气（命悬一线 / 奄奄一息）→ 马上就到（危在旦夕）→ 很快消失（危若朝露）→ 局势不稳（风雨飘摇）。后一半转到“<b>使不上劲</b>”：力不从心、力有未逮、鞭长莫及、望洋兴叹、爱莫能助、独木难支、回天乏术——七个词全是“做不到”，差别只在<b>为什么做不到</b>。
             </Callout>
       
             <Block>
@@ -22,7 +22,7 @@ export default function S5(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>危如累卵</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">局势处境</span></div>
-              <div className="wg-d">危险得像堆起来的蛋，强调「随时会塌」</div>
+              <div className="wg-d">危险得像堆起来的蛋，强调“随时会塌”</div>
               <div className="wg-e">资金链一旦断裂，公司处境危如累卵。</div>
             </div>
             <div className="wg">
@@ -55,7 +55,7 @@ export default function S5(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>积重难返</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">问题风气</span></div>
-              <div className="wg-d">长期形成的不良风气、问题很难改变，只用于「坏东西」</div>
+              <div className="wg-d">长期形成的不良风气、问题很难改变，只用于“坏东西”</div>
               <div className="wg-e">形式主义积重难返，必须久久为功。</div>
             </div>
             <div className="wg">
@@ -75,7 +75,7 @@ export default function S5(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>四面楚歌</b><span className="wg-t t-bian">中偏贬</span><span className="wg-t t-obj">处境</span></div>
-              <div className="wg-d">陷入孤立无援的困境，重在「被包围、没人帮」</div>
+              <div className="wg-d">陷入孤立无援的困境，重在“被包围、没人帮”</div>
               <div className="wg-e">失去盟友之后，他陷入四面楚歌的境地。</div>
             </div>
             </Block>
@@ -116,7 +116,7 @@ export default function S5(): ReactElement {
               <BlockTitle>词群 4（本讲共 19 词）</BlockTitle>
             <div className="wg">
               <div className="wg-h"><b>望洋兴叹</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">面对宏大</span></div>
-              <div className="wg-d">面对宏大的事物感叹自己渺小，重在「感叹」</div>
+              <div className="wg-d">面对宏大的事物感叹自己渺小，重在“感叹”</div>
               <div className="wg-e">面对浩如烟海的典籍，初学者常望洋兴叹。</div>
             </div>
             </Block>
@@ -128,9 +128,9 @@ export default function S5(): ReactElement {
             <Example>
               <ExampleHeader>例题 · 真题改编 · 同考点仿题</ExampleHeader>
               <ExampleBody>
-                <ExampleQuestion>会开了三个小时，方案改了七稿，各部门都说「原则上同意」，具体落实却无人牵头。这种____的作风，比公开反对更难整治。</ExampleQuestion>
+                <ExampleQuestion>会开了三个小时，方案改了七稿，各部门都说“原则上同意”，具体落实却无人牵头。这种____的作风，比公开反对更难整治。</ExampleQuestion>
                 <ExampleOptions><span>A. 尾大不掉</span><span>B. 一盘散沙</span><span>C. 风雨飘摇</span><span>D. 积重难返</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：空处修饰「<b>作风</b>」，且后文有「比公开反对更难整治」，说明这是一种<b>长期形成、难以改变的不良风气</b>，选「积重难返」——它<b>只用于坏的、积久的问题</b>。「尾大不掉」指<b>机构庞大或下属势大，指挥不动</b>，与「作风」不搭；「一盘散沙」强调<b>没有组织、人心不齐</b>，句中是「有人开会、有人同意」，不是没人管；「风雨飘摇」形容<b>局势动荡</b>，程度和对象都不对。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">D</span></b><br />解析：空处修饰“<b>作风</b>”，且后文有“比公开反对更难整治”，说明这是一种<b>长期形成、难以改变的不良风气</b>，选“积重难返”——它<b>只用于坏的、积久的问题</b>。“尾大不掉”指<b>机构庞大或下属势大，指挥不动</b>，与“作风”不搭；“一盘散沙”强调<b>没有组织、人心不齐</b>，句中是“有人开会、有人同意”，不是没人管；“风雨飘摇”形容<b>局势动荡</b>，程度和对象都不对。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

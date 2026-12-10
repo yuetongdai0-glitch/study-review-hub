@@ -10,7 +10,7 @@ export default function S2(): ReactElement {
   return (
     <>
       <Callout variant="key">
-        数量关系快不快，看的是<b>方法意识</b>。除「两大基石」（倍数特性、方程法）外，最通用的四把刀是：
+        数量关系快不快，看的是<b>方法意识</b>。除“两大基石”（倍数特性、方程法）外，最通用的四把刀是：
         <b>代入排除、赋值、比例与十字交叉、数字特性</b>。先把这四法练熟，再进入后续题型。
       </Callout>
 
@@ -18,7 +18,7 @@ export default function S2(): ReactElement {
         <BlockTitle>1. 代入排除法（把选项当已知条件）</BlockTitle>
         <PointList>
           <li><b>适用场景：</b>① 多位数问题；② 年龄问题；③ 不定方程；④ <b>选项信息充分</b>（选项给出全部未知量）；⑤ 正面列式繁琐的题。</li>
-          <li><b>代入顺序：</b>从好算的选项开始；问「最大/最多」从大往小代，问「最小/最少」从小往大代。</li>
+          <li><b>代入顺序：</b>从好算的选项开始；问“最大/最多”从大往小代，问“最小/最少”从小往大代。</li>
           <li><b>及时止损：</b>只要违背任意一个条件立刻排除，不必把式子算完。</li>
         </PointList>
         <Callout variant="tip">遇到一时没思路的题，先看选项——正确答案往往就藏在选项的数值特征里。</Callout>
@@ -44,7 +44,7 @@ export default function S2(): ReactElement {
       </Example>
 
       <Block>
-        <BlockTitle>2. 赋值法（把「比例」变成「具体数」）</BlockTitle>
+        <BlockTitle>2. 赋值法（把“比例”变成“具体数”）</BlockTitle>
         <DataTable>
           <thead>
             <tr><th>题型场景</th><th>推荐赋值方式</th><th>适用说明</th></tr>
@@ -90,7 +90,7 @@ export default function S2(): ReactElement {
       <Block>
         <BlockTitle>3. 比例与十字交叉法（混合类通用武器）</BlockTitle>
         <Callout variant="key">
-          <b>原理：</b>两部分混合，混合值 c 一定<b>夹在</b>两个部分值 a、b 之间；两侧的<b>数量比</b>与「到 c 的<b>距离</b>」成<b>反比</b>。<br />
+          <b>原理：</b>两部分混合，混合值 c 一定<b>夹在</b>两个部分值 a、b 之间；两侧的<b>数量比</b>与“到 c 的<b>距离</b>”成<b>反比</b>。<br />
           <b>做法：</b>a、b 分列上下，混合值 c 居中，<b>交叉相减</b>得到的两个差之比，即为两边数量的反比。
         </Callout>
         <Callout variant="formula">
@@ -126,7 +126,7 @@ export default function S2(): ReactElement {
         <BlockTitle>4. 数字特性法（奇偶 / 倍数 / 尾数）</BlockTitle>
         <PointList>
           <li><b>奇偶性：</b>和、差同奇偶；两数之和为奇数 ⟺ 一奇一偶。常用于整数约束的不定方程。</li>
-          <li><b>倍数（整除）特性：</b>看见「平均分成 n 份」「是 n 的倍数」「甲 ∶ 乙 = m ∶ n」即想整除。互质比 a ∶ b → 总量必是 <b>(a + b)</b> 的倍数；「甲是乙的 3/5」→ 甲是 3 的倍数、乙是 5 的倍数。</li>
+          <li><b>倍数（整除）特性：</b>看见“平均分成 n 份”“是 n 的倍数”“甲 ∶ 乙 = m ∶ n”即想整除。互质比 a ∶ b → 总量必是 <b>(a + b)</b> 的倍数；“甲是乙的 3/5”→ 甲是 3 的倍数、乙是 5 的倍数。</li>
           <li><b>尾数特性：</b>选项<b>尾数各不相同</b>时，只算末位即可锁定答案（加减乘均适用）。</li>
         </PointList>
       </Block>
@@ -142,8 +142,8 @@ export default function S2(): ReactElement {
           </ul>
           <ExampleAnswer>
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">筛选</span><div className="st-v">按「3 的倍数」筛：42 ✓、45 ✓、48 ✓（排除 49）。</div></div>
-              <div className="ex-step"><span className="st-k">验证</span><div className="st-v">按「除以 5 余 2」筛：42 = 5 × 8 + 2 ✓；45 整除（✗）；48 余 3（✗）。</div></div>
+              <div className="ex-step"><span className="st-k">筛选</span><div className="st-v">按“3 的倍数”筛：42 ✓、45 ✓、48 ✓（排除 49）。</div></div>
+              <div className="ex-step"><span className="st-k">验证</span><div className="st-v">按“除以 5 余 2”筛：42 = 5 × 8 + 2 ✓；45 整除（✗）；48 余 3（✗）。</div></div>
               <div className="ex-step"><span className="st-k st-ans">答案</span><div className="st-v">该班有 42 人。<span className="ans-pill">选 A</span></div></div>
             </div>
           </ExampleAnswer>

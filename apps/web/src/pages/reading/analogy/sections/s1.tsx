@@ -27,12 +27,12 @@ export default function S3(): ReactElement {
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>两个概念外延完全重合——「A 就是 B，B 就是 A」。
+          <b>判断标准：</b>两个概念外延完全重合——“A 就是 B，B 就是 A”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　麦克风：话筒　西红柿：番茄　纸鸢：风筝　芝麻：脂麻
         </Callout>
-        <SubPoint>脂麻就是芝麻，又称胡麻、油麻。这类「看似两个词、实指同一物」的考题几乎每年必考。</SubPoint>
+        <SubPoint>脂麻就是芝麻，又称胡麻、油麻。这类“看似两个词、实指同一物”的考题几乎每年必考。</SubPoint>
       </Block>
 
       <Example>
@@ -51,11 +51,11 @@ export default function S3(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">「纸鸢」是「风筝」的古代雅称，二者指同一事物，构成<b>全同关系</b>。</div>
+                <div className="st-v">“纸鸢”是“风筝”的古代雅称，二者指同一事物，构成<b>全同关系</b>。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>A</b> 项「脂麻」即「芝麻」（又称胡麻、油麻），二者为同一事物的不同叫法，属全同关系。</div>
+                <div className="st-v"><b>A</b> 项“脂麻”即“芝麻”（又称胡麻、油麻），二者为同一事物的不同叫法，属全同关系。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>

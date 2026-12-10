@@ -10,7 +10,7 @@ export default function S33(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这一组多是<b>考场上的「第二空」</b>——第一空好排，第二空靠这些词分高下。记法：先问「<b>谁错了</b>」（做法错、判断错、方向错），再问「<b>错到什么程度</b>」（做多了、做少了、做反了）。
+              这一组多是<b>考场上的“第二空”</b>——第一空好排，第二空靠这些词分高下。记法：先问“<b>谁错了</b>”（做法错、判断错、方向错），再问“<b>错到什么程度</b>”（做多了、做少了、做反了）。
             </Callout>
       
             <Block>
@@ -35,7 +35,7 @@ export default function S33(): ReactElement {
                 <tr><td data-label="词">势均力敌</td><td data-label="释义与侧重">双方力量相等</td><td data-label="例句">两支球队势均力敌，胜负看临场。</td></tr>
                 <tr><td data-label="词">势如累卵</td><td data-label="释义与侧重">危险得像堆起来的蛋</td><td data-label="例句">资金链一断，处境便势如累卵。</td></tr>
                 <tr><td data-label="词">牢不可破</td><td data-label="释义与侧重">坚固得不可摧毁</td><td data-label="例句">几十年形成的信任牢不可破。</td></tr>
-                <tr><td data-label="词">颠扑不破</td><td data-label="释义与侧重">无论怎样摔打都不破，比喻真理驳不倒</td><td data-label="例句">「实践出真知」是颠扑不破的道理。</td></tr>
+                <tr><td data-label="词">颠扑不破</td><td data-label="释义与侧重">无论怎样摔打都不破，比喻真理驳不倒</td><td data-label="例句">“实践出真知”是颠扑不破的道理。</td></tr>
                 <tr><td data-label="词">稳操胜券</td><td data-label="释义与侧重">有绝对把握取胜</td><td data-label="例句">主场作战，他们几乎稳操胜券。</td></tr>
                 <tr><td data-label="词">步步为营</td><td data-label="释义与侧重">军队每前进一步就设一道营垒，比喻稳扎稳打</td><td data-label="例句">这次扩张要步步为营，不铺大摊子。</td></tr>
                 <tr><td data-label="词">无懈可击</td><td data-label="释义与侧重">没有可以攻击的破绽</td><td data-label="例句">这份论证严密得无懈可击。</td></tr>
@@ -64,7 +64,7 @@ export default function S33(): ReactElement {
                 <tr><td data-label="词">别具匠心</td><td data-label="释义与侧重">构思上有独到巧妙之处</td><td data-label="例句">这枚印章的边款别具匠心。</td></tr>
                 <tr><td data-label="词">独辟蹊径</td><td data-label="释义与侧重">另外开辟一条路，比喻另找方法</td><td data-label="例句">他不做短视频，独辟蹊径做音频课。</td></tr>
                 <tr><td data-label="词">妙手偶得</td><td data-label="释义与侧重">技术高超的人偶然得到（多指佳作）</td><td data-label="例句">这句诗是妙手偶得，改十遍都不如原句。</td></tr>
-                <tr><td data-label="词">一脉相通</td><td data-label="释义与侧重">由一个血脉或派系相通</td><td data-label="例句">两种技艺一脉相通，都讲究「留白」。</td></tr>
+                <tr><td data-label="词">一脉相通</td><td data-label="释义与侧重">由一个血脉或派系相通</td><td data-label="例句">两种技艺一脉相通，都讲究“留白”。</td></tr>
                 <tr><td data-label="词">一览而尽</td><td data-label="释义与侧重">一眼就全部看完</td><td data-label="例句">这个展馆不大，一览而尽。</td></tr>
                 <tr><td data-label="词">不折不扣</td><td data-label="释义与侧重">不打折扣，表示完全、十足</td><td data-label="例句">这是个不折不扣的骗局。</td></tr>
                 <tr><td data-label="词">不闻不问</td><td data-label="释义与侧重">既不听也不问，形容漠不关心</td><td data-label="例句">对群众的诉求不闻不问，就是失职。</td></tr>

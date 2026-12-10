@@ -10,7 +10,7 @@ export default function S25(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              「<b>写得少而精</b>」：惜墨如金（不肯多写）／字斟句酌（逐字推敲）／删繁就简（删掉冗余）／微言大义（话少含义深）／春秋笔法（用字寓褒贬）／皮里阳秋（表面不说、暗含评价）。<br />「<b>写得快而多</b>」：一气呵成（不断）／倚马可待（极快）／一挥而就（一动笔就成）／文不加点（不用涂改）／连篇累牍（篇幅冗长，贬）。<b>四个「快」都有细微差别，见下方口诀。</b>
+              “<b>写得少而精</b>”：惜墨如金（不肯多写）／字斟句酌（逐字推敲）／删繁就简（删掉冗余）／微言大义（话少含义深）／春秋笔法（用字寓褒贬）／皮里阳秋（表面不说、暗含评价）。<br />“<b>写得快而多</b>”：一气呵成（不断）／倚马可待（极快）／一挥而就（一动笔就成）／文不加点（不用涂改）／连篇累牍（篇幅冗长，贬）。<b>四个“快”都有细微差别，见下方口诀。</b>
             </Callout>
       
             <Block>
@@ -28,7 +28,7 @@ export default function S25(): ReactElement {
             <div className="wg">
               <div className="wg-h"><b>皮里阳秋</b><span className="wg-t t-zhong">中</span><span className="wg-t t-obj">暗含评价</span></div>
               <div className="wg-d">表面不作评论，内心自有褒贬（阳秋＝春秋）</div>
-              <div className="wg-e">他对这份方案皮里阳秋，只说「再看看」。</div>
+              <div className="wg-e">他对这份方案皮里阳秋，只说“再看看”。</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>微言大义</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">言简义深</span></div>
@@ -163,7 +163,7 @@ export default function S25(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>他写这类千字短文，从来不打草稿，落笔即成，通篇没有一处涂改，同行都说这是____的功夫。</ExampleQuestion>
                 <ExampleOptions><span>A. 文不加点</span><span>B. 一挥而就</span><span>C. 一气呵成</span><span>D. 倚马可待</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：空前的「<b>通篇没有一处涂改</b>」正是「<b>文不加点</b>」的本义（点＝涂改，不是标点），这是本题唯一的判分点。「一挥而就」指一动笔就写成，强调「快」，但<b>不包含「不用改」</b>；「一气呵成」强调「连贯不断」；「倚马可待」形容文思敏捷，多作谓语（此人倚马可待），不直接作「功夫」的定语。</ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">A</span></b><br />解析：空前的“<b>通篇没有一处涂改</b>”正是“<b>文不加点</b>”的本义（点＝涂改，不是标点），这是本题唯一的判分点。“一挥而就”指一动笔就写成，强调“快”，但<b>不包含“不用改”</b>；“一气呵成”强调“连贯不断”；“倚马可待”形容文思敏捷，多作谓语（此人倚马可待），不直接作“功夫”的定语。</ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

@@ -257,7 +257,7 @@ export default function VocabPage() {
                                 type="button"
                                 className={titleCopied ? 'vocab-copy-btn is-copied' : 'vocab-copy-btn'}
                                 onClick={() => handleCopy(titleId, `${item.t}。${item.eg}`, item.t)}
-                                aria-label={`复制「${item.t}」及规范表述`}
+                                aria-label={`复制“${item.t}”及规范表述`}
                               >
                                 {titleCopied ? <Check size={12} aria-hidden="true" /> : <Copy size={12} aria-hidden="true" />}
                                 {titleCopied ? '已复制' : '复制整条'}

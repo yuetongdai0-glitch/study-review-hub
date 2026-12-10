@@ -26,7 +26,7 @@ export default function S13(): ReactElement {
       <Block>
         <BlockTitle>1. 含义与判断标准</BlockTitle>
         <Callout variant="key">
-          <b>判断标准：</b>原材料经过加工制造成成品——能造句「<b>用原材料加工做成成品</b>」。
+          <b>判断标准：</b>原材料经过加工制造成成品——能造句“<b>用原材料加工做成成品</b>”。
         </Callout>
         <Callout variant="formula">
           <span className="formula">示例</span>　树木：纸张　布：衣服　粮食：酒　面团：馒头
@@ -148,11 +148,11 @@ export default function S13(): ReactElement {
             <div className="ex-steps">
               <div className="ex-step">
                 <span className="st-k">关系识别</span>
-                <div className="st-v">石料和木材是并列的两种材料，各自都可以雕刻制作成第 3 词「印章」。</div>
+                <div className="st-v">石料和木材是并列的两种材料，各自都可以雕刻制作成第 3 词“印章”。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k">规律验证</span>
-                <div className="st-v"><b>D</b> 项搪瓷和塑料是并列的两种材料，各自都可以制作成「脸盆」，位置与逻辑全同。</div>
+                <div className="st-v"><b>D</b> 项搪瓷和塑料是并列的两种材料，各自都可以制作成“脸盆”，位置与逻辑全同。</div>
               </div>
               <div className="ex-step">
                 <span className="st-k st-warn">排除干扰</span>

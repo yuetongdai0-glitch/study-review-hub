@@ -11,7 +11,7 @@ export default function S9Part1(): ReactElement {
     <>
       <Block>
         <BlockTitle>1. 不规则图形（多面体展开图）：先看选项差异，再抓题干特殊</BlockTitle>
-        <p>「不规则」指的是：题干给一个<strong>不规则立体图形</strong>（长方体、多面体、带缺口的立体），要求选它的<strong>外表面展开图</strong>；或者反过来给展开图，问能折成哪个立体。广东、山东、江苏、联考、浙江、四川、上海等地的事业单位和公务员考试都在考，是必须拿分的"技巧题"。</p>
+        <p>“不规则”指的是：题干给一个<strong>不规则立体图形</strong>（长方体、多面体、带缺口的立体），要求选它的<strong>外表面展开图</strong>；或者反过来给展开图，问能折成哪个立体。广东、山东、江苏、联考、浙江、四川、上海等地的事业单位和公务员考试都在考，是必须拿分的"技巧题"。</p>
         <p>老师的核心提醒：这类题<strong>别在脑子里把整个立体折一遍</strong>。命题人只在"某一条公共边"或"某一个特殊面"上动手脚，所以只需抓住这两个突破口。</p>
         <Callout variant="key">
           <p><b>技巧一：</b>对比选项找差异，用<strong>公共边</strong>做排除（公共边长度相等）。</p>
@@ -166,7 +166,7 @@ export default function S9Part1(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「公共边」小结：</b>做这类题只问一句话——<strong>"这两个面共用的那条边，在立体上到底是多长？"</strong>。选项里把面接在同一条棱上、但边长不等，就是命题人埋的坑。</Callout>
+        <Callout variant="tip"><b>“公共边”小结：</b>做这类题只问一句话——<strong>"这两个面共用的那条边，在立体上到底是多长？"</strong>。选项里把面接在同一条棱上、但边长不等，就是命题人埋的坑。</Callout>
       </Block>
       <Block>
         <BlockTitle>3. 不规则 · 题干找特殊，看周边</BlockTitle>
@@ -339,7 +339,7 @@ export default function S9Part1(): ReactElement {
           </ExampleBody>
         </Example>
       
-        <Callout variant="tip"><b>「找特殊」小结：</b>题干给你的"最大面""黑块""阴影面"就是路标——先把它按回立体里，再看它周边四块的顺序，选项里位置／朝向不对的直接排除。</Callout>
+        <Callout variant="tip"><b>“找特殊”小结：</b>题干给你的"最大面""黑块""阴影面"就是路标——先把它按回立体里，再看它周边四块的顺序，选项里位置／朝向不对的直接排除。</Callout>
       </Block>
     </>
   )

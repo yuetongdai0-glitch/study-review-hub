@@ -15,7 +15,7 @@ const meta = findModuleByPath('/current-affairs')
 const sections: SectionContent[] = [
   {
     id: 's0',
-    title: '一、「十五五」规划与 2026 年重要政策',
+    title: '一、“十五五”规划与 2026 年重要政策',
     icon: '🗂️',
     tag: '文件题必考',
     content: <S0 />,

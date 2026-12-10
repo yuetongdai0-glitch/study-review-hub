@@ -30,7 +30,7 @@ export default function S13(): ReactElement {
                       <ExampleQuestion>某高校中文系计划从 3 名男生和 3 名女生中选派 4 名学生参加暑期支教活动。如果选派的女生不少于 2 名，则选派方案共有（　　）种。</ExampleQuestion>
                       <ExampleOptions>A.4　B.8　C.12　D.16</ExampleOptions>
                       <ExampleAnswer>
-                              <b>解析：</b>「女生不少于 2 名」要<b>分类讨论</b>（分类用加法）：
+                              <b>解析：</b>“女生不少于 2 名”要<b>分类讨论</b>（分类用加法）：
                               ① 女生 2 名 + 男生 2 名：从 3 女中选 2、从 3 男中选 2 →
                               　 <b>分步用乘法</b>：C(3,2) × C(3,2) = 3 × 3 = <b>9</b> 种；
                               ② 女生 3 名 + 男生 1 名：C(3,3) × C(3,1) = 1 × 3 = <b>3</b> 种；
@@ -73,7 +73,7 @@ export default function S13(): ReactElement {
                       <ExampleQuestion>某车库有 10 个并排的车位，有 3 辆不同的车要停进这 10 个车位之中，而且彼此不能相邻，则有多少种不同的停放方法？</ExampleQuestion>
                       <ExampleOptions>A.336　B.246　C.156　D.66</ExampleOptions>
                       <ExampleAnswer>
-                    <b>解析：</b>「互不相邻」是<b>插空法</b>的标志词。关键在于：<b>空车位之间没有区别</b>，所以先只安排「哪几个位置停车」，再给车排序。<br />① 10 个车位里去掉 3 辆车的 3 个位置，剩下 <b>7 个空车位</b>排成一行；<br />② 7 个空车位之间（含两端）共形成 <b>8 个空档</b>，从里面选 3 个放车：C(8,3) = 56 种；<br />③ 3 辆车互不相同 → 在选定的 3 个位置上排列：A(3,3) = 3! = 6。<br />总数 = 56 × 6 = <b>336</b> 种。<br /><span style={{ color: '#6b7280' }}>易错：别直接用 C(10,3) —— 那样会把「相邻停车」也算进去。</span>
+                    <b>解析：</b>“互不相邻”是<b>插空法</b>的标志词。关键在于：<b>空车位之间没有区别</b>，所以先只安排“哪几个位置停车”，再给车排序。<br />① 10 个车位里去掉 3 辆车的 3 个位置，剩下 <b>7 个空车位</b>排成一行；<br />② 7 个空车位之间（含两端）共形成 <b>8 个空档</b>，从里面选 3 个放车：C(8,3) = 56 种；<br />③ 3 辆车互不相同 → 在选定的 3 个位置上排列：A(3,3) = 3! = 6。<br />总数 = 56 × 6 = <b>336</b> 种。<br /><span style={{ color: '#6b7280' }}>易错：别直接用 C(10,3) —— 那样会把“相邻停车”也算进去。</span>
                     <span className="correct">答案：A</span>
                   </ExampleAnswer>
                     </ExampleBody>
@@ -110,12 +110,12 @@ export default function S13(): ReactElement {
                       <ExampleQuestion>某城市一条道路上有 4 个十字路口，每个十字路口至少有 1 名交通协管员，现将 8 个协管员名额分配到这 4 个路口，则每个路口协管员名额的分配方案有（　　）。</ExampleQuestion>
                       <ExampleOptions>A.35 种　B.70 种　C.96 种　D.114 种</ExampleOptions>
                       <ExampleAnswer>
-                              <b>解析：</b>「8 个<b>相同的</b>名额分给 4 个<b>不同的</b>路口、每个至少 1 个」—— 标准的<b>插板法</b>。
+                              <b>解析：</b>“8 个<b>相同的</b>名额分给 4 个<b>不同的</b>路口、每个至少 1 个”—— 标准的<b>插板法</b>。
                               ① 8 个名额排成一排，它们之间产生 8 − 1 = <b>7 个空</b>；
                               ② 从中挑 4 − 1 = <b>3 个空</b>插板，就分成 4 组（每组至少 1 个，正好对应"每路口至少 1 名"）；
                               ③ 方案数 = C(7, 3) = 7 × 6 × 5 ÷ (3 × 2 × 1) = <b>35</b> 种。
                               要点：记忆公式 <b>n 个相同元素分给 m 组、每组至少 1 个 → C(n−1, m−1)</b>；
-                              若问「可以有空组」，先"借" m 个名额补上再用公式（见下一块同素分堆）。
+                              若问“可以有空组”，先"借" m 个名额补上再用公式（见下一块同素分堆）。
                         <span className="correct">答案：A</span>
                       </ExampleAnswer>
                     </ExampleBody>
@@ -202,7 +202,7 @@ export default function S13(): ReactElement {
                 <ExampleQuestion>甲、乙、丙、丁 4 人排成一排照相，要求甲必须站在乙的左边（不一定相邻），共有多少种不同的排法？</ExampleQuestion>
                 <ExampleOptions>A.6　B.12　C.18　D.24</ExampleOptions>
                 <ExampleAnswer>
-                  <b>解析：</b>不考虑限制共有 4! = 24 种排法。<br />其中「甲在乙左边」与「甲在乙右边」各占一半（两者地位完全对称），所以合法排法 = 24 ÷ 2 = <b>12</b> 种。<br />归一法：全排列 ÷ 被固定顺序的那几个元素的全排列数。
+                  <b>解析：</b>不考虑限制共有 4! = 24 种排法。<br />其中“甲在乙左边”与“甲在乙右边”各占一半（两者地位完全对称），所以合法排法 = 24 ÷ 2 = <b>12</b> 种。<br />归一法：全排列 ÷ 被固定顺序的那几个元素的全排列数。
                   <br />
                   <span className="correct">答案：B</span>
                 </ExampleAnswer>
@@ -239,7 +239,7 @@ export default function S13(): ReactElement {
                     <Callout variant="tip">判断三件事：<b>元素是否相同、组是否相同、是否允许空组</b>。组不同 → 用插板；组相同 → 还要除以组数的全排列（那就是"平均分组"）。</Callout>
                   </Block>
                               <Example>
-                    <ExampleHeader>📝 例题11 · 同素分堆 · 情况一「每组至少 1 个」（3+2 第 11 章 · 例3）</ExampleHeader>
+                    <ExampleHeader>📝 例题11 · 同素分堆 · 情况一“每组至少 1 个”（3+2 第 11 章 · 例3）</ExampleHeader>
                     <ExampleBody>
                       <ExampleQuestion>7 个相同的苹果分给唐僧、悟空、八戒、沙和尚 4 人，每人至少分 1 个，有多少种不同的分法？</ExampleQuestion>
                       <ExampleOptions>A.15　B.20　C.35　D.56</ExampleOptions>
@@ -249,19 +249,19 @@ export default function S13(): ReactElement {
                         ② 从中挑 4 − 1 = <b>3</b> 个空插板，就分成 4 组，且每组至少 1 个；<br />
                         ③ 方案数 = <b>C(6, 3) = 6 × 5 × 4 ÷ (3 × 2 × 1) = 20</b> 种。<br />
                         <span style={{ color: '#6b7280' }}>公式：n 个相同元素分给 m 组、每组至少 1 个 → <b>C(n − 1, m − 1)</b>。
-                        这一题是同素分堆的「原形」，另外两种情况都是在它的基础上变形。</span>
+                        这一题是同素分堆的“原形”，另外两种情况都是在它的基础上变形。</span>
                         <span className="correct">答案：B</span>
                       </ExampleAnswer>
                     </ExampleBody>
                   </Example>
                   <Example>
-                    <ExampleHeader>📝 例题12 · 同素分堆 · 情况二「允许空组」（2025 联考）</ExampleHeader>
+                    <ExampleHeader>📝 例题12 · 同素分堆 · 情况二“允许空组”（2025 联考）</ExampleHeader>
                     <ExampleBody>
                       <ExampleQuestion>甲、乙、丙三个科室分别有 3 名、5 名和 2 名党员。现有 4 个去党校学习的名额，要求至少分配给 2 个科室。问有多少种不同的名额分配方式？</ExampleQuestion>
                       <ExampleOptions>A.9　B.10　C.11　D.12</ExampleOptions>
                       <ExampleAnswer>
                         <b>解析：</b>4 个名额是<b>相同元素</b>，分给 3 个<b>不同的科室</b>，且题目只说"至少分给 2 个科室"——意味着<b>允许有科室一个都分不到</b>（空组）。<br />
-                        ① <b>先按「允许空组」算总数</b>：把"空组"看成先给每个科室"预分 0 个"，用情况二的公式 C(n + m − 1, m − 1)：<br />
+                        ① <b>先按“允许空组”算总数</b>：把"空组"看成先给每个科室"预分 0 个"，用情况二的公式 C(n + m − 1, m − 1)：<br />
                         　 C(4 + 3 − 1, 3 − 1) = C(6, 2) = <b>15</b> 种；<br />
                         ② <b>再去掉不合题意的</b>：这 15 种里包含了"4 个名额全给同一个科室"的情况，共 <b>3</b> 种（给甲 / 给乙 / 给丙），它们只分了 1 个科室，不符合"至少 2 个科室"；<br />
                         ③ 15 − 3 = <b>12</b> 种。<br />
@@ -271,7 +271,7 @@ export default function S13(): ReactElement {
                     </ExampleBody>
                   </Example>
                   <Example>
-                    <ExampleHeader>📝 例题13 · 同素分堆 · 情况三「每组至少 k 个」（2024 全国事业单位联考）</ExampleHeader>
+                    <ExampleHeader>📝 例题13 · 同素分堆 · 情况三“每组至少 k 个”（2024 全国事业单位联考）</ExampleHeader>
                     <ExampleBody>
                       <ExampleQuestion>某单位将 11 本《党员学习手册》分发给甲、乙、丙共 3 个党支部。已知甲支部至少分得 3 本，乙支部至少分得 2 本，丙支部至少分得 4 本，问一共有多少种不同的分配方式？</ExampleQuestion>
                       <ExampleOptions>A.3　B.4　C.5　D.6</ExampleOptions>
@@ -279,8 +279,8 @@ export default function S13(): ReactElement {
                               <b>解析：</b>这是插板法的<b>变形三（每组至少 k 个）</b>：先"预分"，把下限削平，再套标准公式。
                               ① <b>预分</b>：先给甲 3 本、乙 2 本、丙 4 本（满足各自下限），共用去 3 + 2 + 4 = <b>9</b> 本；
                               ② 剩下 11 − 9 = <b>2</b> 本，可以任意分给 3 个支部，<b>允许某支部一本也拿不到</b>（因为下限已经满足）；
-                              ③ 套「分给 m 组、每组至少 0 个」的公式 <b>C(n + m − 1, m − 1)</b>：C(2 + 3 − 1, 3 − 1) = C(4, 2) = <b>6</b> 种。
-                              要点：<b>「每组至少 k 个」= 先给每组预分 (k − 1) 个，余下的用"至少 1 个"（或"至少 0 个"）公式</b>。
+                              ③ 套“分给 m 组、每组至少 0 个”的公式 <b>C(n + m − 1, m − 1)</b>：C(2 + 3 − 1, 3 − 1) = C(4, 2) = <b>6</b> 种。
+                              要点：<b>“每组至少 k 个”= 先给每组预分 (k − 1) 个，余下的用"至少 1 个"（或"至少 0 个"）公式</b>。
                               本类题判断三件事：元素是否相同、组是否相同、是否允许空组。<br />
                               <span style={{ color: '#6b7280' }}>另一种等价解法：先给每组预分 <b>k − 1</b> 个（甲 2、乙 1、丙 3，共 6 本），剩下 5 本分给 3 组且<b>每组至少 1 个</b> → C(5 − 1, 3 − 1) = C(4, 2) = 6，结果一样。两种算法都对，挑顺手的用。</span>
                         <span className="correct">答案：D</span>

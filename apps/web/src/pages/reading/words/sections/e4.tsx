@@ -10,7 +10,7 @@ export default function S34(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              这一组是<b>实词篇的细分</b>与<b>公文、评论里的固定比喻</b>。实词只记「<b>后面接什么</b>」；比喻词只记「<b>它的喻体指向哪件事</b>」——指方向的用指南针，反映变化的用晴雨表，转述传言的用传声筒，打头阵的用排头兵。
+              这一组是<b>实词篇的细分</b>与<b>公文、评论里的固定比喻</b>。实词只记“<b>后面接什么</b>”；比喻词只记“<b>它的喻体指向哪件事</b>”——指方向的用指南针，反映变化的用晴雨表，转述传言的用传声筒，打头阵的用排头兵。
             </Callout>
       
             <Block>
@@ -70,8 +70,8 @@ export default function S34(): ReactElement {
                 <tr><td data-label="词">蔓延</td><td data-label="释义与侧重">像蔓草一样向四周扩展（多指不好的）</td><td data-label="例句">火势迅速蔓延到相邻仓库。</td></tr>
                 <tr><td data-label="词">根除</td><td data-label="释义与侧重">彻底除掉（多指病根、弊端）</td><td data-label="例句">要根除的是机制漏洞，不是几个人。</td></tr>
                 <tr><td data-label="词">铲除</td><td data-label="释义与侧重">连根除掉（多指势力、毒瘤）</td><td data-label="例句">铲除滋生腐败的土壤。</td></tr>
-                <tr><td data-label="词">摒弃</td><td data-label="释义与侧重">舍弃、抛弃（多指观念、做法）</td><td data-label="例句">摒弃「唯分数」的评价方式。</td></tr>
-                <tr><td data-label="词">鼓吹</td><td data-label="释义与侧重">大力宣扬（多含贬义）</td><td data-label="例句">有人鼓吹「躺平」，其实是消极逃避。</td></tr>
+                <tr><td data-label="词">摒弃</td><td data-label="释义与侧重">舍弃、抛弃（多指观念、做法）</td><td data-label="例句">摒弃“唯分数”的评价方式。</td></tr>
+                <tr><td data-label="词">鼓吹</td><td data-label="释义与侧重">大力宣扬（多含贬义）</td><td data-label="例句">有人鼓吹“躺平”，其实是消极逃避。</td></tr>
                 <tr><td data-label="词">彰显</td><td data-label="释义与侧重">鲜明地显示（多指价值、精神）</td><td data-label="例句">这件小事彰显了制度的温度。</td></tr>
                 <tr><td data-label="词">凸显</td><td data-label="释义与侧重">清楚地显现（多指问题、矛盾）</td><td data-label="例句">这次事故凸显了监管短板。</td></tr>
                 <tr><td data-label="词">指南针</td><td data-label="释义与侧重">比喻指引方向的事物</td><td data-label="例句">党的政策是发展的指南针。</td></tr>
@@ -86,7 +86,7 @@ export default function S34(): ReactElement {
                 <tr><td data-label="词">防火墙</td><td data-label="释义与侧重">比喻起隔离防范作用的机制</td><td data-label="例句">数据安全需要技术防火墙。</td></tr>
                 <tr><td data-label="词">拦路虎</td><td data-label="释义与侧重">比喻前进路上的障碍</td><td data-label="例句">审批环节过多，成了项目的拦路虎。</td></tr>
                 <tr><td data-label="词">传家宝</td><td data-label="释义与侧重">比喻世代相传的宝贵传统</td><td data-label="例句">艰苦奋斗是我们的传家宝。</td></tr>
-                <tr><td data-label="词">牛鼻子</td><td data-label="释义与侧重">比喻事物的关键、要害</td><td data-label="例句">抓住「考核」这个牛鼻子，其他就好办。</td></tr>
+                <tr><td data-label="词">牛鼻子</td><td data-label="释义与侧重">比喻事物的关键、要害</td><td data-label="例句">抓住“考核”这个牛鼻子，其他就好办。</td></tr>
                 <tr><td data-label="词">绊脚石</td><td data-label="释义与侧重">比喻阻碍前进的人或事物</td><td data-label="例句">思想僵化是最大的绊脚石。</td></tr>
                 <tr><td data-label="词">保护伞</td><td data-label="释义与侧重">比喻庇护坏人坏事的势力（贬）</td><td data-label="例句">深挖背后的保护伞。</td></tr>
                 <tr><td data-label="词">马前卒</td><td data-label="释义与侧重">比喻为人奔走效力的人（多含贬义）</td><td data-label="例句">他甘当别人的马前卒。</td></tr>

@@ -23,7 +23,7 @@ export default function S7(): ReactElement {
         <div className="steps">
           <div className="step"><div className="no">1</div><div className="bd"><b>先热身后攻坚：</b>图推看图形切换快，适合开局进状态；逻辑判断阅读与推演负荷高，放最后集中攻坚。</div></div>
           <div className="step"><div className="no">2</div><div className="bd"><b>一拖N 严格限时：</b>一拖二限时 2–3 分钟（力争全拿）；一拖五限时 5–7 分钟（保 4 争 5）——超时直接用蒙猜技巧收尾，绝不拖垮整卷。</div></div>
-          <div className="step"><div className="no">3</div><div className="bd"><b>固定流程成反射：</b>必然性一律「辨型→翻译→套规则」，可能性一律「辨问法→标结论→预设→比选项」，不在考场临时回想考点。</div></div>
+          <div className="step"><div className="no">3</div><div className="bd"><b>固定流程成反射：</b>必然性一律“辨型→翻译→套规则”，可能性一律“辨问法→标结论→预设→比选项”，不在考场临时回想考点。</div></div>
           <div className="step"><div className="no">4</div><div className="bd"><b>卡壳止损原则：</b>单题超预算先蒙并做标记，全卷做完再回看；没有确凿新证据，不轻易改掉第一直觉答案。</div></div>
         </div>
       </Card>

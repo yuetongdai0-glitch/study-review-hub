@@ -10,7 +10,7 @@ export default function S8(): ReactElement {
   return (
     <>
       <Callout variant="key">
-              先分清「<b>不深的四种不深</b>」：浮光掠影（印象浅）／走马观花（看得快）／蜻蜓点水（只碰一下）／浅尝辄止（主动停）。再分清「<b>配合的四种配合</b>」：相辅相成（缺一不可）／相得益彰（1+1 大于 2）／锦上添花（好上加好）／珠联璧合（美好结合）。
+              先分清“<b>不深的四种不深</b>”：浮光掠影（印象浅）／走马观花（看得快）／蜻蜓点水（只碰一下）／浅尝辄止（主动停）。再分清“<b>配合的四种配合</b>”：相辅相成（缺一不可）／相得益彰（1+1 大于 2）／锦上添花（好上加好）／珠联璧合（美好结合）。
             </Callout>
       
             <Block>
@@ -37,7 +37,7 @@ export default function S8(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>锦上添花</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">好事附加</span></div>
-              <div className="wg-d">在锦上再绣花，比喻好上加好，<b>含「非必需」意味</b></div>
+              <div className="wg-d">在锦上再绣花，比喻好上加好，<b>含“非必需”意味</b></div>
               <div className="wg-e">这个功能只是锦上添花，不是产品的核心。</div>
             </div>
             <div className="wg">
@@ -75,7 +75,7 @@ export default function S8(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>齐头并进</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">工作指标</span></div>
-              <div className="wg-d">几个方面同时进行，强调「进度一致」</div>
+              <div className="wg-d">几个方面同时进行，强调“进度一致”</div>
               <div className="wg-e">经济与民生要齐头并进，不能一条腿长一条腿短。</div>
             </div>
             </Block>
@@ -88,7 +88,7 @@ export default function S8(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>并驾齐驱</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">水平实力</span></div>
-              <div className="wg-d">几匹马并排拉车，不分先后地前进，强调「水平相当」</div>
+              <div className="wg-d">几匹马并排拉车，不分先后地前进，强调“水平相当”</div>
               <div className="wg-e">两家企业在新能源赛道上并驾齐驱。</div>
             </div>
             <div className="wg">
@@ -103,7 +103,7 @@ export default function S8(): ReactElement {
             </div>
             <div className="wg">
               <div className="wg-h"><b>事倍功半</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">效率</span></div>
-              <div className="wg-d">费力大而收效小（与「事半功倍」相对）</div>
+              <div className="wg-d">费力大而收效小（与“事半功倍”相对）</div>
               <div className="wg-e">方法不对，往往事倍功半。</div>
             </div>
             <div className="wg">
@@ -141,73 +141,73 @@ export default function S8(): ReactElement {
               <div className="wg-h"><b>浮光掠影</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">印象观察</span></div>
               <div className="wg-d">水面上的光和一闪而过的影子，<b>强调印象不深</b>，多作定语。</div>
               <div className="wg-e">走马观花式的调研，只能留下浮光掠影的印象。</div>
-              <div className="wg-cmp">同组区别：重「印象浅」（结果）；「走马观花」重「看得快」（过程）（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“印象浅”（结果）；“走马观花”重“看得快”（过程）（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>走马观花</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">参观调研</span></div>
               <div className="wg-d">骑在马上看花，粗略地看，<b>强调看的动作快</b>，多作状语。</div>
               <div className="wg-e">三天跑五个县，难免走马观花。</div>
-              <div className="wg-cmp">同组区别：重「看得快」；「蜻蜓点水」重「只碰一下」，「浅尝辄止」重「主动放弃深入」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“看得快”；“蜻蜓点水”重“只碰一下”，“浅尝辄止”重“主动放弃深入”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>蜻蜓点水</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">工作作风</span></div>
               <div className="wg-d">像蜻蜓在水面轻轻一点，<b>强调接触一下就完事</b>。</div>
               <div className="wg-e">帮扶不能蜻蜓点水，要一竿子插到底。</div>
-              <div className="wg-cmp">同组区别：重「不深入」；「浅尝辄止」强调「主动停」，多用于学习研究（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“不深入”；“浅尝辄止”强调“主动停”，多用于学习研究（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>浅尝辄止</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">学习研究</span></div>
               <div className="wg-d">稍微尝试一下就停止，<b>强调主动放弃深入</b>。</div>
               <div className="wg-e">做学问最忌浅尝辄止。</div>
-              <div className="wg-cmp">同组区别：重「主动停」；「蜻蜓点水」重「接触浅」，「半途而废」重「中途停止」（<a href="#b1">见辨析一</a>）</div>
+              <div className="wg-cmp">同组区别：重“主动停”；“蜻蜓点水”重“接触浅”，“半途而废”重“中途停止”（<a href="#b1">见辨析一</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>举一反三</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">学习类推</span></div>
-              <div className="wg-d">从一件事类推而知道许多，<b>重在「推得多」</b>。</div>
+              <div className="wg-d">从一件事类推而知道许多，<b>重在“推得多”</b>。</div>
               <div className="wg-e">好老师教的不是答案，是举一反三的能力。</div>
-              <div className="wg-cmp">同组区别：重「由一推多」；「触类旁通」重「横向类推同类」，「融会贯通」重「各块打通」（<a href="#b6">见辨析六</a>）</div>
+              <div className="wg-cmp">同组区别：重“由一推多”；“触类旁通”重“横向类推同类”，“融会贯通”重“各块打通”（<a href="#b6">见辨析六</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>融会贯通</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">知识整合</span></div>
-              <div className="wg-d">把各方面的知识融合贯穿，得到透彻理解，<b>重在「融合」</b>。</div>
+              <div className="wg-d">把各方面的知识融合贯穿，得到透彻理解，<b>重在“融合”</b>。</div>
               <div className="wg-e">把文史哲打通，才能真正融会贯通。</div>
-              <div className="wg-cmp">同组区别：重「由散到整」；「举一反三」重「由一推多」，「触类旁通」重「同类迁移」（<a href="#b6">见辨析六</a>）</div>
+              <div className="wg-cmp">同组区别：重“由散到整”；“举一反三”重“由一推多”，“触类旁通”重“同类迁移”（<a href="#b6">见辨析六</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>触类旁通</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">横向迁移</span></div>
               <div className="wg-d">掌握一类事物的规律，就能推知同类，<b>重在横向类推</b>。</div>
               <div className="wg-e">学会一门乐器，再学别的往往触类旁通。</div>
-              <div className="wg-cmp">同组区别：重「同类迁移」；「举一反三」重「数量上的推」，不限同类（<a href="#b6">见辨析六</a>）</div>
+              <div className="wg-cmp">同组区别：重“同类迁移”；“举一反三”重“数量上的推”，不限同类（<a href="#b6">见辨析六</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>本末倒置</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">主次轻重</span></div>
-              <div className="wg-d">把根本的和枝节的弄颠倒了，<b>重「颠倒」</b>。</div>
+              <div className="wg-d">把根本的和枝节的弄颠倒了，<b>重“颠倒”</b>。</div>
               <div className="wg-e">总结会上 PPT 做了八十页，实际工作只讲了五分钟，实在本末倒置。</div>
-              <div className="wg-cmp">同组区别：重「摆错位置」；「舍本逐末」重「主动放弃根本」，语气更重（<a href="#b5">见辨析五</a>）</div>
+              <div className="wg-cmp">同组区别：重“摆错位置”；“舍本逐末”重“主动放弃根本”，语气更重（<a href="#b5">见辨析五</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>舍本逐末</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">做法策略</span></div>
-              <div className="wg-d">舍弃根本、追求枝节，<b>强调「主动弃」</b>。</div>
+              <div className="wg-d">舍弃根本、追求枝节，<b>强调“主动弃”</b>。</div>
               <div className="wg-e">只抓流量不抓品质，是典型的舍本逐末。</div>
-              <div className="wg-cmp">同组区别：重「主动弃本」；「本末倒置」只是「摆颠倒」，未必主动（<a href="#b5">见辨析五</a>）</div>
+              <div className="wg-cmp">同组区别：重“主动弃本”；“本末倒置”只是“摆颠倒”，未必主动（<a href="#b5">见辨析五</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>喧宾夺主</b><span className="wg-t t-bian">贬</span><span className="wg-t t-obj">主次抢位</span></div>
               <div className="wg-d">次要的压倒了主要的，多指外来者、配角抢位。</div>
               <div className="wg-e">配乐铺得太满，反而喧宾夺主。</div>
-              <div className="wg-cmp">同组区别：重「抢位」；「本末倒置」重「颠倒」，「反客为主」重「身份反转」（<a href="#b5">见辨析五</a>）</div>
+              <div className="wg-cmp">同组区别：重“抢位”；“本末倒置”重“颠倒”，“反客为主”重“身份反转”（<a href="#b5">见辨析五</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>相辅相成</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">两事物</span></div>
               <div className="wg-d">互相补充、互相配合，<b>缺一不可</b>（1+1）。</div>
               <div className="wg-e"></div>
-              <div className="wg-cmp">同组区别：重「缺一不可」；「相得益彰」重「1+1 大于 2」，「锦上添花」重「好上加好」（<a href="#b5">见辨析五</a>）</div>
+              <div className="wg-cmp">同组区别：重“缺一不可”；“相得益彰”重“1+1 大于 2”，“锦上添花”重“好上加好”（<a href="#b5">见辨析五</a>）</div>
             </div>
             <div className="wg">
               <div className="wg-h"><b>相得益彰</b><span className="wg-t t-bao">褒</span><span className="wg-t t-obj">两方面</span></div>
               <div className="wg-d">互相配合，<b>各自的长处更加显现</b>（1+1 大于 2）。</div>
               <div className="wg-e"></div>
-              <div className="wg-cmp">同组区别：重「效果更好」；「相辅相成」只讲「缺一不可」，不强调效果（<a href="#b5">见辨析五</a>）</div>
+              <div className="wg-cmp">同组区别：重“效果更好”；“相辅相成”只讲“缺一不可”，不强调效果（<a href="#b5">见辨析五</a>）</div>
             </div>
             </Block>
       
@@ -220,7 +220,7 @@ export default function S8(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>如今的辽河老街，新老建筑____，自然环境舒适宜人，戏院、茶馆、客栈、咖啡馆、古玩店应有尽有，成了营口对外展示形象的最亮丽的名片。</ExampleQuestion>
                 <ExampleOptions><span>A. 相伴而生</span><span>B. 相差无几</span><span>C. 相得益彰</span><span>D. 相辅相成</span></ExampleOptions>
-                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处要表达「新老建筑<b>配合之后效果更好</b>」，正是「相得益彰」（1+1 大于 2）。「相辅相成」只说明<b>互相配合、缺一不可</b>，不体现「结合后更好」的结果；「相伴而生」指一起产生，新建筑和老建筑不可能同时诞生，事实错；「相差无几」指彼此差别不大，与「配合」无关。<b>区分要点：相辅相成＝缺一不可，相得益彰＝效果更好。</b></ExampleAnswer>
+                <ExampleAnswer><b>答案：<span className="correct">C</span></b><br />解析：空处要表达“新老建筑<b>配合之后效果更好</b>”，正是“相得益彰”（1+1 大于 2）。“相辅相成”只说明<b>互相配合、缺一不可</b>，不体现“结合后更好”的结果；“相伴而生”指一起产生，新建筑和老建筑不可能同时诞生，事实错；“相差无几”指彼此差别不大，与“配合”无关。<b>区分要点：相辅相成＝缺一不可，相得益彰＝效果更好。</b></ExampleAnswer>
               </ExampleBody>
             </Example>
     </>

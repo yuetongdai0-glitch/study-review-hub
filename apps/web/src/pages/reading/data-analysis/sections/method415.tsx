@@ -10,7 +10,7 @@ export default function S5(): ReactElement {
   return (
     <>
       <div className="section-lead">
-              「415」三个数字分别代表<b>基期、变化量、现期</b>的份数。已知现期 B 和增长率 R 求基期 A、
+              “415”三个数字分别代表<b>基期、变化量、现期</b>的份数。已知现期 B 和增长率 R 求基期 A、
               求增长量 X 时，它是最快的正解——前提是 R 能认成一个分数。
             </div>
       
@@ -21,8 +21,8 @@ export default function S5(): ReactElement {
               → 基期 : 变化量 : 现期 = <b>n : 1 : (n+1)</b>
             </Callout>
             <SubPoint>
-              例：R = 25% = 1/4 → 基期 4 份、变化量 1 份、现期 5 份，即「4 : 1 : 5」——
-              这就是「415 份数法」名字的由来。
+              例：R = 25% = 1/4 → 基期 4 份、变化量 1 份、现期 5 份，即“4 : 1 : 5”——
+              这就是“415 份数法”名字的由来。
             </SubPoint>
             <figure className="fig">
               <svg viewBox="0 0 460 240" role="img" aria-label="415 份数法示意：正增长时基期4份变化量1份现期5份，负增长时基期5份变化量负1份现期4份">
@@ -65,7 +65,7 @@ export default function S5(): ReactElement {
             <ul className="points" style={{ listStyle: 'none', padding: '0' }}>
               <li className="sub-point"><b>第一步</b>　把增长率 R 化成相近的分数 a/b（能整除最好）。</li>
               <li className="sub-point"><b>第二步</b>　写出<b>基期 : 变化量 : 现期 = b : a : (a+b)</b>。</li>
-              <li className="sub-point"><b>第三步</b>　用现期实际量与对应份数，求出「一份量」= B ÷ (a+b)。</li>
+              <li className="sub-point"><b>第三步</b>　用现期实际量与对应份数，求出“一份量”= B ÷ (a+b)。</li>
               <li className="sub-point"><b>第四步</b>　按份数还原：A = b × 一份量，X = a × 一份量。</li>
             </ul>
             <Example>
@@ -88,7 +88,7 @@ export default function S5(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>现期 B = 780，增长率 R = 25.1%，求基期 A 和变化量 X。</ExampleQuestion>
                 <ExampleAnswer>
-                  <b>解</b> 25.1% 最靠近 1/4（25%），把它<b>估小</b>了 → 求出的「一份」会偏小。<br />
+                  <b>解</b> 25.1% 最靠近 1/4（25%），把它<b>估小</b>了 → 求出的“一份”会偏小。<br />
                   份数比 4 : 1 : 5 → 一份量 = 780 ÷ 5 = 156 → A = 624，X = 156。<br />
                   精确：X = 780 × 0.251 ÷ 1.251 ≈ 156.5，A ≈ 623.5。<br />
                   <span className="correct">答案：A ≈ 624，X ≈ 156（估小 → 一份仅偏小 0.4%）</span>
@@ -96,7 +96,7 @@ export default function S5(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>3. 「除 n+1」一步出口诀</h4>
+            <h4>3. “除 n+1”一步出口诀</h4>
             <Callout variant="formula">
               <div className="formula">R = 1/n → X = B ÷ (n+1)，A = B − X</div>
               一般式：X ÷ B = R ÷ (1+R)　（R 为负也照样成立）
@@ -129,7 +129,7 @@ export default function S5(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>4. 负增长：「415」变「4(−1)3」</h4>
+            <h4>4. 负增长：“415”变“4(−1)3”</h4>
             <SubPoint>
               R 为负时，变化量 a 也是负数，份数比变成 <b>b : (−a) : (b−a)</b>。
               <b>A 与 B 的份数都是正的，只有 X 是负的</b>——所以负增长时 A 会比 B 大。
@@ -181,14 +181,14 @@ export default function S5(): ReactElement {
                 <thead><tr><th>条件</th><th>推荐方法</th><th>说明</th></tr></thead>
                 <tbody>
                 <tr><td data-label="条件">R &gt; 10% 且靠近某个分数</td><td data-label="推荐方法"><b>415 份数法</b>（+误差修正）</td><td data-label="说明">如 R = 24.8% ≈ 1/4、68.37% ≈ 2/3</td></tr>
-                <tr><td data-label="条件">R &lt; 10%</td><td data-label="推荐方法"><b>假设分配法</b></td><td data-label="说明">熟练后万能，不受「像不像分数」限制</td></tr>
+                <tr><td data-label="条件">R &lt; 10%</td><td data-label="推荐方法"><b>假设分配法</b></td><td data-label="说明">熟练后万能，不受“像不像分数”限制</td></tr>
                 <tr><td data-label="条件">R 非常小（&lt; 5%）且选项差距大</td><td data-label="推荐方法">X ≈ B × R</td><td data-label="说明">用现期代替基期，误差可忽略</td></tr>
-                <tr><td data-label="条件">R = 1/n 且只求增量</td><td data-label="推荐方法">「除 n+1」一步出</td><td data-label="说明">X = B ÷ (n+1)</td></tr>
+                <tr><td data-label="条件">R = 1/n 且只求增量</td><td data-label="推荐方法">“除 n+1”一步出</td><td data-label="说明">X = B ÷ (n+1)</td></tr>
                 </tbody>
               </DataTable>
             </div>
             <Callout variant="warn">
-              <b>两个最容易错的点：</b>① 分不清「估大 / 估小」的方向——估大则一份变大，估小则一份变小；
+              <b>两个最容易错的点：</b>① 分不清“估大 / 估小”的方向——估大则一份变大，估小则一份变小；
               ② 负增长时忘了 X 是负数，把 A 算成比 B 小。
             </Callout>
             <Example>
