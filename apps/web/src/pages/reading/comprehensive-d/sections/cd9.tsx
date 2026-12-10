@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react'
 import { Block, BlockTitle, Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleOptions, ExampleQuestion, PointList } from '@/components/content'
 import { Memo, Mnemonic } from '../mem'
+import { LearningStrategyBlock } from './cd9Strategy'
 
 /**
  * 教育常识 · 教育心理学
@@ -257,6 +258,8 @@ export default function Cd9(): ReactElement {
           <ExampleAnswer><b>解析：</b>新知识（正方形）概括水平<b>低于</b>原有知识（长方形），从一般到具体 → <b>下位学习</b>。<br /><span className="correct">答案：B</span></ExampleAnswer>
         </ExampleBody>
       </Example>
+
+      <LearningStrategyBlock />
 
       <Block>
         <BlockTitle>9. 发展阶段理论：三张表背三个人</BlockTitle>
