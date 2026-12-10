@@ -1,6 +1,6 @@
 import type { ReactElement } from 'react'
 import { Block, BlockTitle, Callout } from '@/components/content'
-import { FrameChain, Memo, Mnemonic, Skeleton } from '../mem'
+import { FrameChain, Memo, Skeleton } from '../mem'
 
 /**
  * 十五、主观题 · 教育方案设计
