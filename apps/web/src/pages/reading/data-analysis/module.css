@@ -403,3 +403,36 @@ html.eye-care:not(.dark) .legacy-data-analysis .example-tag {
 html.eye-care.dark .legacy-data-analysis .fig svg {
   background: #e6e0d2;
 }
+
+
+/* 例题解析内联 SVG 板书演算图 */
+.legacy-data-analysis .ex-diag {
+  margin: 8px 0 10px;
+  padding: 8px 8px 6px;
+  background: #ffffff;
+  border: 1px solid rgba(59, 130, 246, 0.22);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.legacy-data-analysis .ex-diag svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 460px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.legacy-data-analysis .ex-diag text {
+  font-family: inherit;
+}
+
+html.dark .legacy-data-analysis .ex-diag {
+  background: #e8edf5;
+  border-color: #334155;
+}
+
+html.eye-care.dark .legacy-data-analysis .ex-diag {
+  background: #e6e0d2;
+}

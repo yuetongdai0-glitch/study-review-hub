@@ -102,7 +102,7 @@ export default function S14(): ReactElement {
                   <b>解</b> 求最小交集 → 用公式 至少 = a + b − 100%。<br />
                   60% + 85% − 100% = <b>45%</b> → 45% × 110 = 49.5 ≈ <b>50</b> 人。<br />
                   <span className="correct">答案：至少约 50 人</span>
-                  <div className="ex-note">典型问法识别：“有『餐饮消费』的受访居民中，一定有人……”→ 只要看到“一定有人”，就是求最小交集。</div>
+                  <div className="ex-note">典型问法识别：“有“餐饮消费”的受访居民中，一定有人……”→ 只要看到“一定有人”，就是求最小交集。</div>
                 </ExampleAnswer>
               </ExampleBody>
             </Example>

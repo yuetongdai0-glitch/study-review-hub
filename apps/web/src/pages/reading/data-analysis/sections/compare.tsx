@@ -151,7 +151,7 @@ export default function S13(): ReactElement {
             <Callout variant="key">
               <b>规则一（大大则大）：</b>B 越大、R 也越大 → X 一定越大。<br />
               <b>规则二（一大一小看倍数）：</b>若 B 是你的 N 倍，则 R 也要是你的 N 倍以上，X 才可能相等；
-              B 是 N 倍但 R 不到 N 倍 → X 更小。
+              B 是 N 倍但 R 不到 N 倍 → X 更小。（2025 总结课细化：若 B 是 2 倍而 R 在 2.2 倍附近极其接近时，需动笔算一下；差距大时直接看倍数秒杀！）
             </Callout>
             <Example>
               <div className="example-tag">📖 例题 6 · 增量比较（大大则大 + 看倍数）</div>

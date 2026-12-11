@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { Callout, Example, ExampleAnswer, ExampleBody, ExampleOptions, ExampleQuestion, SubPoint } from '@/components/content'
+import { IntervalVsMixDiagram } from '../components/Diagrams'
 
 /**
  * 八、增长率 R（考法最多的一节）
@@ -75,7 +76,7 @@ export default function S9(): ReactElement {
             <h4>R ③ 间隔增长率逆运用</h4>
             <SubPoint>
               已知 R间 和其中一个增速，反求另一个：<code>R₁ + R₂ + R₁R₂ = R间</code> →
-              <code>R₂ = (R间 − R₁) ÷ (1 + R₁)</code>。注意符号——负增长时除法放缩要格外小心。
+              <code>R₂ = (R间 − R₁) ÷ (1 + R₁)</code>。注意 2025 总结课快判口诀：若整体 10%、其一 +5%，则另一段为 <b>5%−</b>（略小于 5%）；若整体 5%、其一 +10%，则另一段为<b>负数且绝对值略小于 5%</b>！
             </SubPoint>
             <Example>
               <div className="example-tag">📖 例题 3 · 间隔增长率逆运用</div>
@@ -218,6 +219,7 @@ export default function S9(): ReactElement {
                 </ExampleAnswer>
               </ExampleBody>
             </Example>
+            <IntervalVsMixDiagram />
             <Callout variant="tip">
               <b>快速判别表：</b>看到“均 / 每 / 单位 / 人均 / 亩产”→ <b>比值</b>（R = (R₁−R₂)/(1+R₂)）；
               看到“总 / 合计 / 额 = 量 × 价”或材料给“占比”→ <b>乘积</b>（R = R₁+R₂+R₁R₂）；

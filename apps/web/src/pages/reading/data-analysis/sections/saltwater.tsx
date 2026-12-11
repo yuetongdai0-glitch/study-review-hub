@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { Callout, DataTable, Example, ExampleAnswer, ExampleBody, ExampleOptions, ExampleQuestion, PointList, SubPoint } from '@/components/content'
+import { IntervalVsMixDiagram, SaltwaterDiagram } from '../components/Diagrams'
 
 /**
  * 十、盐水类（混合思维）
@@ -174,6 +175,20 @@ export default function S11(): ReactElement {
               <ExampleBody>
                 <ExampleQuestion>已知某省一季度 GDP 增长 6%，二季度增长 9%；上半年 GDP 中一季度约占 45%、二季度约占 55%。求上半年 GDP 的增长率。</ExampleQuestion>
                 <ExampleAnswer>
+                  <SaltwaterDiagram
+                    compact
+                    leftLabel="一季度"
+                    leftVal="6%"
+                    midLabel="上半年"
+                    midVal="7.65%"
+                    rightLabel="二季度"
+                    rightVal="9%"
+                    leftDist="1.65%"
+                    rightDist="1.35%"
+                    leftWeight="占 45%"
+                    rightWeight="占 55%"
+                    conclusion="总距 3% 分 20 份，距 6% 占 11 份 → 6% + 1.65% = 7.65%"
+                  />
                   <b>解</b> <span className="step-label">①</span>画线标点：6% ──── 混合 ──── 9%；<br />
                   <span className="step-label">②</span>量比 45 : 55 → 距离比取<b>反比</b> = 55 : 45 = <b>11 : 9</b>；<br />
                   <span className="step-label">③</span>总距离 = 9% − 6% = 3 个百分点，分 11 + 9 = 20 份；<br />
@@ -185,7 +200,13 @@ export default function S11(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>6. 时间分段的盐水（累计 vs 当期）</h4>
+            <h4>6. 终极辨析：混合增长率（盐水） vs 间隔增长率（累计）</h4>
+            <Callout variant="key">
+              <b>2025 总结课易混必看：</b>间隔增长率是时间轴上的“<b>累计接力</b>”（19→20→21，增速相加）；混合增长率是两杯盐水倒一起（上半年+下半年=全年，整体居中偏大）！另外，<b>盐水不止混增长率</b>——只要符合 <code>A = B ÷ C</code>，比重、平均数、倍数、其他比值全部都能混。
+            </Callout>
+            <IntervalVsMixDiagram />
+
+            <h4>7. 时间分段的盐水（累计 vs 当期）</h4>
             <SubPoint>
               把 1~7 月分成 1~6 月与 7 月，则 <b>累计量 = 上月累计 + 当月量</b>，同样适用盐水思维：
               累计增速一定在“上月累计增速”与“当月增速”之间。
@@ -207,7 +228,7 @@ export default function S11(): ReactElement {
               </ExampleBody>
             </Example>
       
-            <h4>7. 盐水三大考法总结</h4>
+            <h4>8. 盐水三大考法总结</h4>
             <div className="tw">
               <DataTable>
                 <thead><tr><th>考法</th><th>已知</th><th>方法</th><th>口诀</th></tr></thead>
