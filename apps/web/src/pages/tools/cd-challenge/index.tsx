@@ -60,7 +60,7 @@ export default function CdChallengePage() {
     setLoading(true)
     setLoadError('')
     const url = `${import.meta.env.BASE_URL}data/cd-challenge/${meta.fileName}`
-    fetch(url)
+    fetch(url, { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json() as Promise<CdQuestion[]>

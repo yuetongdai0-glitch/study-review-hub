@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
-import { readFile, mkdir, writeFile } from 'node:fs/promises'
-import { join, dirname, resolve } from 'node:path'
+import { existsSync, readFileSync } from 'node:fs'
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
+import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { Plugin } from 'vite'
 
@@ -77,6 +77,7 @@ self.addEventListener('fetch', (event) => {
   const isDocument =
     request.mode === 'navigate' || url.pathname.endsWith('/') || /\\.html?$/i.test(url.pathname)
   const isManifest = url.pathname.endsWith('/version.json') || url.pathname.endsWith('/app-version.json')
+  const isDataJson = url.pathname.includes('/data/') && url.pathname.endsWith('.json')
 
   /*
    * HTML 与清单永不落盘。GitHub Pages 会给 HTML 打 max-age=600，
@@ -101,6 +102,27 @@ self.addEventListener('fetch', (event) => {
           statusText: response.statusText,
           headers: response.headers,
         })
+      })()
+    )
+    return
+  }
+
+  // public/data 下的题库 JSON 不带内容哈希：网络优先并拼 _build 穿透 CDN 缓存，离线时回退本构建缓存。
+  if (isDataJson) {
+    const fresh = new URL(url.href)
+    fresh.searchParams.set('_build', BUILD)
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(CACHE)
+        try {
+          const response = await fetch(fresh.href, { cache: 'no-store', credentials: 'same-origin' })
+          if (response.ok && response.type === 'basic') await cache.put(request, response.clone())
+          return response
+        } catch {
+          const hit = await cache.match(request)
+          if (hit) return hit
+          throw new Error('Offline and no cached data')
+        }
       })()
     )
     return
@@ -131,8 +153,21 @@ self.addEventListener('fetch', (event) => {
  *
  * @returns Vite 插件。
  */
+async function collectPublicFiles(dir: string): Promise<string[]> {
+  if (!dir || !existsSync(dir)) return []
+  const entries = await readdir(dir, { withFileTypes: true })
+  const files: string[] = []
+  for (const entry of entries) {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) files.push(...(await collectPublicFiles(full)))
+    else if (entry.isFile()) files.push(full)
+  }
+  return files.sort()
+}
+
 export function studyHubBuild(options: { base: string; mobile: boolean }): Plugin {
   let outDir = 'dist'
+  let publicDir = ''
   let version = '0.0.0'
   // App 内（Capacitor）资源在包根，不生成路由副本也不注册 SW。
   const isMobile = options.mobile
@@ -148,12 +183,13 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
 
     configResolved(config) {
       outDir = resolve(config.root, config.build.outDir)
+      publicDir = config.publicDir
       const pkg = JSON.parse(readFileSync(join(config.root, 'package.json'), 'utf8')) as { version?: string }
       version = pkg.version ?? '0.0.0'
     },
 
     async generateBundle(_options, bundle) {
-      // 构建号只由产物内容决定：内容没变，指纹就不变，移动端也就不用重打包。
+      // 构建号由产物内容与 public 静态数据共同决定：改题库 JSON 也会生成新构建号并刷新 SW 缓存桶。
       const hash = createHash('sha256')
       for (const key of Object.keys(bundle).sort()) {
         const item = bundle[key]
@@ -161,6 +197,10 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
         else if (item.fileName !== 'version.json' && item.fileName !== 'sw.js') {
           hash.update(typeof item.source === 'string' ? item.source : Buffer.from(item.source))
         }
+      }
+      for (const file of await collectPublicFiles(publicDir)) {
+        hash.update(relative(publicDir, file))
+        hash.update(await readFile(file))
       }
       buildId = `${version}-${hash.digest('hex').slice(0, 8)}`
 
