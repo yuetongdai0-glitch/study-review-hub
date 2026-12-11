@@ -1,30 +1,16 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
-import Mod1Basics from './mod1Basics'
-import Mod1Truth from './mod1Truth'
-import Mod1Syllogism from './mod1Syllogism'
-import Mod1Plain from './mod1Plain'
 
 /**
- * 模块一 · 必然性推理（逻辑判断）
+ * 必然性② · 直接找矛盾与综合推理（1.5–1.6）
  *
- * @returns 该节正文（按学习阶梯组装：基础命题 → 找矛盾/综合推理 → 真假话/三段论 → 朴素/一拖N/万金油）。
+ * @returns 该节正文。
  */
 export default function S3(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        特点：规则明确、答案唯一，练熟后准确率最高。通用四步：<b>识别题型 → 翻译符号 → 套用规则 → 锁定答案</b>。
-      </div>
-
-      {/* 第一阶：1.1–1.4 基础命题 */}
-      <Mod1Basics />
-
-      {/* 第二阶：1.5 直接找矛盾 + 1.6 综合推理 */}
-      <div className="stage-bar">
-        <span className="stage-no">第二阶</span>
-        <span>矛盾应用与综合推理</span>
-        <span className="stage-sub">直接用第一阶的翻译与矛盾规则解题，先单句后多句串联</span>
+        直接用上一章的翻译与矛盾规则解题，先单句找矛盾，再多句串联，按<b>确定信息 → 数量限定 → 假设 / 二难</b>三档递进。
       </div>
 
       {/* 1.5 直接找矛盾 */}
@@ -405,12 +391,6 @@ export default function S3(): ReactElement {
         </div>
       </Card>
 
-      {/* 第三阶：1.7 真假话 + 1.8 三段论 */}
-      <Mod1Truth />
-      <Mod1Syllogism />
-
-      {/* 第四阶：1.9 朴素逻辑 + 1.10 一拖N + 1.11 万金油 */}
-      <Mod1Plain />
     </>
   )
 }

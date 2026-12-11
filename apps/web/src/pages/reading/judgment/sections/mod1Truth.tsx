@@ -1,18 +1,19 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
+import { NewOppositionBoard } from '../components/LogicBoards'
 
 /**
- * 模块一 · 第三阶：1.7 真假话
+ * 必然性③ · 1.7 真假话（含新下反对与四大套路）
  *
- * @returns 第三阶正文。
+ * @returns 真假话正文。
  */
 export default function Mod1Truth(): ReactElement {
   return (
     <>
       <div className="stage-bar">
-        <span className="stage-no">第三阶</span>
-        <span>真假话与三段论</span>
-        <span className="stage-sub">套路题 10 秒速杀，非套路走标准流程；三段论结论画圈、前提排除</span>
+        <span className="stage-no">真假话专题</span>
+        <span>四大秒杀套路 · 新下反对 · 一找二绕三回</span>
+        <span className="stage-sub">套路题 10 秒速杀，非套路走标准流程；夸夸刷新下反对一眼锁定真假</span>
       </div>
 
       {/* 1.7 真假话 */}
@@ -23,6 +24,8 @@ export default function Mod1Truth(): ReactElement {
           <div><b>总策略：</b><b>先看能否套四大套路</b>（最快），套不上再走通用法<b>“一找二绕三回”</b>或<b>假设法</b>。</div>
         </div>
         <p><span className="pill pill-key">速查提示</span>所有矛盾公式见 <b>1.4 矛盾总表</b>；反对关系共 4 组：<b>上反对（必有 1 假）</b>所有是↔所有非；<b>下反对（必有 1 真）</b>有些是↔有些非、A或X↔非A、A或X↔非A或X。</p>
+
+        <NewOppositionBoard />
 
         <h4>套路一 · 反对关系秒杀（3 句话题型最高频）</h4>
         <div className="tbl-scroll-x">

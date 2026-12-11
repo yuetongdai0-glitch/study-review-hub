@@ -1,10 +1,9 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
-import Mod2Models from './mod2Models'
-import Mod2Subtypes from './mod2Subtypes'
+import { CausalStrengthBoard } from '../components/LogicBoards'
 
 /**
- * 模块二 · 可能性推理（加强削弱与衍生小题型）
+ * 可能性① · 加强削弱底层框架与因果论证（2.1–2.2）
  *
  * @returns 该节正文。
  */
@@ -12,7 +11,7 @@ export default function S4(): ReactElement {
   return (
     <>
       <div className="sec-desc">
-        特点：不靠死记公式，核心是<b>“辨问法 → 找结论与论据 → 预设答案 → 比力度”</b>。学习顺序：底层框架 → 因果论证 → 11 种模型 → 一般型兜底 → 四大小题型。
+        不靠死记公式，核心是<b>“辨问法 → 找结论与论据 → 预设答案 → 比力度”</b>。先立住三层靶点与力度阶梯，再拿下占比最高的因果论证。
       </div>
 
       <div className="stage-bar">
@@ -118,6 +117,8 @@ export default function S4(): ReactElement {
           </Card>
         </div>
 
+        <CausalStrengthBoard />
+
         <h4>因果削弱五大武器（按力度由强到弱）</h4>
         <table className="tight">
           <thead>
@@ -160,11 +161,6 @@ export default function S4(): ReactElement {
         </ExerciseCard>
       </Card>
 
-      {/* 第二阶：2.3 论证模型 */}
-      <Mod2Models />
-
-      {/* 第三阶：2.4 一般型兜底 + 2.5 四大小题型 */}
-      <Mod2Subtypes />
     </>
   )
 }
