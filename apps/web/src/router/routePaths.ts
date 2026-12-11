@@ -13,6 +13,7 @@ export const R = {
   graphicReasoning: '/graphic-reasoning',
   comprehensiveD: '/comprehensive-d',
   verbal: '/verbal',
+  verbalGuo: '/verbal-guo',
   quantitative: '/quantitative',
   judgment: '/judgment',
   analogy: '/analogy',

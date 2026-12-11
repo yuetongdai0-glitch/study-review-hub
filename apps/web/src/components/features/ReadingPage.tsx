@@ -97,7 +97,7 @@ export default function ReadingPage({
       <div className={containerClass}>
         {enableStudyMode ? <StudyModeBar mode={mode} onChange={setMode} /> : null}
         {beforeSections}
-        {sections.map((section) => {
+        {sections.map((section, index) => {
           const isCollapsed = collapsedSet.has(section.id)
           return (
             <section
@@ -119,16 +119,14 @@ export default function ReadingPage({
                   }
                 }}
               >
-                {section.icon ? (
-                  <div className="section-icon" aria-hidden="true">
-                    {section.icon}
-                  </div>
-                ) : null}
+                <div className="section-icon section-index-badge" aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </div>
                 <div className="section-title" id={`${section.id}-title`}>
                   {section.title}
                 </div>
                 {section.tag ? <span className="section-tag">{section.tag}</span> : null}
-                <ChevronDown size={14} className="section-arrow" aria-hidden="true" />
+                <ChevronDown size={15} className="section-arrow" aria-hidden="true" />
               </div>
 
               <div className="section-body">{section.content}</div>

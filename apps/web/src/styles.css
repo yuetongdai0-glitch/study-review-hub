@@ -102,6 +102,64 @@
 }
 
 /* ============================================================
+   0.45 全局弹窗统一约束：最大高度 + 固定顶底栏 + 内容区独立滚动
+   ============================================================
+   必须放在 @layer 外，否则会被 Ant Design 运行时注入的未分层样式盖掉。 */
+.ant-modal-root .ant-modal {
+  max-width: calc(100vw - 32px);
+}
+
+.ant-modal-root .ant-modal .ant-modal-content,
+.ant-modal-root .ant-modal .ant-modal-container {
+  display: flex;
+  flex-direction: column;
+  max-height: min(82dvh, 640px);
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.ant-modal-root .ant-modal .ant-modal-header {
+  flex: none;
+  margin-bottom: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgb(var(--c-line-subtle));
+}
+
+.ant-modal-root .ant-modal .ant-modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-top: 12px;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+
+.ant-modal-root .ant-modal .ant-modal-footer {
+  flex: none;
+  margin-top: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgb(var(--c-line-subtle));
+}
+
+.ant-modal-root .ant-modal .ant-modal-close:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .ant-modal-root .ant-modal {
+    max-width: calc(100vw - 24px);
+  }
+
+  .ant-modal-root .ant-modal .ant-modal-content,
+  .ant-modal-root .ant-modal .ant-modal-container {
+    max-height: 80dvh;
+  }
+}
+
+/* ============================================================
    0.5 格纸答题纸的隐藏输入层
    ============================================================
    格纸用一块透明 textarea 承载输入，正文由上面的格子渲染。
@@ -167,17 +225,22 @@
     color: #fff;
   }
 
-  /* 内容容器：旧版 720px 阅读宽度，左右 14px（与旧页一致，不要再叠第二层）。 */
+  /* 内容容器：加宽至 860px 舒适阅读宽度，与文档页头严格对齐。 */
   .container {
-    max-width: 720px;
+    max-width: 860px;
     margin: 0 auto;
-    padding: 16px 14px 60px;
+    padding: 18px 24px 72px;
+  }
+
+  @media (max-width: 900px) {
+    .container {
+      padding: 12px 12px 64px;
+    }
   }
 
   /*
    * 通用内容容器：给不走「章节卡片」骨架的页面用
    * （规范词速查、答题卡、404、错误边界、路由加载态）。
-   * 之前重写样式层时漏了这条，导致这些页面左右贴边、负边距元素溢出。
    */
   .app-content {
     width: 100%;
@@ -197,49 +260,144 @@
     width: 100%;
   }
 
-  /* 模块页头：沿用旧版 .banner 观感（蓝紫渐变 + 底部大圆角）。 */
-  .banner {
-    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-ink) 100%);
-    color: #fff;
-    padding: 34px 20px 28px;
-    text-align: center;
-    border-radius: 0 0 20px 20px;
+  /* 现代清爽文档页头（替代旧版通栏大紫块 .banner） */
+  .doc-hero {
+    background: rgb(var(--c-surface));
+    border-bottom: 1px solid rgb(var(--c-line));
   }
 
-  .banner h1 {
-    font-size: 22px;
-    font-weight: 700;
-    margin: 0 0 4px;
-    letter-spacing: 1px;
+  .doc-hero-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 20px 24px 18px;
   }
 
-  .banner p {
-    font-size: 13px;
-    opacity: 0.85;
-    margin: 0;
-  }
-
-  .banner .banner-meta {
-    margin-top: 10px;
+  .doc-hero-crumb {
     display: flex;
-    flex-wrap: wrap;
+    align-items: center;
     gap: 6px;
-    justify-content: center;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: rgb(var(--c-ink-3));
   }
 
-  .banner .banner-chip {
-    display: inline-block;
+  .doc-hero-crumb-link {
+    color: rgb(var(--c-ink-3));
+    transition: color 0.14s ease;
+  }
+
+  .doc-hero-crumb-link:hover {
+    color: var(--hero-accent, rgb(var(--c-brand)));
+  }
+
+  .doc-hero-crumb-sep {
+    opacity: 0.45;
+  }
+
+  .doc-hero-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .doc-hero-icon {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: color-mix(in srgb, var(--hero-accent, #2563eb) 12%, transparent);
+    color: var(--hero-accent, #2563eb);
+    border: 1px solid color-mix(in srgb, var(--hero-accent, #2563eb) 20%, transparent);
+  }
+
+  .doc-hero-text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .doc-hero-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+  }
+
+  .doc-hero-title-row h1 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+    color: rgb(var(--c-ink));
+  }
+
+  .doc-hero-count {
+    display: inline-flex;
+    align-items: center;
     padding: 2px 9px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.16);
     font-size: 11.5px;
-    color: rgba(255, 255, 255, 0.95);
+    font-weight: 600;
+    background: rgb(var(--c-sunken));
+    color: rgb(var(--c-ink-3));
+    border: 1px solid rgb(var(--c-line));
+  }
+
+  .doc-hero-desc {
+    margin: 6px 0 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: rgb(var(--c-ink-3));
+  }
+
+  .section-index-badge {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important;
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em;
   }
 
   @media (max-width: 900px) {
-    /* 汉堡按钮压住 banner 顶部：给 hero 让出高度（旧站同款处理）。 */
-    .banner {
-      padding-top: 58px;
+    .doc-hero-inner {
+      padding: 10px 14px;
+    }
+
+    .doc-hero-crumb,
+    .doc-hero-icon,
+    .doc-hero-title-row h1 {
+      display: none;
+    }
+
+    .doc-hero-main {
+      gap: 0;
+    }
+
+    .doc-hero-text {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .doc-hero-title-row {
+      order: 2;
+      flex: none;
+    }
+
+    .doc-hero-desc {
+      order: 1;
+      flex: 1;
+      min-width: 0;
+      margin-top: 0;
+      font-size: 12px;
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
   }
 
@@ -253,15 +411,14 @@
     transform: rotate(-90deg);
   }
 
-  /* antd 弹层圆角跟着旧站走，别太现代。 */
-  .ant-modal-content,
   .ant-drawer-content {
-    border-radius: 12px;
+    border-radius: 16px;
   }
 
   /* ---------- 设置弹层 ---------- */
-  .hub-settings .ant-modal-content {
-    padding: 20px 20px 16px;
+  .hub-settings .ant-modal-content,
+  .hub-settings .ant-modal-container {
+    padding: 18px 20px 16px;
   }
 
   .hub-settings .ant-modal-title {
@@ -271,7 +428,8 @@
   }
 
   .hub-settings-body {
-    padding-top: 4px;
+    padding-top: 0;
+    padding-right: 4px;
   }
 
   .hub-settings-section {
@@ -865,34 +1023,8 @@ html.eye-care.dark .study-hub-shell {
   --hub-line: #2c2820;
 }
 
-html.eye-care {
-  --shell-bg: #241f18;
-  --shell-bg2: #1b1712;
-  --shell-line: #362f25;
-  --shell-fg: #d2cab8;
-  --shell-dim: #8f8676;
-}
-
 html.eye-care body::after {
   background: rgba(214, 158, 46, 0.08);
-}
-
-/*
- * 护眼下要额外处理的三块：
- * 1) 顶部横幅是高饱和红，暖底上尤其扎眼 → 降饱和 + 压亮度；
- * 2) 左侧栏用的是 --shell-*（第四套变量！），改成暖灰；
- * 3) 色温滤镜从 7% 提到 8%，肉眼能感觉到「偏暖」但不影响辨色。
- */
-html.eye-care .banner {
-  filter: saturate(0.72) brightness(0.94);
-}
-
-html.eye-care {
-  --shell-bg: #241f18;
-  --shell-bg2: #1b1712;
-  --shell-line: #362f25;
-  --shell-fg: #d2cab8;
-  --shell-dim: #8f8676;
 }
 
 html.eye-care body::after {

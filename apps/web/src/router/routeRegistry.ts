@@ -15,7 +15,7 @@ export const moduleMetas: ModuleMeta[] = [
     description: '位置、样式、数量、属性、立体五大规律，配 120+ 道真题与示意图',
     group: 'quant',
     accent: 'violet',
-    source: '小黑体系',
+    source: '刘义恒',
     order: 1,
   },
   {
@@ -47,6 +47,16 @@ export const moduleMetas: ModuleMeta[] = [
     accent: 'blue',
     source: '讲义',
     order: 4,
+  },
+  {
+    name: 'verbal-guo',
+    path: R.verbalGuo,
+    title: '言语【郭】',
+    description: '郭熙 9 讲精讲体系：中心理解、细节新考法、语句表达与逻辑填空全套思维与真题',
+    group: 'reasoning',
+    accent: 'blue',
+    source: '郭熙',
+    order: 5,
   },
   {
     name: 'judgment',
@@ -122,7 +132,7 @@ export const moduleMetas: ModuleMeta[] = [
     name: 'current-affairs',
     path: R.currentAffairs,
     title: '时政',
-    description: '2026 时政热点按月盘点 + 十五五、两会、一号文件等重大专题，只记「事件 + 关键词」',
+    description: '2026 时政热点按月盘点 + 十五五、两会、一号文件等重大专题，只记“事件 + 关键词”',
     group: 'common',
     accent: 'ochre',
     source: '时政专题',
@@ -211,34 +221,38 @@ export const appRoutes: AppRoute[] = [
   },
   {
     ...moduleMetas[4],
-    component: lazy(() => import('@/pages/reading/judgment')),
+    component: lazy(() => import('@/pages/reading/verbal-guo')),
   },
   {
     ...moduleMetas[5],
-    component: lazy(() => import('@/pages/reading/analogy')),
+    component: lazy(() => import('@/pages/reading/judgment')),
   },
   {
     ...moduleMetas[6],
-    component: lazy(() => import('@/pages/reading/words')),
+    component: lazy(() => import('@/pages/reading/analogy')),
   },
   {
     ...moduleMetas[7],
-    component: lazy(() => import('@/pages/reading/comprehensive-a')),
+    component: lazy(() => import('@/pages/reading/words')),
   },
   {
     ...moduleMetas[8],
-    component: lazy(() => import('@/pages/reading/comprehensive-d')),
+    component: lazy(() => import('@/pages/reading/comprehensive-a')),
   },
   {
     ...moduleMetas[9],
-    component: lazy(() => import('@/pages/reading/vocab')),
+    component: lazy(() => import('@/pages/reading/comprehensive-d')),
   },
   {
     ...moduleMetas[10],
-    component: lazy(() => import('@/pages/reading/politics')),
+    component: lazy(() => import('@/pages/reading/vocab')),
   },
   {
     ...moduleMetas[11],
+    component: lazy(() => import('@/pages/reading/politics')),
+  },
+  {
+    ...moduleMetas[12],
     component: lazy(() => import('@/pages/reading/current-affairs')),
   },
   {
