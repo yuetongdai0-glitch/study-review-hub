@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { IrregularCommonEdgeBoard } from '../components/VisualBoards'
 
 /**
  * 第 9 节 · 第 1 部分
@@ -11,6 +12,7 @@ export default function S9Part1(): ReactElement {
     <>
       <Block>
         <BlockTitle>1. 不规则图形（多面体展开图）：先看选项差异，再抓题干特殊</BlockTitle>
+        <IrregularCommonEdgeBoard />
         <p>“不规则”指的是：题干给一个<strong>不规则立体图形</strong>（长方体、多面体、带缺口的立体），要求选它的<strong>外表面展开图</strong>；或者反过来给展开图，问能折成哪个立体。广东、山东、江苏、联考、浙江、四川、上海等地的事业单位和公务员考试都在考，是必须拿分的"技巧题"。</p>
         <p>老师的核心提醒：这类题<strong>别在脑子里把整个立体折一遍</strong>。命题人只在"某一条公共边"或"某一个特殊面"上动手脚，所以只需抓住这两个突破口。</p>
         <Callout variant="key">

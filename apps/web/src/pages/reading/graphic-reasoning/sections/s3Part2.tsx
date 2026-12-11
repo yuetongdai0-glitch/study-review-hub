@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { Block, BlockTitle, Callout, Example, ExampleAnswer, ExampleBody, ExampleHeader, ExampleQuestion, PointList } from '@/components/content'
+import { BlackWhiteDecisionBoard } from '../components/VisualBoards'
 
 /**
  * 第 3 节 · 第 2 部分
@@ -10,7 +11,8 @@ export default function S3Part2(): ReactElement {
   return (
     <>
       <Block>
-      <BlockTitle>4. 对称性·拔高：黑白块（黑球/白球）的"加密"与"解密"</BlockTitle>
+      <BlockTitle>4. 对称性·拔高：黑白块（黑球/白球）的“加密”与“解密”</BlockTitle>
+      <BlackWhiteDecisionBoard />
       <p>出题者最爱把对称性藏进"黑白块"里——表面看是一堆随手撒的小球，其实是刻意排的。</p>
       <Callout variant="key">
       <b>加密：</b>随意的分布　→　（出题者刻意规则）　→　<b>对称性</b>

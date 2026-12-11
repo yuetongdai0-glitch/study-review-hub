@@ -10,6 +10,7 @@ import S8 from './sections/s7'
 import S9 from './sections/s8'
 import S10 from './sections/s9'
 import S11 from './sections/s10'
+import S12 from './sections/s11'
 import ReadingPage from '@/components/features/ReadingPage'
 import { findModuleByPath } from '@/router/routeRegistry'
 import type { SectionContent } from '@/types/content'
@@ -18,7 +19,7 @@ import './module.css'
 /** 该模块的元信息，缺失说明路由表与目录不同步。 */
 const meta = findModuleByPath('/graphic-reasoning')
 
-/** 章节内容表：按“总览 → 图形像 → 图形不像 → 立体空间 → 综合复盘”渐进编排。 */
+/** 章节内容表：按“总览 → 图形像 → 图形不像 → 立体空间 → 总复盘 → 夸夸刷拔高”渐进编排。 */
 const sections: SectionContent[] = [
   {
     id: 'nav',
@@ -96,6 +97,13 @@ const sections: SectionContent[] = [
     icon: '🗺️',
     tag: '总复盘',
     content: <S11 />,
+  },
+  {
+    id: 's11',
+    title: '十一、夸夸刷 · 8 讲新考点与高频母题',
+    icon: '🚀',
+    tag: '进阶拔高',
+    content: <S12 />,
   },
 ]
 
