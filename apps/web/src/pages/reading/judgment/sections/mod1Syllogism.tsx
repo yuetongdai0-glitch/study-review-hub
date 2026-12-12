@@ -1,5 +1,12 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
+import {
+  SyllogismEx1Steps,
+  SyllogismEx2Steps,
+  SyllogismEx3Steps,
+  SyllogismEx4Steps,
+  SyllogismEx5Steps,
+} from '../components/StepDiagrams'
 
 /**
  * 模块一 · 第三阶：1.8 三段论
@@ -73,31 +80,8 @@ export default function Mod1Syllogism(): ReactElement {
             <li><b>C.</b> 所有报名跳远的都报名长跑</li>
             <li><b>D.</b> 所有报名短跑的都没报名长跑</li>
           </ul>
-          <figure className="fig">
-            <svg viewBox="0 0 660 352" role="img" aria-label="例 1 画图法：短跑圈套在铅球圈里；跳远、跳高、长跑三层同心圈，与铅球圈完全分离">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">两坨圈完全分离，短跑与长跑零交集</text>
-              <text x={150} y={54} textAnchor="middle" fontSize={12} fontWeight={700} fill="#1d4ed8">① 短跑 ⊂ 铅球</text>
-              <text x={480} y={54} textAnchor="middle" fontSize={12} fontWeight={700} fill="#047857">② 长跑 ⊂ 跳高 ⊂ 跳远</text>
-              <circle cx={150} cy={176} r={96} fill="#dbeafe" stroke="#2563eb" strokeWidth={1.8} />
-              <circle cx={150} cy={156} r={36} fill="#93c5fd" stroke="#1d4ed8" strokeWidth={1.6} />
-              <text x={150} y={161} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#0c2d6b">短跑</text>
-              <text x={150} y={248} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#1d4ed8">铅球</text>
-              <circle cx={480} cy={176} r={96} fill="#e7f8ef" stroke="#10b981" strokeWidth={1.8} />
-              <circle cx={480} cy={176} r={64} fill="#bdf0d5" stroke="#059669" strokeWidth={1.6} />
-              <circle cx={480} cy={176} r={34} fill="#7fe0b4" stroke="#047857" strokeWidth={1.6} />
-              <text x={480} y={181} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#064e3b">长跑</text>
-              <text x={480} y={227} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#065f46">跳高</text>
-              <text x={480} y={263} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#047857">跳远</text>
-              <line x1={315} y1={92} x2={315} y2={262} stroke="#cbd5e1" strokeWidth={1.4} strokeDasharray="4 4" />
-              <rect x={285} y={165} width={60} height={22} rx={6} fill="#ffffff" stroke="#fca5a5" strokeWidth={1} />
-              <text x={315} y={180} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#b91c1c">不相交</text>
-              <rect x={36} y={292} width={588} height={50} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={312} textAnchor="middle" fontSize={11.8} fill="#334155">短跑全在铅球圈内，长跑全在跳远圈内，而铅球与跳远分离</text>
-              <text x={330} y={331} textAnchor="middle" fontSize={11.8} fontWeight={700} fill="#b91c1c">⇒ 短跑者一定都没报名长跑 ⇒ 选 D</text>
-            </svg>
-            <figcaption>图：例 1 —— 逆否“非跳高→非长跑”得“长跑 ⊂ 跳高”，两坨圈分离</figcaption>
-          </figure>
           <div className="a">
+            <SyllogismEx1Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">画图</span><div className="st-v">“没报跳高也没报长跑”逆否为 <code>长跑 → 跳高</code>。画出两坨不交的圈：<b>短跑 ⊂ 铅球</b>，<b>长跑 ⊂ 跳高 ⊂ 跳远</b>，<b>铅球 ⊥ 跳远</b>。</div></div>
               <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B 涉及的环状区域“圆环可空”，推不出“有的”；C 把包含方向说反了。</div></div>
@@ -115,31 +99,8 @@ export default function Mod1Syllogism(): ReactElement {
             <li><b>C.</b> 有些资助了贫困生的教师经常志愿献血</li>
             <li><b>D.</b> 有些志愿献血的教师结成了帮困对子</li>
           </ul>
-          <figure className="fig">
-            <svg viewBox="0 0 660 360" role="img" aria-label="例 2 画图法：志愿献血圈与免费补课圈相交并打点；补课圈与结对子圈分离；资助圈套在结对子圈里">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">先画所有（圈），再画有些（点）</text>
-              <text x={330} y={48} textAnchor="middle" fontSize={11.5} fill="#475569">“资助 ⊆ 结对子”＋“补课 ⊥ 结对子”＋“有些志愿献血者在补课”</text>
-              <circle cx={130} cy={182} r={78} fill="#dbeafe" fillOpacity={0.85} stroke="#2563eb" strokeWidth={1.8} />
-              <circle cx={232} cy={182} r={78} fill="#d1fae5" fillOpacity={0.8} stroke="#10b981" strokeWidth={1.8} />
-              <circle cx={500} cy={182} r={92} fill="#f1f5f9" stroke="#64748b" strokeWidth={1.8} />
-              <circle cx={500} cy={160} r={42} fill="#e2e8f0" stroke="#334155" strokeWidth={1.6} />
-              <circle cx={181} cy={182} r={13} fill="none" stroke="#dc2626" strokeWidth={1.4} />
-              <circle cx={181} cy={182} r={6} fill="#0f172a" />
-              <text x={181} y={216} textAnchor="middle" fontSize={11} fontWeight={700} fill="#b91c1c" stroke="#ffffff" strokeWidth={3} paintOrder="stroke">有些</text>
-              <text x={104} y={187} textAnchor="middle" fontSize={12} fontWeight={700} fill="#1d4ed8">志愿献血</text>
-              <text x={266} y={187} textAnchor="middle" fontSize={12} fontWeight={700} fill="#047857">免费补课</text>
-              <text x={500} y={165} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#1e293b">资助</text>
-              <text x={500} y={256} textAnchor="middle" fontSize={12.5} fontWeight={700} fill="#334155">结对子</text>
-              <line x1={336} y1={150} x2={390} y2={150} stroke="#cbd5e1" strokeWidth={1.4} strokeDasharray="4 4" />
-              <line x1={336} y1={214} x2={390} y2={214} stroke="#cbd5e1" strokeWidth={1.4} strokeDasharray="4 4" />
-              <text x={363} y={187} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#b91c1c">不相交</text>
-              <rect x={36} y={290} width={588} height={54} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={311} textAnchor="middle" fontSize={11.8} fill="#334155">黑点落在“志愿献血 ∩ 补课”里，必然不在结对子圈与资助圈内</text>
-              <text x={330} y={331} textAnchor="middle" fontSize={11.8} fontWeight={700} fill="#b91c1c">⇒ 有些志愿献血的教师没有资助贫困生 ⇒ 选 A</text>
-            </svg>
-            <figcaption>图：例 2 —— 黑点只能顺着它所在的集合往外读</figcaption>
-          </figure>
           <div className="a">
+            <SyllogismEx2Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">看点</span><div className="st-v">黑点代表“有些志愿献血者”，它位于补课圈内 → 不在结对子圈 → 必不在资助圈 → <b>有些志愿献血者没资助贫困生</b>。</div></div>
               <div className="ex-step"><span className="st-k">排错</span><div className="st-v">B、C 以“资助”为主语，但资助圈里没有黑点，推不出；D 与黑点位置矛盾。</div></div>
@@ -157,27 +118,8 @@ export default function Mod1Syllogism(): ReactElement {
             <li><b>C.</b> 有的电竞毕业生年龄在 50 岁以上</li>
             <li><b>D.</b> 所有电竞毕业生都喜欢打游戏</li>
           </ul>
-          <figure className="fig">
-            <svg viewBox="0 0 660 340" role="img" aria-label="例 3 画图法：电竞圈套在支持赛事圈里，支持赛事圈套在打游戏圈里；50 岁以上圈与打游戏圈分离；电视台圈与电竞圈相交打点">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">三圈套成链，“50 岁以上”完全在链外</text>
-              <circle cx={180} cy={180} r={88} fill="#dbeafe" fillOpacity={0.9} stroke="#2563eb" strokeWidth={1.8} />
-              <circle cx={180} cy={180} r={64} fill="#c7ddfd" stroke="#1d4ed8" strokeWidth={1.6} />
-              <circle cx={180} cy={180} r={42} fill="#93c5fd" stroke="#1e40af" strokeWidth={1.6} />
-              <circle cx={288} cy={180} r={88} fill="#f1f5f9" fillOpacity={0.55} stroke="#64748b" strokeWidth={1.7} strokeDasharray="6 4" />
-              <circle cx={322} cy={208} r={40} fill="#e2e8f0" fillOpacity={0.9} stroke="#334155" strokeWidth={1.6} />
-              <circle cx={212} cy={180} r={9} fill="none" stroke="#dc2626" strokeWidth={1.4} />
-              <circle cx={212} cy={180} r={4.5} fill="#0f172a" />
-              <text x={176} y={186} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#0c2d6b">电竞</text>
-              <text x={180} y={230} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#1d4ed8">支持赛事</text>
-              <text x={180} y={258} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#1e40af">打游戏</text>
-              <text x={288} y={116} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#334155">电视台</text>
-              <text x={322} y={213} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#334155">50 岁以上</text>
-              <rect x={40} y={288} width={580} height={44} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={315} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">“电竞”在“打游戏”内，“50 岁以上”在“打游戏”外 ⇒ 两者零交集 ⇒ C 必假</text>
-            </svg>
-            <figcaption>图：例 3 —— 电竞 ⊂ 支持赛事 ⊂ 打游戏，50 岁以上 ⊥ 打游戏</figcaption>
-          </figure>
           <div className="a">
+            <SyllogismEx3Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">看图</span><div className="st-v">电竞 ⊂ 支持赛事 ⊂ 打游戏，而 50 岁以上 ⊥ 打游戏 → 电竞与 50 岁以上绝无交集，故 <b>C 必假（不能推出）</b>。</div></div>
               <div className="ex-step"><span className="st-k">核对</span><div className="st-v">A、D 直接由包含与分离读出 ✔；黑点同时在电视台与打游戏圈内 → B 成立 ✔。</div></div>
@@ -195,29 +137,8 @@ export default function Mod1Syllogism(): ReactElement {
             <li><b>C.</b> 有人获律证但非法学专业</li>
             <li><b>D.</b> 有人是逻辑学专业且获律证</li>
           </ul>
-          <figure className="fig">
-            <svg viewBox="0 0 660 330" role="img" aria-label="例 4 画图法：法学圈套在法律资格圈里，法律资格圈套在教师资格圈里；逻辑学圈在教师资格圈外；公务员集合横跨两侧各打一个点">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">三层套圈 + 完全分离的逻辑学圈</text>
-              <circle cx={200} cy={158} r={94} fill="#dbeafe" fillOpacity={0.9} stroke="#2563eb" strokeWidth={1.8} />
-              <circle cx={200} cy={158} r={66} fill="#c7ddfd" stroke="#1d4ed8" strokeWidth={1.6} />
-              <circle cx={200} cy={178} r={44} fill="#93c5fd" stroke="#1e40af" strokeWidth={1.6} />
-              <circle cx={470} cy={165} r={58} fill="#e7f8ef" stroke="#10b981" strokeWidth={1.8} />
-              <rect x={115} y={200} width={450} height={62} rx={12} fill="none" stroke="#94a3b8" strokeWidth={1.5} strokeDasharray="6 4" />
-              <circle cx={222} cy={208} r={7} fill="none" stroke="#dc2626" strokeWidth={1.3} />
-              <circle cx={222} cy={208} r={4} fill="#0f172a" />
-              <circle cx={456} cy={208} r={7} fill="none" stroke="#dc2626" strokeWidth={1.3} />
-              <circle cx={456} cy={208} r={4} fill="#0f172a" />
-              <text x={200} y={183} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#0c2d6b">法学</text>
-              <text x={200} y={120} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#1d4ed8">法律资格</text>
-              <text x={200} y={86} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#1e40af">教师资格</text>
-              <text x={470} y={170} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#047857">逻辑学</text>
-              <text x={340} y={238} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#334155">公务员</text>
-              <rect x={40} y={272} width={580} height={44} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={299} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">法律资格 ⊂ 教师资格 ⊥ 逻辑学 ⇒ 逻辑学与法律资格绝无交集 ⇒ D 必假</text>
-            </svg>
-            <figcaption>图：例 4 —— 法律资格与逻辑学完全分离，D 对应的区域不存在</figcaption>
-          </figure>
           <div className="a">
+            <SyllogismEx4Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">看图</span><div className="st-v"><code>法学 ⊂ 律证 ⊂ 教资</code>，而 <code>逻辑学 ⊥ 教资</code> → 逻辑学与律证不可能有交集 → <b>D 必然为假</b>。</div></div>
               <div className="ex-step"><span className="st-k">排错</span><div className="st-v">A、B、C 在图上均有可落脚的空白区域，均可能为真。</div></div>
@@ -235,24 +156,8 @@ export default function Mod1Syllogism(): ReactElement {
             <li><b>C.</b> 小组成员体育都很好</li>
             <li><b>D.</b> 小组成员可能体育都不好</li>
           </ul>
-          <figure className="fig">
-            <svg viewBox="0 0 660 296" role="img" aria-label="例 5 画图法：兴趣小组圈套在艺术特长生圈里，体育好圈只与艺术特长生圈部分相交，小明这个点只落在体育好圈里">
-              <text x={330} y={22} textAnchor="middle" fontSize={13} fontWeight={700} fill="#1e293b">“有的”仅占交叠处，兴趣小组可完全避开“体育好”</text>
-              <circle cx={250} cy={136} r={92} fill="#dbeafe" fillOpacity={0.9} stroke="#2563eb" strokeWidth={1.8} />
-              <circle cx={210} cy={126} r={40} fill="#93c5fd" stroke="#1e40af" strokeWidth={1.6} />
-              <circle cx={393} cy={136} r={80} fill="#d1fae5" fillOpacity={0.7} stroke="#10b981" strokeWidth={1.8} />
-              <circle cx={433} cy={106} r={10} fill="none" stroke="#dc2626" strokeWidth={1.3} />
-              <circle cx={433} cy={106} r={5} fill="#0f172a" />
-              <text x={210} y={131} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#0c2d6b">兴趣小组</text>
-              <text x={250} y={212} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#1e40af">艺术特长生</text>
-              <text x={393} y={199} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#047857">体育好</text>
-              <text x={433} y={94} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#b91c1c" stroke="#ffffff" strokeWidth={3} paintOrder="stroke">小明</text>
-              <rect x={40} y={236} width={580} height={44} rx={10} fill="#f8fafc" stroke="#cbd5e1" strokeWidth={1} />
-              <text x={330} y={263} textAnchor="middle" fontSize={11.5} fontWeight={700} fill="#b91c1c">兴趣小组可与“体育好”零交集 ⇒ 只能推出“可能都不好”⇒ D</text>
-            </svg>
-            <figcaption>图：例 5 —— 兴趣小组完全可落在未交叠区域；小明可在交叠内也可在交叠外</figcaption>
-          </figure>
           <div className="a">
+            <SyllogismEx5Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">看图</span><div className="st-v">兴趣小组在艺术圈内，与“体育好”可以零交叠 → <b>可能体育都不好</b>（D 成立）。</div></div>
               <div className="ex-step"><span className="st-k">排错</span><div className="st-v">小明只需在体育圈内，进不进艺术圈均可（A、B 均不确定）；C 把“有的”偷换为“都”。</div></div>

@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
 import { CausalStrengthBoard } from '../components/LogicBoards'
+import { CausalReverseEx2Steps } from '../components/StepDiagrams'
 
 /**
  * 可能性① · 加强削弱底层框架与因果论证（2.1–2.2）
@@ -152,6 +153,7 @@ export default function S4(): ReactElement {
             <li><b>D.</b> 该调查样本主要集中在城市</li>
           </ul>
           <div className="a">
+            <CausalReverseEx2Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">理结构</span><div className="st-v">结论☆：刷社交媒体（因）→ 焦虑（果）。</div></div>
               <div className="ex-step"><span className="st-k">比选项</span><div className="st-v">A 指出其实是“焦虑 → 刷社交媒体”，直接<b>因果倒置</b>（力度最强）；B 为个例反驳（力度弱）；C 无关；D 质疑样本代表性（力度弱于因果倒置）。</div></div>

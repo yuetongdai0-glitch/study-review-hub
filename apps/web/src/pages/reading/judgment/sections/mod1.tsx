@@ -1,5 +1,10 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
+import {
+  ComboChainEx1Steps,
+  ComboReverseEx1Steps,
+  ComboDilemmaSteps,
+} from '../components/StepDiagrams'
 
 /**
  * 必然性② · 直接找矛盾与综合推理（1.5–1.6）
@@ -35,6 +40,7 @@ export default function S3(): ReactElement {
             <li><b>D.</b> 甲参加，丁不参加</li>
           </ul>
           <div className="a">
+            <ComboChainEx1Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>甲 → 乙</code>；② <code>丙 → 非丁</code>；③ <code>乙 → 丙</code>。</div></div>
               <div className="ex-step"><span className="st-k">串联</span><div className="st-v">合并为一条长链：<b>甲 → 乙 → 丙 → 非丁</b>，头尾即 <code>甲 → 非丁</code>。</div></div>
@@ -103,6 +109,7 @@ export default function S3(): ReactElement {
             <li><b>D.</b> 小乔去圣·索菲亚大教堂</li>
           </ul>
           <div className="a">
+            <ComboReverseEx1Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>哈尔滨 → 冰雪 且 中央</code>；② <code>冰雪 或 索菲亚 → 同游</code>；③ <code>同游 → 约定</code>；④ <code>约定 → 有时间</code>。</div></div>
               <div className="ex-step"><span className="st-k">起点</span><div className="st-v">确定信息＝<b>小刘没时间</b>。</div></div>
@@ -198,6 +205,7 @@ export default function S3(): ReactElement {
             <li><b>D.</b> 不喜欢离散数学</li>
           </ul>
           <div className="a">
+            <ComboDilemmaSteps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">翻译</span><div className="st-v">① <code>喜欢 → 报研</code>；② <code>不喜欢 → 程序员</code>；③ <code>非报研 → 非程序员</code>（逆否：<code>程序员 → 报研</code>）。</div></div>
               <div className="ex-step"><span className="st-k">二难</span><div className="st-v">② 与 ③ 串联得 <code>不喜欢 → 程序员 → 报研</code>。无论“喜欢”还是“不喜欢”，都能推出<b>报研</b> → <b>报研恒真</b>。</div></div>

@@ -1,5 +1,15 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
+import {
+  PlainTableEx1Steps,
+  PlainConnectEx2Steps,
+  PlainDirAndLineSteps,
+  PlainSudokuEx6Steps,
+  Plain3Plus2Steps,
+  PlainThreeTricksSteps,
+  OneToNEx1Steps,
+  PlainRankEx2Steps,
+} from '../components/StepDiagrams'
 
 /**
  * 模块一 · 第四阶：1.9 朴素逻辑 + 1.10 一拖N + 1.11 万金油
@@ -68,6 +78,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> 甲和丁会演奏的完全不同</li>
           </ul>
           <div className="a">
+            <PlainTableEx1Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">打叉</span><div className="st-v">填入①②③如上表：钢琴列甲、丙均 × → 钢琴必为<b>乙、丁</b>（满 2 人）。</div></div>
               <div className="ex-step"><span className="st-k">推交集</span><div className="st-v">丙只会二胡、古筝；由④乙与丙恰 1 种相同 → 乙在&#123;二胡,古筝&#125;中占 1 项，加上钢琴已满 2 项 → <b>乙不会小提琴</b>。</div></div>
@@ -136,6 +147,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> 外语</li>
           </ul>
           <div className="a">
+            <PlainConnectEx2Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">找突破</span><div className="st-v">楠楠否定最多（≠外语、≠成都）；由（4）外语＝汕头 ⇒ 楠楠≠汕头 ⇒ <b>楠楠＝河源</b>。</div></div>
               <div className="ex-step"><span className="st-k">连推</span><div className="st-v">（3）金融≠河源 ⇒ <b>楠楠＝管理</b>。（2）木木≠汕头且楠楠＝河源 ⇒ <b>木木＝成都（金融）</b>，剩余<b>芳芳＝汕头（外语）</b>。</div></div>
@@ -175,6 +187,7 @@ export default function Mod1Plain(): ReactElement {
             <b>【排座题｜2024 甘肃】</b>7 组从 1–7 排就座：（1）博识与书香隔 1 组；（2）墨韵后紧挨思辩，且墨韵不邻博识；（3）书海在文脉前；（4）智慧在博识前且隔 3 组。若智慧在第 1 排，一定得出：A.书海第4排 B.书香第3排 C.文脉第6排 D.墨韵第2排
           </div>
           <div className="a">
+            <PlainDirAndLineSteps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">方位题</span><div className="st-v">十字正方向中，东北方仅能是“北在西之东北”或“东在南之东北”；又饭店在火车站西北，即火车站在饭店东南 → 饭店只能在<b>西</b>（南无东南正方向），故书店＝北、火车站＝<b>南</b>、旅馆＝东。<span className="ans-pill">选 B</span></div></div>
               <div className="ex-step"><span className="st-k">排座题</span><div className="st-v">画 1–7 排：智慧＝1 → 由（4）<b>博识＝5</b> → 由（1）书香＝3 或 7。若书香＝3，剩 2、4、6、7，捆绑体“墨韵-思辩”只能放 6/7，但墨韵占 6 会与博识(5)相邻，违反（2）✗ → 故<b>书香＝7</b>。剩 2、3、4、6，墨韵-思辩只能占 2/3 或 3/4，不论哪种，书海&lt;文脉都把<b>文脉钉死在第 6 排</b>。<span className="ans-pill">选 C</span></div></div>
@@ -239,6 +252,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> 后，后，之，秀</li>
           </ul>
           <div className="a">
+            <PlainSudokuEx6Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">排第3列</span><div className="st-v">第 3 列已有“之”⇒ ②≠之（排 B、C）。</div></div>
               <div className="ex-step"><span className="st-k">盯交集</span><div className="st-v">第 3 行已有“后、秀”，只缺“起、之”；其中第 3 行第 3 格所在列已有“之”，故该格只能填“起”⇒ <b>③ 必填“之”</b>（排 A）。</div></div>
@@ -262,6 +276,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> 小李</li>
           </ul>
           <div className="a">
+            <Plain3Plus2Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">年龄维</span><div className="st-v">3 小 + 2 大：赵、孙相同 → <b>相同归大（人数多的 3 小组）</b>→ 排除赵、孙（不可能 ≥20岁）。</div></div>
               <div className="ex-step"><span className="st-k">专业维</span><div className="st-v">3 文学 + 2 哲学：钱、周相同 → <b>相同归大（3 文学组）</b>→ 排除钱、周（不可能学哲学）。</div></div>
@@ -313,6 +328,7 @@ export default function Mod1Plain(): ReactElement {
             <b>【数量差值】</b>共 18 人来自鲁、苏、浙、皖、闽 5 省（每省≥1且人数各异）：鲁+苏=5，苏+浙=6，浙+闽=7。可推出哪省人数？
           </div>
           <div className="a">
+            <PlainThreeTricksSteps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">最多最少</span><div className="st-v">地域＝北方 3（已含吉林 1）＋湖南 2＝<b>5</b>；生意＝大豆 2＋房产 4＝<b>6</b>。最少＝max(5,6)＝<b>6 人</b>，最多＝5+6＝<b>11 人</b>。</div></div>
               <div className="ex-step"><span className="st-k">多多少少</span><div className="st-v">设女党 a、女群 b、男党 c、男群 d。<code>a+b&gt;c+d</code> 且 <code>a+c&gt;b+d</code>，两式相加消去 b、c 得 <code>2a&gt;2d ⇒ a&gt;d</code> → <b>女党员 &gt; 男群众</b>（双多交集 &gt; 双少交集）。</div></div>
@@ -380,6 +396,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> G 在周日</li>
           </ul>
           <div className="a">
+            <OneToNEx1Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">填固定</span><div className="st-v">画 1–7 位：<code>1(C) 2(B) 3(_) 4(E) 5(_) 6(_) 7(_)</code>，空位仅剩 3、5、6、7。</div></div>
               <div className="ex-step"><span className="st-k">放占位</span><div className="st-v">A□D 间隔 1 位，在空位 &#123;3,5,6,7&#125; 中只能放 <b>3 和 5</b>（5 和 7 中间隔 6 虽也可，但若 A=5、D=7，剩 3 和 6 不相邻，F、G 无法相邻 ✗！）→ 唯一解：<b>A＝周三，D＝周五</b>，F⇄G 占周六、周日。</div></div>
@@ -454,6 +471,7 @@ export default function Mod1Plain(): ReactElement {
             <li><b>D.</b> 乙不可能是第 1 名</li>
           </ul>
           <div className="a">
+            <PlainRankEx2Steps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">定框架</span><div className="st-v">甲高于第 3 名 ⇒ 甲＝1 或 2。若甲＝1，由“丁与第 1 是好友”得丁与甲是好友，矛盾！故<b>甲＝2</b>。</div></div>
               <div className="ex-step"><span className="st-k">排全员</span><div className="st-v">第 3 是甲好友、丁非甲好友 ⇒ 丁≠3；剩 1、3、4 给乙、丙、丁且乙&gt;丙 ⇒ <b>乙＝1、甲＝2、丙＝3、丁＝4</b>。</div></div>

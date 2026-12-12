@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
 import { NewOppositionBoard } from '../components/LogicBoards'
+import { TruthChampionSteps } from '../components/StepDiagrams'
 
 /**
  * 必然性③ · 1.7 真假话（含新下反对与四大套路）
@@ -144,6 +145,7 @@ export default function Mod1Truth(): ReactElement {
             <li><b>D.</b> 丁</li>
           </ul>
           <div className="a">
+            <TruthChampionSteps />
             <div className="ex-steps">
               <div className="ex-step"><span className="st-k">转名单</span><div className="st-v">张明 → &#123;甲, 乙&#125;；王刚 → &#123;丙, 丁&#125;；李伟（排除丙戊己）→ &#123;甲, 乙, 丁&#125;。</div></div>
               <div className="ex-step"><span className="st-k">数次数</span><div className="st-v">甲 2 次、乙 2 次、<b>丙 1 次</b>、丁 2 次、戊 0 次、己 0 次。</div></div>
