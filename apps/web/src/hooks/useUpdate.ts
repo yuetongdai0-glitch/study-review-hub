@@ -166,6 +166,9 @@ export function useUpdate(): UpdateState {
    */
   const rebuildApp = useCallback(async () => {
     if (busy) return
+    if (!native && !navigator.onLine) {
+      throw new Error('当前处于离线状态，联网后再刷新整个应用')
+    }
     setBusy(true)
     try {
       await purge()
