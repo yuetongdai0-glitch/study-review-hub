@@ -4,6 +4,7 @@ import { useEffect, useLayoutEffect, useMemo } from 'react'
 import { HashRouter } from 'react-router-dom'
 import AppRouter from '@/router/AppRouter'
 import LockScreen from '@/components/features/LockScreen'
+import UpdateBanner from '@/components/features/UpdateBanner'
 import { useResolvedTheme } from '@/hooks/useResolvedTheme'
 import { useAutoLock } from '@/hooks/useAutoLock'
 import { useLockStore } from '@/store/lockStore'
@@ -117,6 +118,7 @@ export default function App() {
         <div aria-hidden={locked ? true : undefined} style={locked ? { pointerEvents: 'none' } : undefined}>
           {router}
         </div>
+        <UpdateBanner />
         {locked ? <LockScreen /> : null}
       </AntdApp>
     </ConfigProvider>

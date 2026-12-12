@@ -9,6 +9,7 @@
  */
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { checkAppUpdate, downloadAndInstall, isNativeApp, reloadWeb } from '@/utils/nativeUpdater'
+import { checkPwaSwUpdate, onPwaSwActivated } from '@/utils/pwa'
 
 /** 轮询间隔：五分钟。 */
 const POLL_INTERVAL = 5 * 60 * 1000
@@ -100,7 +101,7 @@ export function useUpdate(): UpdateState {
    * @returns 是否有新构建。
    */
   const checkWeb = useCallback(async () => {
-    if (!currentBuild) return false
+    if (!currentBuild || !navigator.onLine) return false
     try {
       const response = await fetch(`${VERSION_URL}?_=${Date.now()}`, { cache: 'no-store' })
       if (!response.ok) throw new Error(`HTTP ${response.status}`)
@@ -108,6 +109,7 @@ export function useUpdate(): UpdateState {
       lastCheck.current = Date.now()
       const changed = Boolean(latest.buildId) && latest.buildId !== currentBuild
       setPendingBuild(changed ? (latest.buildId ?? '') : '')
+      if (changed) void checkPwaSwUpdate()
       return changed
     } catch {
       return false
@@ -145,6 +147,7 @@ export function useUpdate(): UpdateState {
     try {
       // 原生壳先清 WebView 的 HTTP 缓存；浏览器的 no-store 管不到它。
       if (await reloadWeb()) return
+      await checkPwaSwUpdate()
       hardReload()
     } catch (error) {
       console.warn('[study-hub] 重新加载失败，直接重载', error)
@@ -205,6 +208,11 @@ export function useUpdate(): UpdateState {
     }
     const timer = window.setTimeout(() => void checkWeb(), 1500)
     const interval = window.setInterval(() => void checkWeb(), POLL_INTERVAL)
+    const offSw = onPwaSwActivated((newBuildId) => {
+      if (currentBuild && newBuildId !== currentBuild) {
+        setPendingBuild(newBuildId)
+      }
+    })
     const onVisible = () => {
       if (document.visibilityState === 'visible' && Date.now() - lastCheck.current > MIN_RECHECK) {
         void checkWeb()
@@ -216,6 +224,7 @@ export function useUpdate(): UpdateState {
     return () => {
       window.clearTimeout(timer)
       window.clearInterval(interval)
+      offSw()
       document.removeEventListener('visibilitychange', onVisible)
       window.removeEventListener('online', onOnline)
     }

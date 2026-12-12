@@ -11,6 +11,7 @@ import './styles/legacy-hub-nav.css'
 import { installViewportHeightSync } from './utils/viewportHeight'
 import { installInPageAnchors } from './utils/inPageAnchors'
 import { normalizeLegacyPath } from './router/legacyPath'
+import { registerPwaServiceWorker } from './utils/pwa'
 
 // 视口变量必须早于 React 首帧写入，避免移动端先按 100vh 渲染再跳到真实高度。
 installViewportHeightSync()
@@ -26,6 +27,9 @@ installInPageAnchors()
  * 改写成 `#/tools/scratchpad`，否则会先渲染首页再跳，闪一下。
  */
 normalizeLegacyPath()
+
+// 网页生产环境注册 PWA Service Worker（整站离线预缓存 + 及时更新）。
+registerPwaServiceWorker()
 
 const rootElement = document.getElementById('root')
 

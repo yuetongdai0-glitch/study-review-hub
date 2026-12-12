@@ -22,30 +22,93 @@ function readRoutePaths(): string[] {
 }
 
 /**
- * 生成 Service Worker 源码。
+ * 生成离线可用且及时更新的 PWA Service Worker 源码。
+ *
+ * 策略设计：
+ * 1. 安装期静默预缓存整站入口、所有路由懒加载 chunk 与题库 JSON（分批容错，单项失败绝不阻断安装）。
+ * 2. HTML 导航与题库 JSON 走「网络优先 + _build 穿透 CDN + 离线回退缓存」：有网秒拿最新，断网零白屏。
+ * 3. 带内容哈希的 JS/CSS/图标走「缓存优先 + 联网回填」：跨构建按桶隔离，新构建激活即清理旧桶。
+ * 4. version.json 始终直连网络（no-store），确保版本检测及时准确。
  *
  * @param buildId 构建号。
+ * @param precacheUrls 预缓存相对路径列表。
  * @returns worker 代码。
  */
-function workerSource(buildId: string): string {
+function workerSource(buildId: string, precacheUrls: string[]): string {
   return `/* 由 vite/studyHubBuild.ts 生成，请勿手工修改。build=${buildId} */
 const BUILD = ${JSON.stringify(buildId)}
 const CACHE = 'study-hub-' + BUILD
+const PRECACHE_URLS = ${JSON.stringify(precacheUrls)}
 
-self.addEventListener('install', () => {
-  // 有新构建立即接管，不让用户停在旧版本上。
-  self.skipWaiting()
+/** 将可能的 redirected 响应重建为干净响应，避免导航模式 manual 下报 ERR_FAILED。 */
+async function cleanResponse(response) {
+  if (!response || !response.redirected) return response
+  const body = await response.blob()
+  return new Response(body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers: response.headers,
+  })
+}
+
+/** 按路径（去除查询参数）构造统一缓存键，避免 _build 参数导致缓存未命中。 */
+function cacheKeyFor(urlOrReq) {
+  const raw = typeof urlOrReq === 'string' ? urlOrReq : urlOrReq.url
+  const u = new URL(raw, self.location.href)
+  u.search = ''
+  u.hash = ''
+  return new Request(u.href, { method: 'GET' })
+}
+
+/** 分批容错预缓存，确保断网也能打开所有尚未访问过的懒加载科目。 */
+async function precacheAll() {
+  const cache = await caches.open(CACHE)
+  const batchSize = 8
+  for (let i = 0; i < PRECACHE_URLS.length; i += batchSize) {
+    const batch = PRECACHE_URLS.slice(i, i + batchSize)
+    await Promise.allSettled(
+      batch.map(async (rel) => {
+        try {
+          const target = new URL(rel, self.registration.scope)
+          const key = cacheKeyFor(target.href)
+          const existing = await cache.match(key)
+          if (existing) return
+          const fetchUrl = new URL(target.href)
+          if (rel === './' || rel.endsWith('.html') || rel.endsWith('.json') || rel.endsWith('.webmanifest')) {
+            fetchUrl.searchParams.set('_build', BUILD)
+          }
+          const resp = await fetch(fetchUrl.href, { cache: 'no-store', credentials: 'same-origin' })
+          if (resp.ok && (resp.type === 'basic' || resp.type === 'default')) {
+            const clean = await cleanResponse(resp)
+            await cache.put(key, clean.clone())
+          }
+        } catch {
+          // 单项预缓存失败静默跳过，绝不阻断 SW 安装。
+        }
+      })
+    )
+  }
+}
+
+self.addEventListener('install', (event) => {
+  // 先缓存核心入口，再后台容错预缓存全部懒加载分包，完成后立即接管。
+  event.waitUntil(
+    precacheAll().finally(() => self.skipWaiting())
+  )
 })
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
-      // 缓存桶按构建号命名：换构建 = 换桶，旧桶整体丢弃。
       const names = await caches.keys()
       await Promise.all(
         names.filter((name) => name.startsWith('study-hub-') && name !== CACHE).map((name) => caches.delete(name))
       )
       await self.clients.claim()
+      const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
+      for (const client of clients) {
+        client.postMessage({ type: 'STUDY_HUB_SW_ACTIVATED', buildId: BUILD })
+      }
     })()
   )
 })
@@ -74,69 +137,90 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return
   if (url.pathname.endsWith('/sw.js')) return
 
+  const isVersion = url.pathname.endsWith('/version.json') || url.pathname.endsWith('/app-version.json')
   const isDocument =
     request.mode === 'navigate' || url.pathname.endsWith('/') || /\\.html?$/i.test(url.pathname)
-  const isManifest = url.pathname.endsWith('/version.json') || url.pathname.endsWith('/app-version.json')
   const isDataJson = url.pathname.includes('/data/') && url.pathname.endsWith('.json')
 
-  /*
-   * HTML 与清单永不落盘。GitHub Pages 会给 HTML 打 max-age=600，
-   * 只靠 no-store 不够，这里再拼一个随构建变化的参数，让 CDN 在换构建后必然回源。
-   *
-   * 关键坑：目录路径（如 /tools/scratchpad）会被 Pages 301 跳到带斜杠的地址，
-   * fetch 跟随重定向后拿到的是 redirected 响应；而页面导航请求的 redirect 模式是
-   * manual，**用 redirected 响应回复导航会被浏览器判成 ERR_FAILED**（表现为
-   * 「第一次能进、点刷新就崩」）。所以这里必须把重定向响应重建成干净的 Response。
-   */
-  if (isDocument || isManifest) {
-    const fresh = new URL(url.href)
-    fresh.searchParams.set('_build', BUILD)
+  // 1) 版本清单永不走缓存：保证更新提示及时准确。
+  if (isVersion) {
     event.respondWith(
-      (async () => {
-        const response = await fetch(fresh.href, { cache: 'no-store', credentials: 'same-origin' })
-        if (!response.redirected) return response
-        // redirected 响应不能再直接回给导航请求：克隆正文并丢弃重定向标记。
-        const body = await response.blob()
-        return new Response(body, {
-          status: response.status,
-          statusText: response.statusText,
-          headers: response.headers,
-        })
-      })()
+      fetch(request, { cache: 'no-store', credentials: 'same-origin' })
     )
     return
   }
 
-  // public/data 下的题库 JSON 不带内容哈希：网络优先并拼 _build 穿透 CDN 缓存，离线时回退本构建缓存。
-  if (isDataJson) {
+  // 2) HTML 导航：网络优先（穿透 CDN）+ 离线自动回退缓存入口，彻底消除离线白屏与 ERR_FAILED。
+  if (isDocument) {
     const fresh = new URL(url.href)
     fresh.searchParams.set('_build', BUILD)
     event.respondWith(
       (async () => {
         const cache = await caches.open(CACHE)
+        const docKey = cacheKeyFor(new URL('./index.html', self.registration.scope).href)
         try {
           const response = await fetch(fresh.href, { cache: 'no-store', credentials: 'same-origin' })
-          if (response.ok && response.type === 'basic') await cache.put(request, response.clone())
+          if (response.ok) {
+            const clean = await cleanResponse(response)
+            await cache.put(docKey, clean.clone())
+            return clean
+          }
+          const fallback = (await cache.match(docKey)) || (await cache.match(cacheKeyFor(self.registration.scope)))
+          if (fallback) return fallback
           return response
         } catch {
-          const hit = await cache.match(request)
-          if (hit) return hit
-          throw new Error('Offline and no cached data')
+          const fallback = (await cache.match(docKey)) || (await cache.match(cacheKeyFor(self.registration.scope)))
+          if (fallback) return fallback
+          return new Response('<!doctype html><meta charset="utf-8"><title>离线模式</title><body style="font-family:sans-serif;padding:24px">当前处于离线状态，且本地尚未缓存该页面，请联网后打开一次首页即可离线使用全部内容。</body>', {
+            status: 200,
+            headers: { 'Content-Type': 'text/html; charset=utf-8' },
+          })
         }
       })()
     )
     return
   }
 
-  // 其余静态资源：本构建缓存内 cache-first；文件名自带内容哈希，跨构建不会串。
+  // 3) 题库 JSON：网络优先 + _build 穿透，断网自动回退缓存。
+  if (isDataJson) {
+    const fresh = new URL(url.href)
+    fresh.searchParams.set('_build', BUILD)
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(CACHE)
+        const key = cacheKeyFor(request)
+        try {
+          const response = await fetch(fresh.href, { cache: 'no-store', credentials: 'same-origin' })
+          if (response.ok && (response.type === 'basic' || response.type === 'default')) {
+            await cache.put(key, response.clone())
+          }
+          return response
+        } catch {
+          const hit = await cache.match(key)
+          if (hit) return hit
+          return new Response('[]', { status: 503, headers: { 'Content-Type': 'application/json' } })
+        }
+      })()
+    )
+    return
+  }
+
+  // 4) 其余静态资源（带哈希 JS/CSS/图片/清单）：缓存优先，未命中再联网并落盘。
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE)
-      const hit = await cache.match(request)
+      const key = cacheKeyFor(request)
+      const hit = (await cache.match(key)) || (await cache.match(request))
       if (hit) return hit
-      const response = await fetch(request)
-      if (response.ok && response.type === 'basic') await cache.put(request, response.clone())
-      return response
+      try {
+        const response = await fetch(request, { credentials: 'same-origin' })
+        if (response.ok && (response.type === 'basic' || response.type === 'default')) {
+          await cache.put(key, response.clone())
+        }
+        return response
+      } catch {
+        return new Response('', { status: 503 })
+      }
     })()
   )
 })
@@ -144,14 +228,7 @@ self.addEventListener('fetch', (event) => {
 }
 
 /**
- * 站点构建插件。
- *
- * 职责：
- * 1. 构建完成后按产物内容算构建号（内容不变 → 构建号不变）。
- * 2. 产出 version.json 与 sw.js（缓存策略见 worker 源码注释）。
- * 3. 为每个业务路由写一份 index.html，让 GitHub Pages 直接刷新二级路由也返回 200。
- *
- * @returns Vite 插件。
+ * 收集 public 目录下全部文件路径。
  */
 async function collectPublicFiles(dir: string): Promise<string[]> {
   if (!dir || !existsSync(dir)) return []
@@ -169,12 +246,7 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
   let outDir = 'dist'
   let publicDir = ''
   let version = '0.0.0'
-  // App 内（Capacitor）资源在包根，不生成路由副本也不注册 SW。
   const isMobile = options.mobile
-  /*
-   * 构建号在 generateBundle 里算出，但那一刻 Vite 还没把 index.html 放进 bundle
-   * （它自己的 html 插件晚一步执行），所以占位符要留到 writeBundle 落盘后再替换。
-   */
   let buildId = ''
 
   return {
@@ -189,22 +261,29 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
     },
 
     async generateBundle(_options, bundle) {
-      // 构建号由产物内容与 public 静态数据共同决定：改题库 JSON 也会生成新构建号并刷新 SW 缓存桶。
       const hash = createHash('sha256')
+      const precacheSet = new Set<string>(['./', './index.html'])
+
       for (const key of Object.keys(bundle).sort()) {
         const item = bundle[key]
-        if (item.type === 'chunk') hash.update(item.code)
-        else if (item.fileName !== 'version.json' && item.fileName !== 'sw.js') {
+        if (item.type === 'chunk') {
+          hash.update(item.code)
+          precacheSet.add(`./${item.fileName}`)
+        } else if (item.fileName !== 'version.json' && item.fileName !== 'sw.js' && item.fileName !== '.routes.json') {
           hash.update(typeof item.source === 'string' ? item.source : Buffer.from(item.source))
+          if (item.fileName !== 'index.html') precacheSet.add(`./${item.fileName}`)
         }
       }
+
       for (const file of await collectPublicFiles(publicDir)) {
-        hash.update(relative(publicDir, file))
+        const rel = relative(publicDir, file).split('\\').join('/')
+        hash.update(rel)
         hash.update(await readFile(file))
+        precacheSet.add(`./${rel}`)
       }
+
       buildId = `${version}-${hash.digest('hex').slice(0, 8)}`
 
-      // 尽力而为：如果此时 index.html 已在 bundle 里（Vite 版本差异），就地替换。
       const htmlAsset = bundle['index.html']
       if (htmlAsset && htmlAsset.type === 'asset') {
         htmlAsset.source = String(htmlAsset.source).replace('__BUILD_ID__', buildId)
@@ -219,18 +298,22 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
             version,
             buildId,
             builtAt: new Date().toISOString(),
-            htmlCache: 'no-store',
-            assetCache: 'immutable-per-build',
+            htmlCache: 'network-first-offline-fallback',
+            assetCache: 'precache-and-immutable-per-build',
           },
           null,
           2,
         )}\n`,
       })
 
-      // App 内不需要 Service Worker（内容随包发布，更新走应用内更新）。
-      if (!isMobile) this.emitFile({ type: 'asset', fileName: 'sw.js', source: workerSource(buildId) })
+      if (!isMobile) {
+        this.emitFile({
+          type: 'asset',
+          fileName: 'sw.js',
+          source: workerSource(buildId, [...precacheSet].sort()),
+        })
+      }
 
-      // 路由级 HTML 副本在 writeBundle 阶段落盘（此时资源清单已确定）。
       this.emitFile({
         type: 'asset',
         fileName: '.routes.json',
@@ -240,7 +323,6 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
 
     async writeBundle() {
       const raw = await readFile(join(outDir, 'index.html'), 'utf8')
-      // 真正落盘后替换构建号：这是唯一能保证生效的时机。
       const html = raw.replace('__BUILD_ID__', buildId)
       if (html !== raw) await writeFile(join(outDir, 'index.html'), html)
 
@@ -249,10 +331,6 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
         mobile: boolean
       }
 
-      /*
-       * 路由副本只对网页宿主有用（GitHub Pages 不会给未知路径回退到 index.html）。
-       * App 里是 file:// 直读包内文件，HashRouter 也不需要副本，多写反而增大包体。
-       */
       if (!manifest.mobile) {
         for (const route of manifest.routes) {
           const target = join(outDir, route.replace(/^\//, ''), 'index.html')
@@ -260,7 +338,6 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
           await writeFile(target, html)
         }
 
-        // 旧路径 /pages/<route>/ 也留一份，保证历史书签直达不 404（页面内会做重定向）。
         for (const route of manifest.routes) {
           const name = route.replace('/tools/', '').replace(/^\//, '')
           const target = join(outDir, 'pages', name, 'index.html')
@@ -269,7 +346,6 @@ export function studyHubBuild(options: { base: string; mobile: boolean }): Plugi
         }
       }
 
-      // .routes.json 只是构建期中间产物，不对外发布。
       const { rm } = await import('node:fs/promises')
       await rm(join(outDir, '.routes.json'), { force: true })
     },
