@@ -46,7 +46,7 @@ export default function S1(): ReactElement {
             </tr>
             <tr>
               <td className="nowrap"><b>⑤ 夸夸刷提速</b></td>
-              <td>夸夸刷 10 讲与事业编评价专题 · 新下反对、新套路、力度比较与 6 大谬误</td>
+              <td>夸夸刷 10 讲与事业编评价专题 · 新下反对、新套路、三大评价题型与 12 大谬误</td>
             </tr>
           </tbody>
         </table>

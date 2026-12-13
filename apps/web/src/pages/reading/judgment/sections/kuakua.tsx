@@ -1,5 +1,10 @@
 import type { ReactElement } from 'react'
 import { Card, ExerciseCard, ExerciseTitle } from '@/components/content'
+import {
+  EvalFallacyAnlesiSteps,
+  EvalProcessFoxiSteps,
+  EvalTwoSidesSteps,
+} from '../components/StepDiagrams'
 
 /**
  * 夸夸刷 10 讲 · 母题模型、新下反对、新套路与事业编评价专题
@@ -159,52 +164,144 @@ export default function KuakuaSection(): ReactElement {
         </div>
       </Card>
 
-      {/* 4. 事业编专属：评价类考点全补齐 */}
+      {/* 4. 事业编专属：论证评价类题型全体系（程意 3 讲完整版） */}
       <Card>
-        <h3><span className="dot" style={{ background: '#7c3aed' }}></span>10.4 事业编专属 · 评价类高频逻辑谬误全集（补齐小红书专题）</h3>
-        <p>事业单位职测（联考 A/B/C/D/E 及各省事业编）对<b>评价型（指出论证错误 / 找相似推理结构 / 反驳推理不成立）</b>考查频次远高于国考。除基础 9 大谬误外，必须补齐以下 <b>6 大事业编高频谬误</b>：</p>
+        <h3><span className="dot" style={{ background: '#7c3aed' }}></span>10.4 事业编专属 · 论证评价类题型全体系（程意精讲 3 讲）</h3>
+        <p>事业单位职测（联考 A/B/C/D/E 及各省事业编）对<b>论证评价类</b>考查频次远高于国考。程意将其完整归纳为<b>三大常考类型</b>，贯穿全程的最高总口诀只有六个字：<b>“问什么，做什么”</b>——不带预设立场，精准对应问法与选项。</p>
+        <div className="jingle">
+          <div className="jt">🧭 事业单位论证评价 · 三大常考类型总览</div>
+          <b>类型一 · 考查逻辑错误：</b>识别题干论证所犯的逻辑谬误，或选出逻辑错误最相似的选项（掌握 <b>12 大常见谬误</b>）。<br />
+          <b>类型二 · 两面验证类：</b>问“回答以下哪项最重要 / 最关键 / 最相关 / 最不相关”，选项多为“是否 / 能否”两面项，用<b>正反两面一撑一拆</b>验真身。<br />
+          <b>类型三 · 考查对于论证过程的理解：</b>指哪打哪——要么直接概括某人的<b>论证方法/缺陷</b>，要么判断甲对乙起的作用是打在<b>论据（理由）</b>还是<b>结论</b>。
+        </div>
+
+        {/* 类型一 */}
+        <h4>一、类型一：考查逻辑错误（12 大常见逻辑谬误全集）</h4>
+        <p>
+          <span className="pill pill-key">识别标志</span>
+          ① 问法直接提示：“以下哪项表述最为准确地指出了题干 XX 论证的<b>错误</b>？” / “下列与题干中的<b>逻辑错误</b>最相似的是？”；
+          ② 问法无提示时，看<b>选项</b>——选项都在评判题干的逻辑错误。
+        </p>
         <div className="tbl-scroll-x">
           <table className="tight">
             <thead>
-              <tr><th style={{ width: '115px' }}>事业编高频谬误</th><th>识别标志（秒认特征）</th><th>经典考场例句</th></tr>
+              <tr><th style={{ width: '115px' }}>12 大常见谬误</th><th>程意板书核心定义</th><th>讲义原例（秒记画面）</th></tr>
             </thead>
             <tbody>
               <tr>
-                <td><b>合成 / 分解谬误（集合体谬误）</b></td>
-                <td data-label="识别标志">把“整体/集合的属性”直接套给“个体”，或把“个体属性”相加推给“整体”</td>
-                <td data-label="经典例句">“中国运动员很强，小张是中国运动员，所以小张很强”；“每个零件都很轻，所以整台机器一定很轻”</td>
+                <td><b>1. 以偏概全</b></td>
+                <td data-label="核心定义">仅根据少数的、个别的例子，就推出了普遍性的结论</td>
+                <td data-label="讲义原例">我的一个四川朋友爱吃甜食，所以，四川人都爱吃甜食。</td>
               </tr>
               <tr>
-                <td><b>以偏概全（轻率概括）</b></td>
-                <td data-label="识别标志">仅凭极少数特殊个例就得出全体规律</td>
-                <td data-label="经典例句">“我认识的两个程序员都很内向，所以所有程序员都内向”</td>
+                <td><b>2. 不当类比</b></td>
+                <td data-label="核心定义">把表面相似、本质不同的事物放在一起比较论证，得出结论</td>
+                <td data-label="讲义原例">大脑和计算机都可计算。计算机可删除文件，所以，大脑可删除记忆。</td>
               </tr>
               <tr>
-                <td><b>滑坡谬误</b></td>
-                <td data-label="识别标志">无充分依据地用一连串“如果……就会……最终必然灾难”强行推演</td>
-                <td data-label="经典例句">“今天允许迟到 1 分钟，明天就会迟到 1 小时，最后公司必然倒闭”</td>
+                <td><b>3. 滑坡谬误</b></td>
+                <td data-label="核心定义">使用连串的因果推论，却夸大了每个环节的因果强度，而得到不合理的结论</td>
+                <td data-label="讲义原例">失了一颗马蹄钉，丢了一个马蹄铁；……损了一位国王，输了一场战争，亡了一个帝国。</td>
               </tr>
               <tr>
-                <td><b>稻草人谬误</b></td>
-                <td data-label="识别标志">故意曲解、夸大对方观点，再去攻击这个被歪曲的靶子</td>
-                <td data-label="经典例句">甲：“应增加公园绿地预算。”乙：“你难道想把教育和医疗经费全砍光吗？”</td>
+                <td><b>4. 偷换概念</b></td>
+                <td data-label="核心定义">在一个论证过程中把同一词语的前后概念悄悄偷换</td>
+                <td data-label="讲义原例">甲：“我能用蓝笔墨水写出红字。”甲提笔写了一个汉字“红”（红颜色的字 → 汉字“红”）。</td>
               </tr>
               <tr>
-                <td><b>诉诸众人（从众谬误）</b></td>
-                <td data-label="识别标志">以“大家都这么认为 / 多数人买”代替客观证据</td>
-                <td data-label="经典例句">“这款保健品销量全国第一，大家都买，所以肯定有效”</td>
+                <td><b>5. 转移话题</b></td>
+                <td data-label="核心定义">用另一个话题去代换原来所论证的话题（答非所问）</td>
+                <td data-label="讲义原例">领导：“你为什么迟到？”小张：“这是我第一次迟到。”</td>
               </tr>
               <tr>
-                <td><b>诉诸人身（人身攻击）</b></td>
-                <td data-label="识别标志">不反驳对方论点，转而攻击对方的身份、人品或动机</td>
-                <td data-label="经典例句">“他自己都没考上研究生，所以他讲的考研方法肯定不对”</td>
+                <td><b>6. 诉诸无知</b></td>
+                <td data-label="核心定义">断定一件事物正确只因未被证明错误；或断定错误只因未被证明正确</td>
+                <td data-label="讲义原例">尚无证据证明上帝存在，因此上帝不存在。</td>
+              </tr>
+              <tr>
+                <td><b>7. 诉诸权威</b></td>
+                <td data-label="核心定义">单纯靠权威性来加强或反驳论点，对论证本身不做任何讨论</td>
+                <td data-label="讲义原例">因为亚里士多德认同“地心说”，所以“地心说”一定是正确的。</td>
+              </tr>
+              <tr>
+                <td><b>8. 自相矛盾</b></td>
+                <td data-label="核心定义">论据与结论存在矛盾，或对同一对象做出两个互相矛盾的断定</td>
+                <td data-label="讲义原例">我认为你做的都对，但是第二个步骤不对。</td>
+              </tr>
+              <tr>
+                <td><b>9. 强加因果</b></td>
+                <td data-label="核心定义">把没有直接因果联系的两个事件强行联系起来，建立导致关系</td>
+                <td data-label="讲义原例">我已经工作了 20 年，所以这次问题不可能是我造成的。</td>
+              </tr>
+              <tr>
+                <td><b>10. 因果倒置</b></td>
+                <td data-label="核心定义">把原因和结果相互颠倒（与削弱中的因果倒置同理）</td>
+                <td data-label="讲义原例">90% 的富豪每天喝咖啡，所以喝咖啡能致富（真实可能是富豪因 → 喝咖啡果）。</td>
+              </tr>
+              <tr>
+                <td><b>11. 绝对表述</b></td>
+                <td data-label="核心定义">把可能性的关系，使用绝对化的语言进行表达</td>
+                <td data-label="讲义原例">新闻报道很多人辞职创业成功了。所以，辞职创业一定能成功。</td>
+              </tr>
+              <tr>
+                <td><b>12. 非黑即白</b><br /><span style={{ fontSize: '0.82em', color: '#64748b' }}>（非此即彼）</span></td>
+                <td data-label="核心定义">认为只有 2 种情况，刻意忽略其他中间或并存情况</td>
+                <td data-label="讲义原例">老师说：“不要留长头发。”学生说：“那我只能剃光头了？”</td>
               </tr>
             </tbody>
           </table>
         </div>
+        <div className="kp-meta">
+          <div><b>考场高频补充：</b>① <b>集合体（合成/分解）谬误</b>（本质属偷换概念：把整体属性套给个体，如“鲁迅的著作”）；② <b>稻草人谬误</b>（曲解夸大对方观点再攻击）；③ <b>诉诸众人 / 诉诸人身</b>（以“大家都买”或攻击对方人品代替实质论证）。</div>
+        </div>
 
         <ExerciseCard>
-          <ExerciseTitle>母题 3 · 事业编评价型（集合体谬误 vs 偷换概念）</ExerciseTitle>
+          <ExerciseTitle>例题 1 · 类型一：论证错误最为相似（安乐死合法化讨论）</ExerciseTitle>
+          <div className="q">
+            就“我国是否应当允许安乐死合法化”展开讨论，四人发言如下：<br />
+            <b>甲：</b>身患绝症极度痛苦者有权解脱，对自己、家属和社会都有益，且世界上<b>有些国家</b>已通过立法允许安乐死，因此<b>我国</b>应当允许安乐死合法化。<br />
+            <b>乙：</b>我国不应当允许安乐死合法化；从他国看通常由<b>医院</b>实施，但医院难判断真实意愿且违背救死扶伤伦理。<br />
+            <b>丙：</b>法律不禁止对<b>动物</b>实施安乐死，且实验室有明确指南流程，那么<b>对人</b>实施安乐死也是可行的。<br />
+            <b>丁：</b>目前法律虽禁止，但该行为有现实需求、总会有人去做，因此应当修改法律。<br />
+            上述四人中，论证错误<b>最为相似</b>的是：
+          </div>
+          <ul className="ex-opts">
+            <li><b>A.</b> 甲和丙</li>
+            <li><b>B.</b> 乙和丙</li>
+            <li><b>C.</b> 乙和丁</li>
+            <li><b>D.</b> 丙和丁</li>
+          </ul>
+          <div className="a">
+            <EvalFallacyAnlesiSteps />
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">逐人定型</span><div className="st-v"><b>甲</b>：由“有些国家立法”推“我国应立法”（国情/制度本质不同）→ <b>不当类比</b>；<b>乙</b>：题干问“应否合法化”，却转去谈“医院实施难、违背伦理”→ <b>转移话题</b>；<b>丙</b>：由“动物可行”推“对人可行”（动物与人本质不同）→ <b>不当类比</b>；<b>丁</b>：由“有需求、有人做”推“应当改法”→ <b>强加因果</b>。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">甲和丙均犯了“不当类比”错误。<span className="ans-pill">选 A</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 2 · 类型一：精准指出论证错误（AI 主播）</ExerciseTitle>
+          <div className="q">
+            <b>网友 1：</b>既然 AI 主播能<b>模拟</b>真人主播，那么 AI 主播<b>必然能取代</b>真人主播。<br />
+            以下哪项表述<b>最为准确地</b>指出了网友 1 论证的错误？
+          </div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 由被模拟未必能得出被取代</li>
+            <li><b>B.</b> AI 主播仍然是由真人控制的</li>
+            <li><b>C.</b> 没有真人主播就没有 AI 主播</li>
+            <li><b>D.</b> AI 主播与真人主播各有所长</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">看问法</span><div className="st-v">问的是“指出论证的<b>错误</b>”（评价型），不是普通削弱题！网友 1 的推理链是：<code>能模拟 → 必然能取代</code>。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">A 直接点破“模拟”推不出“必然取代”的逻辑漏洞（强加因果/绝对表述）；B、C、D 都在补充外部事实来削弱结论，未直接指出论证本身的逻辑错误。<span className="ans-pill">选 A</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <ExerciseCard>
+          <ExerciseTitle>附例 · 集合体谬误 vs 偷换概念（鲁迅的著作）</ExerciseTitle>
           <div className="q">
             “鲁迅的著作不是一天能读完的，《孔乙己》是鲁迅的著作，所以《孔乙己》不是一天能读完的。”<br />
             下列与上述推理所犯逻辑错误<b>最为相似</b>的是：
@@ -217,8 +314,133 @@ export default function KuakuaSection(): ReactElement {
           </ul>
           <div className="a">
             <div className="ex-steps">
-              <div className="ex-step"><span className="st-k">定谬误</span><div className="st-v">大前提“鲁迅的著作”是<b>集合概念</b>（全部作品总和），小前提“鲁迅的著作”是<b>非集合概念</b>（指其中一篇），犯了<b>偷换概念 / 分解（集合体）谬误</b>。</div></div>
+              <div className="ex-step"><span className="st-k">定谬误</span><div className="st-v">大前提“鲁迅的著作”是<b>集合概念</b>（全部作品总和），小前提“鲁迅的著作”是<b>非集合概念</b>（其中一篇），犯了<b>偷换概念 / 分解（集合体）谬误</b>。</div></div>
               <div className="ex-step"><span className="st-k st-ans">比对</span><div className="st-v">A 中“哺乳动物不会灭绝”是集合概念，“东北虎是哺乳动物”是个体类别，错误完全一致（B、C 为有效三段论，D 为假言否前）。<span className="ans-pill">选 A</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        {/* 类型二 */}
+        <h4>二、类型二：两面验证类（正反一撑一拆）</h4>
+        <p>
+          <span className="pill pill-key">识别标志</span>
+          ① 问法：“为了对上述断定做出评价，回答以下哪项<b>最重要 / 最关键 / 最相关</b>？”（含反向问法：<b>最不相关 / 除哪项外都是重要的</b>）；
+          ② 选项特征：多为<b>两面项</b>（是否、能否……，或一般疑问句）。<br />
+          <span className="pill pill-key">解题思路</span>
+          分别代入<b>正反两面回答</b>：若一面能<b>支持（加强）</b>、另一面能<b>削弱</b>题干论证，则该项为关键项；若一眼看出某项明显<b>无关</b>，直接跳过验证（反向问法中直接秒选无关项）。
+        </p>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 3 · 类型二：两面验证反向问法（奶牛听音乐产奶）</ExerciseTitle>
+          <div className="q">
+            某文章称：给奶牛播放舒缓音乐后，产奶量提高 30%、牛奶蛋白质含量更高；某学者解释称舒缓音乐能改善奶牛消化吸收与心情。<br />
+            为了评估该文章的真实性，回答以下哪项<b>最不相关</b>？
+          </div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 该学者的解释是否具有可靠的理论支持</li>
+            <li><b>B.</b> 听与不听音乐的奶牛，其他养殖条件是否完全相同</li>
+            <li><b>C.</b> 该方法是否具有大面积推广的可行性</li>
+            <li><b>D.</b> 没听舒缓音乐的奶牛产奶量是否也提高了</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">逐项两面验</span><div className="st-v">A：有可靠理论↑ / 无可靠理论↓（相关）；B：其他条件相同排他因↑ / 不同则另有他因↓（相关）；D：没听也提高说明无关音乐↓ / 没听没提高则加强↑（相关）。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">秒锁无关</span><div className="st-v">题干评估的是文章结论的<b>真实性</b>，C 问的是“能否大面积推广”（可行性/实用性），与真假完全无关。<span className="ans-pill">选 C</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 4 · 类型二：双变量混杂反向问法（AI 主播收视率）</ExerciseTitle>
+          <div className="q">
+            <b>网友 3：</b>AI 主播主持的新闻节目平均收视率达 5%，真人主播主持的美食节目平均收视率仅 1%，可见观众更喜欢 AI 主播。<br />
+            为了评价网友 3 的论证，回答以下哪项问题<b>除哪项外都是重要的</b>？
+          </div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 美食节目播出期间是否有重大新闻热点事件发生</li>
+            <li><b>B.</b> 使用 AI 主播之前，该新闻节目的平均收视率是多少</li>
+            <li><b>C.</b> 有多少观众既收看了新闻节目又收看了美食节目</li>
+            <li><b>D.</b> 两档节目的制作水平、播出时段是否存在差异</li>
+          </ul>
+          <div className="a">
+            <EvalTwoSidesSteps />
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">拆双变量</span><div className="st-v">网友 3 把“AI vs 真人主播”和“新闻 vs 美食节目”两个变量混在一起比！A（热点事件他因：是↓/否↑）、B（纵向对比：原先就 5%↓ / 原先低于 5%↑）、D（制作水平与时段他因：是↓/否↑）均直接影响归因。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">C 问“同时收看两档节目的重合观众数”，既不能解释 5% 与 1% 的差距，也不影响观众是否更偏爱 AI 主播，属于无关项。<span className="ans-pill">选 C</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        {/* 类型三 */}
+        <h4>三、类型三：考查对于论证过程的理解（指哪打哪）</h4>
+        <p>
+          <span className="pill pill-key">两大考法</span>
+          <b>（一）直接评价 XX 的话：</b>概括其使用的论证方法（如类比论证、举例反驳等）或指出逻辑缺陷；<br />
+          <b>（二）评价 XX 对其他人的话起的作用：</b>判断是削弱还是加强，且必须精准分辨炮火打在<b>论据（理由）</b>还是<b>结论（观点）</b>上，千万别把“反驳理由”误选成“反驳结论”！
+        </p>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 5 · 类型三（一）：概括论证方法（大学生兼职）</ExerciseTitle>
+          <div className="q">
+            辩论赛中，反方提出“大学生兼职会导致学习成绩下降”。正方反驳道：“一个人因为蛀牙吃苹果导致牙疼，怎么能将责任赖在苹果身上呢？”<br />
+            正方在反驳中使用的论证方式是：
+          </div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 指出反方论证犯了因果倒置的错误</li>
+            <li><b>B.</b> 通过构造一个类比论证来反驳对方的观点</li>
+            <li><b>C.</b> 通过举出反例来直接推翻对方论据</li>
+            <li><b>D.</b> 指出反方观点存在自相矛盾</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">指哪打哪</span><div className="st-v">正方拿“蛀牙吃苹果牙疼（责任在蛀牙不在苹果）”类比“大学生兼职成绩下降（责任在自身管理不在兼职）”，属于典型的<b>类比论证</b>。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">排干扰</span><div className="st-v">并未说“成绩差导致兼职”（排 A），也不是兼职成绩好的真实反例（排 C），更无自相矛盾（排 D）。<span className="ans-pill">选 B</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 6 · 类型三（二）：辨析多人立场与作用（恶劣天气点外卖）</ExerciseTitle>
+          <div className="q">
+            关于“恶劣天气应不应该点外卖”，反方认为“不应点外卖”，正方认为“可以点外卖”。四位网友留言如下：<br />
+            <b>网友 2：</b>我身边的朋友都反对在恶劣天气点外卖。<br />
+            <b>网友 4：</b>经常吃外卖本来就非常伤害身体健康。<br />
+            <b>网友 7：</b>与其争论点不点外卖，不如平台完善恶劣天气配送应急机制、保障骑手权益。<br />
+            <b>网友 8：</b>点不点外卖是消费者和骑手双方的自由选择。<br />
+            以下哪位网友的发言<b>不支持任何一方观点，但提出了相关的新观点</b>？
+          </div>
+          <ul className="ex-opts">
+            <li><b>A.</b> 网友 2</li>
+            <li><b>B.</b> 网友 4</li>
+            <li><b>C.</b> 网友 7</li>
+            <li><b>D.</b> 网友 8</li>
+          </ul>
+          <div className="a">
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">逐一归类</span><div className="st-v">网友 2 站在反方（支持反方）；网友 8 强调双方自由（支持正方）；网友 4 谈“经常吃外卖伤健康”，偏离“恶劣天气”核心话题（无关）；<b>网友 7</b> 不选边站，而是切入“完善平台配送应急机制保障骑手权益”，紧扣话题且提出新观点。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">结论</span><div className="st-v">严格满足“不支持任何一方 + 提出相关新观点”的是网友 7。<span className="ans-pill">选 C</span></div></div>
+            </div>
+          </div>
+        </ExerciseCard>
+
+        <ExerciseCard>
+          <ExerciseTitle>例题 7 · 类型三（二）：反驳理由 vs 反驳结论（“佛系”生活态度）</ExerciseTitle>
+          <div className="q">
+            <b>丙：</b>“佛系”代表了人对环境的主动适应，<b>因为</b>人既然无法改变环境，就只能改变自己的心态。<br />
+            <b>丁：</b>我不同意丙的说法，<b>因为</b>环境并不是一成不变的，环境恰恰要靠大家“不佛系”的努力去改变。<br />
+            关于丁对丙的评价，以下表述最为准确的是：
+          </div>
+          <ul className="ex-opts ex-opts-1">
+            <li><b>A.</b> 丁直接反驳了丙论证的理由</li>
+            <li><b>B.</b> 丁直接反驳了丙论证的结论</li>
+            <li><b>C.</b> 丁通过举反例削弱了丙的结论</li>
+            <li><b>D.</b> 丁转移了丙所讨论的核心话题</li>
+          </ul>
+          <div className="a">
+            <EvalProcessFoxiSteps />
+            <div className="ex-steps">
+              <div className="ex-step"><span className="st-k">拆结构</span><div className="st-v">丙的<b>结论</b>：“佛系”代表人对环境的主动适应；丙的<b>论据（理由）</b>：人无法改变环境，只能改心态。</div></div>
+              <div className="ex-step"><span className="st-k st-ans">看落点</span><div className="st-v">丁说“环境不是一成不变的，要靠不佛系去改变”，直接否定的是丙的“人无法改变环境”这一<b>前提/理由</b>，并未直接讨论“佛系算不算主动适应”（结论）。<span className="ans-pill">选 A</span></div></div>
             </div>
           </div>
         </ExerciseCard>

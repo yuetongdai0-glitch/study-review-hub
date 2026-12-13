@@ -201,7 +201,8 @@ export default function Mod2Subtypes(): ReactElement {
 
         <div className="jingle">
           <div className="jt">✏️ 评价型一句话总结</div>
-          <b>只抠骨架不看内容：必然性用字母代概念，可能性概括推论方式，谬误题对照九大错误直接认型。</b>
+          <b>只抠骨架不看内容：必然性用字母代概念，可能性概括推论方式，谬误题对照九大错误直接认型。</b><br />
+          备考事业单位联考（职测 A/B/C/D/E）请继续精读 <b>10.4 事业编论证评价三大题型</b>（12 大常见逻辑谬误全集、两面验证法、论证过程理解）。
         </div>
       </Card>
     </>

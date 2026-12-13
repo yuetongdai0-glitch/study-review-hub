@@ -913,3 +913,111 @@ export function CausalReverseEx2Steps(): ReactElement {
     </div>
   )
 }
+
+/** 10.4 类型一例 1：安乐死 4 人谬误对照板书图 */
+export function EvalFallacyAnlesiSteps(): ReactElement {
+  return (
+    <div className="jg-step-grid jg-step-grid-2" role="group" aria-label="安乐死四人谬误对照板书图">
+      <div className="jg-step-card">
+        <div className="jg-step-head"><span className="jg-step-no">第 1 步</span><span>逐人画箭线定谬误</span></div>
+        <table className="jg-mini-tbl">
+          <thead><tr><th>发言人</th><th>推理骨架</th><th>所犯谬误</th></tr></thead>
+          <tbody>
+            <tr><td><b>甲</b></td><td>有些国家 → 我国</td><td className="is-hit">不当类比</td></tr>
+            <tr><td><b>乙</b></td><td>该不该立法 → 医院难办</td><td className="is-note">转移话题</td></tr>
+            <tr><td><b>丙</b></td><td>动物可行 → 对人可行</td><td className="is-hit">不当类比</td></tr>
+            <tr><td><b>丁</b></td><td>有需求有人做 → 应改法</td><td className="is-x">强加因果</td></tr>
+          </tbody>
+        </table>
+        <div className="jg-step-cap">先别管立场，每人只抠“论据 → 结论”</div>
+      </div>
+
+      <div className="jg-step-card is-ans">
+        <div className="jg-step-head"><span className="jg-step-no">第 2 步</span><span>同类配对锁甲与丙</span></div>
+        <svg viewBox="0 0 220 82" className="jg-step-svg">
+          <rect x={8} y={10} width={88} height={24} rx={5} fill="#dcfce7" stroke="#dc2626" strokeWidth={1.6} />
+          <text x={52} y={26} textAnchor="middle" fontSize={9.5} fontWeight={800} fill="#15803d">甲：他国 → 我国</text>
+          <rect x={8} y={46} width={88} height={24} rx={5} fill="#dcfce7" stroke="#dc2626" strokeWidth={1.6} />
+          <text x={52} y={62} textAnchor="middle" fontSize={9.5} fontWeight={800} fill="#15803d">丙：动物 → 人类</text>
+          <path d="M96,22 L126,40 M96,58 L126,40" stroke="#dc2626" strokeWidth={1.8} fill="none" />
+          <rect x={128} y={24} width={84} height={32} rx={6} fill="#fee2e2" stroke="#dc2626" strokeWidth={1.7} />
+          <text x={170} y={44} textAnchor="middle" fontSize={10.5} fontWeight={800} fill="#991b1b">均属不当类比</text>
+        </svg>
+        <div className="jg-step-cap">本质不同硬类比 ⇒ 甲和丙最相似(A)</div>
+      </div>
+    </div>
+  )
+}
+
+/** 10.4 类型二：两面验证分叉与 AI 主播双变量拆解图 */
+export function EvalTwoSidesSteps(): ReactElement {
+  return (
+    <div className="jg-step-grid jg-step-grid-2" role="group" aria-label="两面验证分叉与双变量对照图">
+      <div className="jg-step-card">
+        <div className="jg-step-head"><span className="jg-step-no">核心心法</span><span>正反两面一撑一拆</span></div>
+        <svg viewBox="0 0 220 84" className="jg-step-svg">
+          <rect x={6} y={28} width={66} height={28} rx={6} fill="#dbeafe" stroke="#2563eb" strokeWidth={1.4} />
+          <text x={39} y={46} textAnchor="middle" fontSize={9.5} fontWeight={700} fill="#1d4ed8">是否 / 能否?</text>
+          <path d="M72,38 L108,20" stroke="#15803d" strokeWidth={1.8} fill="none" />
+          <path d="M72,46 L108,64" stroke="#dc2626" strokeWidth={1.8} fill="none" />
+          <rect x={110} y={8} width={102} height={24} rx={5} fill="#dcfce7" stroke="#15803d" strokeWidth={1.3} />
+          <text x={161} y={24} textAnchor="middle" fontSize={9.5} fontWeight={700} fill="#15803d">答“是” ⇒ 加强 ↑</text>
+          <rect x={110} y={52} width={102} height={24} rx={5} fill="#fee2e2" stroke="#dc2626" strokeWidth={1.3} />
+          <text x={161} y={68} textAnchor="middle" fontSize={9.5} fontWeight={700} fill="#991b1b">答“否” ⇒ 削弱 ↓</text>
+        </svg>
+        <div className="jg-step-cap">两面各起支持/削弱 ⇒ 关键项；无关直接跳</div>
+      </div>
+
+      <div className="jg-step-card is-ans">
+        <div className="jg-step-head"><span className="jg-step-no">AI 主播例</span><span>拆双变量排无关 C</span></div>
+        <table className="jg-mini-tbl">
+          <thead><tr><th>对比组</th><th>变量① 主播</th><th>变量② 节目</th><th>收视</th></tr></thead>
+          <tbody>
+            <tr><td>甲组</td><td className="is-ok">AI 主播</td><td className="is-note">新闻节目</td><td><b>5%</b></td></tr>
+            <tr><td>乙组</td><td>真人主播</td><td className="is-note">美食节目</td><td>1%</td></tr>
+          </tbody>
+        </table>
+        <div className="jg-step-cap">A/B/D 均控他因或纵向对比；C 重合观众数无关(选 C)</div>
+      </div>
+    </div>
+  )
+}
+
+/** 10.4 类型三例 3：“佛系”反驳理由 vs 反驳结论精准定位图 */
+export function EvalProcessFoxiSteps(): ReactElement {
+  return (
+    <div className="jg-step-grid jg-step-grid-2" role="group" aria-label="反驳理由与反驳结论精准定位图">
+      <div className="jg-step-card">
+        <div className="jg-step-head"><span className="jg-step-no">第 1 步</span><span>拆丙的“理由 → 结论”</span></div>
+        <svg viewBox="0 0 220 76" className="jg-step-svg">
+          <rect x={6} y={14} width={96} height={34} rx={6} fill="#fef3c7" stroke="#d97706" strokeWidth={1.5} />
+          <text x={54} y={29} textAnchor="middle" fontSize={9} fontWeight={700} fill="#92400e">论据（理由）</text>
+          <text x={54} y={42} textAnchor="middle" fontSize={8.5} fill="#78350f">无法改变环境</text>
+          <line x1={102} y1={31} x2={122} y2={31} stroke="#0f766e" strokeWidth={1.8} />
+          <polygon points="124,31 117,27 117,35" fill="#0f766e" />
+          <rect x={126} y={14} width={88} height={34} rx={6} fill="#dbeafe" stroke="#2563eb" strokeWidth={1.4} />
+          <text x={170} y={29} textAnchor="middle" fontSize={9} fontWeight={700} fill="#1d4ed8">结论（观点）</text>
+          <text x={170} y={42} textAnchor="middle" fontSize={8.5} fill="#1e3a8a">佛系＝主动适应</text>
+          <text x={110} y={66} textAnchor="middle" fontSize={9} fill="#475569">看清“因为”后面是理由，前面是结论</text>
+        </svg>
+        <div className="jg-step-cap">丙先亮结论，后用“因为”补理由</div>
+      </div>
+
+      <div className="jg-step-card is-ans">
+        <div className="jg-step-head"><span className="jg-step-no">第 2 步</span><span>丁的炮火打在哪里？</span></div>
+        <svg viewBox="0 0 220 76" className="jg-step-svg">
+          <rect x={6} y={8} width={96} height={28} rx={5} fill="#fee2e2" stroke="#dc2626" strokeWidth={1.8} />
+          <text x={54} y={26} textAnchor="middle" fontSize={9} fontWeight={800} fill="#991b1b">丙理由：环境不可变</text>
+          <rect x={126} y={8} width={88} height={28} rx={5} fill="#f1f5f9" stroke="#94a3b8" strokeWidth={1.2} />
+          <text x={170} y={26} textAnchor="middle" fontSize={9} fill="#64748b">丙结论：主动适应</text>
+          <rect x={10} y={48} width={114} height={22} rx={5} fill="#dcfce7" stroke="#15803d" strokeWidth={1.5} />
+          <text x={67} y={63} textAnchor="middle" fontSize={9} fontWeight={800} fill="#15803d">丁：环境可变，靠不佛系</text>
+          <line x1={54} y1={48} x2={54} y2={38} stroke="#dc2626" strokeWidth={2} />
+          <polygon points="54,36 50,42 58,42" fill="#dc2626" />
+          <text x={170} y={62} textAnchor="middle" fontSize={9} fontWeight={700} fill="#dc2626">精准打理由(A)</text>
+        </svg>
+        <div className="jg-step-cap">直接反驳丙的论据/理由 ⇒ 选 A，排 B</div>
+      </div>
+    </div>
+  )
+}
