@@ -213,8 +213,9 @@ export default function Cd4(): ReactElement {
       <Cd4Ex id="evalForms" />
 
       <div className="kp">
-        <div className="kp-t"><span className="dot"></span>品德评价法之一 · 奖励：正确运用 · 适度作用 · 过度弊端</div>
+        <div className="kp-t"><span className="dot"></span>品德评价法 · 奖励与惩罚：正确运用 · 适度作用 · 过度弊端</div>
         <div className="kp-c">
+          <p><b>一、奖励</b></p>
           <p><b>1. 正确运用奖励，需要：</b></p>
           <ul>
             <li>① <b>选择确定可以得到奖励的具体行为而非概括性行为</b>。如可以奖励学生<b>爱护公物</b>，但切忌直接表扬“你真棒”——概括性表扬指向“人”，具体表扬指向“事”，前者易造成自我认知偏差，后者才能明确行为标准。</li>
@@ -233,15 +234,7 @@ export default function Cd4(): ReactElement {
             <li>② 学生容易出现<b>自我认知的错误</b>，过高地评价自我；</li>
             <li>③ <b>难以适应新环境</b>，适应性差。</li>
           </ul>
-          <div className="mk"><b>【口诀】</b>奖励三要：具体、适人、重内部；过度三害：自负、错认、难适应。</div>
-          <div className="kt"><b>考察角度</b>：辨析题“要关爱学生就要多表扬鼓励”——重点说<b>过度奖励的弊端</b>＋合理惩罚的作用，并谈如何正确使用奖惩。</div>
-        </div>
-      </div>
-      <Cd4Ex id="praiseOnly" />
-
-      <div className="kp">
-        <div className="kp-t"><span className="dot"></span>品德评价法之二 · 惩罚：正确运用 · 适度作用 · 过度弊端</div>
-        <div className="kp-c">
+          <p><b>二、惩罚</b></p>
           <p><b>1. 正确运用惩罚，需要：</b></p>
           <ul>
             <li>① <b>严格避免体罚或变相体罚</b>。体罚、变相体罚（罚站过久、罚抄大量作业、罚款、侮辱性惩罚）侵害学生身心健康与人格尊严，属违法违规行为。</li>
@@ -260,10 +253,18 @@ export default function Cd4(): ReactElement {
             <li>② <b>伤害学生自尊心</b>，打击学生自信心；</li>
             <li>③ 容易造成学生<b>逆反或对立情绪</b>，影响师生关系。</li>
           </ul>
-          <div className="mk"><b>【口诀】</b>惩罚三要：不体罚、讲关联、明方向；过度三害：焦虑、伤自尊、致对立。</div>
-          <div className="kt"><b>考察角度</b>：案例分析题考教师罚抄百遍、罚站半天、当众羞辱——属<b>变相体罚</b>与<b>过度惩罚</b>，违背尊重与严格要求相结合原则。</div>
+          <div className="mk">
+            <b>【口诀】</b>奖励三要：具体、适人、重内部；过度三害：自负、错认、难适应。<br />
+            惩罚三要：不体罚、讲关联、明方向；过度三害：焦虑、伤自尊、致对立。
+          </div>
+          <div className="kt">
+            <b>考察角度：</b><br />
+            ① 辨析题“要关爱学生就要多表扬鼓励”——重点说<b>过度奖励的弊端</b>＋合理惩罚的作用，并谈如何正确使用奖惩。<br />
+            ② 案例分析题考教师罚抄百遍、罚站半天、当众羞辱——属<b>变相体罚</b>与<b>过度惩罚</b>，违背尊重与严格要求相结合原则。
+          </div>
         </div>
       </div>
+      <Cd4Ex id="praiseOnly" />
       <Cd4Ex id="copy100" />
 
       <div className="kp">
