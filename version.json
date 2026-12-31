@@ -1,0 +1,8 @@
+{
+  "app": "study-hub",
+  "version": "2.0.4",
+  "buildId": "2.0.4-de6d63d4",
+  "builtAt": "2026-12-31T08:35:18.517Z",
+  "htmlCache": "network-first-offline-fallback",
+  "assetCache": "precache-and-immutable-per-build"
+}
