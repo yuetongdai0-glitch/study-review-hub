@@ -180,40 +180,39 @@ test('首页不再放安装包下载入口', async () => {
 
 test('刷新与滚动行为的关键实现存在', async () => {
   /*
-   * ⚠️ 这条需求**已经反过来了**，别再改回去。
-   *
-   * 旧行为：`scrollRestoration = 'manual'` + 每次换页 `scrollTo(0,0)`，
-   * 理由是「从科目页退回总览时不要停在半截」。
-   * 但用户后来说：「不要每次刷新或者锁屏后就回到顶部了 希望保留位置
+   * 用户原话：「不要每次刷新或者锁屏后就回到顶部了 希望保留位置
    * 包括从这返回到总栏也是」「不要滚动动画 也不要有一帧的卡顿 要流畅」
    * 「也不要干预正常滚动行为」。
    *
-   * 现在的正确行为：
-   * - 浏览器原生恢复（auto）拿回来，但**按 pathname 自己记**，各科目互不覆盖；
-   * - 同页刷新/锁屏解锁 → 回原位；换到别页 → 用那页自己的旧位置；
-   * - `behavior: 'instant'`，不做平滑动画；不逐帧 scrollTo（那才是一帧卡顿的来源）。
+   * HashRouter + 懒加载场景下浏览器原生 scrollRestoration='auto' 会在骨架屏阶段把位置拉回 0，
+   * 因此统一设为 'manual'，由 ScrollToTop 按路径持久化并在真实正文挂载后瞬时恢复：
+   * - 滚动 200ms 防抖落盘 + visibilitychange(hidden)/pagehide/beforeunload/freeze 多通道保存；
+   * - 同时存像素 y 与章节锚点（sectionId + sectionOffset），不因高度变化越界归零；
+   * - 瞬时 `window.scrollTo(0, y)`，不做平滑动画；用户一旦滑屏/滚轮立刻交还控制权。
    */
   const scroll = await readFile(new URL('../src/components/features/ScrollToTop.tsx', import.meta.url), 'utf8')
 
-  // 必须交回浏览器原生恢复（manual 会让"刷新"这条路径没人管，必然回顶部）
+  // 懒加载 HashRouter 下统一由 ScrollToTop 接管恢复，避免浏览器在骨架屏时把位置拉回 0
   assert.match(
     scroll,
-    /scrollRestoration\s*=\s*'auto'/,
-    '要恢复浏览器原生滚动恢复；manual 会让刷新必然回到顶部'
+    /scrollRestoration\s*=\s*'manual'/,
+    'HashRouter 懒加载页应设 scrollRestoration = manual，避免浏览器在骨架屏时覆盖恢复位置'
   )
-  assert.ok(!/scrollRestoration\s*=\s*'manual'/.test(scroll), '不能再设成 manual')
 
-  // 按路径分别记忆
+  // 按路径分别记忆 + 章节锚点 + 多通道持久化
   assert.match(scroll, /KEY_PREFIX\s*=\s*'study-hub:scroll:'/, '要按 pathname 分键记位置')
-  assert.match(scroll, /writePos\(prev, lastYRef\.current\)/, '离开上一页时要落盘它的位置')
-  assert.match(scroll, /const saved = readPos\(pathname\)/, '进入页面时要读回它自己的位置')
+  assert.match(scroll, /writePos\(prev, lastPosRef\.current\)/, '离开上一页时要直接用缓存位置落盘')
+  assert.match(scroll, /const saved = readPos\(path\)/, '进入页面时要读回它自己的位置')
+  assert.match(scroll, /visibilitychange/, '移动端切后台/锁屏必须监听 visibilitychange 落盘')
+  assert.match(scroll, /SAVE_DEBOUNCE_MS/, '滚动停稳后应防抖写盘，防止手机杀进程丢位置')
+  assert.match(scroll, /sectionId/, '应同时记录章节锚点，抵抗高度微调导致的偏移')
 
-  // 不要动画、不要逐帧追赶
-  assert.match(scroll, /behavior:\s*'instant'/, '恢复位置必须 instant，不能有平滑动画')
+  // 瞬时定位、不要平滑动画、不拦截原生滚动
+  assert.match(scroll, /window\.scrollTo\(0,\s*Math\.max\(0,\s*Math\.round\(y\)\)\)/, '恢复位置必须瞬时 window.scrollTo(0, y)')
   assert.ok(!/'smooth'/.test(scroll), 'ScrollToTop 里不能用 smooth')
   assert.ok(
-    !/addEventListener\('wheel'|addEventListener\('touchmove'|preventDefault\(\)\s*\/\/\s*scroll/.test(scroll),
-    '不能拦 wheel/touchmove：那等于干预原生滚动'
+    !/addEventListener\('touchmove'|preventDefault\(\)\s*\/\/\s*scroll/.test(scroll),
+    '不能拦 touchmove 或 preventDefault 干预原生滚动'
   )
 
   // 锁屏不能卸载路由，否则页面塌陷、滚动位置被浏览器归零
@@ -1749,30 +1748,37 @@ test('滚动位置按页面记忆：刷新、锁屏、返回都不回顶部', as
    * 包括从这返回到总栏也是」「只是说不要滚动动画也不要有一帧的卡顿 要流畅」
    * 「也不要干预正常滚动行为」。
    *
-   * 三处必须同时成立，少一处就还是会回顶部：
-   * ① ScrollToTop 不能每次 pathname 变化都归零、也不能关掉浏览器原生恢复；
-   * ② 锁屏不能卸载路由 —— 页面一卸载，文档高度从两万像素塌到一屏，
-   *    浏览器会把 scrollY 强制归 0，解锁后就从顶部开始；
-   * ③ 全局不能开 smooth，恢复长文位置会变成"滑好几帧"的卡顿动画。
+   * 四处必须同时成立，少一处手机端还是会回顶部：
+   * ① ScrollToTop 按路径防抖 + visibilitychange 持久化，记录 y + 章节锚点，且等待骨架屏消失后瞬时恢复；
+   * ② 锁屏不能卸载路由，且锁屏输入框聚焦带 preventScroll: true，避免 iOS 把页面顶回 0；
+   * ③ 浮层/抽屉锁滚动时过滤假 0，但允许抽屉目录跳转（y > 0）和手动滚回顶部；
+   * ④ 全局不能开 smooth，恢复长文位置会变成"滑好几帧"的卡顿动画。
    */
   const scroll = await readFile(new URL('../src/components/features/ScrollToTop.tsx', import.meta.url), 'utf8')
+  const router = await readFile(new URL('../src/router/AppRouter.tsx', import.meta.url), 'utf8')
+  const lockScreen = await readFile(new URL('../src/components/features/LockScreen.tsx', import.meta.url), 'utf8')
   const app = await readFile(new URL('../src/App.tsx', import.meta.url), 'utf8')
   const styles = await readFile(new URL('../src/styles.css', import.meta.url), 'utf8')
   const legacyHome = await readFile(new URL('../src/styles/legacy-home.css', import.meta.url), 'utf8')
 
-  // ① 按路径记忆，交回浏览器原生恢复
-  assert.ok(/scrollRestoration\s*=\s*'auto'/.test(scroll), '要交回浏览器原生恢复')
+  // ① 按路径记忆 + 防抖/切后台持久化 + 章节锚点 + 骨架屏门控
+  assert.ok(/scrollRestoration\s*=\s*'manual'/.test(scroll), 'HashRouter 懒加载页应由 ScrollToTop 统一接管恢复')
   assert.ok(/study-hub:scroll:/.test(scroll), '要按 pathname 分键存位置')
-  assert.ok(/behavior:\s*'instant'/.test(scroll), '恢复位置必须 instant（用户明确不要动画）')
+  assert.ok(/visibilitychange/.test(scroll), '切后台/锁屏必须立即落盘')
+  assert.ok(/SAVE_DEBOUNCE_MS/.test(scroll), '滚动停稳应防抖写盘')
+  assert.ok(/sectionId/.test(scroll) && /sectionOffset/.test(scroll), '应存章节锚点与偏移量')
+  assert.ok(/data-route-fallback="true"/.test(router), 'RouteFallback 必须标记 data-route-fallback="true"')
+  assert.ok(/isRouteFallbackVisible\(\)/.test(scroll), 'ScrollToTop 必须等待骨架屏消失再恢复与记录')
   assert.ok(
-    /if \(y === 0 && document\.documentElement\.scrollHeight > window\.innerHeight \+ 4\) return/.test(scroll),
-    '要过滤「假 0」：浮层锁 body 滚动时 scrollY 会瞬间变 0，记下来就会回顶部'
+    /if \(y === 0 && isOverlayScrollLocked\(\)\) return/.test(scroll),
+    '要过滤浮层锁滚动制造的「假 0」，同时保留抽屉跳章节与手动回顶'
   )
 
-  // ② 锁屏用遮罩，不卸载路由
+  // ② 锁屏用遮罩，不卸载路由，且聚焦不滚屏
   const appCode = app.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/[^\n]*/g, '')
   assert.ok(!/locked\s*\?\s*<LockScreen\s*\/>\s*:\s*router/.test(appCode), '锁屏不能卸载路由')
   assert.ok(/aria-hidden=\{locked \? true : undefined\}/.test(appCode), '遮罩层要给下层加 aria-hidden')
+  assert.ok(/focus\(\{\s*preventScroll:\s*true\s*\}\)/.test(lockScreen), '锁屏输入框聚焦需带 preventScroll: true')
 
   // ③ 不要全局平滑滚动
   assert.ok(

@@ -18,9 +18,9 @@ export default function LockScreen() {
   const inputRef = useRef<HTMLInputElement>(null)
   const unlock = useLockStore((state) => state.unlock)
 
-  /* 挂载即聚焦，手机端才能直接弹键盘。 */
+  /* 挂载即聚焦，手机端才能直接弹键盘；preventScroll 避免 iOS 把底层页面拉回顶部。 */
   useEffect(() => {
-    const timer = window.setTimeout(() => inputRef.current?.focus(), 60)
+    const timer = window.setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 60)
     return () => window.clearTimeout(timer)
   }, [])
 
@@ -37,7 +37,7 @@ export default function LockScreen() {
     if (!ok) {
       setValue('')
       setWrong((count) => count + 1)
-      inputRef.current?.focus()
+      inputRef.current?.focus({ preventScroll: true })
     }
   }
 

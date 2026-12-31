@@ -15,7 +15,7 @@ import NotFoundPage from '@/pages/not-found'
  */
 function RouteFallback() {
   return (
-    <div className="app-content">
+    <div className="app-content" data-route-fallback="true">
       <Skeleton active paragraph={{ rows: 6 }} />
     </div>
   )

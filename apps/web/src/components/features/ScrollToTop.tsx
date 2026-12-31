@@ -9,58 +9,178 @@ import { useLocation } from 'react-router-dom'
  * 包括从这返回到总栏也是」「只是说不要滚动动画也不要有一帧的卡顿 要流畅」
  * 「也不要干预正常滚动行为」。
  *
- * 拆成三条互不干扰的规则：
- *
- * ① **同一个页面**（刷新、锁屏解锁、从别的页回来）→ 回到你刚才看的地方；
- * ② **换到另一个页面**（去总览、进另一个科目）→ 那个页面用自己的旧位置，
- *    它要是没看过就从顶部开始；
- * ③ **完全不碰浏览器自身的滚动**：不拦 wheel / touchmove、不改 `overflow`、
- *    不加 `scroll-behavior: smooth`。只有「确实需要换位置」时才 `scrollTo` 一次。
- *
- * 位置存在 localStorage（关掉标签页、重新打开都还在），按 `pathname` 分键 ——
- * 不同科目各记各的，互不覆盖。
+ * 设计原则：
+ * ① 滚动停止 200ms 防抖落盘 + `visibilitychange(hidden)` / `pagehide` / `beforeunload` / `freeze`
+ *    多通道持久化，确保手机锁屏、切后台、杀进程后重新打开依然能回到原位；
+ * ② 同时记录像素位置 `y` 与阅读页章节锚点（`sectionId` + `sectionOffset`），
+ *    即使页面内容微调、手机地址栏伸缩或 `<details>` 折叠导致总高变化，也能精准落位且绝不因越界归零；
+ * ③ 仅在真实正文挂载后（`[data-route-fallback="true"]` 消失）执行 `window.scrollTo(0, target)` 瞬时落位，
+ *    恢复期间禁止把骨架屏的 0 覆盖写入存储；用户一旦触屏或滚轮立即交还控制权。
  */
 
-/**
- * 存储键前缀。
- *
- * @remarks 用 localStorage 而不是 sessionStorage：用户的要求是
- * 「从外面进去直接就跳转到上次位置」——从微信链接、桌面图标重新打开时，
- * 往往是新的标签页，sessionStorage 已经清空，只有 localStorage 能跨会话记住。
- */
 const KEY_PREFIX = 'study-hub:scroll:'
 
-/**
- * 读某路径上次的滚动位置。
- *
- * @param pathname 路由路径。
- * @returns 像素位置；没有记录时返回 -1（注意 0 是合法值）。
- */
-function readPos(pathname: string): number {
+/** 章节锚点判定线（移动端吸顶栏 52px 下方留少量余量）。 */
+const ANCHOR_OFFSET = 72
+
+/** 滚动停稳后的防抖落盘间隔（ms），避免逐帧写 localStorage。 */
+const SAVE_DEBOUNCE_MS = 200
+
+/** 懒加载与布局稳定的最长等待窗口（ms）。 */
+const RESTORE_TIMEOUT_MS = 3500
+
+/** 落位后再静默观察一小段时间，防止字体/图片加载把位置挤偏。 */
+const SETTLE_WINDOW_MS = 350
+
+interface SavedScrollPos {
+  /** 绝对滚动像素（兜底与非章节页使用）。 */
+  y: number
+  /** 视口顶部所处的阅读页章节 id（如 cd15）。 */
+  sectionId?: string
+  /** 视口顶部相对该章节顶部的像素偏移。 */
+  sectionOffset?: number
+}
+
+/** 统一路径格式，避免 `/comprehensive-d` 与 `/comprehensive-d/` 存成两个键。 */
+function normalizePath(pathname: string): string {
+  const trimmed = pathname.replace(/\/+$/, '')
+  return trimmed || '/'
+}
+
+/** 解析已存的位置记录（兼容旧版纯数字字符串）。 */
+function parseSavedPos(raw: string | null): SavedScrollPos | null {
+  if (raw === null) return null
+  const trimmed = raw.trim()
+  if (!trimmed) return null
+  if (trimmed.startsWith('{')) {
+    try {
+      const parsed = JSON.parse(trimmed) as Partial<SavedScrollPos>
+      if (typeof parsed.y === 'number' && Number.isFinite(parsed.y) && parsed.y >= 0) {
+        return {
+          y: Math.round(parsed.y),
+          sectionId: typeof parsed.sectionId === 'string' && parsed.sectionId ? parsed.sectionId : undefined,
+          sectionOffset:
+            typeof parsed.sectionOffset === 'number' && Number.isFinite(parsed.sectionOffset)
+              ? Math.max(0, Math.round(parsed.sectionOffset))
+              : undefined,
+        }
+      }
+    } catch {
+      return null
+    }
+    return null
+  }
+  const value = Number(trimmed)
+  return Number.isFinite(value) && value >= 0 ? { y: Math.round(value) } : null
+}
+
+/** 读某路径上次的滚动位置；没有记录时返回 null。 */
+function readPos(pathname: string): SavedScrollPos | null {
+  const key = KEY_PREFIX + normalizePath(pathname)
   try {
-    // 先读 localStorage（跨会话），读不到再兼容旧的 sessionStorage 记录。
-    const raw = window.localStorage.getItem(KEY_PREFIX + pathname) ?? window.sessionStorage.getItem(KEY_PREFIX + pathname)
-    if (raw === null) return -1
-    const value = Number(raw)
-    return Number.isFinite(value) && value >= 0 ? value : -1
+    return parseSavedPos(window.localStorage.getItem(key) ?? window.sessionStorage.getItem(key))
   } catch {
-    return -1
+    return null
   }
 }
 
-/**
- * 写某路径的滚动位置。
- *
- * @param pathname 路由路径。
- * @param y 像素位置。
- * @returns 无返回。
- */
-function writePos(pathname: string, y: number): void {
+/** 写某路径的滚动位置。 */
+function writePos(pathname: string, pos: SavedScrollPos): void {
+  const key = KEY_PREFIX + normalizePath(pathname)
+  const payload = JSON.stringify({
+    y: Math.max(0, Math.round(pos.y)),
+    ...(pos.sectionId ? { sectionId: pos.sectionId } : {}),
+    ...(pos.sectionId && typeof pos.sectionOffset === 'number'
+      ? { sectionOffset: Math.max(0, Math.round(pos.sectionOffset)) }
+      : {}),
+  })
   try {
-    window.localStorage.setItem(KEY_PREFIX + pathname, String(Math.round(y)))
-    window.sessionStorage.setItem(KEY_PREFIX + pathname, String(Math.round(y)))
+    window.localStorage.setItem(key, payload)
+    window.sessionStorage.setItem(key, payload)
   } catch {
-    // 存不下就不记，最多是下次回到顶部，不值得打断。
+    // 隐私模式或空间满时静默忽略，不打断正常阅读。
+  }
+}
+
+/** 当前是否处于懒加载骨架屏阶段。 */
+function isRouteFallbackVisible(): boolean {
+  return Boolean(document.querySelector('[data-route-fallback="true"]'))
+}
+
+/**
+ * 判断页面是否正被浮层/锁屏/抽屉锁住滚动（此状态下浏览器可能把 scrollY 临时归 0）。
+ */
+function isOverlayScrollLocked(): boolean {
+  if (document.querySelector('.hub-lock')) return true
+  if (document.querySelector('.app-shell[data-menu="open"]')) return true
+  if (document.body.style.overflow === 'hidden' || document.documentElement.style.overflow === 'hidden') return true
+  if (document.body.style.position === 'fixed') return true
+  return false
+}
+
+/**
+ * 瞬时滚动到指定纵向位置。
+ *
+ * @remarks `styles.css` 已将 `html { scroll-behavior: auto; }` 固定，
+ * 直接调用 `window.scrollTo(0, y)` 在新旧版 iOS Safari / 微信 WebView 下均瞬时生效且无兼容风险。
+ */
+function jumpToY(y: number): void {
+  window.scrollTo(0, Math.max(0, Math.round(y)))
+}
+
+/** 采集当前页面的滚动位置与章节锚点。 */
+function captureCurrentPos(): SavedScrollPos {
+  const y = Math.max(0, Math.round(window.scrollY))
+  if (y === 0) return { y: 0 }
+
+  const sections = document.querySelectorAll<HTMLElement>('section.section[id]')
+  let active: HTMLElement | null = null
+  for (const sec of sections) {
+    if (sec.offsetHeight <= 0) continue
+    if (sec.getBoundingClientRect().top <= ANCHOR_OFFSET) {
+      active = sec
+    } else {
+      break
+    }
+  }
+
+  if (active) {
+    const secTop = active.getBoundingClientRect().top + y
+    return {
+      y,
+      sectionId: active.id,
+      sectionOffset: Math.max(0, Math.round(y - secTop)),
+    }
+  }
+
+  return { y }
+}
+
+/** 根据已保存的位置与当前 DOM 状态，计算应滚动到的合法目标像素。 */
+function resolveTarget(saved: SavedScrollPos): { target: number; ready: boolean } {
+  const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight)
+
+  if (saved.sectionId) {
+    const sec = document.getElementById(saved.sectionId)
+    if (sec && sec.offsetHeight > 0) {
+      const secTop = sec.getBoundingClientRect().top + window.scrollY
+      const offset = typeof saved.sectionOffset === 'number' ? saved.sectionOffset : 0
+      const clampedOffset = Math.min(offset, Math.max(0, sec.offsetHeight - 24))
+      const rawTarget = Math.round(secTop + clampedOffset)
+      return {
+        target: Math.max(0, Math.min(rawTarget, maxScroll)),
+        ready: true,
+      }
+    }
+    return {
+      target: Math.max(0, Math.min(saved.y, maxScroll)),
+      ready: false,
+    }
+  }
+
+  return {
+    target: Math.max(0, Math.min(saved.y, maxScroll)),
+    ready: true,
   }
 }
 
@@ -68,153 +188,235 @@ function writePos(pathname: string, y: number): void {
  * 路由切换与刷新时保留滚动位置。
  *
  * @returns 不渲染任何内容。
- * @remarks
- * 以前这里在**每次 pathname 变化时无条件 `scrollTo(0,0)`**，
- * 还把 `history.scrollRestoration` 设成 `manual`（关掉浏览器自带的恢复），
- * 于是刷新、锁屏解锁、从科目页退回总览再进来，全都回到顶部 ——
- * 用户在政治常识这种长文里刚看到一半，一切换就白找了。
- *
- * 现在的行为：
- * - 首次进入（含刷新）→ 用该路径记录的位置；
- * - 路径变化 → 先存旧路径位置，再取新路径位置；
- * - 原地换锚点（`#s3`）→ **完全不插手**，交给浏览器的锚点定位；
- * - 全程 `behavior: 'instant'`，不做平滑动画，也不逐帧监听滚动
- *   （逐帧 `scrollTo` 才是"有一帧卡顿"的来源）。
  */
 export default function ScrollToTop() {
   const { pathname, hash } = useLocation()
-  /** 上一次的路径，用来判断"是原地锚点跳转"还是"真的换页了"。 */
+  /** 上一次规范化后的路径。 */
   const lastPathRef = useRef<string | null>(null)
-  /** 本页最近一次已知位置，用来在离开时落盘（避免逐帧写存储）。 */
-  const lastYRef = useRef(0)
+  /** 当前页最近一次已知有效位置（离开路由时直接用它落盘，避免读到新路由的 DOM）。 */
+  const lastPosRef = useRef<SavedScrollPos>({ y: 0 })
+  /** 是否正处于「进页恢复位置」的保护窗口内，期间禁止把中间值 0 写回存储。 */
+  const restoringRef = useRef(false)
+  /** 防抖写入定时器句柄。 */
+  const saveTimerRef = useRef<number | null>(null)
 
-  /*
-   * 恢复浏览器自带的滚动恢复。
-   *
-   * `manual` 是我们自己写的：它让浏览器不再按历史记录还原位置，
-   * 而代码又只在 pathname 变化时归零 —— 「刷新」这条路径就没人管，必然回顶部。
-   * 交回浏览器 + 自己按路径补记，两条路才都通。
-   */
+  /* 统一由我们按路径接管滚动恢复，避免浏览器原生恢复在懒加载骨架屏时把位置拉回 0。 */
   useEffect(() => {
-    if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'auto'
+    if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual'
   }, [])
 
   /*
-   * 记录滚动位置。
-   *
-   * 只在 `scroll` 里更新一个变量：**不写存储、不调用 scrollTo**。
-   * 真正落盘发生在离开这一页时 —— 滚动过程零额外开销，不干扰正常滚动。
-   *
-   * ⚠️ 必须忽略「假 0」：
-   * 草稿工作台、答题卡抽屉等浮层会给 `body` 加 `overflow: hidden`，
-   * 那一刻 `window.scrollY` 会瞬间变成 0（页面暂时不可滚）。
-   * 如果把这个 0 记下来，用户解锁/关闭浮层后回到正文就被扔回顶部 ——
-   * 这正是「锁屏后就回到顶部」的另一条成因。
-   * 判据：`scrollY === 0` 但文档其实很长（能滚）时，视为"不是用户滚到顶了"。
+   * 监听滚动：仅更新内存引用 + 200ms 防抖落盘。
+   * 滚动过程零同步存储写入，既保证手机锁屏/杀进程不丢进度，也不影响原生顺滑度。
    */
   useEffect(() => {
+    const clearSaveTimer = () => {
+      if (saveTimerRef.current !== null) {
+        window.clearTimeout(saveTimerRef.current)
+        saveTimerRef.current = null
+      }
+    }
+
     const onScroll = () => {
-      const y = window.scrollY
-      if (y > 0) {
-        lastYRef.current = y
-        return
-      }
-      // y === 0：只有当页面本来就滚不动（内容比视口短）才算真的在顶部。
-      const scrollable = document.documentElement.scrollHeight > window.innerHeight + 4
-      if (!scrollable) lastYRef.current = 0
+      if (restoringRef.current || isRouteFallbackVisible()) return
+      const path = lastPathRef.current
+      if (!path) return
+
+      const y = Math.max(0, Math.round(window.scrollY))
+      // 浮层/锁屏/抽屉锁滚动时，忽略浏览器制造的假 0；若 y > 0（如点抽屉目录跳章节）则正常记录。
+      if (y === 0 && isOverlayScrollLocked()) return
+
+      const pos = captureCurrentPos()
+      lastPosRef.current = pos
+      clearSaveTimer()
+      saveTimerRef.current = window.setTimeout(() => {
+        saveTimerRef.current = null
+        if (restoringRef.current || isRouteFallbackVisible()) return
+        if (lastPathRef.current === path) writePos(path, lastPosRef.current)
+      }, SAVE_DEBOUNCE_MS)
     }
+
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      clearSaveTimer()
+    }
   }, [])
 
+  /* 路由变化或首次进入时：保存上一页位置，并在正文挂载后瞬间恢复本页位置。 */
   useEffect(() => {
+    const path = normalizePath(pathname)
     const prev = lastPathRef.current
-    lastPathRef.current = pathname
 
-    // 离开上一页：把它的位置存下来。
-    if (prev !== null && prev !== pathname) writePos(prev, lastYRef.current)
-
-    /*
-     * 带锚点：完全交给浏览器。
-     * 用户点的是「跳到第 3 节」，我们再去 scrollTo 等于抢它的定位。
-     */
-    if (hash) return
-
-    const saved = readPos(pathname)
-    /*
-     * 关键：**一次性**设到位，`behavior: 'instant'`。
-     * 不用 `smooth`（用户明确说不要动画），也不做常驻 rAF 追赶 ——
-     * 那会在首帧后再滚动一次，看起来就是一帧卡顿。
-     */
-    const target = saved > 0 ? saved : 0
-    if (Math.abs(window.scrollY - target) > 1) {
-      window.scrollTo({ top: target, left: 0, behavior: 'instant' as ScrollBehavior })
+    if (saveTimerRef.current !== null) {
+      window.clearTimeout(saveTimerRef.current)
+      saveTimerRef.current = null
     }
-    lastYRef.current = target
 
     /*
-     * 长文内容可能还没渲染完，此时 scrollHeight 不够，scrollTo 会被夹小。
-     * 补几次「内容够高了就重设」，最多 10 帧，且每帧只在确实偏离时才动手。
-     * 这不是常驻轮询：到 10 帧或到位就停。
+     * 离开上一页时直接写 `lastPosRef.current`：
+     * 此时 React 已把新路由渲染进 DOM，若再读 window.scrollY / DOM 锚点会串到新页面。
      */
-    if (target > 0) {
-      /*
-       * 等到「文档真的够长了」再落位。
-       *
-       * 只等 10 帧（约 160ms）不够：阅读页是按模块懒加载的，首次进入时
-       * 正文 chunk 还没到，scrollHeight 只有首屏高度，scrollTo 会被夹小，
-       * 于是「明明记着位置却回到了顶部」。
-       *
-       * 这里改成最多等 2 秒（120 帧），一旦高度足够就落位并立即收手；
-       * 另外在 400ms / 1200ms 各补一次检查，防止 rAF 在后台标签页被节流。
-       */
-      let tries = 0
-      const MAX_TRIES = 120
-      const apply = (): boolean => {
-        if (Math.abs(window.scrollY - target) <= 1) return true
-        if (document.documentElement.scrollHeight >= target + window.innerHeight) {
-          window.scrollTo({ top: target, left: 0, behavior: 'instant' as ScrollBehavior })
-          return true
+    if (prev !== null && prev !== path && !restoringRef.current) {
+      writePos(prev, lastPosRef.current)
+    }
+
+    lastPathRef.current = path
+
+    // 带页内锚点时交由锚点逻辑定位。
+    if (hash) {
+      restoringRef.current = false
+      return
+    }
+
+    const saved = readPos(path)
+    if (!saved || saved.y <= 0) {
+      restoringRef.current = false
+      lastPosRef.current = { y: 0 }
+      if (window.scrollY > 1) jumpToY(0)
+      return
+    }
+
+    // 进入恢复保护期，并保留旧记录防止中途切走被写成 0。
+    restoringRef.current = true
+    lastPosRef.current = saved
+
+    let cancelled = false
+    let rafId = 0
+    let settleTimer: number | null = null
+    let timeoutTimer: number | null = null
+    let mo: MutationObserver | null = null
+    let ro: ResizeObserver | null = null
+
+    const cleanup = () => {
+      if (cancelled) return
+      cancelled = true
+      if (rafId) cancelAnimationFrame(rafId)
+      if (settleTimer !== null) window.clearTimeout(settleTimer)
+      if (timeoutTimer !== null) window.clearTimeout(timeoutTimer)
+      mo?.disconnect()
+      ro?.disconnect()
+      window.removeEventListener('touchstart', onUserInteract)
+      window.removeEventListener('wheel', onUserInteract)
+      window.removeEventListener('keydown', onUserKey)
+    }
+
+    const finishRestore = (captureAfter = false) => {
+      cleanup()
+      restoringRef.current = false
+      if (captureAfter && !isRouteFallbackVisible()) {
+        const y = Math.max(0, Math.round(window.scrollY))
+        if (!(y === 0 && isOverlayScrollLocked())) {
+          lastPosRef.current = captureCurrentPos()
         }
-        return false
       }
-      const settle = () => {
-        if (apply()) return
-        tries += 1
-        if (tries < MAX_TRIES) requestAnimationFrame(settle)
+    }
+
+    // 用户一旦主动滑屏/滚轮/按键，立刻停止恢复并交还控制权。
+    const onUserInteract = () => finishRestore(true)
+    const onUserKey = (event: KeyboardEvent) => {
+      if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) {
+        finishRestore(true)
       }
-      requestAnimationFrame(settle)
-      window.setTimeout(apply, 400)
-      window.setTimeout(apply, 1200)
+    }
+
+    window.addEventListener('touchstart', onUserInteract, { passive: true })
+    window.addEventListener('wheel', onUserInteract, { passive: true })
+    window.addEventListener('keydown', onUserKey, { passive: true })
+
+    const tryApply = () => {
+      if (cancelled) return
+      if (isRouteFallbackVisible()) return
+
+      const { target, ready } = resolveTarget(saved)
+      if (!ready) return
+
+      if (Math.abs(window.scrollY - target) > 1) {
+        jumpToY(target)
+      }
+
+      // 落位后静默观察短暂窗口，确认无二次布局偏移即收手。
+      if (settleTimer !== null) window.clearTimeout(settleTimer)
+      settleTimer = window.setTimeout(() => {
+        if (cancelled) return
+        if (!isRouteFallbackVisible()) {
+          const finalCheck = resolveTarget(saved)
+          if (finalCheck.ready && Math.abs(window.scrollY - finalCheck.target) > 2) {
+            jumpToY(finalCheck.target)
+          }
+        }
+        finishRestore(true)
+      }, SETTLE_WINDOW_MS)
+    }
+
+    const scheduleApply = () => {
+      if (cancelled) return
+      if (rafId) cancelAnimationFrame(rafId)
+      rafId = requestAnimationFrame(() => {
+        rafId = 0
+        tryApply()
+      })
+    }
+
+    // 监听正文挂载（Suspense 替换骨架屏）与文档高度变化。
+    const rootNode = document.getElementById('root') ?? document.body
+    if (typeof MutationObserver !== 'undefined') {
+      mo = new MutationObserver(scheduleApply)
+      mo.observe(rootNode, { childList: true, subtree: true })
+    }
+    if (typeof ResizeObserver !== 'undefined') {
+      ro = new ResizeObserver(scheduleApply)
+      ro.observe(document.documentElement)
+    }
+
+    // 立刻尝试一次（非懒加载或已缓存 chunk 可在首帧完成，零闪烁）。
+    tryApply()
+    scheduleApply()
+
+    // 超时兜底：无论如何都在窗口结束后释放保护期。
+    timeoutTimer = window.setTimeout(() => {
+      if (!cancelled && !isRouteFallbackVisible()) {
+        const finalCheck = resolveTarget(saved)
+        if (Math.abs(window.scrollY - finalCheck.target) > 2) {
+          jumpToY(finalCheck.target)
+        }
+      }
+      finishRestore(true)
+    }, RESTORE_TIMEOUT_MS)
+
+    return () => {
+      cleanup()
     }
   }, [pathname, hash])
 
   /*
-   * 刷新 / 关闭前落盘。
-   *
-   * `beforeunload` + `pagehide` 比单纯依赖 scroll 事件可靠：
-   * 手机上滚动事件会被节流，最后一段位置容易丢。
-   * 同样要过滤「假 0」（见上面 scroll 监听里的说明）。
+   * 切后台 / 锁屏 / 刷新 / 关闭前立刻落盘。
+   * 手机端（iOS Safari / PWA / 微信）`visibilitychange -> hidden` 比 `beforeunload` 可靠得多。
    */
   useEffect(() => {
     const flush = () => {
-      if (!lastPathRef.current) return
-      const y = window.scrollY
-      if (y === 0 && document.documentElement.scrollHeight > window.innerHeight + 4) return
-      writePos(lastPathRef.current, y)
+      const path = lastPathRef.current
+      if (!path || restoringRef.current || isRouteFallbackVisible()) return
+      const y = Math.max(0, Math.round(window.scrollY))
+      if (y === 0 && isOverlayScrollLocked()) return
+      const pos = captureCurrentPos()
+      lastPosRef.current = pos
+      writePos(path, pos)
     }
-    window.addEventListener('beforeunload', flush)
+    const onVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') flush()
+    }
+    document.addEventListener('visibilitychange', onVisibilityChange)
     window.addEventListener('pagehide', flush)
+    window.addEventListener('beforeunload', flush)
+    document.addEventListener('freeze', flush)
     return () => {
-      window.removeEventListener('beforeunload', flush)
+      document.removeEventListener('visibilitychange', onVisibilityChange)
       window.removeEventListener('pagehide', flush)
+      window.removeEventListener('beforeunload', flush)
+      document.removeEventListener('freeze', flush)
     }
   }, [])
-
-  /*
-   * 锁屏（自动锁屏 / 立即锁屏）只是盖了一层 fixed 遮罩，页面没有卸载，
-   * `window.scrollY` 不会变 —— 解锁后位置天然还在，不需要额外处理。
-   */
 
   return null
 }
